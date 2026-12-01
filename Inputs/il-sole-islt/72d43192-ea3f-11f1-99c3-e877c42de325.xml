@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?><doc>
+<articolo>
+<titolazione>
+<titolo>
+<p>Admiral: la divisione di servizi finanziari retail può offrire una crescita più diversificata -- Market Talk<chain/>
+</p>
+</titolo>
+</titolazione>
+<testo>
+<p> (Il Sole 24 Ore Radiocor) - Milano, <data>27 nov</data> - Il Gruppo Admiral presenta solide prospettive di crescita nel settore dei servizi finanziari retail, scrive Carl Lofthagen di Berenberg.</p>
+<p> Sebbene la divisione creditizia dell'assicuratore britannico abbia generato solo il 3,1% dell'utile ante imposte del primo semestre, essa offre un valore strategico più ampio attraverso la condivisione dei dati e il cross-selling, afferma l'analista.</p>
+<p> Poiché Admiral Money detiene solo una quota modesta del settore, dispone di un notevole margine di espansione e dovrebbe rivestire un ruolo centrale nella strategia di diversificazione del gruppo, afferma Berenberg. (michael.hennessey@wsj.com) </p>
+</testo>
+</articolo>
+<dbMetadata>
+<sys>
+<dbid>33</dbid>
+<loid>9.0.2133350878</loid>
+<uuid>72d43192-ea3f-11f1-99c3-e877c42de325</uuid>
+<path>/Radiocor/2026/11/27/Testi/DN20261127001096.xml/DN20261127001096@Radiocor-Agenzie-TRL.xml</path>
+<name>DN20261127001096@Radiocor-Agenzie-TRL.xml</name>
+<description/>
+<type>EOM::CompoundStory</type>
+<owner>SCHYAE99</owner>
+<creator>SCHYAE99</creator>
+<timeCreated>1795769365</timeCreated>
+<lastModifier>WEBPHI99</lastModifier>
+<timeModified>1795773282</timeModified>
+<locker>WEBPHI99</locker>
+<timeLocked>1795773220</timeLocked>
+<statusName>RCO-Articoli/Redazione_DJ</statusName>
+<statusIdentifier>RGB(255,0,0)</statusIdentifier>
+<size>1767</size>
+<updateCounter>79</updateCounter>
+<props>
+	<workFolder>/Radiocor-Agenzie/Dow Jones Radiocor</workFolder>
+	<productInfo>
+		<name>Radiocor-Agenzie</name>
+		<edition>TRL</edition>
+		<issueDate>20261127</issueDate>
+		<section/>
+	</productInfo>
+	<process>
+		<type>spelling</type>
+		<user>SCHYAE99</user>
+	</process>
+	<inherit>Radiocor-Agenzie</inherit>
+	<charsCount>706</charsCount>
+	<wordCount>101</wordCount>
+	<summary>(Il Sole 24 Ore Radiocor) - , 27 nov - Il Gruppo Admiral presenta solide prospettive di crescita nel settore dei servizi finanziari retail, scrive Carl Lofthagen di Berenberg.</summary>
+	<templateName>/SysConfig/Radiocor/Templates/Standard/Articolo.xml</templateName>
+	<title>(DJR) Admiral: la divisione di servizi finanziari retail può offrire una crescita più diversificata -- Market Talk</title>
+</props>
+</sys>
+<Metadata>    <DowJonesMetadata>      <djn-mdata accession-number="20261127001096" brand="DJ" display-date="20261127T0802Z" hot="N" original-source="FW" page-citation="" retention="N" temp-perm="P">        <djn-coding>          <djn-company>            <c>ADM.LN</c>          </djn-company>          <djn-isin>            <c>GB00B02J6398</c>          </djn-isin>          <djn-industry>            <c>I/INP</c>            <c>I/INS</c>            <c>I/XDJGI</c>            <c>I/XEX6</c>            <c>I/XFT1</c>          </djn-industry>          <djn-page>            <c>5015</c>          </djn-page>          <djn-subject>            <c>N/BKG</c>            <c>N/CMDI</c>            <c>N/CMR</c>            <c>N/DJG</c>            <c>N/DJG7</c>            <c>N/DJGP</c>            <c>N/DJI</c>            <c>N/DJN</c>            <c>N/DJRT</c>            <c>N/DN</c>            <c>N/ECR</c>            <c>N/EUCM</c>            <c>N/EWR</c>            <c>N/FNVW</c>            <c>N/FXW</c>            <c>N/OSOV</c>            <c>N/UKMR</c>            <c>N/WED</c>            <c>N/WER</c>            <c>N/ALMT</c>            <c>N/ANL</c>            <c>N/CNW</c>            <c>N/DJMT</c>            <c>N/DJWI</c>            <c>N/ENTR</c>            <c>N/SMC</c>            <c>N/STK</c>            <c>N/WEI</c>          </djn-subject>          <djn-market>            <c>M/FCL</c>            <c>M/NND</c>          </djn-market>          <djn-product>            <c>P/ABO</c>            <c>P/ACTW</c>            <c>P/AEQI</c>            <c>P/AFXI</c>            <c>P/BCL</c>            <c>P/E2LL</c>            <c>P/ENFN</c>            <c>P/EQE</c>            <c>P/FNVW</c>            <c>P/LLM</c>            <c>P/MC1</c>            <c>P/MCT</c>            <c>P/MTFS</c>            <c>P/MTSN</c>            <c>P/NIP</c>            <c>P/PACT</c>            <c>P/PSH</c>            <c>P/RCC</c>            <c>P/SGN</c>            <c>P/UKMC</c>            <c>P/WMMI</c>          </djn-product>          <djn-geo>            <c>R/EU</c>            <c>R/UK</c>            <c>R/WEU</c>          </djn-geo>        </djn-coding>      </djn-mdata>    </DowJonesMetadata>    <General>      <DocCategory>Dow Jones Radiocor</DocCategory>      <DocKeywords>        <DocKeyword/>      </DocKeywords>      <DocDesk>Milano</DocDesk>      <DocTitle>Admiral: la divisione di servizi finanziari retail può offrire una crescita più diversificata -- Market Talk</DocTitle>      <DocAuthor/>      <Custom_Source>RCO</Custom_Source>      <DocType>Take</DocType>      <fromMail/>      <Swing_Footer>PROD- 10:54 27/11</Swing_Footer>      <Publish>TRUE</Publish>      <Note/>      <ConvertToDigital/>    </General>    <PubInfo>      <PubData>        <BusinessUnit>Radiocor-Agenzie</BusinessUnit>        <DocTypology>Notiziario</DocTypology>        <Product>RCO</Product>        <ProgressiveNumber/>        <DateTimePublication/>        <DocDateEmbargo/>        <ClearEmbargo/>        <AlertInterval/>      </PubData>    </PubInfo>    <CogitoManagement>      <SendCogito>Si</SendCogito>      <ResetClassify>No</ResetClassify>      <IsClassified>Si</IsClassified>      <ArticleCreationDate/>      <ClassificationReviewed>false</ClassificationReviewed>    </CogitoManagement>    <TechnicalData>      <ReferenceDate>20261127</ReferenceDate>      <DocCreator>SCHYAE99</DocCreator>      <CreationDate>1795769365</CreationDate>      <DocLastModifier>WEBPHI99</DocLastModifier>      <LastModifiedDate>1795773277</LastModifiedDate>      <DocAbbreviation>DJR</DocAbbreviation>      <SwingModified>20261127</SwingModified>    </TechnicalData>    <ClassificationData>      <GlobalPrimaryArgument/>      <PrimaryArgument/>      <DocPeople/>      <DocCompanies cogito="OK" ranking="100">Admiral</DocCompanies>      <DocArgument cogito="APPROX" id="-1" ranking="50">sviluppo</DocArgument>      <DocArgument cogito="APPROX" id="-1" ranking="50">ufficio</DocArgument>      <DocArgument cogito="OK" id="-1" ranking="56">crescita</DocArgument>      <DocArgument cogito="OK" id="-1" ranking="66">retail</DocArgument>      <DocArgument cogito="OK" id="-1" ranking="84">Admiral</DocArgument>      <DocArgument cogito="OK" id="-1" ranking="85">servizio finanziario</DocArgument>      <DocBrand/>      <DocProduct/>      <GeographicalPlaces/>      <ClassificationTypology/>      <Typologies/>      <IndustrialSectors/>      <Authors>        <Author>          <AuthorName/>          <AuthorFirstName/>          <AuthorLastName/>          <Signature/>          <Twitter/>          <Gender/>          <Known/>        </Author>      </Authors>      <ClassificationTag RANK="11" TYPE="CONCEPTS" URL="prospettiva.html" WIKIID="" cogito="OK" ranking="69">prospettiva</ClassificationTag>      <ClassificationTag RANK="10" TYPE="CONCEPTS" URL="analista.html" WIKIID="" cogito="OK" ranking="73">analista</ClassificationTag>      <ClassificationTag RANK="9" TYPE="CONCEPTS" URL="diversificazione.html" WIKIID="" cogito="OK" ranking="84">diversificazione</ClassificationTag>      <ClassificationTag RANK="8" TYPE="CONCEPTS" URL="cross-selling.html" WIKIID="" cogito="OK" ranking="88">cross-selling</ClassificationTag>      <ClassificationTag RANK="7" TYPE="CONCEPTS" URL="settore.html" WIKIID="" cogito="OK" ranking="94">settore</ClassificationTag>      <ClassificationTag RANK="6" TYPE="CONCEPTS" URL="sviluppo.html" WIKIID="" cogito="OK" ranking="202">sviluppo</ClassificationTag>      <ClassificationTag RANK="5" TYPE="CONCEPTS" URL="ufficio.html" WIKIID="" cogito="OK" ranking="202">ufficio</ClassificationTag>      <ClassificationTag RANK="4" TYPE="CONCEPTS" URL="crescita.html" WIKIID="" cogito="OK" ranking="228">crescita</ClassificationTag>      <ClassificationTag RANK="3" TYPE="CONCEPTS" URL="retail.html" WIKIID="" cogito="OK" ranking="267">retail</ClassificationTag>      <ClassificationTag RANK="2" TYPE="CONCEPTS" URL="admiral.html" WIKIID="Q3605383" cogito="OK" ranking="341">Admiral</ClassificationTag>      <ClassificationTag RANK="1" TYPE="CONCEPTS" URL="servizio-finanziario.html" WIKIID="" cogito="OK" ranking="344">servizio finanziario</ClassificationTag>      <Topic/>      <StrumentiFinanziari>        <Societa>          <descrizione/>          <codice/>          <strumento>            <descrizioneStrumento/>            <codice/>          </strumento>        </Societa>      </StrumentiFinanziari>    </ClassificationData>    <DescriptiveMetadata>      <IndustrialSectors/>      <DocPeople/>      <GeographicalPlaces/>      <Category/>      <Concept>servizio_finanziario</Concept>      <Concept>Admiral</Concept>      <Concept>retail</Concept>      <Concept>crescita</Concept>      <Concept>ufficio</Concept>      <Concept>sviluppo</Concept>      <Concept>settore</Concept>      <Concept>cross_selling</Concept>      <Concept>diversificazione</Concept>      <Concept>analista</Concept>      <Concept>prospettiva</Concept>    </DescriptiveMetadata>  <DateTimeSent>20261127105443</DateTimeSent>
+</Metadata>
+</dbMetadata>
+</doc>

@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<newsItem xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:sens="http://JSE/Schemas/SENS/NewsML/Extensions/" xmlns="http://iptc.org/std/nar/2006-10-01/" guid="urn:newsml:jse.co.za:2026-11-27:SENS:S607478:ITNI" version="1" standard="NewsML-G2" standardversion="2.9" conformance="power" xml:lang="en">
+    <catalogRef href="http://www.jse.co.za/is/sens/newsml/catalog/JSE_NewsML_Catalog_1.xml" />
+    <catalogRef href="http://www.iptc.org/std/catalog/catalog.IPTC-G2-Standards_17.xml" />
+    <rightsInfo>
+        <usageTerms>Produced by the JSE SENS Department. The SENS service is an information dissemination service administered by the JSE Limited ('JSE'). 
+The JSE does not, whether expressly, tacitly or implicitly, represent, warrant or in any way guarantee the truth, accuracy or completeness of
+the information published on SENS. The JSE, their officers, employees and agents accept no liability for (or in respect of) any direct, 
+indirect, incidental or consequential loss or damage of any kind or nature, howsoever arising, from the use of SENS or the use of, or reliance on,
+information disseminated through SENS.</usageTerms>
+    </rightsInfo>
+    <itemMeta>
+        <itemClass qcode="ninat:composite" />
+        <provider literal="JSE Ltd" />
+        <versionCreated>2026-11-27T10:09:00.200Z</versionCreated>
+        <firstCreated>2026-11-27T10:09:00.200Z</firstCreated>
+        <embargoed>2026-11-27T10:09:00.000Z</embargoed>
+        <pubStatus qcode="stat:usable" />
+        <fileName>SENS_20261127_S607478_ITNI.XML</fileName>
+        <generator versioninfo="1.0.0.0">JSE.IS.Sens.NewsML</generator>
+        <service qcode="SrvTyp:SENS" />
+    </itemMeta>
+    <contentMeta>
+        <urgency>4</urgency>
+        <contentCreated>2026-11-27T09:59:24.770Z</contentCreated>
+        <located literal="Johannesburg" />
+        <infoSource qcode="OrgId:1957" />
+        <creator qcode="OrgId:1957" />
+        <audience qcode="PrdCde:ITNI" />
+        <altId type="AltIdTyp:AnnNo">202611270047A</altId>
+        <altId type="AltIdTyp:AnnRefNo">S607478</altId>
+        <language tag="en" />
+        <genre qcode="RelTyp:101" />
+        <headline>Change to the important functions of a Director</headline>
+        <subject qcode="AnnTyp:116">
+            <name>Change to the Board</name>
+            <narrower qcode="AnnSubTyp:408">
+                <name>Change role of Director</name>
+            </narrower>
+        </subject>
+        <subject qcode="OrgId:1957" />
+        <subject qcode="InsNumCde:2218" />
+        <sens:AnnouncementRegulatoryCode qcode="AnnRegCde:N" />
+        <sens:PriceSensitivityIndicator qcode="PrcSenInd:N" />
+    </contentMeta>
+    <assert qcode="OrgId:1957">
+        <related rel="RelNat:hasRelSeq" literal="1" />
+        <related rel="RelNat:hasRole" qcode="AnnRol:ISSE" />
+        <related rel="RelNat:hasRoleOn" qcode="MIC:XJSE" />
+        <related rel="RelNat:isRegisteredIn" qcode="iso3166-1a2:ZA" />
+        <sameAs qcode="OrgAlphaCde:ADH" />
+        <name role="nrol:short">ADVTECH2</name>
+        <name role="nrol:full">ADVTECH LIMITED</name>
+    </assert>
+    <assert qcode="InsNumCde:2218">
+        <related rel="RelNat:hasRelSeq" literal="1" />
+        <related rel="RelNat:isIssuedBy" qcode="OrgId:1957" />
+        <related rel="RelNat:isIssuedIn" qcode="iso3166-1a2:ZA" />
+        <related rel="RelNat:hasListingType" qcode="LstTyp:Primary" />
+        <related rel="RelNat:isListedOn" qcode="MIC:XJSE" />
+        <related rel="RelNat:isListedOn" qcode="MktTyp:EM" />
+        <related rel="RelNat:isListedOn" qcode="BrdTyp:Main" />
+        <related rel="RelNat:hasSubSector" qcode="ICBSubSec:40201010" />
+        <sameAs qcode="isin:ZAE000031035" />
+        <sameAs qcode="TIDM:null" />
+        <sameAs qcode="InsAlphaCde:ADH" />
+        <name role="nrol:short">ADVTECH</name>
+        <name role="nrol:full">ADvTECH Ltd</name>
+    </assert>
+    <contentSet>
+        <remoteContent contenttype="application/pdf" size="74699" href="file/jse/regulatory/news/standard/pdf/2026/202611/20261127/v1/S607478/S607478-Announcement.pdf" />
+        <inlineData contenttype="text/plain" xml:space="preserve">Change to the important functions of a Director
+
+Advtech Limited
+(Incorporated in the Republic of South Africa)
+(Registration number 1990/001119/06)
+Share code: ADH       ISIN: ZAE000031035
+(“Advtech” or “the Company”)
+
+CHANGE TO THE IMPORTANT FUNCTIONS OF A DIRECTOR
+
+In accordance with paragraph 6.71(c) of the JSE Limited Listings Requirements, shareholders are
+hereby advised that Mr Stewart van Graan has been appointed as a member of the Audit and Risk
+Committee of Advtech, effective 1 January 2027.
+
+Mr van Graan currently serves as an Independent Non-Executive director of the Advtech Board and is
+a member of the Transformation, Social and Ethics and Nominations Committees.
+
+Johannesburg
+27 November 2026
+Sponsor: Bridge Capital Advisors Proprietary Limited
+Date: 27/11/2026 12:09:00
+Produced by the JSE SENS Department. The SENS service is an information dissemination service administered by the JSE Limited ('JSE'). 
+The JSE does not, whether expressly, tacitly or implicitly, represent, warrant or in any way guarantee the truth, accuracy or completeness of
+the information published on SENS. The JSE, their officers, employees and agents accept no liability for (or in respect of) any direct, 
+indirect, incidental or consequential loss or damage of any kind or nature, howsoever arising, from the use of SENS or the use of, or reliance on,
+information disseminated through SENS.</inlineData>
+    </contentSet>
+</newsItem>

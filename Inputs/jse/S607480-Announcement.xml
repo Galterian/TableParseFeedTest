@@ -1,0 +1,292 @@
+<?xml version="1.0" encoding="utf-8"?>
+<newsItem xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:sens="http://JSE/Schemas/SENS/NewsML/Extensions/" xmlns="http://iptc.org/std/nar/2006-10-01/" guid="urn:newsml:jse.co.za:2026-11-27:SENS:S607480:ITNI" version="1" standard="NewsML-G2" standardversion="2.9" conformance="power" xml:lang="en">
+    <catalogRef href="http://www.jse.co.za/is/sens/newsml/catalog/JSE_NewsML_Catalog_1.xml" />
+    <catalogRef href="http://www.iptc.org/std/catalog/catalog.IPTC-G2-Standards_17.xml" />
+    <rightsInfo>
+        <usageTerms>Produced by the JSE SENS Department. The SENS service is an information dissemination service administered by the JSE Limited ('JSE'). 
+The JSE does not, whether expressly, tacitly or implicitly, represent, warrant or in any way guarantee the truth, accuracy or completeness of
+the information published on SENS. The JSE, their officers, employees and agents accept no liability for (or in respect of) any direct, 
+indirect, incidental or consequential loss or damage of any kind or nature, howsoever arising, from the use of SENS or the use of, or reliance on,
+information disseminated through SENS.</usageTerms>
+    </rightsInfo>
+    <itemMeta>
+        <itemClass qcode="ninat:composite" />
+        <provider literal="JSE Ltd" />
+        <versionCreated>2026-11-27T10:25:00.193Z</versionCreated>
+        <firstCreated>2026-11-27T10:25:00.193Z</firstCreated>
+        <embargoed>2026-11-27T10:25:00.000Z</embargoed>
+        <pubStatus qcode="stat:usable" />
+        <fileName>SENS_20261127_S607480_ITNI.XML</fileName>
+        <generator versioninfo="1.0.0.0">JSE.IS.Sens.NewsML</generator>
+        <service qcode="SrvTyp:SENS" />
+    </itemMeta>
+    <contentMeta>
+        <urgency>4</urgency>
+        <contentCreated>2026-11-27T10:15:58.011Z</contentCreated>
+        <located literal="Johannesburg" />
+        <infoSource qcode="OrgId:2191" />
+        <creator qcode="OrgId:2191" />
+        <audience qcode="PrdCde:ITNI" />
+        <altId type="AltIdTyp:AnnNo">202611270048A</altId>
+        <altId type="AltIdTyp:AnnRefNo">S607480</altId>
+        <language tag="en" />
+        <genre qcode="RelTyp:101" />
+        <headline>Acceptance of Annual Awards of Shares in Terms of the Deferred Portion of the Single Incentive Plan (“SIP”) and Outperformance Single Incentive (“OPSI”) Schemes</headline>
+        <subject qcode="AnnTyp:123">
+            <name>Dealings</name>
+            <narrower qcode="AnnSubTyp:330">
+                <name>Share Incentive schemes</name>
+            </narrower>
+        </subject>
+        <subject qcode="OrgId:2191" />
+        <subject qcode="OrgId:4267" />
+        <subject qcode="OrgId:5143" />
+        <subject qcode="InsNumCde:15203" />
+        <subject qcode="InsNumCde:2820" />
+        <subject qcode="InsNumCde:200004064" />
+        <subject qcode="InsNumCde:200004065" />
+        <subject qcode="InsNumCde:200005924" />
+        <subject qcode="InsNumCde:200005923" />
+        <subject qcode="InsNumCde:200007824" />
+        <subject qcode="InsNumCde:200008011" />
+        <subject qcode="InsNumCde:200008533" />
+        <sens:AnnouncementRegulatoryCode qcode="AnnRegCde:N" />
+        <sens:PriceSensitivityIndicator qcode="PrcSenInd:N" />
+    </contentMeta>
+    <assert qcode="OrgId:2191">
+        <related rel="RelNat:hasRelSeq" literal="1" />
+        <related rel="RelNat:hasRole" qcode="AnnRol:ISSE" />
+        <related rel="RelNat:hasRoleOn" qcode="MIC:XJSE" />
+        <related rel="RelNat:isRegisteredIn" qcode="iso3166-1a2:ZA" />
+        <sameAs qcode="OrgAlphaCde:DSY" />
+        <name role="nrol:short">DISCOVERY</name>
+        <name role="nrol:full">DISCOVERY LIMITED</name>
+    </assert>
+    <assert qcode="OrgId:4267">
+        <related rel="RelNat:hasRelSeq" literal="2" />
+        <related rel="RelNat:hasRole" qcode="AnnRol:ISSH" />
+        <related rel="RelNat:hasRoleOn" qcode="MIC:XJSE" />
+        <related rel="RelNat:isRegisteredIn" qcode="iso3166-1a2:ZA" />
+        <sameAs qcode="OrgAlphaCde:DSYH" />
+        <name role="nrol:short">DISCOVERY</name>
+        <name role="nrol:full">DISCOVERY LIMITED</name>
+    </assert>
+    <assert qcode="OrgId:5143">
+        <related rel="RelNat:hasRelSeq" literal="3" />
+        <related rel="RelNat:hasRole" qcode="AnnRol:ISSB" />
+        <related rel="RelNat:hasRoleOn" qcode="MIC:XJSE" />
+        <related rel="RelNat:isRegisteredIn" qcode="iso3166-1a2:ZA" />
+        <sameAs qcode="OrgAlphaCde:DSYI" />
+        <name role="nrol:short">DISCOVERY</name>
+        <name role="nrol:full">DISCOVERY LIMITED</name>
+    </assert>
+    <assert qcode="InsNumCde:15203">
+        <related rel="RelNat:hasRelSeq" literal="1" />
+        <related rel="RelNat:isIssuedBy" qcode="OrgId:4267" />
+        <related rel="RelNat:isIssuedIn" qcode="iso3166-1a2:ZA" />
+        <related rel="RelNat:hasListingType" qcode="LstTyp:Primary" />
+        <related rel="RelNat:isListedOn" qcode="MIC:XJSE" />
+        <related rel="RelNat:isListedOn" qcode="MktTyp:EM" />
+        <related rel="RelNat:isListedOn" qcode="BrdTyp:Main" />
+        <related rel="RelNat:hasSubSector" qcode="ICBSubSec:0000A221" />
+        <sameAs qcode="isin:ZAE000158564" />
+        <sameAs qcode="TIDM:null" />
+        <sameAs qcode="InsAlphaCde:DSBP" />
+        <name role="nrol:short">DSY B PREF</name>
+        <name role="nrol:full">Discovery Ltd B pref</name>
+    </assert>
+    <assert qcode="InsNumCde:2820">
+        <related rel="RelNat:hasRelSeq" literal="2" />
+        <related rel="RelNat:isIssuedBy" qcode="OrgId:2191" />
+        <related rel="RelNat:isIssuedIn" qcode="iso3166-1a2:ZA" />
+        <related rel="RelNat:hasListingType" qcode="LstTyp:Primary" />
+        <related rel="RelNat:isListedOn" qcode="MIC:XJSE" />
+        <related rel="RelNat:isListedOn" qcode="MktTyp:EM" />
+        <related rel="RelNat:isListedOn" qcode="BrdTyp:Main" />
+        <related rel="RelNat:hasSubSector" qcode="ICBSubSec:30301010" />
+        <sameAs qcode="isin:ZAE000022331" />
+        <sameAs qcode="TIDM:null" />
+        <sameAs qcode="InsAlphaCde:DSY" />
+        <name role="nrol:short">DISCOVERY</name>
+        <name role="nrol:full">Discovery Ltd</name>
+    </assert>
+    <assert qcode="InsNumCde:200004064">
+        <related rel="RelNat:hasRelSeq" literal="3" />
+        <related rel="RelNat:isIssuedBy" qcode="OrgId:5143" />
+        <related rel="RelNat:isIssuedIn" qcode="iso3166-1a2:ZA" />
+        <related rel="RelNat:hasListingType" qcode="LstTyp:Primary" />
+        <related rel="RelNat:isListedOn" qcode="MIC:XJSE" />
+        <related rel="RelNat:isListedOn" qcode="MktTyp:Interest Rate Market" />
+        <related rel="RelNat:isListedOn" qcode="BrdTyp:No Board" />
+        <related rel="RelNat:hasSubSector" qcode="ICBSubSec:H22" />
+        <sameAs qcode="isin:ZAG000186800" />
+        <sameAs qcode="InsAlphaCde:DSY06" />
+        <name role="nrol:short">DISCOVERY LIMIT/VARI FRN 20270521</name>
+        <name role="nrol:full">DISCOVERY LIMIT/VARI FRN 20270521</name>
+    </assert>
+    <assert qcode="InsNumCde:200004065">
+        <related rel="RelNat:hasRelSeq" literal="4" />
+        <related rel="RelNat:isIssuedBy" qcode="OrgId:5143" />
+        <related rel="RelNat:isIssuedIn" qcode="iso3166-1a2:ZA" />
+        <related rel="RelNat:hasListingType" qcode="LstTyp:Primary" />
+        <related rel="RelNat:isListedOn" qcode="MIC:XJSE" />
+        <related rel="RelNat:isListedOn" qcode="MktTyp:Interest Rate Market" />
+        <related rel="RelNat:isListedOn" qcode="BrdTyp:No Board" />
+        <related rel="RelNat:hasSubSector" qcode="ICBSubSec:H22" />
+        <sameAs qcode="isin:ZAG000186818" />
+        <sameAs qcode="InsAlphaCde:DSY07" />
+        <name role="nrol:short">DISCOVERY LIMIT/VARI FRN 20290521</name>
+        <name role="nrol:full">DISCOVERY LIMIT/VARI FRN 20290521</name>
+    </assert>
+    <assert qcode="InsNumCde:200005924">
+        <related rel="RelNat:hasRelSeq" literal="5" />
+        <related rel="RelNat:isIssuedBy" qcode="OrgId:5143" />
+        <related rel="RelNat:isIssuedIn" qcode="iso3166-1a2:ZA" />
+        <related rel="RelNat:hasListingType" qcode="LstTyp:Primary" />
+        <related rel="RelNat:isListedOn" qcode="MIC:XJSE" />
+        <related rel="RelNat:isListedOn" qcode="MktTyp:Interest Rate Market" />
+        <related rel="RelNat:isListedOn" qcode="BrdTyp:No Board" />
+        <related rel="RelNat:hasSubSector" qcode="ICBSubSec:H22" />
+        <sameAs qcode="isin:ZAG000205147" />
+        <sameAs qcode="InsAlphaCde:DSY08" />
+        <name role="nrol:short">DISCOVERY LIMIT/VARI FRN 20271121</name>
+        <name role="nrol:full">DISCOVERY LIMIT/VARI FRN 20271121</name>
+    </assert>
+    <assert qcode="InsNumCde:200005923">
+        <related rel="RelNat:hasRelSeq" literal="6" />
+        <related rel="RelNat:isIssuedBy" qcode="OrgId:5143" />
+        <related rel="RelNat:isIssuedIn" qcode="iso3166-1a2:ZA" />
+        <related rel="RelNat:hasListingType" qcode="LstTyp:Primary" />
+        <related rel="RelNat:isListedOn" qcode="MIC:XJSE" />
+        <related rel="RelNat:isListedOn" qcode="MktTyp:Interest Rate Market" />
+        <related rel="RelNat:isListedOn" qcode="BrdTyp:No Board" />
+        <related rel="RelNat:hasSubSector" qcode="ICBSubSec:H22" />
+        <sameAs qcode="isin:ZAG000205139" />
+        <sameAs qcode="InsAlphaCde:DSY09" />
+        <name role="nrol:short">DISCOVERY LIMIT/VARI FRN 20291121</name>
+        <name role="nrol:full">DISCOVERY LIMIT/VARI FRN 20291121</name>
+    </assert>
+    <assert qcode="InsNumCde:200007824">
+        <related rel="RelNat:hasRelSeq" literal="7" />
+        <related rel="RelNat:isIssuedBy" qcode="OrgId:5143" />
+        <related rel="RelNat:isIssuedIn" qcode="iso3166-1a2:ZA" />
+        <related rel="RelNat:hasListingType" qcode="LstTyp:Primary" />
+        <related rel="RelNat:isListedOn" qcode="MIC:XJSE" />
+        <related rel="RelNat:isListedOn" qcode="MktTyp:Interest Rate Market" />
+        <related rel="RelNat:isListedOn" qcode="BrdTyp:No Board" />
+        <related rel="RelNat:hasSubSector" qcode="ICBSubSec:H22" />
+        <sameAs qcode="isin:ZAG000223496" />
+        <sameAs qcode="InsAlphaCde:DSYC04" />
+        <name role="nrol:short">DISCOVERY LIMIT/VARI FRN 20270310</name>
+        <name role="nrol:full">DISCOVERY LIMIT/VARI FRN 20270310</name>
+    </assert>
+    <assert qcode="InsNumCde:200008011">
+        <related rel="RelNat:hasRelSeq" literal="8" />
+        <related rel="RelNat:isIssuedBy" qcode="OrgId:5143" />
+        <related rel="RelNat:isIssuedIn" qcode="iso3166-1a2:ZA" />
+        <related rel="RelNat:hasListingType" qcode="LstTyp:Primary" />
+        <related rel="RelNat:isListedOn" qcode="MIC:XJSE" />
+        <related rel="RelNat:isListedOn" qcode="MktTyp:Interest Rate Market" />
+        <related rel="RelNat:isListedOn" qcode="BrdTyp:No Board" />
+        <related rel="RelNat:hasSubSector" qcode="ICBSubSec:H22" />
+        <sameAs qcode="isin:ZAG000225293" />
+        <sameAs qcode="InsAlphaCde:DSYC05" />
+        <name role="nrol:short">DISCOVERY LIMIT/VARI FRN 20270521</name>
+        <name role="nrol:full">DISCOVERY LIMIT/VARI FRN 20270521</name>
+    </assert>
+    <assert qcode="InsNumCde:200008533">
+        <related rel="RelNat:hasRelSeq" literal="9" />
+        <related rel="RelNat:isIssuedBy" qcode="OrgId:5143" />
+        <related rel="RelNat:isIssuedIn" qcode="iso3166-1a2:ZA" />
+        <related rel="RelNat:hasListingType" qcode="LstTyp:Primary" />
+        <related rel="RelNat:isListedOn" qcode="MIC:XJSE" />
+        <related rel="RelNat:isListedOn" qcode="MktTyp:Interest Rate Market" />
+        <related rel="RelNat:isListedOn" qcode="BrdTyp:No Board" />
+        <related rel="RelNat:hasSubSector" qcode="ICBSubSec:H22" />
+        <sameAs qcode="isin:ZAG000230400" />
+        <sameAs qcode="InsAlphaCde:DSYC06" />
+        <name role="nrol:short">DISCOVERY LIMIT/VARI FRN 20271121</name>
+        <name role="nrol:full">DISCOVERY LIMIT/VARI FRN 20271121</name>
+    </assert>
+    <contentSet>
+        <remoteContent contenttype="application/pdf" size="231170" href="file/jse/regulatory/news/standard/pdf/2026/202611/20261127/v1/S607480/S607480-Announcement.pdf" />
+        <inlineData contenttype="text/plain" xml:space="preserve">Acceptance of Annual Awards of Shares in Terms of the Deferred Portion of the Single Incentive Plan (“SIP”) and Outperformance Single Incentive (“OPSI”) Schemes
+
+DISCOVERY LIMITED
+(Incorporated in the Republic of South Africa)
+(Registration number 1999/007789/06)
+Legal Entity Identifier: 378900245A26169C8132
+JSE share code: DSY, DSBP
+DSY ISIN: ZAE000022331
+DSBP ISIN: ZAE000158564
+Bond company code: DSYI
+(the “Group” or "Discovery" or the “Company”)
+
+ACCEPTANCE OF ANNUAL AWARDS OF SHARES IN TERMS OF THE DEFERRED PORTION OF THE SINGLE INCENTIVE
+PLAN (“SIP”) AND OUTPERFORMANCE SINGLE INCENTIVE (“OPSI”) SCHEMES
+
+In compliance with paragraphs 6.77 to 6.90 of the JSE Limited Listings Requirements and paragraphs 6.45 to 6.56 of
+the Debt and Specialist Securities Listings Requirements respectively, notification is hereby given that certain
+executive directors, the Group company secretary and a prescribed officer of the Company and directors of a major
+subsidiary have accepted annual awards of ordinary shares allocated in terms of the deferred portion of the SIP
+through the Discovery Long-Term Incentive Plan Trust (“LTIP Trust”). In addition, certain awards of ordinary shares
+have been allocated and accepted in terms of OPSI schemes.
+
+The deferred portion of the SIP has been awarded based on the performance criteria as per the SIP for the year
+ended 30 June 2026. Key executives who are directly accountable for the growth, profitability and scaling of
+established and new businesses participate in OPSI schemes specific for their business units. OPSI stretch targets
+have been established in line with the Group’s long-term strategy. The share awards of the deferred portion of the
+SIP and OPSI are subject to continued employment conditions and will be settled in equity held on behalf of
+participants by the LTIP Trust.
+
+The nature of the interest in respect of each of these awards is indirect beneficial. The transactions have occurred
+off-market and the necessary clearances have been obtained. The details are set out below:
+   Executive Director       Number of          Acceptance dates        Reference Price* (all     Deemed Transaction
+                          shares accepted                                  figures in R)         Value (all figures in R)
+ A Gore                       50,299         26 November 2026                         261.794              13,167,976.41
+
+ B Swartzberg                  35,958        25 November 2026                        261.794                9,413,588.65
+
+ DM Viljoen                    40,854        27 November 2026                        261.794               10,695,332.08
+
+
+Executive directors’ share awards vest equally from the 3rd to the 5th anniversaries of these awards (between
+30 September 2029 and 30 September 2031).
+      Prescribed officer,      Number of           Company            Acceptance dates      Reference         Deemed
+      directors of major         shares                                                     Price* (all     Transaction
+   subsidiaries and Group       accepted                                                   figures in R)      Value (all
+     Company Secretary                                                                                      figures in R)
+ HD Kallner                        115,977   Discovery Limited        25 November 2026          261.794    30,362,082.74
+ (prescribed officer)
+ N Pitje                            29,274   Discovery Life Limited   26 November 2026          261.794     7,663,757.56
+ SA Cohen                            8,694   Discovery Life Limited   25 November 2026          261.794     2,276,037.04
+ KS Rabson                          21,574   Discovery Life Limited   25 November 2026          261.794     5,647,943.76
+ RJ Van Reenen                      26,573   Discovery Life Limited   25 November 2026          261.794     6,956,651.96
+ AC Ceba                             6,664   Discovery Limited        25 November 2026          261.794     1,744,595.22
+ (Group Company Secretary)
+
+
+The prescribed officer, directors of a major subsidiary and the Group company secretary’s share awards vest equally
+from the 1st to the 3rd anniversaries of these awards (between 30 September 2027 and 30 September 2029).
+* Consistent with the scheme rules, the reference price used in determining the share allocations is the arithmetic
+average closing price of the Company’s shares for the 5 days ended 30 September 2026.
+
+
+
+Sandton
+
+27 November 2026
+
+
+Equity and Debt Sponsor
+
+Nedbank Corporate and Investment Banking, a division of Nedbank Limited
+
+Date: 27/11/2026 12:25:00
+Produced by the JSE SENS Department. The SENS service is an information dissemination service administered by the JSE Limited ('JSE'). 
+The JSE does not, whether expressly, tacitly or implicitly, represent, warrant or in any way guarantee the truth, accuracy or completeness of
+the information published on SENS. The JSE, their officers, employees and agents accept no liability for (or in respect of) any direct, 
+indirect, incidental or consequential loss or damage of any kind or nature, howsoever arising, from the use of SENS or the use of, or reliance on,
+information disseminated through SENS.</inlineData>
+    </contentSet>
+</newsItem>

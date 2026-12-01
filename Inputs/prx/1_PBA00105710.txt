@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<NewsML Version="1.2">
+  <Catalog Href="http://www.prnewswire.com/newsml/catalog.xml" />
+  <NewsEnvelope>
+    <TransmissionId>202611270603PR_NEWS_USPR_____LN07347</TransmissionId>
+    <SentFrom>
+      <Party FormalName="PR Newswire" />
+    </SentFrom>
+    <DateAndTime>20261127T060300-0500</DateAndTime>
+    <NewsProduct FormalName="Public" Scheme="Routing" />
+    <Priority FormalName="4" />
+  </NewsEnvelope>
+  <NewsItem xml:lang="en-US">
+    <Identification>
+      <NewsIdentifier>
+        <ProviderId>prnewswire.com</ProviderId>
+        <DateId>20261127</DateId>
+        <NewsItemId>LN07347</NewsItemId>
+        <RevisionId PreviousRevision="0" Update="N">1</RevisionId>
+        <PublicIdentifier>urn:newsml:prnewswire.com:20261127:LN07347:1</PublicIdentifier>
+      </NewsIdentifier>
+    </Identification>
+    <NewsManagement>
+      <NewsItemType FormalName="Press Release" />
+      <FirstCreated>20261127T060300-0500</FirstCreated>
+      <ThisRevisionCreated>20261127T060300-0500</ThisRevisionCreated>
+      <Status FormalName="Usable" />
+    </NewsManagement>
+    <NewsComponent Essential="yes" EquivalentsList="yes">
+      <Role FormalName="Main" />
+      <BasisForChoice>MimeType/@FormalName</BasisForChoice>
+      <NewsLines>
+        <HeadLine>Stablecoin fees could add 10% to a $20 purchase, research finds ahead of Black Friday</HeadLine>
+        <DateLine>GIBRALTAR, Nov. 27, 2026</DateLine>
+        <SlugLine>Orbital</SlugLine>
+      </NewsLines>
+      <AdministrativeMetadata>
+        <FileName>202611270603PR_NEWS_USPR_____LN07347.xml</FileName>
+        <Provider>
+          <Party FormalName="PR Newswire" />
+        </Provider>
+        <Creator>
+          <Party FormalName="Name">
+            <Property FormalName="Name" Value="Pay Perform Technologies Limited" />
+          </Party>
+          <Contribution FormalName="Supplier" />
+        </Creator>
+        <Contributor>
+          <Party FormalName="Name">
+            <Property FormalName="Name" Value="PR" />
+          </Party>
+          <Contribution FormalName="Editor" />
+        </Contributor>
+        <Property FormalName="Source" Value="Orbital" />
+      </AdministrativeMetadata>
+      <DescriptiveMetadata>
+        <Language FormalName="en-US" />
+        <Genre FormalName="Press Release" />
+        <SubjectCode>
+          <Subject FormalName="ECM" Scheme="IndustryCode" />
+        </SubjectCode>
+        <SubjectCode>
+          <Subject FormalName="ICO" Scheme="IndustryCode" />
+        </SubjectCode>
+        <SubjectCode>
+          <Subject FormalName="SVY" Scheme="SubjectCode" />
+        </SubjectCode>
+        <Property FormalName="CompanyName" Value="Orbital" />
+        <Property FormalName="GeographyCode" Value="Gibraltar" />
+        <Property FormalName="GeographyCode" Value="United Kingdom" />
+        <Property FormalName="GeographyCode" Value="United States of America" />
+        <Property FormalName="Contact" Value="orbital@hoffman.com" />
+      </DescriptiveMetadata>
+      <ContentItem>
+        <MimeType FormalName="application/xhtml+xml" />
+        <DataContent>
+          <html xmlns:xn="http://www.xmlnews.org/ns/" xmlns="http://www.w3.org/1999/xhtml">
+            <head>
+              <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+              <title>Stablecoin fees could add 10% to a $20 purchase, research finds ahead of Black Friday</title>
+              <style type="text/css">
+/* Style Definitions */
+span.prnews_span
+{
+font-size:8pt;
+font-family:"Arial";
+color:black;
+}
+a.prnews_a
+{
+color:blue;
+}
+li.prnews_li
+{
+font-size:8pt;
+font-family:"Arial";
+color:black;
+}
+p.prnews_p
+{
+font-size:0.62em;
+font-family:"Arial";
+color:black;
+margin:0in;
+}
+.prntac{
+TEXT-ALIGN: CENTER
+}
+
+</style>
+            </head>
+            <body><div class="xn-newslines"><h1 class="xn-hedline">Stablecoin fees could add 10% to a $20 purchase, research finds ahead of Black Friday</h1><p class="xn-distributor">PR Newswire</p><p class="xn-dateline">GIBRALTAR, Nov. 27, 2026</p></div><div class="xn-content">
+<p class="prntac"><i>New research from Orbital exposes unexpected costs of <span>stablecoin</span> checkout payments for consumers</i></p><p><span class="legendSpanClass">GIBRALTAR</span>, <span class="legendSpanClass">Nov. 27, 2026</span> /PRNewswire/ -- Customers paying merchants directly from <span>cryptocurrency</span> exchanges could face significant additional costs when using <span>stablecoins</span>, according to new research from <a href="https://www.getorbital.com/" target="_blank" rel="nofollow">Orbital</a>, ahead of Black Friday.</p>
+<p>Around 70% of <span>stablecoin</span> checkout payments to Orbital's merchants came directly from <span>cryptocurrency</span> exchanges rather than personal wallets, according to Orbital's payment processing data for August to October 2026. Customers paying this way may face an exchange withdrawal fee when sending their payment, adding to the purchase price even though the charge sits outside the merchant's checkout.</p><p>Orbital analysed 24.8 million withdrawals of USDT and USDC, the two most popular <span>stablecoins</span>, worth $184.7 billion from 11 major exchanges in October 2026 for its report, <a href="https://www.getorbital.com/stablecoin-exchange-withdrawal-fees" target="_blank" rel="nofollow">The Real Cost of <span>Stablecoin</span> Checkout</a>, estimating total withdrawal fees of $17.3 million.</p><p>It found that high withdrawal fees could add a staggering 10% to a $20 purchase.</p><p><u>Key findings include:</u></p><p><b>Small checkout payments can carry disproportionately high fees</b></p><p>More than half (51%) of the exchange withdrawals analysed were worth less than $100, while over a third were below $50.</p><p>Because exchanges often charge flat withdrawal fees, smaller transactions can be disproportionately expensive. At 3 November fees, the median Tron withdrawal fee of $1.50 adds 7.5% to a hypothetical $20 payment. At <span>Binance</span>'s $2 Tron withdrawal fee, recorded on 16 November, this rises to 10%.</p><p>On the other hand, the median USDT withdrawal fee on BNB Chain was just one cent, based on exchange fees recorded on 3 November – equivalent to 0.05% of a $20 payment. For merchants accepting smaller purchases, offering lower-cost compatible networks could make <span>stablecoin</span> checkout payments more affordable.</p><p><b>The networks merchants accept can significantly affect payment costs</b></p><p>Tron handled 39% of the withdrawals analysed but generated 83% of estimated fees, worth approximately $14.4 million. BNB Chain processed a similar share of withdrawals, at 37%, but accounted for just 2.6% of fees.</p><p><b>Withdrawal fees can change overnight </b></p><p>On 1 November, <span>Binance</span> raised its Tron withdrawal fee from $1.50 to $4, before reducing it again to $2 by 16 November.</p><p>Across 201 withdrawal routes compared between January and 3 November, 53 became more expensive and 59 became cheaper. On 3 November, 17% of listed withdrawal routes were paused, making them unavailable for transfers at that time.</p><p>Costs also vary sharply between exchanges. In October, <a href="http://crypto.com/" target="_blank" rel="nofollow"><span>Crypto</span>.com</a>'s average withdrawal fee was $4.62 – more than eight times higher than <span>Binance</span>'s.</p><p><b>Choosing cheaper networks could cut withdrawal fees by 98%</b></p><p>Orbital estimates that total fees across the withdrawals analysed could have fallen from $17.3 million to approximately $340,000 if every withdrawal had used the cheapest available network for the same <span>stablecoin</span> on its exchange.</p><p>That represents a theoretical reduction of 98%, illustrating how much network choice can affect costs.</p><p><b>Why this matters for merchants</b></p><p>As <span>stablecoins</span> become a more practical way to pay, businesses need to think about the costs customers face when using them. Orbital's payment data shows that direct exchange-to-merchant transfers are already a meaningful use case, making withdrawal fees relevant to the overall cost of paying with <span>stablecoins</span>.</p><p>The wider research covers exchange withdrawals generally, rather than merchant purchases alone. However, it highlights potential challenges as businesses explore <span>stablecoins</span> for consumer transactions.</p><p>"While it's too early to say how quickly direct exchange-to-merchant payments will grow, merchants need to be prepared as <span>stablecoin</span> payments become more popular," said Luke Wingfield Digby, co-founder and Head of Corporate Development of Orbital.</p><p>"Merchants can't control exchange withdrawal fees, but they can offer customers a choice of compatible and lower-cost networks. Getting that right now could help make <span>stablecoin</span> checkout payments more affordable and easier to use as adoption grows, while reducing friction and potentially improving conversion."</p><p><i>* The analysis covers exchange withdrawals generally, rather than merchant purchases alone.</i></p><p><b>Important: </b>The Real Cost of <span>Stablecoin</span> Checkout is produced by Pay Perform Technologies Ltd. The views and information shared here are for general informational purposes only and do not constitute financial, investment, legal, or other professional advice. No representations or warranties are made as to the accuracy, reliability, completeness, or timeliness of the data or content provided. The analysis is subject to known limitations, assumptions, and estimation methods including but not limited as outlined in the <a href="https://www.getorbital.com/stablecoin-exchange-withdrawal-fees" target="_blank" rel="nofollow">Methodology &amp; Limitations</a> section. Readers should conduct their own due diligence and consult with a qualified advisor before making any financial decisions. Mentions of specific digital assets, protocols, or platforms are for analytical purposes only and do not constitute endorsements or evaluations of their quality, stability, legality, or regulatory status. Orbital does not recommend buying, selling, or holding any particular <span>digital asset</span> and makes no representations regarding the suitability of any such asset for any use.</p><p>Orbital is the trading name representing the Pay Perform group of traditional financial and <span>digital asset</span> service providers. Regulatory status of Orbital's services differs per jurisdiction, and you may not be protected by government or regulatory protection schemes. Please see<a href="https://www.getorbital.com/legal-disclosures" target="_blank" rel="nofollow"> </a><a href="https://www.getorbital.com/legal-disclosures" target="_blank" rel="nofollow">Legal Disclosures</a> for more information or reach out to us at: <a href="mailto:hello@getorbital.com" target="_blank" rel="nofollow">hello@getorbital.com</a>.</p><p><b>About Orbital group</b></p><p><a href="https://www.getorbital.com/" target="_blank" rel="nofollow">Orbital group</a> is an award-winning global payment orchestration platform specialised in delivering secure, seamless and compliant <span>stablecoin</span> and traditional payments for enterprises. It equips B2B and B2C businesses with an all-in-one platform that offers named vIBANs, <span>stablecoin</span> wallets, and the ability to pay-in, payout, and exchange across supported major <span>stablecoins</span>, traditional currencies, and over 80 exotic currencies interchangeably.</p><p>Founded in 2017, Orbital is the trading name representing the group of traditional financial and <span>digital asset</span> service providers: Pay Perform Limited - a Financial Conduct Authority authorised payment institution, Pay Perform (Gibraltar) Limited - an e-money issuer permissioned by the Gibraltar Financial Services Commission, Pay Perform Digital Limited a distributed ledger technology provider authorised by the Gibraltar Financial Services Commission and Pay Perform Switzerland GmbH a member of VQF SRO, an officially recognised self-regulatory organisation (SRO) according to the Swiss Anti-Money Laundering Act.</p><p>Orbital's multi-jurisdictional licensing framework, combined with compliance with international security standards including SOC 2 Type 2, ISO 27001:2022, CSA TPC, and Cyber Essentials Plus, enables the platform to seamlessly unify both <span>stablecoin</span> and traditional currency payments on a global scale.</p><p><b>Methodology</b></p><p>Orbital analysed 24.8 million USDT and USDC withdrawals from 11 exchanges in October 2026, estimating costs using fee schedules collected on 3 November, with <span>Binance</span>'s earlier Tron fee applied to October activity. These withdrawals were not exclusively merchant payments. The separate 70% finding comes from Orbital's merchant transaction processing data for August to October 2026.</p><p>Full methodology is available in the <a href="https://www.getorbital.com/stablecoin-exchange-withdrawal-fees" target="_blank" rel="nofollow">report</a>.</p>
+
+
+
+<p id="PURL"><img title="Cision" width="12" height="12" alt="Cision" src="https://edge.prnewswire.com/c/img/favicon.png?sn=LN07347&amp;sd=2026-11-27" /> View original content:<a id="PRNURL" rel="nofollow" href="https://www.prnewswire.com/news-releases/stablecoin-fees-could-add-10-to-a-20-purchase-research-finds-ahead-of-black-friday-302951697.html" target="_blank">https://www.prnewswire.com/news-releases/stablecoin-fees-could-add-10-to-a-20-purchase-research-finds-ahead-of-black-friday-302951697.html</a></p><p>SOURCE Orbital</p></div><img alt="" src="https://rt.prnewswire.com/rt.gif?NewsItemId=LN07347&amp;Transmission_Id=202611270603PR_NEWS_USPR_____LN07347&amp;DateId=20261127" style="border:0px; width:1px; height:1px;" /></body>
+          </html>
+        </DataContent>
+      </ContentItem>
+    </NewsComponent>
+  </NewsItem>
+</NewsML>

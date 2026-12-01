@@ -1,0 +1,257 @@
+<?xml version="1.0" encoding="utf-8"?>
+<newsMessage xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://iptc.org/std/nar/2006-10-01/ https://www.iptc.org/std/NewsML-G2/2.24/specification/NewsML-G2_2.24-spec-All-Power.xsd" xmlns="http://iptc.org/std/nar/2006-10-01/">
+	<header>
+		<sent>2026-11-27T12:40:23.45Z</sent>
+		<sender qcode="PBLorg:62840">PubT</sender>
+		<transmitId>urn:newsml:publicnow.com:20261127-217</transmitId>
+		<destination qcode="PBLdist:217" />
+	</header>
+	<itemSet>
+		<newsItem standard="NewsML-G2" standardversion="2.24" conformance="power" guid="urn:newsml:publicnow.com:20261127:136483936" xml:lang="en">
+			<catalogRef href="http://www.iptc.org/std/catalog/catalog.IPTC-G2-Standards_3.xml" />
+			<rightsInfo>
+				<copyrightHolder qcode="PBLorg:245108" literal="Solar Foods Oyj" />
+				<copyrightNotice xml:lang="en">(C) Copyright 2026 - Solar Foods Oyj</copyrightNotice>
+			</rightsInfo>
+			<itemMeta>
+				<itemClass qcode="icls:text" />
+				<provider qcode="PBLorg:62840" />
+				<versionCreated>2026-11-27T12:40:23.45Z</versionCreated>
+				<firstCreated>2026-11-27T12:40:23.45Z</firstCreated>
+				<pubStatus qcode="stat:usable" />
+				<fileName>npbl_nml_20261127_01_136483936_217.xml</fileName>
+				<incomingFeedId qcode="PBLfeedId:CFD000042239003" role="feedIdRole:provFeedId" />
+			</itemMeta>
+			<contentMeta>
+				<contentCreated>2026-11-27T00:00:00.0000000Z</contentCreated>
+				<located>
+					<name>Finland</name>
+				</located>
+				<infoSource qcode="PBLorg:245108" role="cRole:source" />
+				<creator qcode="PBLorg:245108" role="cRole:source" />
+				<contributor qcode="PBLorg:62840" role="cRole:enhancer" />
+				<altId type="idType:TPCID">136483936</altId>
+				<language tag="en" />
+				<headline>Solar Foods Oyj - Solar Foods Oyj: Managers' Transactions - Petri Tervasmäki</headline>
+				<creditline>Solar Foods Oyj published this content on November 27, 2026, and is solely responsible for the information contained herein. Distributed via Public Technologies (PUBT), unedited and unaltered, on November 27, 2026 at 12:40 UTC.</creditline>
+				<description role="descRole:caption">Solar Foods Oyj:English Finnish Published: 2026-11-27 13:35:00 CET Solar Foods Oyj - Managers' Transactions Solar Foods Oyj, Managers' Transactions, 27 November 2026 at 14:35 EET ____________________________________________ Person subject to the notification requirement Name: Petri Tervasmäki Position: Other senior manager [...]</description>
+				<subject qcode="subj:04000000" />
+				<subject qcode="subj:04008026" />
+				<subject qcode="subj:04016000" />
+				<subject qcode="subj:04016052" />
+				<subject qcode="subj:04018000" />
+				<subject qcode="subj:13000000" />
+				<subject qcode="PBLptg:GTG000008" />
+				<subject qcode="PBLptg:GTG000018" />
+				<subject qcode="PBLptg:GTG004" />
+				<subject qcode="PBLptg:GTG004013" />
+				<subject qcode="PBLptg:GTG004150" />
+				<subject qcode="PBLptg:GTG004160" />
+				<subject qcode="PBLptg:GTG004170" />
+				<subject qcode="PBLptg:GTG004180" />
+				<subject qcode="PBLptg:GTG004220" />
+				<subject qcode="PBLptg:NTG000100" />
+				<subject qcode="PBLptg:NTG000102" />
+				<subject qcode="PBLptg:NTG000228" />
+				<subject qcode="PBLptg:NTG000343" />
+				<subject qcode="PBLptg:NTG000365" />
+				<subject qcode="PBLptg:NTG000373" />
+				<subject qcode="PBLptg:NTG000595" />
+				<subject qcode="PBLptg:NTG000618" />
+				<subject qcode="PBLptg:NTG000697" />
+				<subject qcode="PBLptg:NTG001020" />
+				<subject qcode="PBLptg:NTG001021" />
+				<subject qcode="PBLptg:NTG001087" />
+				<subject qcode="PBLptg:NTG001318" />
+				<subject qcode="PBLptg:NTG001435" />
+				<subject qcode="PBLptg:NTG001438" />
+				<subject qcode="PBLptg:NTG001477" />
+				<subject qcode="PBLptg:NTG001498" />
+				<subject qcode="PBLptg:NTG001740" />
+				<subject qcode="PBLptg:NTG001901" />
+				<subject qcode="PBLptg:NTG002188" />
+				<subject qcode="PBLptg:NTG002490" />
+				<subject qcode="PBLptg:NTG002671" />
+				<subject qcode="PBLptg:NTG005000" />
+				<subject qcode="PBLptg:NTG010110" />
+				<subject qcode="PBLptg:NTG040010" />
+				<subject qcode="PBLptg:NTG049001" />
+				<subject qcode="PBLptg:NTG101030" />
+				<subject qcode="PBLptg:NTG102100" />
+				<subject qcode="PBLptg:NTG102102" />
+				<subject qcode="PBLptg:NTG102200" />
+				<subject qcode="PBLptg:NTG102205" />
+				<subject qcode="PBLptg:NTG102211" />
+				<subject qcode="PBLptg:NTG102303" />
+				<subject qcode="PBLptg:NTG102304" />
+				<subject qcode="PBLptg:NTG102300" />
+				<subject qcode="PBLptg:NTG060000" />
+				<subject qcode="PBLsch:THE003040130010" />
+				<subject qcode="PBLsch:THE003020020" />
+				<subject qcode="PBLsch:THE003030" />
+				<subject qcode="PBLsco:GEO004013" />
+				<subject qcode="PBLsgr:AZN001015" />
+				<subject qcode="PBLsgr:AZN001015007" />
+				<subject qcode="PBLsgr:AZN001015029" />
+				<subject qcode="PBLsgr:AZN001015030" />
+				<subject qcode="PBLsgr:AZN001015031" />
+				<subject qcode="PBLsgr:AZN001015032" />
+				<subject qcode="PBLsgr:AZN001015033" />
+				<subject qcode="PBLsgr:AZN001015058" />
+				<subject qcode="PBLsgr:AZN001015013020" />
+				<subject qcode="PBLsgr:AZN001030040020" />
+				<subject qcode="PBLsgr:AZN001015190010040" />
+				<subject qcode="PBLsgr:AZN001015950" />
+				<subject qcode="PBLspl:GEO004013" />
+				<subject qcode="PBLspl:GEO000008" />
+				<subject qcode="PBLspl:GEO000018" />
+				<subject qcode="PBLspl:GEO004220" />
+				<subject qcode="PBLspl:GEO004180" />
+				<subject qcode="PBLspl:GEO004170" />
+				<subject qcode="PBLspl:GEO004160" />
+				<subject qcode="PBLspl:GEO004150" />
+				<subject qcode="PBLspl:GEO004240" />
+			</contentMeta>
+			<assert qcode="PBLorg:62840" uri="http://www.publicnow.com/">
+				<name>Public Technologies (PUBT)</name>
+				<type qcode="cptType:8" />
+			</assert>
+			<assert qcode="PBLorg:245108" uri="http://solarfoods.fi">
+				<name>Solar Foods Oyj</name>
+				<organisationDetails>
+					<hasInstrument symbol="H4N" symbolsrc="symSrc:PBL" market="mic:XFRA" marketlabel="Frankfurt Stock Exchange" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="H4N" symbolsrc="symSrc:PBL" market="mic:XDUS" marketlabel="Dusseldorf Stock Exchange" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="H4N" symbolsrc="symSrc:PBL" market="mic:XMUN" marketlabel="Munich Stock Exchange" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="H4N" symbolsrc="symSrc:PBL" market="mic:XSTU" marketlabel="Stuttgart Stock Exchange" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="SLRFF" symbolsrc="symSrc:PBL" market="mic:OTCM" marketlabel="OTC Markets" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="FI4000577192" symbolsrc="symSrc:PBL" market="ISIN" marketlabel="ISIN" marketlabelsrc="mktLblSrc:PBL" type="symType:ISIN" rank="0" />
+					<hasInstrument symbol="SFOODS" symbolsrc="symSrc:PBL" market="mic:XHEL" marketlabel="Nasdaq Helsinki" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="1" />
+					<hasInstrument symbol="H4N" symbolsrc="symSrc:PBL" market="mic:XHAM" marketlabel="Hamburg Stock Exchange" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="SFOODh" symbolsrc="symSrc:PBL" market="mic:BOTC" marketlabel="Cboe Off Exchange" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="7437009MB5F545YBA633" symbolsrc="symSrc:PBL" market="LEI" marketlabel="Legal Entity Identifier (LEI)" marketlabelsrc="mktLblSrc:PBL" type="symType:Custom" rank="0" />
+				</organisationDetails>
+				<type qcode="cptType:8" />
+				<sameAs qcode="P:5077892744" uri="https://permid.org/1-5077892744" />
+			</assert>
+			<contentSet>
+				<inlineXML contenttype="application/xhtml+html">
+					<html xmlns="http://www.w3.org/1999/xhtml">
+  <head>
+    <meta name="generator" content="HTML Tidy, see www.w3.org" />
+    <meta charset="utf-8" />
+    <title>
+      Solar Foods Oyj: Managers' Transactions - Petri Tervasmäki
+    </title>
+  </head>
+  <body>
+    <div dir="auto">
+      English Finnish <span>Published: 2026-11-27 13:35:00 CET</span> <span>Solar Foods Oyj - Managers' Transactions</span> 
+      <h4>
+        Solar Foods Oyj: Managers' Transactions - Petri Tervasmäki
+      </h4>
+      <div>
+        <p dir="auto">
+          Solar Foods Oyj, Managers' Transactions, 27 November 2026 at 14:35 EET
+        </p>
+        <p dir="auto">
+          <strong>Solar Foods Oyj: Managers' Transactions - Petri Tervasmäki</strong>
+        </p>
+        <p dir="auto">
+          ____________________________________________
+        </p>
+        <p dir="auto">
+          Person subject to the notification requirement
+        </p>
+        <p dir="auto">
+          Name: Petri Tervasmäki
+        </p>
+        <p dir="auto">
+          Position: Other senior manager
+        </p>
+        <p dir="auto">
+          Issuer: Solar Foods Oyj
+        </p>
+        <p dir="auto">
+          LEI: 7437009MB5F545YBA633
+        </p>
+        <p dir="auto">
+          Notification type: INITIAL NOTIFICATION
+        </p>
+        <p dir="auto">
+          Reference number: 182609/5/7
+        </p>
+        <p dir="auto">
+          ____________________________________________
+        </p>
+        <p dir="auto">
+          Transaction date: 2026-11-27
+        </p>
+        <p dir="auto">
+          Outside a trading venue
+        </p>
+        <p dir="auto">
+          Instrument type: FINANCIAL INSTRUMENT LINKED TO A SHARE OR A DEBT INSTRUMENT
+        </p>
+        <p dir="auto">
+          ISIN: FI4000577192
+        </p>
+        <p dir="auto">
+          Nature of transaction: ACCEPTANCE OF A STOCK OPTION
+        </p>
+        <p dir="auto">
+          (X) Linked to stock option programme
+        </p>
+        <p dir="auto">
+          Transaction details
+        </p>
+        <p dir="auto">
+          (1): Volume: 19640 Unit price: 0 N/A
+        </p>
+        <p dir="auto">
+          Aggregated transactions (1):
+        </p>
+        <p dir="auto">
+          Volume: 19640 Volume weighted average price: 0 N/A
+        </p>
+      </div>
+      <div>
+        <div>
+          Company News Subscribe European Market Activity Nasdaq Europe
+        </div>
+        <div>
+          <span>© 2026, Nasdaq, Inc. All Rights Reserved.</span>
+        </div>
+      </div>
+    </div>
+    <div id="public_attachments">
+      <p>
+        <strong>Attachments</strong>
+      </p>
+      <ul>
+        <li>
+          <a target="_blank" href="https://view.news.eu.nasdaq.com/view?id=b2c177278f36798b3f7492e76e718dfad&amp;lang=en&amp;src=listed" alt="https://view.news.eu.nasdaq.com/view?id=b2c177278f36798b3f7492e76e718dfad&amp;lang=en&amp;src=listed">Original document</a>
+        </li>
+        <li>
+          <a target="_blank" href="https://www.publicnow.com/view/237DB4143FDB6F5977DCED70CBDC350CC8AC61CB" alt="https://www.publicnow.com/view/237DB4143FDB6F5977DCED70CBDC350CC8AC61CB">Permalink</a>
+        </li>
+      </ul>
+    </div>
+    <div id="public_disclaimer">
+      <p>
+        <strong>Disclaimer</strong>
+      </p>
+      <p id="disclaimer_value">
+        Solar Foods Oyj published this content on <strong>November 27, 2026</strong>, and is solely responsible for the information contained herein. Distributed via <a href="https://www.publicnow.com" target="_blank">Public Technologies (PUBT)</a>, unedited and unaltered, on <strong>November 27, 2026</strong> at <strong>12:40 UTC</strong>.
+      </p>
+    </div>
+  </body>
+</html>
+				</inlineXML>
+				<remoteContent href="https://view.news.eu.nasdaq.com/view?id=b2c177278f36798b3f7492e76e718dfad&amp;lang=en&amp;src=listed" contenttype="text/html">
+					<altLoc type="locType:http" role="locRole:permalink">https://www.publicnow.com/view/237DB4143FDB6F5977DCED70CBDC350CC8AC61CB</altLoc>
+					<remoteContentExtProperty qcode="PBLorg:245108" rel="extCptRel:wasProvidedBy" />
+				</remoteContent>
+			</contentSet>
+		</newsItem>
+	</itemSet>
+</newsMessage>

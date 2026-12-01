@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="utf-8"?>
+<newsItem xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:sens="http://JSE/Schemas/SENS/NewsML/Extensions/" xmlns="http://iptc.org/std/nar/2006-10-01/" guid="urn:newsml:jse.co.za:2026-11-27:SENS:S607494:ITNI" version="1" standard="NewsML-G2" standardversion="2.9" conformance="power" xml:lang="en">
+    <catalogRef href="http://www.jse.co.za/is/sens/newsml/catalog/JSE_NewsML_Catalog_1.xml" />
+    <catalogRef href="http://www.iptc.org/std/catalog/catalog.IPTC-G2-Standards_17.xml" />
+    <rightsInfo>
+        <usageTerms>Produced by the JSE SENS Department. The SENS service is an information dissemination service administered by the JSE Limited ('JSE'). 
+The JSE does not, whether expressly, tacitly or implicitly, represent, warrant or in any way guarantee the truth, accuracy or completeness of
+the information published on SENS. The JSE, their officers, employees and agents accept no liability for (or in respect of) any direct, 
+indirect, incidental or consequential loss or damage of any kind or nature, howsoever arising, from the use of SENS or the use of, or reliance on,
+information disseminated through SENS.</usageTerms>
+    </rightsInfo>
+    <itemMeta>
+        <itemClass qcode="ninat:composite" />
+        <provider literal="JSE Ltd" />
+        <versionCreated>2026-11-27T12:17:00.272Z</versionCreated>
+        <firstCreated>2026-11-27T12:17:00.272Z</firstCreated>
+        <embargoed>2026-11-27T12:17:00.000Z</embargoed>
+        <pubStatus qcode="stat:usable" />
+        <fileName>SENS_20261127_S607494_ITNI.XML</fileName>
+        <generator versioninfo="1.0.0.0">JSE.IS.Sens.NewsML</generator>
+        <service qcode="SrvTyp:SENS" />
+    </itemMeta>
+    <contentMeta>
+        <urgency>1</urgency>
+        <contentCreated>2026-11-27T12:05:26.962Z</contentCreated>
+        <located literal="Johannesburg" />
+        <infoSource qcode="OrgId:2433" />
+        <creator qcode="OrgId:2433" />
+        <audience qcode="PrdCde:ITNI" />
+        <altId type="AltIdTyp:AnnNo">202611270059A</altId>
+        <altId type="AltIdTyp:AnnRefNo">S607494</altId>
+        <language tag="en" />
+        <genre qcode="RelTyp:101" />
+        <headline>Results of Annual General Meeting</headline>
+        <subject qcode="AnnTyp:104">
+            <name>Annual General Meeting</name>
+            <narrower qcode="AnnSubTyp:222">
+                <name>Results</name>
+            </narrower>
+        </subject>
+        <subject qcode="OrgId:2433" />
+        <subject qcode="InsNumCde:9610" />
+        <sens:AnnouncementRegulatoryCode qcode="AnnRegCde:N" />
+        <sens:PriceSensitivityIndicator qcode="PrcSenInd:Y" />
+    </contentMeta>
+    <assert qcode="OrgId:2433">
+        <related rel="RelNat:hasRelSeq" literal="1" />
+        <related rel="RelNat:hasRole" qcode="AnnRol:ISSE" />
+        <related rel="RelNat:hasRoleOn" qcode="MIC:XJSE" />
+        <related rel="RelNat:isRegisteredIn" qcode="iso3166-1a2:ZA" />
+        <sameAs qcode="OrgAlphaCde:TLM" />
+        <name role="nrol:short">TELEMASTERS</name>
+        <name role="nrol:full">TELEMASTERS HOLDINGS LIMITED</name>
+    </assert>
+    <assert qcode="InsNumCde:9610">
+        <related rel="RelNat:hasRelSeq" literal="1" />
+        <related rel="RelNat:isIssuedBy" qcode="OrgId:2433" />
+        <related rel="RelNat:isIssuedIn" qcode="iso3166-1a2:ZA" />
+        <related rel="RelNat:hasListingType" qcode="LstTyp:Primary" />
+        <related rel="RelNat:isListedOn" qcode="MIC:XJSE" />
+        <related rel="RelNat:isListedOn" qcode="MktTyp:EM" />
+        <related rel="RelNat:isListedOn" qcode="BrdTyp:AltX" />
+        <related rel="RelNat:hasSubSector" qcode="ICBSubSec:15102015" />
+        <sameAs qcode="isin:ZAE000093324" />
+        <sameAs qcode="TIDM:null" />
+        <sameAs qcode="InsAlphaCde:TLM" />
+        <name role="nrol:short">TELEMASTR</name>
+        <name role="nrol:full">Telemaster Holdings Ltd</name>
+    </assert>
+    <contentSet>
+        <remoteContent contenttype="application/pdf" size="108575" href="file/jse/regulatory/news/standard/pdf/2026/202611/20261127/v1/S607494/S607494-Announcement.pdf" />
+        <inlineData contenttype="text/plain" xml:space="preserve">Results of Annual General Meeting
+
+TELEMASTERS HOLDINGS LIMITED
+(Registration Number: 2006/015734/06)
+JSE Code: TLM ISIN: ZAE000093324
+(“TeleMasters” or “the Company”)
+
+RESULTS OF ANNUAL GENERAL MEETING (“AGM”)
+
+Shareholders are advised that at the AGM of TeleMasters shareholders held on Friday, 27 November
+2026, all the resolutions proposed at the AGM, as reflected in the Notice of AGM included in the
+Company’s Integrated Annual Report for the year ended 30 June 2026, were passed by the requisite
+majority of votes.
+
+ Total number of shares in issue                                                     57 482 830
+ Total number of shares represented (including proxies) at the General Meeting       44 953 234
+ Proportion of total voteable shares represented at the General Meeting                  78.20%
+
+                                                                                        Total
+Resolution                                             For      Against   Abstain      Shares
+Ordinary resolution number 1: Director             44 953 234                       44 953 234
+retirement and re-election – Adv M Moela              100%         -            -      100%
+ 
+Ordinary resolution number 2: Appointment          44 953 234                       44 953 234
+of auditors and remuneration                          100%         -            -      100%
+ 
+Ordinary resolution number 3: General              44 953 234                       44 953 234
+authority to allot and issue shares for cash          100%         -            -      100%
+ 
+Ordinary resolution number 4: Re-                  44 953 234                       44 953 234
+Appointment of MJ Krastanov as member                 100%         -            -      100%
+and Chair of Audit and Risk Committee
+ 
+Ordinary resolution number 5: Re-                  44 953 234                       44 953 234
+Appointment of MB Pretorius as member of              100%         -            -      100%
+Audit and Risk Committee
+
+Ordinary     resolution    number       6:   Re-   44 953 234                       44 953 234
+Appointment of M Moela as member of Audit             100%         -            -      100%
+and Risk Committee
+
+Ordinary     resolution    number       7:   Re-   44 953 234                       44 953 234
+Appointment of M Moela as member of                   100%         -            -      100%
+Social and Ethics Committee
+
+Ordinary resolution number 8: Appointment          44 953 234                       44 953 234
+of MJ Krastanov as member of Social and               100%         -            -      100%
+Ethics Committee
+
+Ordinary resolution number 9: Appointment          44 953 234                       44 953 234
+of BR Topham as member of Social and Ethics           100%         -            -      100%
+Committee
+
+Ordinary resolution number 10: Approval of         44 953 234                       44 953 234
+Remuneration Policy                                   100%         -            -      100%
+ 
+Ordinary resolution number 11: Approval of         44 953 234                       44 953 234
+Remuneration Report                                   100%         -            -      100%
+
+Special resolution number 1: Non-Executive         44 953 234                       44 953 234
+Directors’ remuneration                               100%         -            -      100%
+
+Special resolution number 2: General               44 953 234                       44 953 234
+authority to repurchase shares in terms of            100%         -            -      100%
+section 48 of the Companies Act
+ 
+Ordinary Resolution number 12: Authority to        44 953 234                       44 953 234
+execute documentation                                 100%         -            -      100%
+
+Waterfall City
+27 February 2026
+
+AcaciaCap Advisors Proprietary Limited
+Date: 27/11/2026 02:17:00
+Produced by the JSE SENS Department. The SENS service is an information dissemination service administered by the JSE Limited ('JSE'). 
+The JSE does not, whether expressly, tacitly or implicitly, represent, warrant or in any way guarantee the truth, accuracy or completeness of
+the information published on SENS. The JSE, their officers, employees and agents accept no liability for (or in respect of) any direct, 
+indirect, incidental or consequential loss or damage of any kind or nature, howsoever arising, from the use of SENS or the use of, or reliance on,
+information disseminated through SENS.</inlineData>
+    </contentSet>
+</newsItem>

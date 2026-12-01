@@ -1,0 +1,1002 @@
+[
+  {
+    "id": "ucpp-61a4e1b2-b5bb-4b29-a851-def05f8a6d80",
+    "file_id": "WD-FN-0000097271.json",
+    "file_path": "fnu_sqs/20261123/ucpp-vendors-fnu-00:32:19_003219_0032196823144.txt",
+    "feed_type": "collector-allesseh",
+    "date_created": "2026-11-27T10:56:49.007894Z",
+    "date_started_initial_processing": "2026-11-27T10:56:49.012969Z",
+    "date_started_most_recent_processing": "2026-11-27T10:56:49.012969Z",
+    "date_completed_processing": "2026-11-27T10:56:49.057607Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T10:56:49.057607Z",
+    "published_contents": [
+      {
+        "headline": "No Stories based on story rules.",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "fnu_sqs",
+    "manifest_id": "fnu_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 119,
+    "saved_as": "WD-FN-0000097271.json"
+  },
+  {
+    "id": "ucpp-d4cd36dc-939d-47f9-8410-050ac52b4e9d",
+    "file_id": "WD-FN-0000080289.json",
+    "file_path": "fnu_sqs/20260830/ucpp-vendors-fnu-23:31:29_233129_2331290810660.txt",
+    "feed_type": "collector-allesseh",
+    "date_created": "2026-11-27T10:41:30.106058Z",
+    "date_started_initial_processing": "2026-11-27T10:41:30.111353Z",
+    "date_started_most_recent_processing": "2026-11-27T10:41:30.111353Z",
+    "date_completed_processing": "2026-11-27T10:41:30.258617Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T10:41:30.258617Z",
+    "published_contents": [
+      {
+        "id": "fnu_sqs/20261127/rtns_WD-FN-0000080289_104130165965.txt",
+        "headline": "FN: TEST: Regression Test",
+        "codes": "",
+        "file_alpha": "FNU5505",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL1",
+        "publication_status": 1
+      },
+      {
+        "id": "fnu_sqs/20261127/rtns_WD-FN-0000080289_104130177718.txt",
+        "headline": "FN: TEST: Regression Test",
+        "codes": "",
+        "file_alpha": "FNU5506",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "fnu_sqs/20261127/WD-FN-0000080289_104130170154.txt",
+        "headline": "FN: TEST: Regression Test",
+        "codes": "N/FNLO F/GUID=\"WD-FN-0000080289\" F/WSJID=\"WD-FN-0000080289\" F/FNPROD=\"FN_Online\" F/ARTICLETYPE=\"Brexit\" F/PROVIDER=\"FNU\" P/LLM F/RT=\"2026-11-27T10:41:30.034511Z\" F/PT=\"2026-11-27T10:41:30.158832Z\" F/UN=UCPPFNU P/NONP P/UCPI F/UCPPID=\"d4cd36dc-939d-47f9-8410-050ac52b4e9d\"",
+        "file_alpha": "FNU5507",
+        "publisher": "pubs",
+        "routing": "PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "fnu_sqs/20261127/rtns_WD-FN-0000080289_104130197061.txt",
+        "headline": "FN: TEST: Regression Test",
+        "codes": "",
+        "file_alpha": "FNU5508",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "fnu_sqs/20261127/rtns_WD-FN-0000080289_104130200579.txt",
+        "headline": "FN: TEST: Regression Test",
+        "codes": "",
+        "file_alpha": "FNU5509",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "fnu_sqs/20261127/rtns_WD-FN-0000080289_104130184976.txt",
+        "headline": "FN: TEST: Regression Test",
+        "codes": "",
+        "file_alpha": "FNU5510",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "fnu_sqs",
+    "manifest_id": "fnu_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 124,
+    "saved_as": "WD-FN-0000080289.json"
+  },
+  {
+    "id": "ucpp-47097cc4-c679-41f8-ad1c-7714188c6678",
+    "file_id": "WQ-FN-0000011642.json",
+    "file_path": "fnu_sqs/20261127/ucpp-vendors-fnu-07:12:36_071238_0712384236808.txt",
+    "feed_type": "collector-allesseh",
+    "date_created": "2026-11-27T07:12:38.425963Z",
+    "date_started_initial_processing": "2026-11-27T07:12:38.431610Z",
+    "date_started_most_recent_processing": "2026-11-27T07:12:38.431610Z",
+    "date_completed_processing": "2026-11-27T07:12:38.535555Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T07:12:38.535555Z",
+    "published_contents": [
+      {
+        "headline": "No Stories based on story rules.",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "fnu_sqs",
+    "manifest_id": "fnu_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 111,
+    "saved_as": "WQ-FN-0000011642.json"
+  },
+  {
+    "id": "ucpp-c153e34f-2162-4b83-8b1d-3f8e656a58f6",
+    "file_id": "WQ-FN-0000011642.json",
+    "file_path": "fnu_sqs/20261127/ucpp-vendors-fnu-07:12:05_071213_0712134022708.txt",
+    "feed_type": "collector-allesseh",
+    "date_created": "2026-11-27T07:12:13.404701Z",
+    "date_started_initial_processing": "2026-11-27T07:12:13.410081Z",
+    "date_started_most_recent_processing": "2026-11-27T07:12:13.410081Z",
+    "date_completed_processing": "2026-11-27T07:12:13.623197Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T07:12:13.623197Z",
+    "published_contents": [
+      {
+        "id": "fnu_sqs/20261127/rtns_WQ-FN-0000011642_071213465579.txt",
+        "headline": "FN: TEST: Test embargo publish",
+        "codes": "",
+        "file_alpha": "FNU5405",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL7",
+        "publication_status": 1
+      },
+      {
+        "id": "fnu_sqs/20261127/rtns_WQ-FN-0000011642_071213487507.txt",
+        "headline": "FN: TEST: Test embargo publish",
+        "codes": "",
+        "file_alpha": "FNU5406",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "fnu_sqs/20261127/WQ-FN-0000011642_071213530581.txt",
+        "headline": "FN: TEST: Test embargo publish",
+        "codes": "N/FNLO F/GUID=\"WQ-FN-0000011642\" F/WSJID=\"WQ-FN-0000011642\" F/FNPROD=\"FN_Online\" F/ARTICLETYPE=\"Brexit\" F/PROVIDER=\"FNU\" P/LLM F/RT=\"2026-11-27T07:12:13.402281Z\" F/PT=\"2026-11-27T07:12:13.457839Z\" F/UN=UCPPFNU P/NONP P/UCPI F/UCPPID=\"c153e34f-2162-4b83-8b1d-3f8e656a58f6\"",
+        "file_alpha": "FNU5407",
+        "publisher": "pubs",
+        "routing": "PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "fnu_sqs/20261127/rtns_WQ-FN-0000011642_071213496315.txt",
+        "headline": "FN: TEST: Test embargo publish",
+        "codes": "",
+        "file_alpha": "FNU5408",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "fnu_sqs/20261127/rtns_WQ-FN-0000011642_071213481797.txt",
+        "headline": "FN: TEST: Test embargo publish",
+        "codes": "",
+        "file_alpha": "FNU5409",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "fnu_sqs/20261127/rtns_WQ-FN-0000011642_071213504362.txt",
+        "headline": "FN: TEST: Test embargo publish",
+        "codes": "",
+        "file_alpha": "FNU5410",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "fnu_sqs",
+    "manifest_id": "fnu_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 55,
+    "saved_as": "ucpp-c153e34f-2162-4b83-8b1d-3f8e656a58f6_WQ-FN-0000011642.json"
+  },
+  {
+    "id": "ucpp-a3a9c9c5-6876-4a12-8480-0090e585a1fb",
+    "file_id": "WD-FN-0000098310.json",
+    "file_path": "fnu_sqs/20261127/ucpp-vendors-fnu-07:10:59_071107_0711077453422.txt",
+    "feed_type": "collector-allesseh",
+    "date_created": "2026-11-27T07:11:07.773354Z",
+    "date_started_initial_processing": "2026-11-27T07:11:07.778937Z",
+    "date_started_most_recent_processing": "2026-11-27T07:11:07.778937Z",
+    "date_completed_processing": "2026-11-27T07:11:07.827462Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T07:11:07.827462Z",
+    "published_contents": [
+      {
+        "headline": "No Stories based on story rules.",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "fnu_sqs",
+    "manifest_id": "fnu_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 81,
+    "saved_as": "WD-FN-0000098310.json"
+  },
+  {
+    "id": "ucpp-1cc18eb5-1f98-4216-9794-c64111518165",
+    "file_id": "WD-FN-0000098310.json",
+    "file_path": "fnu_sqs/20261127/ucpp-vendors-fnu-07:10:23_071028_0710289307841.txt",
+    "feed_type": "collector-allesseh",
+    "date_created": "2026-11-27T07:10:28.933512Z",
+    "date_started_initial_processing": "2026-11-27T07:10:28.939071Z",
+    "date_started_most_recent_processing": "2026-11-27T07:10:28.939071Z",
+    "date_completed_processing": "2026-11-27T07:10:29.105791Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T07:10:29.105791Z",
+    "published_contents": [
+      {
+        "id": "fnu_sqs/20261127/rtns_WD-FN-0000098310_071028985787.txt",
+        "headline": "FN: TEST: Test embargo publish",
+        "codes": "",
+        "file_alpha": "FNU5211",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL4",
+        "publication_status": 1
+      },
+      {
+        "id": "fnu_sqs/20261127/rtns_WD-FN-0000098310_071029002435.txt",
+        "headline": "FN: TEST: Test embargo publish",
+        "codes": "",
+        "file_alpha": "FNU5212",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "fnu_sqs/20261127/WD-FN-0000098310_071028992092.txt",
+        "headline": "FN: TEST: Test embargo publish",
+        "codes": "N/FNLO F/GUID=\"WD-FN-0000098310\" F/WSJID=\"WD-FN-0000098310\" F/FNPROD=\"FN_Online\" F/ARTICLETYPE=\"Brexit\" F/PROVIDER=\"FNU\" P/LLM F/RT=\"2026-11-27T07:10:28.930797Z\" F/PT=\"2026-11-27T07:10:28.980434Z\" F/UN=UCPPFNU P/NONP P/UCPI F/UCPPID=\"1cc18eb5-1f98-4216-9794-c64111518165\"",
+        "file_alpha": "FNU5213",
+        "publisher": "pubs",
+        "routing": "PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "fnu_sqs/20261127/rtns_WD-FN-0000098310_071029091898.txt",
+        "headline": "FN: TEST: Test embargo publish",
+        "codes": "",
+        "file_alpha": "FNU5214",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "fnu_sqs/20261127/rtns_WD-FN-0000098310_071029029268.txt",
+        "headline": "FN: TEST: Test embargo publish",
+        "codes": "",
+        "file_alpha": "FNU5215",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "fnu_sqs/20261127/rtns_WD-FN-0000098310_071029005265.txt",
+        "headline": "FN: TEST: Test embargo publish",
+        "codes": "",
+        "file_alpha": "FNU5216",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "fnu_sqs",
+    "manifest_id": "fnu_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 49,
+    "saved_as": "ucpp-1cc18eb5-1f98-4216-9794-c64111518165_WD-FN-0000098310.json"
+  },
+  {
+    "id": "ucpp-d193aebe-56b8-4404-aaea-7ff3641515ab",
+    "file_id": "WD-FN-0000077840.json",
+    "file_path": "fnu_sqs/20260817/ucpp-vendors-fnu-12:41:34_124135_1241355187726.txt",
+    "feed_type": "collector-allesseh",
+    "date_created": "2026-11-27T05:56:14.121910Z",
+    "date_started_initial_processing": "2026-11-27T05:56:14.139368Z",
+    "date_started_most_recent_processing": "2026-11-27T05:56:14.139368Z",
+    "date_completed_processing": "2026-11-27T05:56:14.303374Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T05:56:14.303374Z",
+    "published_contents": [
+      {
+        "id": "fnu_sqs/20261127/rtns_WD-FN-0000077840_055614207796.txt",
+        "headline": "FN: TEST: Regression Test",
+        "codes": "",
+        "file_alpha": "FNU5305",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL1",
+        "publication_status": 1
+      },
+      {
+        "id": "fnu_sqs/20261127/rtns_WD-FN-0000077840_055614232359.txt",
+        "headline": "FN: TEST: Regression Test",
+        "codes": "",
+        "file_alpha": "FNU5306",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "fnu_sqs/20261127/WD-FN-0000077840_055614211811.txt",
+        "headline": "FN: TEST: Regression Test",
+        "codes": "N/FNLO F/GUID=\"WD-FN-0000077840\" F/WSJID=\"WD-FN-0000077840\" F/FNPROD=\"FN_Online\" F/ARTICLETYPE=\"Accountancy\" F/PROVIDER=\"FNU\" P/BLLM  F/RT=\"2026-11-27T05:56:14.089729Z\" F/PT=\"2026-11-27T05:56:14.200517Z\" F/UN=UCPPFNU P/NONP P/UCPI F/UCPPID=\"d193aebe-56b8-4404-aaea-7ff3641515ab\"",
+        "file_alpha": "FNU5307",
+        "publisher": "pubs",
+        "routing": "PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "fnu_sqs/20261127/rtns_WD-FN-0000077840_055614244915.txt",
+        "headline": "FN: TEST: Regression Test",
+        "codes": "",
+        "file_alpha": "FNU5308",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "fnu_sqs/20261127/rtns_WD-FN-0000077840_055614228450.txt",
+        "headline": "FN: TEST: Regression Test",
+        "codes": "",
+        "file_alpha": "FNU5309",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "fnu_sqs/20261127/rtns_WD-FN-0000077840_055614253923.txt",
+        "headline": "FN: TEST: Regression Test",
+        "codes": "",
+        "file_alpha": "FNU5310",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "fnu_sqs",
+    "manifest_id": "fnu_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 110,
+    "saved_as": "WD-FN-0000077840.json"
+  },
+  {
+    "id": "ucpp-5fd91465-5074-4bc8-b5a9-ccbde8dbaebd",
+    "file_id": "WD-FN-0000098282.json",
+    "file_path": "fnu_sqs/20261127/ucpp-vendors-fnu-04:40:47_044055_0440553214229.txt",
+    "feed_type": "collector-allesseh",
+    "date_created": "2026-11-27T04:40:55.323799Z",
+    "date_started_initial_processing": "2026-11-27T04:40:55.331253Z",
+    "date_started_most_recent_processing": "2026-11-27T04:40:55.331253Z",
+    "date_completed_processing": "2026-11-27T04:40:55.509466Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T04:40:55.509466Z",
+    "published_contents": [
+      {
+        "id": "fnu_sqs/20261127/rtns_WD-FN-0000098282_044055388107.txt",
+        "headline": "FN: TEST: Regression alt Test 11/27/2026",
+        "codes": "",
+        "file_alpha": "FNU5017",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL8",
+        "publication_status": 1
+      },
+      {
+        "id": "fnu_sqs/20261127/rtns_WD-FN-0000098282_044055457651.txt",
+        "headline": "FN: TEST: Regression alt Test 11/27/2026",
+        "codes": "",
+        "file_alpha": "FNU5018",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "fnu_sqs/20261127/WD-FN-0000098282_044055392122.txt",
+        "headline": "FN: TEST: Regression alt Test 11/27/2026",
+        "codes": "N/FNLO F/GUID=\"WD-FN-0000098282\" F/WSJID=\"WD-FN-0000098282\" F/FNPROD=\"FN_Online\" F/ARTICLETYPE=\"Accountancy\" F/PROVIDER=\"FNU\" P/LLM F/RT=\"2026-11-27T04:40:55.321434Z\" F/PT=\"2026-11-27T04:40:55.380728Z\" F/UN=UCPPFNU P/NONP P/UCPI F/UCPPID=\"5fd91465-5074-4bc8-b5a9-ccbde8dbaebd\"",
+        "file_alpha": "FNU5019",
+        "publisher": "pubs",
+        "routing": "PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "fnu_sqs/20261127/rtns_WD-FN-0000098282_044055490433.txt",
+        "headline": "FN: TEST: Regression alt Test 11/27/2026",
+        "codes": "",
+        "file_alpha": "FNU5020",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "fnu_sqs/20261127/rtns_WD-FN-0000098282_044055405839.txt",
+        "headline": "FN: TEST: Regression alt Test 11/27/2026",
+        "codes": "",
+        "file_alpha": "FNU5021",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "fnu_sqs/20261127/rtns_WD-FN-0000098282_044055429387.txt",
+        "headline": "FN: TEST: Regression alt Test 11/27/2026",
+        "codes": "",
+        "file_alpha": "FNU5022",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "fnu_sqs",
+    "manifest_id": "fnu_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 59,
+    "saved_as": "WD-FN-0000098282.json"
+  },
+  {
+    "id": "ucpp-f54b63ae-9e68-443c-8eb1-84ffd2394000",
+    "file_id": "WD-FN-0000098282.json",
+    "file_path": "fnu_sqs/20261127/ucpp-vendors-fnu-04:40:19_044028_0440288911041.txt",
+    "feed_type": "collector-allesseh",
+    "date_created": "2026-11-27T04:40:28.893499Z",
+    "date_started_initial_processing": "2026-11-27T04:40:28.899335Z",
+    "date_started_most_recent_processing": "2026-11-27T04:40:28.899335Z",
+    "date_completed_processing": "2026-11-27T04:40:28.915542Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T04:40:28.915542Z",
+    "published_contents": [
+      {
+        "headline": "No Stories based on story rules.",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "fnu_sqs",
+    "manifest_id": "fnu_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 24,
+    "saved_as": "ucpp-f54b63ae-9e68-443c-8eb1-84ffd2394000_WD-FN-0000098282.json"
+  },
+  {
+    "id": "ucpp-97b72c9c-5af0-41e5-8d62-8a3bfcc53e68",
+    "file_id": "WD-FN-0000098282.json",
+    "file_path": "fnu_sqs/20261127/ucpp-vendors-fnu-04:39:57_044001_0440013640288.txt",
+    "feed_type": "collector-allesseh",
+    "date_created": "2026-11-27T04:40:01.366922Z",
+    "date_started_initial_processing": "2026-11-27T04:40:01.376036Z",
+    "date_started_most_recent_processing": "2026-11-27T04:40:01.376036Z",
+    "date_completed_processing": "2026-11-27T04:40:01.643470Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T04:40:01.643470Z",
+    "published_contents": [
+      {
+        "id": "fnu_sqs/20261127/rtns_WD-FN-0000098282_044001513262.txt",
+        "headline": "FN: TEST: Regression alt Test 11/27/2026",
+        "codes": "",
+        "file_alpha": "FNU5011",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL8",
+        "publication_status": 1
+      },
+      {
+        "id": "fnu_sqs/20261127/rtns_WD-FN-0000098282_044001628968.txt",
+        "headline": "FN: TEST: Regression alt Test 11/27/2026",
+        "codes": "",
+        "file_alpha": "FNU5012",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "fnu_sqs/20261127/WD-FN-0000098282_044001516814.txt",
+        "headline": "FN: TEST: Regression alt Test 11/27/2026",
+        "codes": "N/FNLO F/GUID=\"WD-FN-0000098282\" F/WSJID=\"WD-FN-0000098282\" F/FNPROD=\"FN_Online\" F/ARTICLETYPE=\"Accountancy\" F/PROVIDER=\"FNU\" P/LLM F/RT=\"2026-11-27T04:40:01.364039Z\" F/PT=\"2026-11-27T04:40:01.505085Z\" F/UN=UCPPFNU P/NONP P/UCPI F/UCPPID=\"97b72c9c-5af0-41e5-8d62-8a3bfcc53e68\"",
+        "file_alpha": "FNU5013",
+        "publisher": "pubs",
+        "routing": "PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "fnu_sqs/20261127/rtns_WD-FN-0000098282_044001526212.txt",
+        "headline": "FN: TEST: Regression alt Test 11/27/2026",
+        "codes": "",
+        "file_alpha": "FNU5014",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "fnu_sqs/20261127/rtns_WD-FN-0000098282_044001533844.txt",
+        "headline": "FN: TEST: Regression alt Test 11/27/2026",
+        "codes": "",
+        "file_alpha": "FNU5015",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "fnu_sqs/20261127/rtns_WD-FN-0000098282_044001549153.txt",
+        "headline": "FN: TEST: Regression alt Test 11/27/2026",
+        "codes": "",
+        "file_alpha": "FNU5016",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "fnu_sqs",
+    "manifest_id": "fnu_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 141,
+    "saved_as": "ucpp-97b72c9c-5af0-41e5-8d62-8a3bfcc53e68_WD-FN-0000098282.json"
+  },
+  {
+    "id": "ucpp-ed08715f-b0ee-4c5b-bf4b-0b4af3e0b2b1",
+    "file_id": "WD-FN-0000098273.json",
+    "file_path": "fnu_sqs/20261127/ucpp-vendors-fnu-04:38:24_043825_0438253738802.txt",
+    "feed_type": "collector-allesseh",
+    "date_created": "2026-11-27T04:38:25.376061Z",
+    "date_started_initial_processing": "2026-11-27T04:38:25.382071Z",
+    "date_started_most_recent_processing": "2026-11-27T04:38:25.382071Z",
+    "date_completed_processing": "2026-11-27T04:38:25.409729Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T04:38:25.409729Z",
+    "published_contents": [
+      {
+        "headline": "No Stories based on story rules.",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "fnu_sqs",
+    "manifest_id": "fnu_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 35,
+    "saved_as": "WD-FN-0000098273.json"
+  },
+  {
+    "id": "ucpp-9aaec54d-71b2-4843-8ba6-610f0bd0f7c0",
+    "file_id": "WD-FN-0000098273.json",
+    "file_path": "fnu_sqs/20261127/ucpp-vendors-fnu-04:37:40_043743_0437438331196.txt",
+    "feed_type": "collector-allesseh",
+    "date_created": "2026-11-27T04:37:43.835172Z",
+    "date_started_initial_processing": "2026-11-27T04:37:43.841054Z",
+    "date_started_most_recent_processing": "2026-11-27T04:37:43.841054Z",
+    "date_completed_processing": "2026-11-27T04:37:43.989318Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T04:37:43.989318Z",
+    "published_contents": [
+      {
+        "id": "fnu_sqs/20261127/rtns_WD-FN-0000098273_043743901743.txt",
+        "headline": "FN: TEST: Regression Test",
+        "codes": "",
+        "file_alpha": "FNU5205",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL8",
+        "publication_status": 1
+      },
+      {
+        "id": "fnu_sqs/20261127/rtns_WD-FN-0000098273_043743918937.txt",
+        "headline": "FN: TEST: Regression Test",
+        "codes": "",
+        "file_alpha": "FNU5206",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "fnu_sqs/20261127/WD-FN-0000098273_043743903508.txt",
+        "headline": "FN: TEST: Regression Test",
+        "codes": "N/FNLO F/GUID=\"WD-FN-0000098273\" F/WSJID=\"WD-FN-0000098273\" F/FNPROD=\"FN_Online\" F/ARTICLETYPE=\"Accountancy\" F/PROVIDER=\"FNU\" P/BLLM  F/RT=\"2026-11-27T04:37:43.833129Z\" F/PT=\"2026-11-27T04:37:43.891825Z\" F/UN=UCPPFNU P/NONP P/UCPI F/UCPPID=\"9aaec54d-71b2-4843-8ba6-610f0bd0f7c0\"",
+        "file_alpha": "FNU5207",
+        "publisher": "pubs",
+        "routing": "PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "fnu_sqs/20261127/rtns_WD-FN-0000098273_043743930322.txt",
+        "headline": "FN: TEST: Regression Test",
+        "codes": "",
+        "file_alpha": "FNU5208",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "fnu_sqs/20261127/rtns_WD-FN-0000098273_043743917461.txt",
+        "headline": "FN: TEST: Regression Test",
+        "codes": "",
+        "file_alpha": "FNU5209",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "fnu_sqs/20261127/rtns_WD-FN-0000098273_043743943182.txt",
+        "headline": "FN: TEST: Regression Test",
+        "codes": "",
+        "file_alpha": "FNU5210",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "fnu_sqs",
+    "manifest_id": "fnu_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 58,
+    "saved_as": "ucpp-9aaec54d-71b2-4843-8ba6-610f0bd0f7c0_WD-FN-0000098273.json"
+  },
+  {
+    "id": "ucpp-c5aaf6e1-6be3-460e-8517-752c0f9846ff",
+    "file_id": "WD-FN-0000098273.json",
+    "file_path": "fnu_sqs/20261127/ucpp-vendors-fnu-04:37:29_043737_0437378389545.txt",
+    "feed_type": "collector-allesseh",
+    "date_created": "2026-11-27T04:37:37.841047Z",
+    "date_started_initial_processing": "2026-11-27T04:37:37.846780Z",
+    "date_started_most_recent_processing": "2026-11-27T04:37:37.846780Z",
+    "date_completed_processing": "2026-11-27T04:37:37.873353Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T04:37:37.873353Z",
+    "published_contents": [
+      {
+        "headline": "No Stories based on story rules.",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "fnu_sqs",
+    "manifest_id": "fnu_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 34,
+    "saved_as": "ucpp-c5aaf6e1-6be3-460e-8517-752c0f9846ff_WD-FN-0000098273.json"
+  },
+  {
+    "id": "ucpp-c191b0ea-50f8-48c0-8cae-1cc949a155c3",
+    "file_id": "WD-FN-0000098273.json",
+    "file_path": "fnu_sqs/20261127/ucpp-vendors-fnu-04:36:50_043659_0436593608738.txt",
+    "feed_type": "collector-allesseh",
+    "date_created": "2026-11-27T04:36:59.363437Z",
+    "date_started_initial_processing": "2026-11-27T04:36:59.368853Z",
+    "date_started_most_recent_processing": "2026-11-27T04:36:59.368853Z",
+    "date_completed_processing": "2026-11-27T04:36:59.540627Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T04:36:59.540627Z",
+    "published_contents": [
+      {
+        "id": "fnu_sqs/20261127/rtns_WD-FN-0000098273_043659430221.txt",
+        "headline": "FN: TEST: Regression Test",
+        "codes": "",
+        "file_alpha": "FNU5105",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL7",
+        "publication_status": 1
+      },
+      {
+        "id": "fnu_sqs/20261127/rtns_WD-FN-0000098273_043659443752.txt",
+        "headline": "FN: TEST: Regression Test",
+        "codes": "",
+        "file_alpha": "FNU5106",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "fnu_sqs/20261127/WD-FN-0000098273_043659438389.txt",
+        "headline": "FN: TEST: Regression Test",
+        "codes": "N/FNLO F/GUID=\"WD-FN-0000098273\" F/WSJID=\"WD-FN-0000098273\" F/FNPROD=\"FN_Online\" F/ARTICLETYPE=\"Accountancy\" F/PROVIDER=\"FNU\" P/BLLM  F/RT=\"2026-11-27T04:36:59.360885Z\" F/PT=\"2026-11-27T04:36:59.422644Z\" F/UN=UCPPFNU P/NONP P/UCPI F/UCPPID=\"c191b0ea-50f8-48c0-8cae-1cc949a155c3\"",
+        "file_alpha": "FNU5107",
+        "publisher": "pubs",
+        "routing": "PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "fnu_sqs/20261127/rtns_WD-FN-0000098273_043659462056.txt",
+        "headline": "FN: TEST: Regression Test",
+        "codes": "",
+        "file_alpha": "FNU5108",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "fnu_sqs/20261127/rtns_WD-FN-0000098273_043659458211.txt",
+        "headline": "FN: TEST: Regression Test",
+        "codes": "",
+        "file_alpha": "FNU5109",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "fnu_sqs/20261127/rtns_WD-FN-0000098273_043659475794.txt",
+        "headline": "FN: TEST: Regression Test",
+        "codes": "",
+        "file_alpha": "FNU5110",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "fnu_sqs",
+    "manifest_id": "fnu_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 61,
+    "saved_as": "ucpp-c191b0ea-50f8-48c0-8cae-1cc949a155c3_WD-FN-0000098273.json"
+  },
+  {
+    "id": "ucpp-63ac0216-12d4-42d0-beb1-b574a47cb667",
+    "file_id": "WD-FN-0000098177.json",
+    "file_path": "fnu_sqs/20261127/ucpp-vendors-fnu-03:37:51_033759_0337590664187.txt",
+    "feed_type": "collector-allesseh",
+    "date_created": "2026-11-27T03:37:59.075585Z",
+    "date_started_initial_processing": "2026-11-27T03:37:59.081746Z",
+    "date_started_most_recent_processing": "2026-11-27T03:37:59.081746Z",
+    "date_completed_processing": "2026-11-27T03:37:59.188015Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T03:37:59.188015Z",
+    "published_contents": [
+      {
+        "headline": "No Stories based on story rules.",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "fnu_sqs",
+    "manifest_id": "fnu_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 121,
+    "saved_as": "WD-FN-0000098177.json"
+  },
+  {
+    "id": "ucpp-b4304e4c-d30d-46ea-805e-2123576485d5",
+    "file_id": "WD-FN-0000098177.json",
+    "file_path": "fnu_sqs/20261127/ucpp-vendors-fnu-03:37:40_033743_0337437085928.txt",
+    "feed_type": "collector-allesseh",
+    "date_created": "2026-11-27T03:37:43.711160Z",
+    "date_started_initial_processing": "2026-11-27T03:37:43.718535Z",
+    "date_started_most_recent_processing": "2026-11-27T03:37:43.718535Z",
+    "date_completed_processing": "2026-11-27T03:37:43.795983Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T03:37:43.795983Z",
+    "published_contents": [
+      {
+        "headline": "No Stories based on story rules.",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "fnu_sqs",
+    "manifest_id": "fnu_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 87,
+    "saved_as": "ucpp-b4304e4c-d30d-46ea-805e-2123576485d5_WD-FN-0000098177.json"
+  },
+  {
+    "id": "ucpp-25597e36-7e30-4581-ba8a-b69599725893",
+    "file_id": "WD-FN-0000098177.json",
+    "file_path": "fnu_sqs/20261127/ucpp-vendors-fnu-03:36:45_033647_0336475923901.txt",
+    "feed_type": "collector-allesseh",
+    "date_created": "2026-11-27T03:36:47.594767Z",
+    "date_started_initial_processing": "2026-11-27T03:36:47.600951Z",
+    "date_started_most_recent_processing": "2026-11-27T03:36:47.600951Z",
+    "date_completed_processing": "2026-11-27T03:36:48.250321Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T03:36:48.250321Z",
+    "published_contents": [
+      {
+        "id": "fnu_sqs/20261127/rtns_WD-FN-0000098177_033647727450.txt",
+        "headline": "FN: TEST: Regression Test",
+        "codes": "",
+        "file_alpha": "FNU5005",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL7",
+        "publication_status": 1
+      },
+      {
+        "id": "fnu_sqs/20261127/rtns_WD-FN-0000098177_033647751989.txt",
+        "headline": "FN: TEST: Regression Test",
+        "codes": "",
+        "file_alpha": "FNU5006",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "fnu_sqs/20261127/WD-FN-0000098177_033647731186.txt",
+        "headline": "FN: TEST: Regression Test",
+        "codes": "N/FNLO F/GUID=\"WD-FN-0000098177\" F/WSJID=\"WD-FN-0000098177\" F/FNPROD=\"FN_Online\" F/ARTICLETYPE=\"Brexit\" F/PROVIDER=\"FNU\" P/LLM F/RT=\"2026-11-27T03:36:47.592401Z\" F/PT=\"2026-11-27T03:36:47.715372Z\" F/UN=UCPPFNU P/NONP P/UCPI F/UCPPID=\"25597e36-7e30-4581-ba8a-b69599725893\"",
+        "file_alpha": "FNU5007",
+        "publisher": "pubs",
+        "routing": "PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "fnu_sqs/20261127/rtns_WD-FN-0000098177_033647738522.txt",
+        "headline": "FN: TEST: Regression Test",
+        "codes": "",
+        "file_alpha": "FNU5008",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "fnu_sqs/20261127/rtns_WD-FN-0000098177_033647826781.txt",
+        "headline": "FN: TEST: Regression Test",
+        "codes": "",
+        "file_alpha": "FNU5009",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "fnu_sqs/20261127/rtns_WD-FN-0000098177_033647848337.txt",
+        "headline": "FN: TEST: Regression Test",
+        "codes": "",
+        "file_alpha": "FNU5010",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "fnu_sqs",
+    "manifest_id": "fnu_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 122,
+    "saved_as": "ucpp-25597e36-7e30-4581-ba8a-b69599725893_WD-FN-0000098177.json"
+  },
+  {
+    "id": "ucpp-d5f3a9b3-025e-4058-8d42-46fed5c0d6db",
+    "file_id": "WD-FN-0000077932.json",
+    "file_path": "fnu_sqs/20260817/ucpp-vendors-fnu-12:42:08_124208_1242083644293.txt",
+    "feed_type": "collector-allesseh",
+    "date_created": "2026-11-26T16:06:55.369785Z",
+    "date_started_initial_processing": "2026-11-26T16:06:55.375424Z",
+    "date_started_most_recent_processing": "2026-11-26T16:06:55.375424Z",
+    "date_completed_processing": "2026-11-26T16:06:55.399827Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-26T16:06:55.399827Z",
+    "published_contents": [
+      {
+        "headline": "No Stories based on story rules.",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "fnu_sqs",
+    "manifest_id": "fnu_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 94,
+    "saved_as": "WD-FN-0000077932.json"
+  },
+  {
+    "id": "ucpp-dc89adfc-d3de-4773-9fd9-de0337d2870a",
+    "file_id": "WD-FN-0000098113.json",
+    "file_path": "fnu_sqs/20261126/ucpp-vendors-fnu-14:15:54_141555_1415554697452.txt",
+    "feed_type": "collector-allesseh",
+    "date_created": "2026-11-26T14:15:55.472117Z",
+    "date_started_initial_processing": "2026-11-26T14:15:55.477842Z",
+    "date_started_most_recent_processing": "2026-11-26T14:15:55.477842Z",
+    "date_completed_processing": "2026-11-26T14:15:55.505922Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-26T14:15:55.505922Z",
+    "published_contents": [
+      {
+        "headline": "No Stories based on story rules.",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "fnu_sqs",
+    "manifest_id": "fnu_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 36,
+    "saved_as": "WD-FN-0000098113.json"
+  },
+  {
+    "id": "ucpp-fad27b75-912b-41db-9c1f-decc8beebafb",
+    "file_id": "WD-FN-0000098113.json",
+    "file_path": "fnu_sqs/20261126/ucpp-vendors-fnu-14:15:12_141516_1415168373692.txt",
+    "feed_type": "collector-allesseh",
+    "date_created": "2026-11-26T14:15:16.839739Z",
+    "date_started_initial_processing": "2026-11-26T14:15:16.845159Z",
+    "date_started_most_recent_processing": "2026-11-26T14:15:16.845159Z",
+    "date_completed_processing": "2026-11-26T14:15:17.388617Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-26T14:15:17.388617Z",
+    "published_contents": [
+      {
+        "id": "fnu_sqs/20261126/rtns_WD-FN-0000098113_141516904622.txt",
+        "headline": "FN: TEST: Test schedule after VMDP change",
+        "codes": "",
+        "file_alpha": "FNU4905",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL1",
+        "publication_status": 1
+      },
+      {
+        "id": "fnu_sqs/20261126/rtns_WD-FN-0000098113_141516928842.txt",
+        "headline": "FN: TEST: Test schedule after VMDP change",
+        "codes": "",
+        "file_alpha": "FNU4906",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "fnu_sqs/20261126/WD-FN-0000098113_141516904280.txt",
+        "headline": "FN: TEST: Test schedule after VMDP change",
+        "codes": "N/FNLO F/GUID=\"WD-FN-0000098113\" F/WSJID=\"WD-FN-0000098113\" F/FNPROD=\"FN_Online\" F/ARTICLETYPE=\"Commentary\" F/PROVIDER=\"FNU\" P/LLM F/RT=\"2026-11-26T14:15:16.837380Z\" F/PT=\"2026-11-26T14:15:16.892616Z\" F/UN=UCPPFNU P/NONP P/UCPI F/UCPPID=\"fad27b75-912b-41db-9c1f-decc8beebafb\"",
+        "file_alpha": "FNU4907",
+        "publisher": "pubs",
+        "routing": "PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "fnu_sqs/20261126/rtns_WD-FN-0000098113_141516950081.txt",
+        "headline": "FN: TEST: Test schedule after VMDP change",
+        "codes": "",
+        "file_alpha": "FNU4908",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "fnu_sqs/20261126/rtns_WD-FN-0000098113_141516918152.txt",
+        "headline": "FN: TEST: Test schedule after VMDP change",
+        "codes": "",
+        "file_alpha": "FNU4909",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "fnu_sqs/20261126/rtns_WD-FN-0000098113_141516940226.txt",
+        "headline": "FN: TEST: Test schedule after VMDP change",
+        "codes": "",
+        "file_alpha": "FNU4910",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "fnu_sqs",
+    "manifest_id": "fnu_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 55,
+    "saved_as": "ucpp-fad27b75-912b-41db-9c1f-decc8beebafb_WD-FN-0000098113.json"
+  }
+]

@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="utf-8"?>
+<newsItem xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:sens="http://JSE/Schemas/SENS/NewsML/Extensions/" xmlns="http://iptc.org/std/nar/2006-10-01/" guid="urn:newsml:jse.co.za:2026-11-27:SENS:S607448:ITNI" version="1" standard="NewsML-G2" standardversion="2.9" conformance="power" xml:lang="en">
+    <catalogRef href="http://www.jse.co.za/is/sens/newsml/catalog/JSE_NewsML_Catalog_1.xml" />
+    <catalogRef href="http://www.iptc.org/std/catalog/catalog.IPTC-G2-Standards_17.xml" />
+    <rightsInfo>
+        <usageTerms>Produced by the JSE SENS Department. The SENS service is an information dissemination service administered by the JSE Limited ('JSE'). 
+The JSE does not, whether expressly, tacitly or implicitly, represent, warrant or in any way guarantee the truth, accuracy or completeness of
+the information published on SENS. The JSE, their officers, employees and agents accept no liability for (or in respect of) any direct, 
+indirect, incidental or consequential loss or damage of any kind or nature, howsoever arising, from the use of SENS or the use of, or reliance on,
+information disseminated through SENS.</usageTerms>
+    </rightsInfo>
+    <itemMeta>
+        <itemClass qcode="ninat:composite" />
+        <provider literal="JSE Ltd" />
+        <versionCreated>2026-11-27T09:00:00.184Z</versionCreated>
+        <firstCreated>2026-11-27T09:00:00.184Z</firstCreated>
+        <embargoed>2026-11-27T09:00:00.000Z</embargoed>
+        <pubStatus qcode="stat:usable" />
+        <fileName>SENS_20261127_S607448_ITNI.XML</fileName>
+        <generator versioninfo="1.0.0.0">JSE.IS.Sens.NewsML</generator>
+        <service qcode="SrvTyp:SENS" />
+    </itemMeta>
+    <contentMeta>
+        <urgency>4</urgency>
+        <contentCreated>2026-11-27T07:11:26.789Z</contentCreated>
+        <located literal="Johannesburg" />
+        <infoSource qcode="OrgId:2279" />
+        <creator qcode="OrgId:2279" />
+        <audience qcode="PrdCde:ITNI" />
+        <altId type="AltIdTyp:AnnNo">202611270042A</altId>
+        <altId type="AltIdTyp:AnnRefNo">S607448</altId>
+        <language tag="en" />
+        <genre qcode="RelTyp:101" />
+        <headline>Fraction Rate Announcement In Respect Of The Satrix Traci 3 Month Etf Amalgamation With Satrix Income Ametf</headline>
+        <subject qcode="AnnTyp:516">
+            <name>Fraction Rate</name>
+            <narrower qcode="AnnSubTyp:517">
+                <name>Fraction Rate</name>
+            </narrower>
+        </subject>
+        <subject qcode="AnnTyp:160">
+            <name>Merger</name>
+            <narrower qcode="AnnSubTyp:519">
+                <name>Merger</name>
+            </narrower>
+        </subject>
+        <subject qcode="OrgId:2279" />
+        <subject qcode="OrgId:6125" />
+        <subject qcode="InsNumCde:21128" />
+        <subject qcode="InsNumCde:124976" />
+        <sens:AnnouncementRegulatoryCode qcode="AnnRegCde:N" />
+        <sens:PriceSensitivityIndicator qcode="PrcSenInd:N" />
+    </contentMeta>
+    <assert qcode="OrgId:2279">
+        <related rel="RelNat:hasRelSeq" literal="1" />
+        <related rel="RelNat:hasRole" qcode="AnnRol:ISSETF" />
+        <related rel="RelNat:hasRoleOn" qcode="MIC:XJSE" />
+        <related rel="RelNat:isRegisteredIn" qcode="iso3166-1a2:ZA" />
+        <sameAs qcode="OrgAlphaCde:STX2" />
+        <name role="nrol:short">Satrix</name>
+        <name role="nrol:full">SATRIX COLLECTIVE INVESTMENT SCHEME</name>
+    </assert>
+    <assert qcode="OrgId:6125">
+        <related rel="RelNat:hasRelSeq" literal="2" />
+        <related rel="RelNat:hasRole" qcode="AnnRol:ISSAMETF" />
+        <related rel="RelNat:hasRoleOn" qcode="MIC:XJSE" />
+        <related rel="RelNat:isRegisteredIn" qcode="iso3166-1a2:ZA" />
+        <sameAs qcode="OrgAlphaCde:STXATF" />
+        <name role="nrol:short">Satrix</name>
+        <name role="nrol:full">SATRIX MANAGERS (RF) PROPRIETARY LIMITED</name>
+    </assert>
+    <assert qcode="InsNumCde:21128">
+        <related rel="RelNat:hasRelSeq" literal="1" />
+        <related rel="RelNat:isIssuedBy" qcode="OrgId:2279" />
+        <related rel="RelNat:isIssuedIn" qcode="iso3166-1a2:ZA" />
+        <related rel="RelNat:hasListingType" qcode="LstTyp:Primary" />
+        <related rel="RelNat:isListedOn" qcode="MIC:XJSE" />
+        <related rel="RelNat:isListedOn" qcode="MktTyp:EM" />
+        <related rel="RelNat:isListedOn" qcode="BrdTyp:Main" />
+        <related rel="RelNat:hasSubSector" qcode="ICBSubSec:0000A311" />
+        <sameAs qcode="isin:ZAE000318903" />
+        <sameAs qcode="TIDM:null" />
+        <sameAs qcode="InsAlphaCde:STXTRA" />
+        <name role="nrol:short">SATRIXTRA</name>
+        <name role="nrol:full">Satrix TRACI 3 Month ETF</name>
+    </assert>
+    <assert qcode="InsNumCde:124976">
+        <related rel="RelNat:hasRelSeq" literal="2" />
+        <related rel="RelNat:isIssuedBy" qcode="OrgId:6125" />
+        <related rel="RelNat:isIssuedIn" qcode="iso3166-1a2:ZA" />
+        <related rel="RelNat:hasListingType" qcode="LstTyp:Primary" />
+        <related rel="RelNat:isListedOn" qcode="MIC:XJSE" />
+        <related rel="RelNat:isListedOn" qcode="MktTyp:EM" />
+        <related rel="RelNat:isListedOn" qcode="BrdTyp:Main" />
+        <related rel="RelNat:hasSubSector" qcode="ICBSubSec:0000A312" />
+        <sameAs qcode="isin:ZAE000356119" />
+        <sameAs qcode="TIDM:null" />
+        <sameAs qcode="InsAlphaCde:STXINC" />
+        <name role="nrol:short">SXI AMETF</name>
+        <name role="nrol:full">Satrix Income Actively Managed ETF</name>
+    </assert>
+    <contentSet>
+        <remoteContent contenttype="application/pdf" size="77787" href="file/jse/regulatory/news/standard/pdf/2026/202611/20261127/v1/S607448/S607448-Announcement.pdf" />
+        <inlineData contenttype="text/plain" xml:space="preserve">Fraction Rate Announcement In Respect Of The Satrix Traci 3 Month Etf Amalgamation With Satrix Income Ametf
+
+SATRIX MANAGERS (RF) PTY LTD
+
+Satrix TRACI 3 Month ETF
+JSE Code: STXTRA
+ISIN: ZAE000318903
+
+Satrix Income AMETF
+JSE Code: STXINC
+ISIN: ZAE000356119
+
+Portfolios in the Satrix Collective Investment Scheme in Securities, registered as such in terms of the
+Collective Investment Schemes Control Act, 45 of 2002
+
+FRACTION RATE ANNOUNCEMENT IN RESPECT OF THE SATRIX TRACI 3 MONTH ETF
+AMALGAMATION WITH SATRIX INCOME AMETF
+
+Further to the announcement released on SENS on Wednesday, 18 November 2026 regarding the results
+announcement, and the conversion ratio and issue price announcement on Wednesday, 25 November
+2026, Satrix Managers (RF) Pty Limited hereby announce the fraction rate.
+
+Satrix TRACI 3 Month ETF(STXTRA) investors are further advised that, they will be paid a fractional
+entitlement in the instance where fractional ETF securities cannot be issued. This will be equivalent to the
+fraction each individual is entitled to based on their individual holdings in the Satrix TRACI 3 Month ETF
+(STXTRA) as at record date Monday, 30 November 2026.
+
+The conversion ratio is 0.79081. For each STXTRA security held, an investor will receive 0.79081 STXINC
+securities as at market close on Monday, 30 November 2026.
+
+The fraction rate is R50.71020 (5071.020 cents) at LDT+1 less 10%. This equates to R45.63918 (4563.918
+cents), which is 5071.020 cents less 10%.
+
+Example of fractional entitlement: Assuming an investor holds 10 STXTRA securities on Monday, 30
+November 2026 (Record date), the investor will receive 10 x 0.79081 = 7.9081 STXINC securities. This is
+then rounded down to 7 securities.
+
+The fraction of 0.9081 securities is paid at a rate of R45.63918 (4563.918 cents).
+
+JSE Sponsor
+Vunani Sponsors
+
+27 November 2026
+Date: 27/11/2026 11:00:00
+Produced by the JSE SENS Department. The SENS service is an information dissemination service administered by the JSE Limited ('JSE'). 
+The JSE does not, whether expressly, tacitly or implicitly, represent, warrant or in any way guarantee the truth, accuracy or completeness of
+the information published on SENS. The JSE, their officers, employees and agents accept no liability for (or in respect of) any direct, 
+indirect, incidental or consequential loss or damage of any kind or nature, howsoever arising, from the use of SENS or the use of, or reliance on,
+information disseminated through SENS.</inlineData>
+    </contentSet>
+</newsItem>

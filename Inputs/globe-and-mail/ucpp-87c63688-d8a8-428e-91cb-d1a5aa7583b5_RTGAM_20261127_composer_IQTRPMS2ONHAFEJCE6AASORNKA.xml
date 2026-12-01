@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<!DOCTYPE nitf SYSTEM "nitf-3-0.dtd">
+<nitf>
+    <head>
+        <title type ="main">
+            <![CDATA[ Letko Brosseau urges Advantage shareholders to vote against proposed $2.5-billion takeover ]]>
+        </title>
+
+        <meta name ="subject"   content = ""/>
+        <meta name ="search_id" content = "20261127_composer_IQTRPMS2ONHAFEJCE6AASORNKA" />
+        <meta name ="url"       content = "https://www.theglobeandmail.com/business/article-letko-brosseau-urges-advantage-shareholders-to-vote-against-takeover/" />
+
+        <docdata>
+            <doc-id        regsrc    = "Breaking News from globeandmail.com"
+                           id-string = "RTGAM.20261127.composer_IQTRPMS2ONHAFEJCE6AASORNKA" />
+
+            <date.release  norm      = "20261127T073047-0500" />
+
+            <doc.copyright year      = "2026"
+                           holder    = "All material Copyright (c) The Globe and Mail Inc. and its licensors. All rights reserved. "/>
+
+            <correction    regsrc    = "Breaking News from globeandmail.com"
+                           id-string = "RTGAM.20261127.composer_IQTRPMS2ONHAFEJCE6AASORNKA"
+                           info      = "CREATE" />
+
+            <key-list>
+                <keyword key = "" />
+            </key-list>
+
+            <identified-content>
+                <location> <![CDATA[  ]]> </location>
+                <org> <![CDATA[  ]]> </org>
+            </identified-content>
+        </docdata>
+
+        <pubdata  type              = "web"
+                  name              = "Breaking News from globeandmail.com"
+                  date.publication  = "20261127T073047-0500"
+                  position.section  = "Business"
+                  item-length       = "652"
+                  unit-of-measure   = "word" />
+
+        <revision-history  id       = "revision-history-creation-id"
+                           name     = "Breaking News from globeandmail.com"
+                           comment  = "creation"
+                           norm     = "20261127T073000-0500" />
+
+    </head>
+
+    <body>
+        <body.head>
+            <hedline>
+                <hl1> <![CDATA[ Letko Brosseau urges Advantage shareholders to vote against proposed $2.5-billion takeover ]]> </hl1>
+
+                <hl2><![CDATA[ Natural gas producer can afford to be patient amid growing appetite for mergers, investment firm says  ]]> </hl2>
+            </hedline>
+
+            <byline> <![CDATA[ James Bradshaw ]]> </byline>
+            <dateline> <![CDATA[  ]]> </dateline>
+        </body.head>
+
+        <body.content>
+            <block>
+                <abstract>
+                    <p>
+                        <![CDATA[ Natural gas producer can afford to be patient amid growing appetite for mergers, investment firm says ]]>
+                    </p>
+                </abstract>
+                <p>
+                    <![CDATA[  <p>A significant investor in Calgary-based natural gas producer Advantage Energy Ltd. <a href="https://www.theglobeandmail.com/investing/markets/stocks/AAV-T/" target="_self" rel="" title="https://www.theglobeandmail.com/investing/markets/stocks/AAV-T/">AAV-T</a> is urging fellow shareholders to reject a $2.5-billion takeover offer from Canadian Natural Resources Ltd. <a href="https://www.theglobeandmail.com/investing/markets/stocks/CNQ-T/" target="_self" rel="" title="https://www.theglobeandmail.com/investing/markets/stocks/CNQ-T/">CNQ-T</a>, suggesting the bid is opportunistic and undervalues the company. </p><p>Montreal-based investment manager Letko Brosseau &amp; Associates Inc. said in a Friday news release that it intends to vote against the proposed deal. Letko Brosseau controls about 5.5 per cent of Advantage&#8217;s shares, and is an established institutional fund manager with $23.4-billion in assets.</p><p>Canadian Natural <a href="https://www.theglobeandmail.com/business/article-canadian-natural-resources-to-buy-advantage-energy-in-253-billion-deal/" target="_self" rel="" title="https://www.theglobeandmail.com/business/article-canadian-natural-resources-to-buy-advantage-energy-in-253-billion-deal/">announced an agreement</a> on Nov. 13 to buy Advantage, its smaller rival, for $13.55 per share in cash. That was a 25-per-cent premium to Advantage&#8217;s average share price over the previous 30 trading days, and valued the company at $2.53-billion, including debt.</p><p>The deal is part of a recent wave of consolidation driven by renewed investor interest in Canada&#8217;s oil and gas sector, as larger producers snap up smaller rivals.</p><p>But Letko Brosseau contends that Advantage is on solid financial footing and should feel no pressure to pursue a deal when natural gas prices have been depressed and companies&#8217; appetite for mergers is heating up.</p><p>The investment manager said Advantage can afford to be patient after it struck a separate deal in August to sell its assets in the Wembley area of Alberta for $316-million, alleviating near-term financial pressures. </p><p>&#8220;This is not a company that finds itself in dire financial straits, it&#8217;s not a company with poor assets. It&#8217;s not a company that in any way, shape or form needs to seek out a deal at the moment,&#8221; Letko Brosseau partner Alex Letko said in an interview.</p><p>Advantage said in a November <a href="https://www.newswire.ca/news-releases/advantage-announces-agreement-to-be-acquired-by-canadian-natural-resources-ltd--818939118.html" target="_self" rel="" title="https://www.newswire.ca/news-releases/advantage-announces-agreement-to-be-acquired-by-canadian-natural-resources-ltd--818939118.html">news release</a> that the deal with Canadian Natural was the outcome of &#8220;a comprehensive review of strategic alternatives,&#8221; overseen by a special committee of its board of directors. </p><p>The board unanimously approved the transaction and recommended that shareholders vote for it.</p><p>By contrast, Letko Brosseau said Canadian Natural is seizing on &#8220;highly opportunistic timing designed to acquire premier, long-life assets at the bottom of the natural gas cycle and during a period of leadership transition.&#8221;</p><p>Advantage&#8217;s board is &#8220;weakly playing what is in reality a very good hand,&#8221; the investment manager said.</p><p>Advantage has been searching for a new chief executive officer since Michael Belenkie stepped down in June <a href="https://www.reuters.com/business/energy/ceraweek-kimmeridge-eyes-more-canada-oil-gas-activism-amid-trade-war-2025-03-11/" target="_self" rel="" title="https://www.reuters.com/business/energy/ceraweek-kimmeridge-eyes-more-canada-oil-gas-activism-amid-trade-war-2025-03-11/">under pressure from activist investors</a>. Board chair John Festival is serving as interim CEO.</p><p>Installing a new leader with a strategic plan for Advantage could &#8220;further unlock value for existing shareholders,&#8221; Letko Brosseau said in its statement. &#8220;Selling the company now abandons that potential.&#8221;</p><p>Letko Brosseau also suggests that Canadian Natural&#8217;s offer values Advantage&#8217;s proven and likely gas reserves too low, at 0.8 times their present value. A competitor, Logan Energy Corp. <a href="https://www.theglobeandmail.com/investing/markets/stocks/LGN-X/" target="_self" rel="" title="https://www.theglobeandmail.com/investing/markets/stocks/LGN-X/">LGN-X</a>, received roughly double that valuation on its assets in a <a href="https://www.theglobeandmail.com/business/article-ovintiv-to-buy-logan-energy-for-890-million/" target="_self" rel="" title="https://www.theglobeandmail.com/business/article-ovintiv-to-buy-logan-energy-for-890-million/">recent deal</a> in the same Montney region. </p><p>&#8220;That valuation gap, in our opinion, should not exist,&#8221; Mr. Letko said. &#8220;These are assets that are in high demand and that acquirers are willing to pay for.&#8221;</p><p>Public filings suggest that there are at least two large shareholders whose support would be vital in influencing the outcome of a vote to approve the transaction, which is expected to take place in January 2027.</p><p>Montreal-based investment giant Power Corp. of Canada <a href="https://www.theglobeandmail.com/investing/markets/stocks/POW-T/" target="_self" rel="" title="https://www.theglobeandmail.com/investing/markets/stocks/POW-T/">POW-T</a> owned a 28.6-per-cent stake in Advantage as of Oct. 31, and Toronto-based EdgePoint Investment Group Inc. owned about 19.3 per cent as of Apr. 30, according to Bloomberg data. </p><p>An activist investor that was pushing for changes at Advantage, Kimmeridge Energy Management Co., reportedly held a 7-per-cent stake when the deal was announced and has signalled its support, calling the deal &#8220;an excellent outcome for shareholders,&#8221; <a href="https://www.bloomberg.com/news/articles/2026-11-16/canadian-natural-buys-advantage-energy-to-boost-alberta-assets" target="_self" rel="" title="https://www.bloomberg.com/news/articles/2026-11-16/canadian-natural-buys-advantage-energy-to-boost-alberta-assets">according to Bloomberg News</a>.</p><p>Letko Brosseau&#8217;s opposition is &#8220;a reflection of our own views,&#8221; based on the company&#8217;s research, Mr. Letko said. </p><p>&#8220;We&#8217;re just trying to use our voice to stand up for our clients and for shareholders,&#8221; he added.</p><p>Follow this link to view this story on globeandmail.com: <a href="https://www.theglobeandmail.com/business/article-letko-brosseau-urges-advantage-shareholders-to-vote-against-takeover/">Letko Brosseau urges Advantage shareholders to vote against proposed $2.5-billion takeover</a></p>  ]]>
+                </p>
+                <datasource>
+                    The Globe and Mail
+                </datasource>
+            </block>
+        </body.content>
+
+        <body.end>
+            <tagline> <![CDATA[  ]]> </tagline>
+        </body.end>
+    </body>
+</nitf>

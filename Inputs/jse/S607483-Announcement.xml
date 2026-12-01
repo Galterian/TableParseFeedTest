@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<newsItem xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:sens="http://JSE/Schemas/SENS/NewsML/Extensions/" xmlns="http://iptc.org/std/nar/2006-10-01/" guid="urn:newsml:jse.co.za:2026-11-27:SENS:S607483:ITNI" version="1" standard="NewsML-G2" standardversion="2.9" conformance="power" xml:lang="en">
+    <catalogRef href="http://www.jse.co.za/is/sens/newsml/catalog/JSE_NewsML_Catalog_1.xml" />
+    <catalogRef href="http://www.iptc.org/std/catalog/catalog.IPTC-G2-Standards_17.xml" />
+    <rightsInfo>
+        <usageTerms>Produced by the JSE SENS Department. The SENS service is an information dissemination service administered by the JSE Limited ('JSE'). 
+The JSE does not, whether expressly, tacitly or implicitly, represent, warrant or in any way guarantee the truth, accuracy or completeness of
+the information published on SENS. The JSE, their officers, employees and agents accept no liability for (or in respect of) any direct, 
+indirect, incidental or consequential loss or damage of any kind or nature, howsoever arising, from the use of SENS or the use of, or reliance on,
+information disseminated through SENS.</usageTerms>
+    </rightsInfo>
+    <itemMeta>
+        <itemClass qcode="ninat:composite" />
+        <provider literal="JSE Ltd" />
+        <versionCreated>2026-11-27T11:00:00.334Z</versionCreated>
+        <firstCreated>2026-11-27T11:00:00.334Z</firstCreated>
+        <embargoed>2026-11-27T11:00:00.000Z</embargoed>
+        <pubStatus qcode="stat:usable" />
+        <fileName>SENS_20261127_S607483_ITNI.XML</fileName>
+        <generator versioninfo="1.0.0.0">JSE.IS.Sens.NewsML</generator>
+        <service qcode="SrvTyp:SENS" />
+    </itemMeta>
+    <contentMeta>
+        <urgency>4</urgency>
+        <contentCreated>2026-11-27T10:45:14.213Z</contentCreated>
+        <located literal="Johannesburg" />
+        <infoSource qcode="OrgId:999" />
+        <creator qcode="OrgId:999" />
+        <audience qcode="PrdCde:ITNI" />
+        <altId type="AltIdTyp:AnnNo">202611270053A</altId>
+        <altId type="AltIdTyp:AnnRefNo">S607483</altId>
+        <language tag="en" />
+        <genre qcode="RelTyp:101" />
+        <headline>Appointment of Company Secretary </headline>
+        <subject qcode="AnnTyp:116">
+            <name>Change to the Board</name>
+            <narrower qcode="AnnSubTyp:117">
+                <name>Appointment of Company Secretary</name>
+            </narrower>
+        </subject>
+        <subject qcode="OrgId:999" />
+        <subject qcode="InsNumCde:791" />
+        <sens:AnnouncementRegulatoryCode qcode="AnnRegCde:N" />
+        <sens:PriceSensitivityIndicator qcode="PrcSenInd:N" />
+    </contentMeta>
+    <assert qcode="OrgId:999">
+        <related rel="RelNat:hasRelSeq" literal="1" />
+        <related rel="RelNat:hasRole" qcode="AnnRol:ISSE" />
+        <related rel="RelNat:hasRoleOn" qcode="MIC:XJSE" />
+        <related rel="RelNat:isRegisteredIn" qcode="iso3166-1a2:ZA" />
+        <sameAs qcode="OrgAlphaCde:CKS" />
+        <name role="nrol:short">CROOKES</name>
+        <name role="nrol:full">CROOKES BROTHERS LIMITED</name>
+    </assert>
+    <assert qcode="InsNumCde:791">
+        <related rel="RelNat:hasRelSeq" literal="1" />
+        <related rel="RelNat:isIssuedBy" qcode="OrgId:999" />
+        <related rel="RelNat:isIssuedIn" qcode="iso3166-1a2:ZA" />
+        <related rel="RelNat:hasListingType" qcode="LstTyp:Primary" />
+        <related rel="RelNat:isListedOn" qcode="MIC:XJSE" />
+        <related rel="RelNat:isListedOn" qcode="MktTyp:EM" />
+        <related rel="RelNat:isListedOn" qcode="BrdTyp:Main" />
+        <related rel="RelNat:hasSubSector" qcode="ICBSubSec:45102010" />
+        <sameAs qcode="isin:ZAE000001434" />
+        <sameAs qcode="TIDM:null" />
+        <sameAs qcode="InsAlphaCde:CKS" />
+        <name role="nrol:short">CROOKES</name>
+        <name role="nrol:full">Crookes Brothers Ltd</name>
+    </assert>
+    <contentSet>
+        <remoteContent contenttype="application/pdf" size="159094" href="file/jse/regulatory/news/standard/pdf/2026/202611/20261127/v1/S607483/S607483-Announcement.pdf" />
+        <inlineData contenttype="text/plain" xml:space="preserve">Appointment of Company Secretary 
+
+Crookes Brothers Limited
+(Incorporated in the Republic of South Africa)
+(Registration number 1913/000290/06)
+Share code: CKS ISIN: ZAE000001434
+(Listed in the General Segment of the JSE Main Board)
+(“Crookes Brothers” or “the Company” or “the Group”)
+
+APPOINTMENT OF COMPANY SECRETARY
+
+Shareholders are referred to the announcement released on SENS on 12 October 2026, in which
+the Company advised that Highway Corporate Services Proprietary Limited (“Highway Corp
+Serve”) would resign as Company Secretary following the proposed retirement of Mr John Acutt,
+the Company’s representative at Highway Corp Serve. The resignation will now take effect on
+31 December 2026.
+
+In accordance with the JSE Listings Requirements, shareholders are advised that Crookes
+Brothers has appointed MCP Managerial Services Proprietary Limited, represented by Mr Joel
+Naidoo CA(SA), as its Company Secretary with effect from 1 January 2027.
+
+
+27 November 2026
+Durban
+
+JSE Sponsor to Crookes Brothers
+Questco Corporate Advisory (Pty) Ltd
+Date: 27/11/2026 01:00:00
+Produced by the JSE SENS Department. The SENS service is an information dissemination service administered by the JSE Limited ('JSE'). 
+The JSE does not, whether expressly, tacitly or implicitly, represent, warrant or in any way guarantee the truth, accuracy or completeness of
+the information published on SENS. The JSE, their officers, employees and agents accept no liability for (or in respect of) any direct, 
+indirect, incidental or consequential loss or damage of any kind or nature, howsoever arising, from the use of SENS or the use of, or reliance on,
+information disseminated through SENS.</inlineData>
+    </contentSet>
+</newsItem>

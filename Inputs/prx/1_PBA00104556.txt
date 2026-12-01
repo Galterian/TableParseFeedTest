@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8"?>
+<NewsML Version="1.2">
+  <Catalog Href="http://www.prnewswire.com/newsml/catalog.xml" />
+  <NewsEnvelope>
+    <TransmissionId>202611270422PR_NEWS_USPR_____HK07320</TransmissionId>
+    <SentFrom>
+      <Party FormalName="PR Newswire" />
+    </SentFrom>
+    <DateAndTime>20261127T042200-0500</DateAndTime>
+    <NewsProduct FormalName="Public" Scheme="Routing" />
+    <Priority FormalName="4" />
+  </NewsEnvelope>
+  <NewsItem xml:lang="en-US">
+    <Identification>
+      <NewsIdentifier>
+        <ProviderId>prnewswire.com</ProviderId>
+        <DateId>20261127</DateId>
+        <NewsItemId>HK07320</NewsItemId>
+        <RevisionId PreviousRevision="0" Update="N">1</RevisionId>
+        <PublicIdentifier>urn:newsml:prnewswire.com:20261127:HK07320:1</PublicIdentifier>
+      </NewsIdentifier>
+    </Identification>
+    <NewsManagement>
+      <NewsItemType FormalName="Press Release" />
+      <FirstCreated>20261127T042200-0500</FirstCreated>
+      <ThisRevisionCreated>20261127T042200-0500</ThisRevisionCreated>
+      <Status FormalName="Usable" />
+    </NewsManagement>
+    <NewsComponent Essential="yes" EquivalentsList="yes">
+      <Role FormalName="Main" />
+      <BasisForChoice>MimeType/@FormalName</BasisForChoice>
+      <NewsLines>
+        <HeadLine>GENIUS MACHINERY to Showcase Energy-Saving DWX Film Recycling System at IPF Japan 2026</HeadLine>
+        <DateLine>TAICHUNG, Nov. 27, 2026</DateLine>
+        <SlugLine>GENIUS-MACHINERY</SlugLine>
+      </NewsLines>
+      <AdministrativeMetadata>
+        <FileName>202611270422PR_NEWS_USPR_____HK07320.xml</FileName>
+        <Provider>
+          <Party FormalName="PR Newswire" />
+        </Provider>
+        <Creator>
+          <Party FormalName="Name">
+            <Property FormalName="Name" Value="PRM GLOBAL MARKETING CO., LTD." />
+          </Party>
+          <Contribution FormalName="Supplier" />
+        </Creator>
+        <Contributor>
+          <Party FormalName="Name">
+            <Property FormalName="Name" Value="PR" />
+          </Party>
+          <Contribution FormalName="Editor" />
+        </Contributor>
+        <Property FormalName="Source" Value="GENIUS MACHINERY" />
+      </AdministrativeMetadata>
+      <DescriptiveMetadata>
+        <Language FormalName="en-US" />
+        <Genre FormalName="Press Release" />
+        <SubjectCode>
+          <Subject FormalName="MAC" Scheme="IndustryCode" />
+        </SubjectCode>
+        <SubjectCode>
+          <Subject FormalName="MFG" Scheme="IndustryCode" />
+        </SubjectCode>
+        <SubjectCode>
+          <Subject FormalName="RCY" Scheme="SubjectCode" />
+        </SubjectCode>
+        <SubjectCode>
+          <Subject FormalName="TDS" Scheme="SubjectCode" />
+        </SubjectCode>
+        <Property FormalName="CompanyName" Value="GENIUS MACHINERY" />
+        <Property FormalName="GeographyCode" Value="Taiwan" />
+        <Property FormalName="GeographyCode" Value="New York" />
+        <Property FormalName="Photo" Value="https://mmx.prnewswire.com/media/MS2043762/20261127031726EST_image_1.jpg?id=OA3103132" />
+      </DescriptiveMetadata>
+      <ContentItem>
+        <MimeType FormalName="application/xhtml+xml" />
+        <DataContent>
+          <html xmlns:xn="http://www.xmlnews.org/ns/" xmlns="http://www.w3.org/1999/xhtml">
+            <head>
+              <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+              <title>GENIUS MACHINERY to Showcase Energy-Saving DWX Film Recycling System at IPF Japan 2026</title>
+              <style type="text/css">
+/* Style Definitions */
+span.prnews_span
+{
+font-size:8pt;
+font-family:"Arial";
+color:black;
+}
+a.prnews_a
+{
+color:blue;
+}
+li.prnews_li
+{
+font-size:8pt;
+font-family:"Arial";
+color:black;
+}
+p.prnews_p
+{
+font-size:0.62em;
+font-family:"Arial";
+color:black;
+margin:0in;
+}
+.prntac{
+TEXT-ALIGN: CENTER
+}
+
+</style>
+            </head>
+            <body><div class="xn-newslines"><h1 class="xn-hedline">GENIUS MACHINERY to Showcase Energy-Saving DWX Film Recycling System at IPF Japan 2026</h1><p class="xn-distributor">PR Newswire</p><p class="xn-dateline">TAICHUNG, Nov. 27, 2026</p></div><div class="xn-content">
+<p class="prntac"><i>Designed for film recycling, the single-motor DWX targets labor shortages and rising power costs, with energy cost savings of up to 65%.</i></p><p><span class="legendSpanClass">TAICHUNG</span>, <span class="legendSpanClass">Nov. 27, 2026</span> /PRNewswire/ -- GENIUS MACHINERY, a Taiwan-based manufacturer of plastic recycling equipment, will exhibit its <a href="https://www.geniusplas.com/en/product/Squeeze-Dryer-Integrated-Recycling-Machine.html" target="_blank" rel="nofollow">DWX Squeeze Dryer Integrated Recycling Machine</a>—a compact, all-in-one system specifically engineered for plastic film recycling—at IPF Japan 2026, held from December 1 to 5 at Makuhari Messe in Chiba (Hall 7, Booth 71814). GENIUS will co-exhibit with its <a href="https://www.geniusplas.com/en/article/2020-12-02.html" target="_blank" rel="nofollow">long-term Japanese distributor</a>, Zoryu Gijutsu Co., Ltd., and display the DWX system alongside film samples before and after squeezing to demonstrate its dewatering efficiency and volume reduction firsthand.</p>
+    <div class="PRN_ImbeddedAssetReference" id="DivAssetPlaceHolder1">
+                <p>
+                    <img src="https://mmx.prnewswire.com/media/MS2043762/20261127031726EST_image_1.jpg?id=OA3103132" title="GENIUS DWX Squeeze Dryer Integrated Recycling Machine for plastic film recycling." alt="GENIUS DWX Squeeze Dryer Integrated Recycling Machine for plastic film recycling." />
+                </p>
+    </div>
+<p>Plastic recyclers in Japan—and across most global markets—are facing mounting operational pressures on two fronts: severe labor shortages and continuously rising electricity and fuel costs. For plant operators processing agricultural film, LDPE/HDPE film, and post-consumer flexible packaging, the critical challenge is maintaining high throughput with fewer operators and lower power consumption.</p><p>To address this, GENIUS developed the DWX series specifically for film applications by combining squeezing and extrusion into a single, compact unit driven by one motor and one screw. <a href="https://www.youtube.com/watch?v=FA_BnzHFmuM" target="_blank" rel="nofollow">Watch the DWX squeezing and extrusion process</a>. Crucially, the DWX retains the core dewatering mechanism of GENIUS's established <a href="https://www.geniusplas.com/en/product/Plastic_Squeeze_Dryer.html" target="_blank" rel="nofollow">DW Series Squeeze Dryer</a>—a proven system with over 55 units sold in Japan and <a href="https://www.geniusplas.com/en/article/Squeeze-Dryer-Strategy-for-Cutting-Disposal-Costs-Carbon-Footprint.html" target="_blank" rel="nofollow">widely trusted by local recyclers for years</a>. In existing Japanese post-consumer film operations, the standalone DW technology has consistently reduced outlet moisture from 50% to below 1%, cutting pellet reject rates from 15–20% to under 1%. By integrating this field-proven squeezing stage directly before extrusion, the DWX reduces washed film moisture from over 50% to below 1% in the first stage before feeding it directly into the extruder. This streamlined single-heat process helps avoid repeated melting cycles, reducing thermal degradation of the polymer while avoiding unnecessary energy and resource waste.</p><p>While upfront equipment price is a one-time expense, ongoing electricity and labor bills are what truly dictate a recycling plant's long-term profitability. That is why GENIUS urges recyclers to look past the initial price tag and evaluate the total cost of ownership. In a recent line-configuration assessment for <a href="https://www.geniusplas.com/en/article/DWX-European-Investment-Recycling-Case.html" target="_blank" rel="nofollow">a Western European PE film recycling group</a>, switching from a traditional three-machine setup (432 kW total installed main-motor power) to a single DWX-3512 class configuration (150 kW) would cut electricity use by an estimated 107,000 kWh a month—based on 24-hour operation, 22 days a month at 80% load and a 0.9 power factor. Overall, GENIUS estimates that the DWX series can deliver energy cost savings of up to 65%, with one to two operators able to manage the entire line. (Note: Actual savings vary depending on local electricity rates, material types, initial moisture, and throughput.)</p><p>"Japanese recyclers are among the most quality-conscious in the world, and they demand verifiable performance rather than mere estimates," said Peter Tsai, CEO of GENIUS MACHINERY. "By building the DWX directly on the proven dewatering core of our DW series, we are giving film recyclers a reliable way to cut power bills and simplify staffing without compromising pellet quality. We invite visitors to our booth at IPF Japan to inspect the machine and verify our numbers line by line."</p><p>Visitors to Hall 7, Booth 71814 can consult directly with technical specialists from GENIUS MACHINERY and Zoryu Gijutsu Co., Ltd. for customized cost-of-ownership evaluations and material testing.</p><p><b>About GENIUS MACHINERY</b></p><p>Founded in 1975 and headquartered in Taichung, Taiwan, GENIUS MACHINERY specializes in plastic recycling machinery. Its product lineup—including the DW Plastic Squeeze Dryer and the DWX Squeeze Dryer Integrated Recycling Machine—processes agricultural film, post-consumer film, and flexible packaging waste. With over 2,000 installations across 50 countries, GENIUS provides localized sales and technical support in Japan through Zoryu Gijutsu Co., Ltd.</p><p><b>Media contact</b></p><p>Genius Machinery Co.,LTD</p><p>Marketing Department</p><p>Lynn Wang</p><p><a href="mailto:cysales3@geniusplas.com" target="_blank" rel="nofollow">cysales3@geniusplas.com</a></p><p>Cell +886-921-657-542</p>
+
+
+
+<p id="PURL"><img title="Cision" width="12" height="12" alt="Cision" src="https://edge.prnewswire.com/c/img/favicon.png?sn=HK07320&amp;sd=2026-11-27" /> View original content to download multimedia:<a id="PRNURL" rel="nofollow" href="https://www.prnewswire.com/news-releases/genius-machinery-to-showcase-energy-saving-dwx-film-recycling-system-at-ipf-japan-2026-302951649.html" target="_blank">https://www.prnewswire.com/news-releases/genius-machinery-to-showcase-energy-saving-dwx-film-recycling-system-at-ipf-japan-2026-302951649.html</a></p><p>SOURCE GENIUS MACHINERY</p></div><img alt="" src="https://rt.prnewswire.com/rt.gif?NewsItemId=HK07320&amp;Transmission_Id=202611270422PR_NEWS_USPR_____HK07320&amp;DateId=20261127" style="border:0px; width:1px; height:1px;" /></body>
+          </html>
+        </DataContent>
+      </ContentItem>
+    </NewsComponent>
+  </NewsItem>
+</NewsML>

@@ -1,0 +1,218 @@
+<?xml version="1.0" encoding="utf-8"?>
+<newsMessage xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://iptc.org/std/nar/2006-10-01/ https://www.iptc.org/std/NewsML-G2/2.24/specification/NewsML-G2_2.24-spec-All-Power.xsd" xmlns="http://iptc.org/std/nar/2006-10-01/">
+	<header>
+		<sent>2026-11-27T10:15:55.74Z</sent>
+		<sender qcode="PBLorg:62840">PubT</sender>
+		<transmitId>urn:newsml:publicnow.com:20261127-217</transmitId>
+		<destination qcode="PBLdist:217" />
+	</header>
+	<itemSet>
+		<newsItem standard="NewsML-G2" standardversion="2.24" conformance="power" guid="urn:newsml:publicnow.com:20261127:136478170" xml:lang="en">
+			<catalogRef href="http://www.iptc.org/std/catalog/catalog.IPTC-G2-Standards_3.xml" />
+			<rightsInfo>
+				<copyrightHolder qcode="PBLorg:141291" literal="B&amp;M European Value Retail plc" />
+				<copyrightNotice xml:lang="en">(C) Copyright 2026 - B&amp;M European Value Retail plc</copyrightNotice>
+			</rightsInfo>
+			<itemMeta>
+				<itemClass qcode="icls:text" />
+				<provider qcode="PBLorg:62840" />
+				<versionCreated>2026-11-27T10:15:55.74Z</versionCreated>
+				<firstCreated>2026-11-27T10:15:55.74Z</firstCreated>
+				<pubStatus qcode="stat:usable" />
+				<fileName>npbl_nml_20261127_01_136478170_217.xml</fileName>
+				<incomingFeedId qcode="PBLfeedId:CFD000042239010" role="feedIdRole:provFeedId" />
+			</itemMeta>
+			<contentMeta>
+				<contentCreated>2026-11-27T00:00:00.0000000Z</contentCreated>
+				<located>
+					<name>Bailiwick of Jersey</name>
+				</located>
+				<infoSource qcode="PBLorg:141291" role="cRole:source" />
+				<creator qcode="PBLorg:141291" role="cRole:source" />
+				<contributor qcode="PBLorg:62840" role="cRole:enhancer" />
+				<altId type="idType:TPCID">136478170</altId>
+				<language tag="en" />
+				<headline>B&amp;M European Value Retail plc - Local Shoppers Delighted with Brand New Isle of Wight Store</headline>
+				<creditline>B&amp;M European Value Retail plc published this content on November 27, 2026, and is solely responsible for the information contained herein. Distributed via Public Technologies (PUBT), unedited and unaltered, on November 27, 2026 at 10:15 UTC.</creditline>
+				<description role="descRole:caption">B&amp;M European Value Retail plc:B&amp;M's brand-new Isle of Wight store has officially opened its doors in Newport, bringing bigger bargains, exciting ranges and new jobs to the local area. Located at Unit 1, Newport Retail Park, Godric Road, Newport, the brand-new store opened on Friday 27th November 2026, giving customers a huge 21,042 sqft. ground sales floor, alongside an additional 7,525 sqft. Garden Centre.
+ [...]</description>
+				<subject qcode="subj:04000000" />
+				<subject qcode="subj:04008026" />
+				<subject qcode="subj:04016000" />
+				<subject qcode="PBLptg:GTG000008" />
+				<subject qcode="PBLptg:GTG000023" />
+				<subject qcode="PBLptg:GTG004" />
+				<subject qcode="PBLptg:GTG004024" />
+				<subject qcode="PBLptg:GTG004037001" />
+				<subject qcode="PBLptg:GTG004130" />
+				<subject qcode="PBLptg:GTG004220" />
+				<subject qcode="PBLptg:NTG000076" />
+				<subject qcode="PBLptg:NTG000100" />
+				<subject qcode="PBLptg:NTG000102" />
+				<subject qcode="PBLptg:NTG000343" />
+				<subject qcode="PBLptg:NTG000697" />
+				<subject qcode="PBLptg:NTG000719" />
+				<subject qcode="PBLptg:NTG001021" />
+				<subject qcode="PBLptg:NTG001087" />
+				<subject qcode="PBLptg:NTG001318" />
+				<subject qcode="PBLptg:NTG001359" />
+				<subject qcode="PBLptg:NTG001890" />
+				<subject qcode="PBLptg:NTG002024" />
+				<subject qcode="PBLptg:NTG002188" />
+				<subject qcode="PBLptg:NTG002440" />
+				<subject qcode="PBLptg:NTG002671" />
+				<subject qcode="PBLptg:NTG005000" />
+				<subject qcode="PBLptg:NTG010110" />
+				<subject qcode="PBLptg:NTG049000" />
+				<subject qcode="PBLptg:NTG101030" />
+				<subject qcode="PBLptg:NTG101040" />
+				<subject qcode="PBLptg:NTG102011" />
+				<subject qcode="PBLptg:NTG102100" />
+				<subject qcode="PBLptg:NTG102102" />
+				<subject qcode="PBLptg:NTG102200" />
+				<subject qcode="PBLptg:NTG102205" />
+				<subject qcode="PBLptg:NTG102301" />
+				<subject qcode="PBLptg:NTG102300" />
+				<subject qcode="PBLptg:NTG060000" />
+				<subject qcode="PBLsch:THE003040180" />
+				<subject qcode="PBLsch:THE003020020" />
+				<subject qcode="PBLsch:THE003030" />
+				<subject qcode="PBLsco:GEO004024" />
+				<subject qcode="PBLsgr:AZN001015" />
+				<subject qcode="PBLsgr:AZN001015002" />
+				<subject qcode="PBLsgr:AZN001015007" />
+				<subject qcode="PBLsgr:AZN001015030" />
+				<subject qcode="PBLsgr:AZN001015031" />
+				<subject qcode="PBLsgr:AZN001015032" />
+				<subject qcode="PBLsgr:AZN001015040" />
+				<subject qcode="PBLsgr:AZN001015058" />
+				<subject qcode="PBLsgr:AZN001015181" />
+				<subject qcode="PBLsgr:AZN001060010020" />
+				<subject qcode="PBLsgr:AZN001015190010050" />
+				<subject qcode="PBLsgr:AZN001015190010060" />
+				<subject qcode="PBLsgr:AZN001015190010040" />
+				<subject qcode="PBLsgr:AZN001015550" />
+				<subject qcode="PBLsgr:AZN001015590" />
+				<subject qcode="PBLsgr:AZN001015665" />
+				<subject qcode="PBLsgr:AZN001015091" />
+				<subject qcode="PBLsgr:AZN001015740" />
+				<subject qcode="PBLsgr:AZN001015940" />
+				<subject qcode="PBLsgr:AZN001015950" />
+				<subject qcode="PBLspl:GEO004024" />
+				<subject qcode="PBLspl:GEO000023" />
+				<subject qcode="PBLspl:GEO000008" />
+				<subject qcode="PBLspl:GEO004220" />
+				<subject qcode="PBLspl:GEO004130" />
+				<subject qcode="PBLspl:GEO004240" />
+			</contentMeta>
+			<assert qcode="PBLorg:62840" uri="http://www.publicnow.com/">
+				<name>Public Technologies (PUBT)</name>
+				<type qcode="cptType:8" />
+			</assert>
+			<assert qcode="PBLorg:141291" uri="http://www.bandmretail.com">
+				<name>B&amp;M European Value Retail plc</name>
+				<organisationDetails>
+					<hasInstrument symbol="BME" symbolsrc="symSrc:PBL" market="mic:XLON" marketlabel="London Stock Exchange (LSE)" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="1" />
+					<hasInstrument symbol="7Z5" symbolsrc="symSrc:PBL" market="mic:XFRA" marketlabel="Frankfurt Stock Exchange" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="BMNU" symbolsrc="symSrc:PBL" market="mic:XFRA" marketlabel="Frankfurt Stock Exchange" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="7Z5" symbolsrc="symSrc:PBL" market="mic:XDUS" marketlabel="Dusseldorf Stock Exchange" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="7Z5" symbolsrc="symSrc:PBL" market="mic:XMUN" marketlabel="Munich Stock Exchange" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="BME1N" symbolsrc="symSrc:PBL" market="mic:XMEX" marketlabel="Bolsa Mexicana de Valores (BMV)" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="BMRPF" symbolsrc="symSrc:PBL" market="mic:OTCM" marketlabel="OTC Markets" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="BMRRY" symbolsrc="symSrc:PBL" market="mic:OTCM" marketlabel="OTC Markets" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="BMEl" symbolsrc="symSrc:PBL" market="mic:TRQX" marketlabel="Turquoise" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="LU1072616219" symbolsrc="symSrc:PBL" market="ISIN" marketlabel="ISIN" marketlabelsrc="mktLblSrc:PBL" type="symType:ISIN" rank="0" />
+					<hasInstrument symbol="JE00BVSYJW51" symbolsrc="symSrc:PBL" market="ISIN" marketlabel="ISIN" marketlabelsrc="mktLblSrc:PBL" type="symType:ISIN" rank="0" />
+					<hasInstrument symbol="7Z5" symbolsrc="symSrc:PBL" market="mic:XGAT" marketlabel="Tradegate BSX" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="7Z5" symbolsrc="symSrc:PBL" market="mic:XHAM" marketlabel="Hamburg Stock Exchange" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="7Z5" symbolsrc="symSrc:PBL" market="mic:XHAN" marketlabel="Hannover Stock Exchange" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="BMEl" symbolsrc="symSrc:PBL" market="mic:BATE" marketlabel="Cboe BXE Europe" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="BMEl" symbolsrc="symSrc:PBL" market="mic:CHIX" marketlabel="Cboe CXE Europe" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="BMEl" symbolsrc="symSrc:PBL" market="mic:BOTC" marketlabel="Cboe Off Exchange" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="BMEl" symbolsrc="symSrc:PBL" market="mic:XEQT" marketlabel="Equiduct" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="BMEl" symbolsrc="symSrc:PBL" market="mic:AQXE" marketlabel="Aquis Exchange" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="BMEl" symbolsrc="symSrc:PBL" market="mic:SGMX" marketlabel="SIGMA X MTF" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="BME1N" symbolsrc="symSrc:PBL" market="mic:BIVA" marketlabel="Bolsa Institucional de Valores (BIVA)" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="213800UK7ZRLY2K1X530" symbolsrc="symSrc:PBL" market="LEI" marketlabel="Legal Entity Identifier (LEI)" marketlabelsrc="mktLblSrc:PBL" type="symType:Custom" rank="0" />
+				</organisationDetails>
+				<type qcode="cptType:8" />
+				<sameAs qcode="P:6000066319" uri="https://permid.org/1-6000066319" />
+			</assert>
+			<contentSet>
+				<inlineXML contenttype="application/xhtml+html">
+					<html xmlns="http://www.w3.org/1999/xhtml">
+  <head>
+    <meta name="generator" content="HTML Tidy, see www.w3.org" />
+    <meta charset="utf-8" />
+    <title>
+      Local Shoppers Delighted with Brand New Isle of Wight Store
+    </title>
+  </head>
+  <body>
+    <div dir="auto">
+      <p dir="auto">
+        B&amp;M's brand-new Isle of Wight store has officially opened its doors in Newport, bringing bigger bargains, exciting ranges and new jobs to the local area.
+      </p>
+      <p dir="auto">
+        Located at Unit 1, Newport Retail Park, Godric Road, Newport, the brand-new store opened on Friday 27th November 2026, giving customers a huge 21,042 sqft. ground sales floor, alongside an additional 7,525 sqft. Garden Centre.
+      </p>
+      <p dir="auto">
+        The opening created 60 new jobs for local people, providing a welcome employment boost for the area. The new store was designed to provide customers with a bright, modern and easy-to-navigate shopping experience, with clear product displays and self-checkout tills offering additional convenience.
+      </p>
+      <p dir="auto">
+        Customers can now explore a huge range of products, including branded groceries, food and drink, pet food, health and beauty products, homeware, electricals, DIY essentials, toys, games, gifts and much more, all at great value prices.
+      </p>
+      <p dir="auto">
+        The store also features its own 7,525 sqft. Garden Centre, offering hundreds of plant varieties alongside everything shoppers need to make the most of their outdoor spaces.
+      </p>
+      <p dir="auto">
+        To celebrate the opening, B&amp;M colleagues were asked to nominate a local charity they felt deserved some special recognition for its outstanding work within the community. They chose <a href="https://isleofwight.foodbank.org.uk/">Isle of Wight Foodbank</a>, part of The Trussell Trust network, to take centre stage and officially unveil the new store.
+      </p>
+      <p dir="auto">
+        Isle of Wight Foodbank provides emergency food and practical support for local people experiencing difficult circumstances. Working with communities and partners across the island, the charity also helps people access appropriate support before they reach crisis point. Last year, the foodbank supported 6,324 local people, including 2,330 children, and works with more than 100 local referral agencies.
+      </p>
+      <p dir="auto">
+        As a thank you for the invaluable work the charity carries out in the local community, B&amp;M presented Isle of Wight Foodbank with £250 worth of B&amp;M vouchers.
+      </p>
+      <p dir="auto">
+        The B&amp;M Store Manager commented: "Isle of Wight Foodbank really stood out for us, so we wanted to give them some VIP treatment as a thank you for all the hard work that they have done. We hope that our donation can help them to continue the great work they do."
+      </p>
+      <p dir="auto">
+        Opening-day celebrations also included a lucky dip for the first 30 customers, with £5 and £10 B&amp;M gift cards up for grabs. Shoppers could also take part in Spin to Win throughout the day, with branded goodies available from the likes of Haribo Goldbears, Swizzels, Mattel, Mars and Applied Nutrition, while a live DJ helped keep the celebrations going.
+      </p>
+      <p dir="auto">
+        For more information please visit our <a href="https://www.bmstores.co.uk/stores/newport-isle-of-wight-godric-road-945">Newport - Isle Of Wight - Godric Road</a> store.<br />
+      </p>
+    </div>
+    <div id="public_attachments">
+      <p>
+        <strong>Attachments</strong>
+      </p>
+      <ul>
+        <li>
+          <a target="_blank" href="https://www.bmstores.co.uk/news/local-shoppers-delighted-with-brand-new-isle-of-wight-store" alt="https://www.bmstores.co.uk/news/local-shoppers-delighted-with-brand-new-isle-of-wight-store">Original document</a>
+        </li>
+        <li>
+          <a target="_blank" href="https://www.publicnow.com/view/E6970EDD882B63DA505CCB286102AE9102CC51ED" alt="https://www.publicnow.com/view/E6970EDD882B63DA505CCB286102AE9102CC51ED">Permalink</a>
+        </li>
+      </ul>
+    </div>
+    <div id="public_disclaimer">
+      <p>
+        <strong>Disclaimer</strong>
+      </p>
+      <p id="disclaimer_value">
+        B&amp;M European Value Retail plc published this content on <strong>November 27, 2026</strong>, and is solely responsible for the information contained herein. Distributed via <a href="https://www.publicnow.com" target="_blank">Public Technologies (PUBT)</a>, unedited and unaltered, on <strong>November 27, 2026</strong> at <strong>10:15 UTC</strong>.
+      </p>
+    </div>
+  </body>
+</html>
+				</inlineXML>
+				<remoteContent href="https://www.bmstores.co.uk/news/local-shoppers-delighted-with-brand-new-isle-of-wight-store" contenttype="text/html">
+					<altLoc type="locType:http" role="locRole:permalink">https://www.publicnow.com/view/E6970EDD882B63DA505CCB286102AE9102CC51ED</altLoc>
+					<remoteContentExtProperty qcode="PBLorg:141291" rel="extCptRel:wasProvidedBy" />
+				</remoteContent>
+			</contentSet>
+		</newsItem>
+	</itemSet>
+</newsMessage>

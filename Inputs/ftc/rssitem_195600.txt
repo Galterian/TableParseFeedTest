@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <title>FTC, Washington Take Action Against Payment Processor for Deceiving Small Businesses About Costs and Cancellation Terms</title>
+  <description>Riverside Payments falsely promised to save small businesses money on payment-processing services but failed to disclose fees and auto-renewing contracts, complaint alleges
+&lt;p&gt;Payment processor Riverside Payments Inc., its affiliate Cascade Equipment Leasing LLC and their operators will pay $600,000 to resolve Federal Trade Commission and Washington state allegations that the firms deceived small businesses by falsely promising to save them money on payment processing services and making it nearly impossible to cancel despite offering “risk-free” cancellation.&lt;/p&gt;&lt;a href="https://www.ftc.gov/news-events/news/press-releases/2026/11/ftc-washington-take-action-against-payment-processor-deceiving-small-businesses-about-costs"&gt;View Press Release&lt;/a&gt;
+</description>
+  <link>https://www.ftc.gov/news-events/news/press-releases/2026/11/ftc-washington-take-action-against-payment-processor-deceiving-small-businesses-about-costs</link>
+  <pubDate>Mon, 02 Nov 2026 07:00:00 -0500</pubDate>
+  <guid>338677</guid>
+  <creator xmlns="http://purl.org/dc/elements/1.1/">jhenderson2</creator>
+</item>

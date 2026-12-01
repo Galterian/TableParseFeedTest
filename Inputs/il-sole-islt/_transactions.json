@@ -1,0 +1,1502 @@
+[
+  {
+    "id": "ucpp-2390be41-3318-44df-a4cb-de7c53ff657b",
+    "file_id": "3d33f752-ea53-11f1-ba3d-6aff1b1de154.xml",
+    "file_path": "islt_sftppush/20261127/3d33f752-ea53-11f1-ba3d-6aff1b1de154_1230459598080.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T12:30:45.963072Z",
+    "date_started_initial_processing": "2026-11-27T12:30:45.968870Z",
+    "date_started_most_recent_processing": "2026-11-27T12:30:45.968870Z",
+    "date_completed_processing": "2026-11-27T12:30:46.207837Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T12:30:46.207837Z",
+    "published_contents": [
+      {
+        "id": "islt_sftppush/20261127/3d33f752-ea53-11f1-ba3d-6aff1b1de154_123046076880.txt",
+        "headline": "Trump non pu\u00f2 salvare il mercato azionario. Ecco cosa pu\u00f2 farlo. - Heard on the Street -- WSJ",
+        "codes": "I/CPR I/ELQ I/SEM I/XFFX A/5043 N/CBK N/DJFN N/DJWI N/EDC N/EMP N/ENTR N/FXTR N/GEN N/GVU N/HRD N/MKT N/PLT N/STK M/IDU M/TEC P/ACMD P/ACTW P/AEI P/AENE P/AEQI P/AFXB P/AFXI P/AFXP P/CMDA P/ENDA P/ENH P/FIDA P/GUTE P/LLM P/MC1 P/MEN P/METH P/NAE P/PACT P/PMDA P/RCC P/TPOL P/UCPP P/WJN P/WMMI R/NME R/US O/DJIT N/DJIT N/ITAL N/NENG P/ISL P/ISLT F/PROVIDER=\"ISLT\" F/ISLT_ID=\"3d33f752-ea53-11f1-ba3d-6aff1b1de154\" F/RT=\"2026-11-27T12:30:45.959814Z\" F/PT=\"2026-11-27T12:30:46.061098Z\" F/UN=UCPPISLT P/NONP P/UCPI F/UCPPID=\"2390be41-3318-44df-a4cb-de7c53ff657b\"",
+        "file_alpha": "ISL7236",
+        "publisher": "pubs",
+        "routing": "TRANSLATED_STORY PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "islt_sftppush/20261127/rtns_3d33f752-ea53-11f1-ba3d-6aff1b1de154_123046092470.txt",
+        "headline": "Trump non pu\u00f2 salvare il mercato azionario. Ecco cosa pu\u00f2 farlo. - Heard on the Street -- WSJ",
+        "codes": "",
+        "file_alpha": "ISL7237",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "islt_sftppush/20261127/rtns_3d33f752-ea53-11f1-ba3d-6aff1b1de154_123046085094.txt",
+        "headline": "Trump non pu\u00f2 salvare il mercato azionario. Ecco cosa pu\u00f2 farlo. - Heard on the Street -- WSJ",
+        "codes": "",
+        "file_alpha": "ISL7238",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "islt_sftppush/20261127/rtns_3d33f752-ea53-11f1-ba3d-6aff1b1de154_123046067551.txt",
+        "headline": "Trump non pu\u00f2 salvare il mercato azionario. Ecco cosa pu\u00f2 farlo. - Heard on the Street -- WSJ",
+        "codes": "",
+        "file_alpha": "ISL7239",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL2",
+        "publication_status": 1
+      },
+      {
+        "id": "islt_sftppush/20261127/rtns_3d33f752-ea53-11f1-ba3d-6aff1b1de154_123046116015.txt",
+        "headline": "Trump non pu\u00f2 salvare il mercato azionario. Ecco cosa pu\u00f2 farlo. - Heard on the Street -- WSJ",
+        "codes": "",
+        "file_alpha": "ISL7240",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "islt_sftppush/20261127/rtns_3d33f752-ea53-11f1-ba3d-6aff1b1de154_123046109204.txt",
+        "headline": "Trump non pu\u00f2 salvare il mercato azionario. Ecco cosa pu\u00f2 farlo. - Heard on the Street -- WSJ",
+        "codes": "",
+        "file_alpha": "ISL7641",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "islt_sftppush",
+    "manifest_id": "islt_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 101,
+    "saved_as": "3d33f752-ea53-11f1-ba3d-6aff1b1de154.xml"
+  },
+  {
+    "id": "ucpp-332599af-7681-47c5-8f6b-cf7a5f063521",
+    "file_id": "1c841f46-ea49-11f1-99c3-e877c42de325.xml",
+    "file_path": "islt_sftppush/20261127/1c841f46-ea49-11f1-99c3-e877c42de325_1042268694743.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T10:42:26.873421Z",
+    "date_started_initial_processing": "2026-11-27T10:42:26.878634Z",
+    "date_started_most_recent_processing": "2026-11-27T10:42:26.878634Z",
+    "date_completed_processing": "2026-11-27T10:42:27.040644Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T10:42:27.040644Z",
+    "published_contents": [
+      {
+        "id": "islt_sftppush/20261127/1c841f46-ea49-11f1-99c3-e877c42de325_104226959382.txt",
+        "headline": "Indizi chiave sul MATCH Act USA potrebbero emergere dal disegno di legge sulla difesa -- Market Talk",
+        "codes": "A/1012,1085,5063,55113,80000 N/ALMT N/ANL N/ASMT N/CNMT N/DJMT N/DJWI N/ENTR N/STK N/USMT P/ACTW P/AEQI P/AFXI P/ASIA P/E2LL P/LLM P/MC1 P/MCT P/MEN P/MTFN P/MTSN P/NAE P/PACT P/RCC P/WMMI R/ASI R/CH R/FE R/FEO R/NME R/PRM R/US O/DJIT N/DJIT N/ITAL N/NENG P/ISL P/ISLT F/PROVIDER=\"ISLT\" F/ISLT_ID=\"1c841f46-ea49-11f1-99c3-e877c42de325\" F/RT=\"2026-11-27T10:42:26.869478Z\" F/PT=\"2026-11-27T10:42:26.947069Z\" F/UN=UCPPISLT P/NONP P/UCPI F/UCPPID=\"332599af-7681-47c5-8f6b-cf7a5f063521\"",
+        "file_alpha": "ISL7055",
+        "publisher": "pubs",
+        "routing": "TRANSLATED_STORY PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "islt_sftppush/20261127/rtns_1c841f46-ea49-11f1-99c3-e877c42de325_104226974686.txt",
+        "headline": "Indizi chiave sul MATCH Act USA potrebbero emergere dal disegno di legge sulla difesa -- Market Talk",
+        "codes": "",
+        "file_alpha": "ISL7056",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "islt_sftppush/20261127/rtns_1c841f46-ea49-11f1-99c3-e877c42de325_104227027914.txt",
+        "headline": "Indizi chiave sul MATCH Act USA potrebbero emergere dal disegno di legge sulla difesa -- Market Talk",
+        "codes": "",
+        "file_alpha": "ISL7057",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "islt_sftppush/20261127/rtns_1c841f46-ea49-11f1-99c3-e877c42de325_104226954623.txt",
+        "headline": "Indizi chiave sul MATCH Act USA potrebbero emergere dal disegno di legge sulla difesa -- Market Talk",
+        "codes": "",
+        "file_alpha": "ISL7058",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL6",
+        "publication_status": 1
+      },
+      {
+        "id": "islt_sftppush/20261127/rtns_1c841f46-ea49-11f1-99c3-e877c42de325_104226974611.txt",
+        "headline": "Indizi chiave sul MATCH Act USA potrebbero emergere dal disegno di legge sulla difesa -- Market Talk",
+        "codes": "",
+        "file_alpha": "ISL7059",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "islt_sftppush/20261127/rtns_1c841f46-ea49-11f1-99c3-e877c42de325_104227006278.txt",
+        "headline": "Indizi chiave sul MATCH Act USA potrebbero emergere dal disegno di legge sulla difesa -- Market Talk",
+        "codes": "",
+        "file_alpha": "ISL7060",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "islt_sftppush",
+    "manifest_id": "islt_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 77,
+    "saved_as": "1c841f46-ea49-11f1-99c3-e877c42de325.xml"
+  },
+  {
+    "id": "ucpp-363a8b88-3da6-4011-ab9f-36276c6b67d7",
+    "file_id": "bfa74680-ea49-11f1-99c3-e877c42de325.xml",
+    "file_path": "islt_sftppush/20261127/bfa74680-ea49-11f1-99c3-e877c42de325_1036183762295.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T10:36:18.379636Z",
+    "date_started_initial_processing": "2026-11-27T10:36:18.386755Z",
+    "date_started_most_recent_processing": "2026-11-27T10:36:18.386755Z",
+    "date_completed_processing": "2026-11-27T10:36:18.605183Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T10:36:18.605183Z",
+    "published_contents": [
+      {
+        "id": "islt_sftppush/20261127/bfa74680-ea49-11f1-99c3-e877c42de325_103618458505.txt",
+        "headline": "La Fed dovrebbe alzare i tassi di 25 punti base a dicembre e poi ancora nel primo trimestre -- Market Talk",
+        "codes": "A/1012,1085 N/ALMT N/BON N/CBK N/DJFN N/DJMT N/DJWI N/EMI N/EMP N/ENTR N/FXTR N/GENI N/GVU N/MKT N/SDT P/ACTW P/AEI P/AEQI P/AFXB P/AFXI P/AFXP P/BCL P/BOND P/E2LL P/LLM P/MAAD P/MC1 P/MTFN P/NAE P/NIP P/PACT P/PSH P/RCC P/WMAI P/WMMI R/NME R/US O/DJIT N/DJIT N/ITAL N/NENG P/ISL P/ISLT F/PROVIDER=\"ISLT\" F/ISLT_ID=\"bfa74680-ea49-11f1-99c3-e877c42de325\" F/RT=\"2026-11-27T10:36:18.376233Z\" F/PT=\"2026-11-27T10:36:18.446645Z\" F/UN=UCPPISLT P/NONP P/UCPI F/UCPPID=\"363a8b88-3da6-4011-ab9f-36276c6b67d7\"",
+        "file_alpha": "ISL6953",
+        "publisher": "pubs",
+        "routing": "TRANSLATED_STORY PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "islt_sftppush/20261127/rtns_bfa74680-ea49-11f1-99c3-e877c42de325_103618479009.txt",
+        "headline": "La Fed dovrebbe alzare i tassi di 25 punti base a dicembre e poi ancora nel primo trimestre -- Market Talk",
+        "codes": "",
+        "file_alpha": "ISL6954",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "islt_sftppush/20261127/rtns_bfa74680-ea49-11f1-99c3-e877c42de325_103618502000.txt",
+        "headline": "La Fed dovrebbe alzare i tassi di 25 punti base a dicembre e poi ancora nel primo trimestre -- Market Talk",
+        "codes": "",
+        "file_alpha": "ISL6955",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "islt_sftppush/20261127/rtns_bfa74680-ea49-11f1-99c3-e877c42de325_103618453081.txt",
+        "headline": "La Fed dovrebbe alzare i tassi di 25 punti base a dicembre e poi ancora nel primo trimestre -- Market Talk",
+        "codes": "",
+        "file_alpha": "ISL6956",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL2",
+        "publication_status": 1
+      },
+      {
+        "id": "islt_sftppush/20261127/rtns_bfa74680-ea49-11f1-99c3-e877c42de325_103618592962.txt",
+        "headline": "La Fed dovrebbe alzare i tassi di 25 punti base a dicembre e poi ancora nel primo trimestre -- Market Talk",
+        "codes": "",
+        "file_alpha": "ISL6957",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "islt_sftppush/20261127/rtns_bfa74680-ea49-11f1-99c3-e877c42de325_103618496662.txt",
+        "headline": "La Fed dovrebbe alzare i tassi di 25 punti base a dicembre e poi ancora nel primo trimestre -- Market Talk",
+        "codes": "",
+        "file_alpha": "ISL6958",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "islt_sftppush",
+    "manifest_id": "islt_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 70,
+    "saved_as": "bfa74680-ea49-11f1-99c3-e877c42de325.xml"
+  },
+  {
+    "id": "ucpp-2d27d3dc-af0c-4193-8067-dee9b1018842",
+    "file_id": "a6b0f6b8-ea48-11f1-99c3-e877c42de325.xml",
+    "file_path": "islt_sftppush/20261127/a6b0f6b8-ea48-11f1-99c3-e877c42de325_1035022687119.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T10:35:02.276375Z",
+    "date_started_initial_processing": "2026-11-27T10:35:02.281785Z",
+    "date_started_most_recent_processing": "2026-11-27T10:35:02.281785Z",
+    "date_completed_processing": "2026-11-27T10:35:02.892777Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T10:35:02.892777Z",
+    "published_contents": [
+      {
+        "id": "islt_sftppush/20261127/a6b0f6b8-ea48-11f1-99c3-e877c42de325_103502372846.txt",
+        "headline": "Le restrizioni tecnologiche USA rappresentano una sfida pi\u00f9 pressante per la Cina rispetto ai dazi -- Market Talk",
+        "codes": "I/CMT I/CPR I/ISV I/SEM I/SOF I/TSX A/1012,1085,5063,55113 N/AI N/ALMT N/ANL N/ASMT N/CNMT N/DJMT N/DJWI N/ENTR N/FXTR N/GENI N/IEN N/STK N/TRD M/CYC M/TEC P/ACTW P/AEI P/AEQI P/AFXB P/AFXI P/AFXP P/ASIA P/E2LL P/EMG P/EQA P/LLM P/MC1 P/MCT P/MTFN P/MTSN P/MTSS P/MTTN P/NAE P/PACT P/PSH P/RCC P/WMMI R/ASI R/CH R/FE R/FEO R/NME R/PRM R/SSA R/US O/DJIT N/DJIT N/ITAL N/NENG P/ISL P/ISLT F/PROVIDER=\"ISLT\" F/ISLT_ID=\"a6b0f6b8-ea48-11f1-99c3-e877c42de325\" F/RT=\"2026-11-27T10:35:02.268717Z\" F/PT=\"2026-11-27T10:35:02.357073Z\" F/UN=UCPPISLT P/NONP P/UCPI F/UCPPID=\"2d27d3dc-af0c-4193-8067-dee9b1018842\"",
+        "file_alpha": "ISL7049",
+        "publisher": "pubs",
+        "routing": "TRANSLATED_STORY PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "islt_sftppush/20261127/rtns_a6b0f6b8-ea48-11f1-99c3-e877c42de325_103502385788.txt",
+        "headline": "Le restrizioni tecnologiche USA rappresentano una sfida pi\u00f9 pressante per la Cina rispetto ai dazi -- Market Talk",
+        "codes": "",
+        "file_alpha": "ISL7050",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "islt_sftppush/20261127/rtns_a6b0f6b8-ea48-11f1-99c3-e877c42de325_103502392244.txt",
+        "headline": "Le restrizioni tecnologiche USA rappresentano una sfida pi\u00f9 pressante per la Cina rispetto ai dazi -- Market Talk",
+        "codes": "",
+        "file_alpha": "ISL7051",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "islt_sftppush/20261127/rtns_a6b0f6b8-ea48-11f1-99c3-e877c42de325_103502365401.txt",
+        "headline": "Le restrizioni tecnologiche USA rappresentano una sfida pi\u00f9 pressante per la Cina rispetto ai dazi -- Market Talk",
+        "codes": "",
+        "file_alpha": "ISL7052",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL6",
+        "publication_status": 1
+      },
+      {
+        "id": "islt_sftppush/20261127/rtns_a6b0f6b8-ea48-11f1-99c3-e877c42de325_103502390314.txt",
+        "headline": "Le restrizioni tecnologiche USA rappresentano una sfida pi\u00f9 pressante per la Cina rispetto ai dazi -- Market Talk",
+        "codes": "",
+        "file_alpha": "ISL7053",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "islt_sftppush/20261127/rtns_a6b0f6b8-ea48-11f1-99c3-e877c42de325_103502412873.txt",
+        "headline": "Le restrizioni tecnologiche USA rappresentano una sfida pi\u00f9 pressante per la Cina rispetto ai dazi -- Market Talk",
+        "codes": "",
+        "file_alpha": "ISL7054",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "islt_sftppush",
+    "manifest_id": "islt_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 88,
+    "saved_as": "a6b0f6b8-ea48-11f1-99c3-e877c42de325.xml"
+  },
+  {
+    "id": "ucpp-fcd84dd1-b3db-4dbd-9fca-cc7e7981bc84",
+    "file_id": "2d1e7d2a-ea48-11f1-99c3-e877c42de325.xml",
+    "file_path": "islt_sftppush/20261127/2d1e7d2a-ea48-11f1-99c3-e877c42de325_1034032999812.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T10:34:03.304745Z",
+    "date_started_initial_processing": "2026-11-27T10:34:03.309868Z",
+    "date_started_most_recent_processing": "2026-11-27T10:34:03.309868Z",
+    "date_completed_processing": "2026-11-27T10:34:03.488158Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T10:34:03.488158Z",
+    "published_contents": [
+      {
+        "id": "islt_sftppush/20261127/2d1e7d2a-ea48-11f1-99c3-e877c42de325_103403378985.txt",
+        "headline": "Una vendita della quota di Altria in AB InBev non influir\u00e0 sulle attivit\u00e0 operative -- Market Talk",
+        "codes": "I/BVG I/DST I/FBT I/TOB I/XB20 I/XDJGI I/XDJLC I/XENX I/XES I/XEX6 I/XFBT I/XFCS I/XFT1 I/XGDW I/XNYA I/XPGT I/XRUS I/XSLI I/XSP1 I/XSP5 I/XST5 A/5015,5020 N/ADR N/ALMT N/ANL N/ARG N/CAC N/DJMT N/DJWI N/DVT N/ENTR N/HDY N/REG N/SMC N/STK N/TNM N/WEI M/NCY P/ABO P/ACTW P/AEI P/AEQI P/AFXI P/BCL P/E2LL P/EQE P/EWR P/FNVW P/LLM P/MAAD P/MC1 P/MTSN P/NAE P/NIP P/PACT P/PSH P/RCC P/SGN P/UKMC P/UKML P/WMMI R/BEL R/EC R/EU R/NL R/NME R/NY R/UK R/US R/USE R/WEU O/DJIT N/DJIT N/ITAL N/NENG P/ISL P/ISLT F/PROVIDER=\"ISLT\" F/ISLT_ID=\"2d1e7d2a-ea48-11f1-99c3-e877c42de325\" ABI.BT BUD IMB.LN IMBBY MO BE0974293251 GB0004544929 US02209S1033 US03524A1088 US45262P1021 F/RT=\"2026-11-27T10:34:03.299986Z\" F/PT=\"2026-11-27T10:34:03.367330Z\" F/UN=UCPPISLT P/NONP P/UCPI F/UCPPID=\"fcd84dd1-b3db-4dbd-9fca-cc7e7981bc84\"",
+        "file_alpha": "ISL6943",
+        "publisher": "pubs",
+        "routing": "TRANSLATED_STORY PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "islt_sftppush/20261127/rtns_2d1e7d2a-ea48-11f1-99c3-e877c42de325_103403438041.txt",
+        "headline": "Una vendita della quota di Altria in AB InBev non influir\u00e0 sulle attivit\u00e0 operative -- Market Talk",
+        "codes": "",
+        "file_alpha": "ISL6944",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "islt_sftppush/20261127/rtns_2d1e7d2a-ea48-11f1-99c3-e877c42de325_103403415130.txt",
+        "headline": "Una vendita della quota di Altria in AB InBev non influir\u00e0 sulle attivit\u00e0 operative -- Market Talk",
+        "codes": "",
+        "file_alpha": "ISL6945",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "islt_sftppush/20261127/rtns_2d1e7d2a-ea48-11f1-99c3-e877c42de325_103403376045.txt",
+        "headline": "Una vendita della quota di Altria in AB InBev non influir\u00e0 sulle attivit\u00e0 operative -- Market Talk",
+        "codes": "",
+        "file_alpha": "ISL6946",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL1",
+        "publication_status": 1
+      },
+      {
+        "id": "islt_sftppush/20261127/rtns_2d1e7d2a-ea48-11f1-99c3-e877c42de325_103403434804.txt",
+        "headline": "Una vendita della quota di Altria in AB InBev non influir\u00e0 sulle attivit\u00e0 operative -- Market Talk",
+        "codes": "",
+        "file_alpha": "ISL6947",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "islt_sftppush/20261127/rtns_2d1e7d2a-ea48-11f1-99c3-e877c42de325_103403397571.txt",
+        "headline": "Una vendita della quota di Altria in AB InBev non influir\u00e0 sulle attivit\u00e0 operative -- Market Talk",
+        "codes": "",
+        "file_alpha": "ISL6948",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "islt_sftppush",
+    "manifest_id": "islt_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 67,
+    "saved_as": "2d1e7d2a-ea48-11f1-99c3-e877c42de325.xml"
+  },
+  {
+    "id": "ucpp-322d1d17-834f-4a95-81d4-e7ac4fa483be",
+    "file_id": "84454436-ea47-11f1-99c3-e877c42de325.xml",
+    "file_path": "islt_sftppush/20261127/84454436-ea47-11f1-99c3-e877c42de325_1010143560448.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T10:10:14.360142Z",
+    "date_started_initial_processing": "2026-11-27T10:10:14.367137Z",
+    "date_started_most_recent_processing": "2026-11-27T10:10:14.367137Z",
+    "date_completed_processing": "2026-11-27T10:10:14.637262Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T10:10:14.637262Z",
+    "published_contents": [
+      {
+        "id": "islt_sftppush/20261127/84454436-ea47-11f1-99c3-e877c42de325_101014458679.txt",
+        "headline": "India: crescita luglio-settembre attesa al 7,7%, secondo un sondaggio del WSJ -- Market Talk",
+        "codes": "I/AMG I/BKS I/BNK I/CEF I/CFN I/EXT I/FDS I/FIS I/IAV I/INS I/MFN I/SCR I/ZFU A/1012,1085,1164,62506,75112 N/ALMT N/ANL N/DJMT N/DJWI N/ENTR N/FXTR N/GENI N/IEI N/IEN N/MKT N/STK M/FCL P/ACTW P/AEI P/AFXB P/AFXI P/AFXP P/ASIA P/BOND P/E2LL P/EMG P/EQA P/LLM P/MAAD P/MC1 P/MTFN P/MTFS P/MTSN P/PACT P/PSH P/RCC R/ASI R/FEO R/II S/ALL S/IIGP O/DJIT N/DJIT N/ITAL N/NENG P/ISL P/ISLT F/PROVIDER=\"ISLT\" F/ISLT_ID=\"84454436-ea47-11f1-99c3-e877c42de325\" F/RT=\"2026-11-27T10:10:14.356049Z\" F/PT=\"2026-11-27T10:10:14.440289Z\" F/UN=UCPPISLT P/NONP P/UCPI F/UCPPID=\"322d1d17-834f-4a95-81d4-e7ac4fa483be\"",
+        "file_alpha": "ISL6655",
+        "publisher": "pubs",
+        "routing": "TRANSLATED_STORY PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "islt_sftppush/20261127/rtns_84454436-ea47-11f1-99c3-e877c42de325_101014524209.txt",
+        "headline": "India: crescita luglio-settembre attesa al 7,7%, secondo un sondaggio del WSJ -- Market Talk",
+        "codes": "",
+        "file_alpha": "ISL6656",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "islt_sftppush/20261127/rtns_84454436-ea47-11f1-99c3-e877c42de325_101014473311.txt",
+        "headline": "India: crescita luglio-settembre attesa al 7,7%, secondo un sondaggio del WSJ -- Market Talk",
+        "codes": "",
+        "file_alpha": "ISL6657",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "islt_sftppush/20261127/rtns_84454436-ea47-11f1-99c3-e877c42de325_101014448637.txt",
+        "headline": "India: crescita luglio-settembre attesa al 7,7%, secondo un sondaggio del WSJ -- Market Talk",
+        "codes": "",
+        "file_alpha": "ISL6658",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL7",
+        "publication_status": 1
+      },
+      {
+        "id": "islt_sftppush/20261127/rtns_84454436-ea47-11f1-99c3-e877c42de325_101014623147.txt",
+        "headline": "India: crescita luglio-settembre attesa al 7,7%, secondo un sondaggio del WSJ -- Market Talk",
+        "codes": "",
+        "file_alpha": "ISL6659",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "islt_sftppush/20261127/rtns_84454436-ea47-11f1-99c3-e877c42de325_101014472934.txt",
+        "headline": "India: crescita luglio-settembre attesa al 7,7%, secondo un sondaggio del WSJ -- Market Talk",
+        "codes": "",
+        "file_alpha": "ISL6660",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "islt_sftppush",
+    "manifest_id": "islt_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 84,
+    "saved_as": "84454436-ea47-11f1-99c3-e877c42de325.xml"
+  },
+  {
+    "id": "ucpp-fa678fe0-340a-4dff-8990-c265052e0733",
+    "file_id": "00bb16f0-ea46-11f1-99c3-e877c42de325.xml",
+    "file_path": "islt_sftppush/20261127/00bb16f0-ea46-11f1-99c3-e877c42de325_1009296680732.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T10:09:29.671480Z",
+    "date_started_initial_processing": "2026-11-27T10:09:29.678754Z",
+    "date_started_most_recent_processing": "2026-11-27T10:09:29.678754Z",
+    "date_completed_processing": "2026-11-27T10:09:29.899389Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T10:09:29.899389Z",
+    "published_contents": [
+      {
+        "id": "islt_sftppush/20261127/00bb16f0-ea46-11f1-99c3-e877c42de325_100929796393.txt",
+        "headline": "Serica Energy gode di una notevole flessibilit\u00e0 finanziaria -- Market Talk",
+        "codes": "I/FSL I/OIS A/5015 N/ALMT N/ANL N/DJMT N/DJWI N/ENTR N/SMC N/STK M/ENE P/ABO P/ACTW P/AENE P/AEQI P/BCL P/DJCE P/E2LL P/ENFN P/EQE P/FNVW P/LLM P/MC1 P/MCT P/MTEN P/MTES P/MTSN P/NIP P/NRG P/PACT P/PSH P/RCC P/SGN P/UKMC P/UKMG P/WMMI R/EU R/UK R/WEU O/DJIT N/DJIT N/ITAL N/NENG P/ISL P/ISLT F/PROVIDER=\"ISLT\" F/ISLT_ID=\"00bb16f0-ea46-11f1-99c3-e877c42de325\" SER.LN GB00B0CY5V57 F/RT=\"2026-11-27T10:09:29.668079Z\" F/PT=\"2026-11-27T10:09:29.738744Z\" F/UN=UCPPISLT P/NONP P/UCPI F/UCPPID=\"fa678fe0-340a-4dff-8990-c265052e0733\"",
+        "file_alpha": "ISL5925",
+        "publisher": "pubs",
+        "routing": "TRANSLATED_STORY PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "islt_sftppush/20261127/rtns_00bb16f0-ea46-11f1-99c3-e877c42de325_100929767199.txt",
+        "headline": "Serica Energy gode di una notevole flessibilit\u00e0 finanziaria -- Market Talk",
+        "codes": "",
+        "file_alpha": "ISL5926",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "islt_sftppush/20261127/rtns_00bb16f0-ea46-11f1-99c3-e877c42de325_100929813933.txt",
+        "headline": "Serica Energy gode di una notevole flessibilit\u00e0 finanziaria -- Market Talk",
+        "codes": "",
+        "file_alpha": "ISL5927",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "islt_sftppush/20261127/rtns_00bb16f0-ea46-11f1-99c3-e877c42de325_100929804730.txt",
+        "headline": "Serica Energy gode di una notevole flessibilit\u00e0 finanziaria -- Market Talk",
+        "codes": "",
+        "file_alpha": "ISL5928",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL7",
+        "publication_status": 1
+      },
+      {
+        "id": "islt_sftppush/20261127/rtns_00bb16f0-ea46-11f1-99c3-e877c42de325_100929835550.txt",
+        "headline": "Serica Energy gode di una notevole flessibilit\u00e0 finanziaria -- Market Talk",
+        "codes": "",
+        "file_alpha": "ISL5929",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "islt_sftppush/20261127/rtns_00bb16f0-ea46-11f1-99c3-e877c42de325_100929837229.txt",
+        "headline": "Serica Energy gode di una notevole flessibilit\u00e0 finanziaria -- Market Talk",
+        "codes": "",
+        "file_alpha": "ISL5930",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "islt_sftppush",
+    "manifest_id": "islt_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 131,
+    "saved_as": "00bb16f0-ea46-11f1-99c3-e877c42de325.xml"
+  },
+  {
+    "id": "ucpp-cff4a25f-686f-4b0a-8d48-2fc28dba90be",
+    "file_id": "984e9ce4-ea41-11f1-99c3-e877c42de325.xml",
+    "file_path": "islt_sftppush/20261127/984e9ce4-ea41-11f1-99c3-e877c42de325_1008178458581.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T10:08:17.850121Z",
+    "date_started_initial_processing": "2026-11-27T10:08:17.855949Z",
+    "date_started_most_recent_processing": "2026-11-27T10:08:17.855949Z",
+    "date_completed_processing": "2026-11-27T10:08:18.035034Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T10:08:18.035034Z",
+    "published_contents": [
+      {
+        "id": "islt_sftppush/20261127/984e9ce4-ea41-11f1-99c3-e877c42de325_100817933683.txt",
+        "headline": "L'aumento dei prezzi del petrolio potrebbe pesare sull'euro contro dollaro -- Market Talk",
+        "codes": "A/1012,1085,75112 N/ALMT N/ANL N/CBK N/DJFN N/DJMT N/DJWI N/ECO N/EMP N/ENTR N/FRX N/FXMT N/FXTR N/GENI N/GVU N/MFO N/MKT N/STK M/EUR M/USD P/ACTW P/AEI P/AEQI P/AFXB P/AFXI P/AFXP P/BCL P/E2LL P/LLM P/MAAD P/MC1 P/MTFN P/MTSN P/NAE P/PACT P/PSH P/RCC P/WMAI P/WMMI R/EU R/NME R/US O/DJIT N/DJIT N/ITAL N/NENG P/ISL P/ISLT F/PROVIDER=\"ISLT\" F/ISLT_ID=\"984e9ce4-ea41-11f1-99c3-e877c42de325\" F/RT=\"2026-11-27T10:08:17.845863Z\" F/PT=\"2026-11-27T10:08:17.917116Z\" F/UN=UCPPISLT P/NONP P/UCPI F/UCPPID=\"cff4a25f-686f-4b0a-8d48-2fc28dba90be\"",
+        "file_alpha": "ISL6222",
+        "publisher": "pubs",
+        "routing": "TRANSLATED_STORY PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "islt_sftppush/20261127/rtns_984e9ce4-ea41-11f1-99c3-e877c42de325_100817942757.txt",
+        "headline": "L'aumento dei prezzi del petrolio potrebbe pesare sull'euro contro dollaro -- Market Talk",
+        "codes": "",
+        "file_alpha": "ISL6223",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "islt_sftppush/20261127/rtns_984e9ce4-ea41-11f1-99c3-e877c42de325_100817967192.txt",
+        "headline": "L'aumento dei prezzi del petrolio potrebbe pesare sull'euro contro dollaro -- Market Talk",
+        "codes": "",
+        "file_alpha": "ISL6224",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "islt_sftppush/20261127/rtns_984e9ce4-ea41-11f1-99c3-e877c42de325_100817928985.txt",
+        "headline": "L'aumento dei prezzi del petrolio potrebbe pesare sull'euro contro dollaro -- Market Talk",
+        "codes": "",
+        "file_alpha": "ISL6225",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL4",
+        "publication_status": 1
+      },
+      {
+        "id": "islt_sftppush/20261127/rtns_984e9ce4-ea41-11f1-99c3-e877c42de325_100817985484.txt",
+        "headline": "L'aumento dei prezzi del petrolio potrebbe pesare sull'euro contro dollaro -- Market Talk",
+        "codes": "",
+        "file_alpha": "ISL6226",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "islt_sftppush/20261127/rtns_984e9ce4-ea41-11f1-99c3-e877c42de325_100818015464.txt",
+        "headline": "L'aumento dei prezzi del petrolio potrebbe pesare sull'euro contro dollaro -- Market Talk",
+        "codes": "",
+        "file_alpha": "ISL6227",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "islt_sftppush",
+    "manifest_id": "islt_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 71,
+    "saved_as": "984e9ce4-ea41-11f1-99c3-e877c42de325.xml"
+  },
+  {
+    "id": "ucpp-562ab89c-132b-4951-9e2a-777775952899",
+    "file_id": "ebde02b6-ea49-11f1-aa75-0e237ba2696d.xml",
+    "file_path": "islt_sftppush/20261127/ebde02b6-ea49-11f1-aa75-0e237ba2696d_1004284055533.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T10:04:28.408911Z",
+    "date_started_initial_processing": "2026-11-27T10:04:28.414330Z",
+    "date_started_most_recent_processing": "2026-11-27T10:04:28.414330Z",
+    "date_completed_processing": "2026-11-27T10:04:28.575481Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T10:04:28.575481Z",
+    "published_contents": [
+      {
+        "id": "islt_sftppush/20261127/ebde02b6-ea49-11f1-aa75-0e237ba2696d_100428477599.txt",
+        "headline": "Eurozona: indice fiducia consumatori novembre a -16,9, -17,9 a ottobre",
+        "codes": "O/DJIT N/DJIT N/ITAL N/NENG P/ISL P/ISLT F/PROVIDER=\"ISLT\" F/ISLT_ID=\"ebde02b6-ea49-11f1-aa75-0e237ba2696d\" F/RT=\"2026-11-27T10:04:28.405558Z\" F/PT=\"2026-11-27T10:04:28.466136Z\" F/UN=UCPPISLT P/NONP P/UCPI F/UCPPID=\"562ab89c-132b-4951-9e2a-777775952899\"",
+        "file_alpha": "ISL6208",
+        "publisher": "pubs",
+        "routing": "TRANSLATED_STORY PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "islt_sftppush/20261127/rtns_ebde02b6-ea49-11f1-aa75-0e237ba2696d_100428494714.txt",
+        "headline": "Eurozona: indice fiducia consumatori novembre a -16,9, -17,9 a ottobre",
+        "codes": "",
+        "file_alpha": "ISL6209",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "islt_sftppush/20261127/rtns_ebde02b6-ea49-11f1-aa75-0e237ba2696d_100428486641.txt",
+        "headline": "Eurozona: indice fiducia consumatori novembre a -16,9, -17,9 a ottobre",
+        "codes": "",
+        "file_alpha": "ISL6210",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "islt_sftppush/20261127/rtns_ebde02b6-ea49-11f1-aa75-0e237ba2696d_100428527703.txt",
+        "headline": "Eurozona: indice fiducia consumatori novembre a -16,9, -17,9 a ottobre",
+        "codes": "",
+        "file_alpha": "ISL6211",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL7",
+        "publication_status": 1
+      },
+      {
+        "id": "islt_sftppush/20261127/rtns_ebde02b6-ea49-11f1-aa75-0e237ba2696d_100428505592.txt",
+        "headline": "Eurozona: indice fiducia consumatori novembre a -16,9, -17,9 a ottobre",
+        "codes": "",
+        "file_alpha": "ISL6212",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "islt_sftppush/20261127/rtns_ebde02b6-ea49-11f1-aa75-0e237ba2696d_100428510008.txt",
+        "headline": "Eurozona: indice fiducia consumatori novembre a -16,9, -17,9 a ottobre",
+        "codes": "",
+        "file_alpha": "ISL6213",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "islt_sftppush",
+    "manifest_id": "islt_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 60,
+    "saved_as": "ebde02b6-ea49-11f1-aa75-0e237ba2696d.xml"
+  },
+  {
+    "id": "ucpp-60bb2d7d-6b94-482d-bba0-116382ba7dcd",
+    "file_id": "d54b98c4-ea49-11f1-aa75-0e237ba2696d.xml",
+    "file_path": "islt_sftppush/20261127/d54b98c4-ea49-11f1-aa75-0e237ba2696d_1003510718595.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T10:03:51.074868Z",
+    "date_started_initial_processing": "2026-11-27T10:03:51.080411Z",
+    "date_started_most_recent_processing": "2026-11-27T10:03:51.080411Z",
+    "date_completed_processing": "2026-11-27T10:03:51.367721Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T10:03:51.367721Z",
+    "published_contents": [
+      {
+        "id": "islt_sftppush/20261127/d54b98c4-ea49-11f1-aa75-0e237ba2696d_100351156014.txt",
+        "headline": "Eurozona: indice fiducia servizi novembre a +4,8, +4,8 a novembre",
+        "codes": "O/DJIT N/DJIT N/ITAL N/NENG P/ISL P/ISLT F/PROVIDER=\"ISLT\" F/ISLT_ID=\"d54b98c4-ea49-11f1-aa75-0e237ba2696d\" F/RT=\"2026-11-27T10:03:51.071865Z\" F/PT=\"2026-11-27T10:03:51.144316Z\" F/UN=UCPPISLT P/NONP P/UCPI F/UCPPID=\"60bb2d7d-6b94-482d-bba0-116382ba7dcd\"",
+        "file_alpha": "ISL6649",
+        "publisher": "pubs",
+        "routing": "TRANSLATED_STORY PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "islt_sftppush/20261127/rtns_d54b98c4-ea49-11f1-aa75-0e237ba2696d_100351171275.txt",
+        "headline": "Eurozona: indice fiducia servizi novembre a +4,8, +4,8 a novembre",
+        "codes": "",
+        "file_alpha": "ISL6650",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "islt_sftppush/20261127/rtns_d54b98c4-ea49-11f1-aa75-0e237ba2696d_100351351306.txt",
+        "headline": "Eurozona: indice fiducia servizi novembre a +4,8, +4,8 a novembre",
+        "codes": "",
+        "file_alpha": "ISL6651",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "islt_sftppush/20261127/rtns_d54b98c4-ea49-11f1-aa75-0e237ba2696d_100351177707.txt",
+        "headline": "Eurozona: indice fiducia servizi novembre a +4,8, +4,8 a novembre",
+        "codes": "",
+        "file_alpha": "ISL6652",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL8",
+        "publication_status": 1
+      },
+      {
+        "id": "islt_sftppush/20261127/rtns_d54b98c4-ea49-11f1-aa75-0e237ba2696d_100351166338.txt",
+        "headline": "Eurozona: indice fiducia servizi novembre a +4,8, +4,8 a novembre",
+        "codes": "",
+        "file_alpha": "ISL6653",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "islt_sftppush/20261127/rtns_d54b98c4-ea49-11f1-aa75-0e237ba2696d_100351214441.txt",
+        "headline": "Eurozona: indice fiducia servizi novembre a +4,8, +4,8 a novembre",
+        "codes": "",
+        "file_alpha": "ISL6654",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "islt_sftppush",
+    "manifest_id": "islt_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 73,
+    "saved_as": "d54b98c4-ea49-11f1-aa75-0e237ba2696d.xml"
+  },
+  {
+    "id": "ucpp-12b206cc-373f-4695-9cbd-94c64e98077c",
+    "file_id": "d3c446e0-ea49-11f1-aa75-0e237ba2696d.xml",
+    "file_path": "islt_sftppush/20261127/d3c446e0-ea49-11f1-aa75-0e237ba2696d_1003476392898.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T10:03:47.642208Z",
+    "date_started_initial_processing": "2026-11-27T10:03:47.648048Z",
+    "date_started_most_recent_processing": "2026-11-27T10:03:47.648048Z",
+    "date_completed_processing": "2026-11-27T10:03:47.880104Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T10:03:47.880104Z",
+    "published_contents": [
+      {
+        "id": "islt_sftppush/20261127/d3c446e0-ea49-11f1-aa75-0e237ba2696d_100347718167.txt",
+        "headline": "Eurozona: indice fiducia imprese novembre a -5,1, -3,6 a ottobre",
+        "codes": "O/DJIT N/DJIT N/ITAL N/NENG P/ISL P/ISLT F/PROVIDER=\"ISLT\" F/ISLT_ID=\"d3c446e0-ea49-11f1-aa75-0e237ba2696d\" F/RT=\"2026-11-27T10:03:47.639295Z\" F/PT=\"2026-11-27T10:03:47.706760Z\" F/UN=UCPPISLT P/NONP P/UCPI F/UCPPID=\"12b206cc-373f-4695-9cbd-94c64e98077c\"",
+        "file_alpha": "ISL5919",
+        "publisher": "pubs",
+        "routing": "TRANSLATED_STORY PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "islt_sftppush/20261127/rtns_d3c446e0-ea49-11f1-aa75-0e237ba2696d_100347736633.txt",
+        "headline": "Eurozona: indice fiducia imprese novembre a -5,1, -3,6 a ottobre",
+        "codes": "",
+        "file_alpha": "ISL5920",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "islt_sftppush/20261127/rtns_d3c446e0-ea49-11f1-aa75-0e237ba2696d_100347777104.txt",
+        "headline": "Eurozona: indice fiducia imprese novembre a -5,1, -3,6 a ottobre",
+        "codes": "",
+        "file_alpha": "ISL5921",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "islt_sftppush/20261127/rtns_d3c446e0-ea49-11f1-aa75-0e237ba2696d_100347801125.txt",
+        "headline": "Eurozona: indice fiducia imprese novembre a -5,1, -3,6 a ottobre",
+        "codes": "",
+        "file_alpha": "ISL5922",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL3",
+        "publication_status": 1
+      },
+      {
+        "id": "islt_sftppush/20261127/rtns_d3c446e0-ea49-11f1-aa75-0e237ba2696d_100347735911.txt",
+        "headline": "Eurozona: indice fiducia imprese novembre a -5,1, -3,6 a ottobre",
+        "codes": "",
+        "file_alpha": "ISL5923",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "islt_sftppush/20261127/rtns_d3c446e0-ea49-11f1-aa75-0e237ba2696d_100347757299.txt",
+        "headline": "Eurozona: indice fiducia imprese novembre a -5,1, -3,6 a ottobre",
+        "codes": "",
+        "file_alpha": "ISL5924",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "islt_sftppush",
+    "manifest_id": "islt_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 67,
+    "saved_as": "d3c446e0-ea49-11f1-aa75-0e237ba2696d.xml"
+  },
+  {
+    "id": "ucpp-1f669709-0863-45b4-8ec5-d09a94c025fd",
+    "file_id": "b9916e38-ea49-11f1-aa75-0e237ba2696d.xml",
+    "file_path": "islt_sftppush/20261127/b9916e38-ea49-11f1-aa75-0e237ba2696d_1003039293892.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T10:03:03.932578Z",
+    "date_started_initial_processing": "2026-11-27T10:03:03.938043Z",
+    "date_started_most_recent_processing": "2026-11-27T10:03:03.938043Z",
+    "date_completed_processing": "2026-11-27T10:03:04.110806Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T10:03:04.110806Z",
+    "published_contents": [
+      {
+        "id": "islt_sftppush/20261127/b9916e38-ea49-11f1-aa75-0e237ba2696d_100304013583.txt",
+        "headline": "Eurozona: indice fiducia economica novembre a 95,8, 96,5 a ottobre",
+        "codes": "O/DJIT N/DJIT N/ITAL N/NENG P/ISL P/ISLT F/PROVIDER=\"ISLT\" F/ISLT_ID=\"b9916e38-ea49-11f1-aa75-0e237ba2696d\" F/RT=\"2026-11-27T10:03:03.929394Z\" F/PT=\"2026-11-27T10:03:04.001966Z\" F/UN=UCPPISLT P/NONP P/UCPI F/UCPPID=\"1f669709-0863-45b4-8ec5-d09a94c025fd\"",
+        "file_alpha": "ISL6194",
+        "publisher": "pubs",
+        "routing": "TRANSLATED_STORY PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "islt_sftppush/20261127/rtns_b9916e38-ea49-11f1-aa75-0e237ba2696d_100304045932.txt",
+        "headline": "Eurozona: indice fiducia economica novembre a 95,8, 96,5 a ottobre",
+        "codes": "",
+        "file_alpha": "ISL6195",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "islt_sftppush/20261127/rtns_b9916e38-ea49-11f1-aa75-0e237ba2696d_100304098980.txt",
+        "headline": "Eurozona: indice fiducia economica novembre a 95,8, 96,5 a ottobre",
+        "codes": "",
+        "file_alpha": "ISL6196",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "islt_sftppush/20261127/rtns_b9916e38-ea49-11f1-aa75-0e237ba2696d_100304008533.txt",
+        "headline": "Eurozona: indice fiducia economica novembre a 95,8, 96,5 a ottobre",
+        "codes": "",
+        "file_alpha": "ISL6197",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL4",
+        "publication_status": 1
+      },
+      {
+        "id": "islt_sftppush/20261127/rtns_b9916e38-ea49-11f1-aa75-0e237ba2696d_100304066017.txt",
+        "headline": "Eurozona: indice fiducia economica novembre a 95,8, 96,5 a ottobre",
+        "codes": "",
+        "file_alpha": "ISL6198",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "islt_sftppush/20261127/rtns_b9916e38-ea49-11f1-aa75-0e237ba2696d_100304061467.txt",
+        "headline": "Eurozona: indice fiducia economica novembre a 95,8, 96,5 a ottobre",
+        "codes": "",
+        "file_alpha": "ISL6199",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "islt_sftppush",
+    "manifest_id": "islt_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 73,
+    "saved_as": "b9916e38-ea49-11f1-aa75-0e237ba2696d.xml"
+  },
+  {
+    "id": "ucpp-411d9c56-97b7-43ae-bf8d-d80b4cdf1c80",
+    "file_id": "25e09ca0-ea43-11f1-99c3-e877c42de325.xml",
+    "file_path": "islt_sftppush/20261127/25e09ca0-ea43-11f1-99c3-e877c42de325_1000264146637.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T10:00:26.418069Z",
+    "date_started_initial_processing": "2026-11-27T10:00:26.424281Z",
+    "date_started_most_recent_processing": "2026-11-27T10:00:26.424281Z",
+    "date_completed_processing": "2026-11-27T10:00:27.030867Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T10:00:27.030867Z",
+    "published_contents": [
+      {
+        "id": "islt_sftppush/20261127/25e09ca0-ea43-11f1-99c3-e877c42de325_100026511063.txt",
+        "headline": "Gli azionisti di Imperial Brands probabilmente accetterebbero un'offerta da Altria -- Market Talk",
+        "codes": "I/FBT I/TOB I/XDJGI I/XDJLC I/XEX6 I/XFCS I/XFT1 I/XNYA I/XPGT I/XRUS I/XSLI I/XSP1 I/XSP5 A/5015 N/ADR N/ALMT N/ANL N/ARG N/CAC N/DJMT N/DJWI N/ENTR N/ERP N/HDY N/SMC N/STK N/TNM N/WEI M/NCY P/ABO P/ACTW P/AEI P/AEQI P/AFXI P/BCL P/E2LL P/EQE P/EWR P/FNVW P/LLM P/MAAD P/MC1 P/MTSN P/NAE P/NIP P/PACT P/PSH P/RCC P/SGN P/UKMC P/UKMG P/WMMI R/EU R/NME R/NY R/UK R/US R/USE R/WEU O/DJIT N/DJIT N/ITAL N/NENG P/ISL P/ISLT F/PROVIDER=\"ISLT\" F/ISLT_ID=\"25e09ca0-ea43-11f1-99c3-e877c42de325\" IMB.LN IMBBY MO GB0004544929 US02209S1033 US45262P1021 F/RT=\"2026-11-27T10:00:26.414669Z\" F/PT=\"2026-11-27T10:00:26.499222Z\" F/UN=UCPPISLT P/NONP P/UCPI F/UCPPID=\"411d9c56-97b7-43ae-bf8d-d80b4cdf1c80\"",
+        "file_alpha": "ISL6545",
+        "publisher": "pubs",
+        "routing": "TRANSLATED_STORY PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "islt_sftppush/20261127/rtns_25e09ca0-ea43-11f1-99c3-e877c42de325_100026528481.txt",
+        "headline": "Gli azionisti di Imperial Brands probabilmente accetterebbero un'offerta da Altria -- Market Talk",
+        "codes": "",
+        "file_alpha": "ISL6546",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "islt_sftppush/20261127/rtns_25e09ca0-ea43-11f1-99c3-e877c42de325_100026577492.txt",
+        "headline": "Gli azionisti di Imperial Brands probabilmente accetterebbero un'offerta da Altria -- Market Talk",
+        "codes": "",
+        "file_alpha": "ISL6547",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "islt_sftppush/20261127/rtns_25e09ca0-ea43-11f1-99c3-e877c42de325_100026507869.txt",
+        "headline": "Gli azionisti di Imperial Brands probabilmente accetterebbero un'offerta da Altria -- Market Talk",
+        "codes": "",
+        "file_alpha": "ISL6548",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL8",
+        "publication_status": 1
+      },
+      {
+        "id": "islt_sftppush/20261127/rtns_25e09ca0-ea43-11f1-99c3-e877c42de325_100026549353.txt",
+        "headline": "Gli azionisti di Imperial Brands probabilmente accetterebbero un'offerta da Altria -- Market Talk",
+        "codes": "",
+        "file_alpha": "ISL6549",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "islt_sftppush/20261127/rtns_25e09ca0-ea43-11f1-99c3-e877c42de325_100026605203.txt",
+        "headline": "Gli azionisti di Imperial Brands probabilmente accetterebbero un'offerta da Altria -- Market Talk",
+        "codes": "",
+        "file_alpha": "ISL6550",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "islt_sftppush",
+    "manifest_id": "islt_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 84,
+    "saved_as": "25e09ca0-ea43-11f1-99c3-e877c42de325.xml"
+  },
+  {
+    "id": "ucpp-8ffd7fff-8edd-41fe-b5e8-d73cc0b0679d",
+    "file_id": "4df0436e-ea46-11f1-99c3-e877c42de325.xml",
+    "file_path": "islt_sftppush/20261127/4df0436e-ea46-11f1-99c3-e877c42de325_0959184325054.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T09:59:18.438460Z",
+    "date_started_initial_processing": "2026-11-27T09:59:18.853559Z",
+    "date_started_most_recent_processing": "2026-11-27T09:59:18.853559Z",
+    "date_completed_processing": "2026-11-27T09:59:19.114359Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T09:59:19.114359Z",
+    "published_contents": [
+      {
+        "id": "islt_sftppush/20261127/4df0436e-ea46-11f1-99c3-e877c42de325_095918926337.txt",
+        "headline": "AB InBev potrebbe acquistare le azioni detenute da Altria se fossero messe in vendita -- Market Talk",
+        "codes": "I/BVG I/DST I/FBT I/XB20 I/XDJGI I/XENX I/XES I/XEX6 I/XFBT I/XGDW I/XNYA I/XSLI I/XST5 A/5020 N/ADR N/ALMT N/ANL N/CAC N/DJMT N/DJWI N/ENTR N/ERN N/ERP N/SMC N/STK N/WEI M/NCY P/ABO P/ACTW P/AEI P/AEQI P/AFXI P/BCL P/E2LL P/ENFN P/EQE P/FNVW P/LLM P/MAAD P/MC1 P/MEN P/MTSN P/PACT P/PSH P/RCC P/SGN P/WMMI R/BEL R/EC R/EU R/NL R/WEU O/DJIT N/DJIT N/ITAL N/NENG P/ISL P/ISLT F/PROVIDER=\"ISLT\" F/ISLT_ID=\"4df0436e-ea46-11f1-99c3-e877c42de325\" ABI.BT BUD BE0974293251 US03524A1088 F/RT=\"2026-11-27T09:59:18.432509Z\" F/PT=\"2026-11-27T09:59:18.909734Z\" F/UN=UCPPISLT P/NONP P/UCPI F/UCPPID=\"8ffd7fff-8edd-41fe-b5e8-d73cc0b0679d\"",
+        "file_alpha": "ISL5913",
+        "publisher": "pubs",
+        "routing": "TRANSLATED_STORY PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "islt_sftppush/20261127/rtns_4df0436e-ea46-11f1-99c3-e877c42de325_095918937635.txt",
+        "headline": "AB InBev potrebbe acquistare le azioni detenute da Altria se fossero messe in vendita -- Market Talk",
+        "codes": "",
+        "file_alpha": "ISL5914",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "islt_sftppush/20261127/rtns_4df0436e-ea46-11f1-99c3-e877c42de325_095919033229.txt",
+        "headline": "AB InBev potrebbe acquistare le azioni detenute da Altria se fossero messe in vendita -- Market Talk",
+        "codes": "",
+        "file_alpha": "ISL5915",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "islt_sftppush/20261127/rtns_4df0436e-ea46-11f1-99c3-e877c42de325_095918914921.txt",
+        "headline": "AB InBev potrebbe acquistare le azioni detenute da Altria se fossero messe in vendita -- Market Talk",
+        "codes": "",
+        "file_alpha": "ISL5916",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL5",
+        "publication_status": 1
+      },
+      {
+        "id": "islt_sftppush/20261127/rtns_4df0436e-ea46-11f1-99c3-e877c42de325_095918973744.txt",
+        "headline": "AB InBev potrebbe acquistare le azioni detenute da Altria se fossero messe in vendita -- Market Talk",
+        "codes": "",
+        "file_alpha": "ISL5917",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "islt_sftppush/20261127/rtns_4df0436e-ea46-11f1-99c3-e877c42de325_095918954902.txt",
+        "headline": "AB InBev potrebbe acquistare le azioni detenute da Altria se fossero messe in vendita -- Market Talk",
+        "codes": "",
+        "file_alpha": "ISL5918",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "islt_sftppush",
+    "manifest_id": "islt_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 477,
+    "saved_as": "4df0436e-ea46-11f1-99c3-e877c42de325.xml"
+  },
+  {
+    "id": "ucpp-95a8b6c7-c97c-4e28-9385-31174e29450f",
+    "file_id": "4748d7de-ea40-11f1-99c3-e877c42de325.xml",
+    "file_path": "islt_sftppush/20261127/4748d7de-ea40-11f1-99c3-e877c42de325_0957472937981.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T09:57:47.297082Z",
+    "date_started_initial_processing": "2026-11-27T09:57:47.302780Z",
+    "date_started_most_recent_processing": "2026-11-27T09:57:47.302780Z",
+    "date_completed_processing": "2026-11-27T09:57:47.842618Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T09:57:47.842618Z",
+    "published_contents": [
+      {
+        "id": "islt_sftppush/20261127/4748d7de-ea40-11f1-99c3-e877c42de325_095747378710.txt",
+        "headline": "Le compagnie assicurative europee potrebbero affrontare un 2027 difficile -- Market Talk",
+        "codes": "I/INS N/ALMT N/ANL N/CAC N/DJMT N/DJWI N/ENTR N/ERP N/STK M/FCL P/ACTW P/AEQI P/AFXI P/BCL P/E2LL P/ENFN P/LLM P/MC1 P/MTFS P/MTSN P/PACT P/PSH P/RCC P/WMMI R/EU O/DJIT N/DJIT N/ITAL N/NENG P/ISL P/ISLT F/PROVIDER=\"ISLT\" F/ISLT_ID=\"4748d7de-ea40-11f1-99c3-e877c42de325\" F/RT=\"2026-11-27T09:57:47.293803Z\" F/PT=\"2026-11-27T09:57:47.366629Z\" F/UN=UCPPISLT P/NONP P/UCPI F/UCPPID=\"95a8b6c7-c97c-4e28-9385-31174e29450f\"",
+        "file_alpha": "ISL6139",
+        "publisher": "pubs",
+        "routing": "TRANSLATED_STORY PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "islt_sftppush/20261127/rtns_4748d7de-ea40-11f1-99c3-e877c42de325_095747394941.txt",
+        "headline": "Le compagnie assicurative europee potrebbero affrontare un 2027 difficile -- Market Talk",
+        "codes": "",
+        "file_alpha": "ISL6140",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "islt_sftppush/20261127/rtns_4748d7de-ea40-11f1-99c3-e877c42de325_095747472399.txt",
+        "headline": "Le compagnie assicurative europee potrebbero affrontare un 2027 difficile -- Market Talk",
+        "codes": "",
+        "file_alpha": "ISL6641",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "islt_sftppush/20261127/rtns_4748d7de-ea40-11f1-99c3-e877c42de325_095747373860.txt",
+        "headline": "Le compagnie assicurative europee potrebbero affrontare un 2027 difficile -- Market Talk",
+        "codes": "",
+        "file_alpha": "ISL6642",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL3",
+        "publication_status": 1
+      },
+      {
+        "id": "islt_sftppush/20261127/rtns_4748d7de-ea40-11f1-99c3-e877c42de325_095747407414.txt",
+        "headline": "Le compagnie assicurative europee potrebbero affrontare un 2027 difficile -- Market Talk",
+        "codes": "",
+        "file_alpha": "ISL6643",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "islt_sftppush/20261127/rtns_4748d7de-ea40-11f1-99c3-e877c42de325_095747420949.txt",
+        "headline": "Le compagnie assicurative europee potrebbero affrontare un 2027 difficile -- Market Talk",
+        "codes": "",
+        "file_alpha": "ISL6644",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "islt_sftppush",
+    "manifest_id": "islt_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 72,
+    "saved_as": "4748d7de-ea40-11f1-99c3-e877c42de325.xml"
+  },
+  {
+    "id": "ucpp-ce3cfc0d-e8c7-406f-9763-0570eae74193",
+    "file_id": "c442b6f8-ea3e-11f1-99c3-e877c42de325.xml",
+    "file_path": "islt_sftppush/20261127/c442b6f8-ea3e-11f1-99c3-e877c42de325_0955514618226.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T09:55:51.465215Z",
+    "date_started_initial_processing": "2026-11-27T09:55:51.471309Z",
+    "date_started_most_recent_processing": "2026-11-27T09:55:51.471309Z",
+    "date_completed_processing": "2026-11-27T09:55:51.655978Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T09:55:51.655978Z",
+    "published_contents": [
+      {
+        "id": "islt_sftppush/20261127/c442b6f8-ea3e-11f1-99c3-e877c42de325_095551560793.txt",
+        "headline": "Impatto limitato sulle economie asiatiche dal selloff dei titoli legati all'AI -- Market Talk",
+        "codes": "I/AMG I/BKS I/BNK I/CEF I/CFN I/EXT I/FDS I/FIS I/IAV I/INS I/MFN I/SCR I/ZFU N/ALMT N/ANL N/ARG N/DJMT N/DJWI N/ENTR N/MKT N/STK N/TRD M/FCL P/ACTW P/AEI P/AEQI P/AFXI P/ASIA P/E2LL P/LLM P/MC1 P/MCT P/MTFS P/MTSN P/MTTN P/NAE P/PACT P/PSH P/RCC P/WMMI R/ASI R/NME R/US O/DJIT N/DJIT N/ITAL N/NENG P/ISL P/ISLT F/PROVIDER=\"ISLT\" F/ISLT_ID=\"c442b6f8-ea3e-11f1-99c3-e877c42de325\" F/RT=\"2026-11-27T09:55:51.461826Z\" F/PT=\"2026-11-27T09:55:51.545645Z\" F/UN=UCPPISLT P/NONP P/UCPI F/UCPPID=\"ce3cfc0d-e8c7-406f-9763-0570eae74193\"",
+        "file_alpha": "ISL6133",
+        "publisher": "pubs",
+        "routing": "TRANSLATED_STORY PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "islt_sftppush/20261127/rtns_c442b6f8-ea3e-11f1-99c3-e877c42de325_095551571788.txt",
+        "headline": "Impatto limitato sulle economie asiatiche dal selloff dei titoli legati all'AI -- Market Talk",
+        "codes": "",
+        "file_alpha": "ISL6134",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "islt_sftppush/20261127/rtns_c442b6f8-ea3e-11f1-99c3-e877c42de325_095551605975.txt",
+        "headline": "Impatto limitato sulle economie asiatiche dal selloff dei titoli legati all'AI -- Market Talk",
+        "codes": "",
+        "file_alpha": "ISL6135",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "islt_sftppush/20261127/rtns_c442b6f8-ea3e-11f1-99c3-e877c42de325_095551551328.txt",
+        "headline": "Impatto limitato sulle economie asiatiche dal selloff dei titoli legati all'AI -- Market Talk",
+        "codes": "",
+        "file_alpha": "ISL6136",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL8",
+        "publication_status": 1
+      },
+      {
+        "id": "islt_sftppush/20261127/rtns_c442b6f8-ea3e-11f1-99c3-e877c42de325_095551582779.txt",
+        "headline": "Impatto limitato sulle economie asiatiche dal selloff dei titoli legati all'AI -- Market Talk",
+        "codes": "",
+        "file_alpha": "ISL6137",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "islt_sftppush/20261127/rtns_c442b6f8-ea3e-11f1-99c3-e877c42de325_095551611037.txt",
+        "headline": "Impatto limitato sulle economie asiatiche dal selloff dei titoli legati all'AI -- Market Talk",
+        "codes": "",
+        "file_alpha": "ISL6138",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "islt_sftppush",
+    "manifest_id": "islt_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 83,
+    "saved_as": "c442b6f8-ea3e-11f1-99c3-e877c42de325.xml"
+  },
+  {
+    "id": "ucpp-b5172c25-470d-4092-8154-cd7bf5a37146",
+    "file_id": "72d43192-ea3f-11f1-99c3-e877c42de325.xml",
+    "file_path": "islt_sftppush/20261127/72d43192-ea3f-11f1-99c3-e877c42de325_0954453625466.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T09:54:45.365782Z",
+    "date_started_initial_processing": "2026-11-27T09:54:45.371196Z",
+    "date_started_most_recent_processing": "2026-11-27T09:54:45.371196Z",
+    "date_completed_processing": "2026-11-27T09:54:45.538584Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T09:54:45.538584Z",
+    "published_contents": [
+      {
+        "id": "islt_sftppush/20261127/72d43192-ea3f-11f1-99c3-e877c42de325_095445448827.txt",
+        "headline": "Admiral: la divisione di servizi finanziari retail pu\u00f2 offrire una crescita pi\u00f9 diversificata -- Market Talk",
+        "codes": "I/INP I/INS I/XDJGI I/XEX6 I/XFT1 A/5015 N/ALMT N/ANL N/DJMT N/DJWI N/ENTR N/SMC N/STK N/WEI M/FCL P/ABO P/ACTW P/AEQI P/AFXI P/BCL P/E2LL P/ENFN P/EQE P/FNVW P/LLM P/MC1 P/MCT P/MTFS P/MTSN P/NIP P/PACT P/PSH P/RCC P/SGN P/UKMC P/WMMI R/EU R/UK R/WEU O/DJIT N/DJIT N/ITAL N/NENG P/ISL P/ISLT F/PROVIDER=\"ISLT\" F/ISLT_ID=\"72d43192-ea3f-11f1-99c3-e877c42de325\" ADM.LN GB00B02J6398 F/RT=\"2026-11-27T09:54:45.362551Z\" F/PT=\"2026-11-27T09:54:45.437332Z\" F/UN=UCPPISLT P/NONP P/UCPI F/UCPPID=\"b5172c25-470d-4092-8154-cd7bf5a37146\"",
+        "file_alpha": "ISL6445",
+        "publisher": "pubs",
+        "routing": "TRANSLATED_STORY PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "islt_sftppush/20261127/rtns_72d43192-ea3f-11f1-99c3-e877c42de325_095445468086.txt",
+        "headline": "Admiral: la divisione di servizi finanziari retail pu\u00f2 offrire una crescita pi\u00f9 diversificata -- Market Talk",
+        "codes": "",
+        "file_alpha": "ISL6446",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "islt_sftppush/20261127/rtns_72d43192-ea3f-11f1-99c3-e877c42de325_095445464317.txt",
+        "headline": "Admiral: la divisione di servizi finanziari retail pu\u00f2 offrire una crescita pi\u00f9 diversificata -- Market Talk",
+        "codes": "",
+        "file_alpha": "ISL6447",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "islt_sftppush/20261127/rtns_72d43192-ea3f-11f1-99c3-e877c42de325_095445444391.txt",
+        "headline": "Admiral: la divisione di servizi finanziari retail pu\u00f2 offrire una crescita pi\u00f9 diversificata -- Market Talk",
+        "codes": "",
+        "file_alpha": "ISL6448",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL8",
+        "publication_status": 1
+      },
+      {
+        "id": "islt_sftppush/20261127/rtns_72d43192-ea3f-11f1-99c3-e877c42de325_095445492020.txt",
+        "headline": "Admiral: la divisione di servizi finanziari retail pu\u00f2 offrire una crescita pi\u00f9 diversificata -- Market Talk",
+        "codes": "",
+        "file_alpha": "ISL6449",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "islt_sftppush/20261127/rtns_72d43192-ea3f-11f1-99c3-e877c42de325_095445484260.txt",
+        "headline": "Admiral: la divisione di servizi finanziari retail pu\u00f2 offrire una crescita pi\u00f9 diversificata -- Market Talk",
+        "codes": "",
+        "file_alpha": "ISL6450",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "islt_sftppush",
+    "manifest_id": "islt_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 74,
+    "saved_as": "72d43192-ea3f-11f1-99c3-e877c42de325.xml"
+  },
+  {
+    "id": "ucpp-37b8aae3-beb2-45c9-9d2b-030e436220cd",
+    "file_id": "2afed962-ea3f-11f1-99c3-e877c42de325.xml",
+    "file_path": "islt_sftppush/20261127/2afed962-ea3f-11f1-99c3-e877c42de325_0906451878862.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T09:06:45.191478Z",
+    "date_started_initial_processing": "2026-11-27T09:06:45.197567Z",
+    "date_started_most_recent_processing": "2026-11-27T09:06:45.197567Z",
+    "date_completed_processing": "2026-11-27T09:06:45.375666Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T09:06:45.375666Z",
+    "published_contents": [
+      {
+        "id": "islt_sftppush/20261127/2afed962-ea3f-11f1-99c3-e877c42de325_090645281189.txt",
+        "headline": "La generazione di flusso di cassa libero di Serica Energy sostiene la crescita -- Market Talk",
+        "codes": "I/FSL I/OIS A/5015,8764 N/ALMT N/ANL N/CMKT N/DJMT N/DJWI N/EGY N/ENTR N/ENY N/MKT N/PET N/SMC N/STK M/ENE P/ABO P/ACTW P/AENE P/AEQI P/BCL P/DJCE P/E2LL P/ENFN P/EQE P/FNVW P/LLM P/MAAD P/MC1 P/MCT P/MTEN P/MTES P/MTSN P/NIP P/NRG P/PACT P/PSH P/RCC P/SGN P/UKMC P/WMMI R/EU R/UK R/WEU O/DJIT N/DJIT N/ITAL N/NENG P/ISL P/ISLT F/PROVIDER=\"ISLT\" F/ISLT_ID=\"2afed962-ea3f-11f1-99c3-e877c42de325\" SER.LN GB00B0CY5V57 F/RT=\"2026-11-27T09:06:45.187890Z\" F/PT=\"2026-11-27T09:06:45.258748Z\" F/UN=UCPPISLT P/NONP P/UCPI F/UCPPID=\"37b8aae3-beb2-45c9-9d2b-030e436220cd\"",
+        "file_alpha": "ISL6107",
+        "publisher": "pubs",
+        "routing": "TRANSLATED_STORY PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "islt_sftppush/20261127/rtns_2afed962-ea3f-11f1-99c3-e877c42de325_090645285687.txt",
+        "headline": "La generazione di flusso di cassa libero di Serica Energy sostiene la crescita -- Market Talk",
+        "codes": "",
+        "file_alpha": "ISL6108",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "islt_sftppush/20261127/rtns_2afed962-ea3f-11f1-99c3-e877c42de325_090645341844.txt",
+        "headline": "La generazione di flusso di cassa libero di Serica Energy sostiene la crescita -- Market Talk",
+        "codes": "",
+        "file_alpha": "ISL6109",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "islt_sftppush/20261127/rtns_2afed962-ea3f-11f1-99c3-e877c42de325_090645278225.txt",
+        "headline": "La generazione di flusso di cassa libero di Serica Energy sostiene la crescita -- Market Talk",
+        "codes": "",
+        "file_alpha": "ISL6110",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL8",
+        "publication_status": 1
+      },
+      {
+        "id": "islt_sftppush/20261127/rtns_2afed962-ea3f-11f1-99c3-e877c42de325_090645305725.txt",
+        "headline": "La generazione di flusso di cassa libero di Serica Energy sostiene la crescita -- Market Talk",
+        "codes": "",
+        "file_alpha": "ISL6111",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "islt_sftppush/20261127/rtns_2afed962-ea3f-11f1-99c3-e877c42de325_090645310914.txt",
+        "headline": "La generazione di flusso di cassa libero di Serica Energy sostiene la crescita -- Market Talk",
+        "codes": "",
+        "file_alpha": "ISL6112",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "islt_sftppush",
+    "manifest_id": "islt_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 70,
+    "saved_as": "2afed962-ea3f-11f1-99c3-e877c42de325.xml"
+  },
+  {
+    "id": "ucpp-ed13d087-8511-4711-9d76-edec2d0781da",
+    "file_id": "5ec6a170-ea40-11f1-aa75-0e237ba2696d.xml",
+    "file_path": "islt_sftppush/20261127/5ec6a170-ea40-11f1-aa75-0e237ba2696d_0856067652558.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T08:56:06.768409Z",
+    "date_started_initial_processing": "2026-11-27T08:56:06.773766Z",
+    "date_started_most_recent_processing": "2026-11-27T08:56:06.773766Z",
+    "date_completed_processing": "2026-11-27T08:56:06.949934Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T08:56:06.949934Z",
+    "published_contents": [
+      {
+        "id": "islt_sftppush/20261127/5ec6a170-ea40-11f1-aa75-0e237ba2696d_085606850974.txt",
+        "headline": "Germania: tasso disoccupazione novembre al 6,4%",
+        "codes": "O/DJIT N/DJIT N/ITAL N/NENG P/ISL P/ISLT F/PROVIDER=\"ISLT\" F/ISLT_ID=\"5ec6a170-ea40-11f1-aa75-0e237ba2696d\" F/RT=\"2026-11-27T08:56:06.765261Z\" F/PT=\"2026-11-27T08:56:06.833698Z\" F/UN=UCPPISLT P/NONP P/UCPI F/UCPPID=\"ed13d087-8511-4711-9d76-edec2d0781da\"",
+        "file_alpha": "ISL6031",
+        "publisher": "pubs",
+        "routing": "TRANSLATED_STORY PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "islt_sftppush/20261127/rtns_5ec6a170-ea40-11f1-aa75-0e237ba2696d_085606858184.txt",
+        "headline": "Germania: tasso disoccupazione novembre al 6,4%",
+        "codes": "",
+        "file_alpha": "ISL6032",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "islt_sftppush/20261127/rtns_5ec6a170-ea40-11f1-aa75-0e237ba2696d_085606874279.txt",
+        "headline": "Germania: tasso disoccupazione novembre al 6,4%",
+        "codes": "",
+        "file_alpha": "ISL6033",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "islt_sftppush/20261127/rtns_5ec6a170-ea40-11f1-aa75-0e237ba2696d_085606845638.txt",
+        "headline": "Germania: tasso disoccupazione novembre al 6,4%",
+        "codes": "",
+        "file_alpha": "ISL6034",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL4",
+        "publication_status": 1
+      },
+      {
+        "id": "islt_sftppush/20261127/rtns_5ec6a170-ea40-11f1-aa75-0e237ba2696d_085606855063.txt",
+        "headline": "Germania: tasso disoccupazione novembre al 6,4%",
+        "codes": "",
+        "file_alpha": "ISL6035",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "islt_sftppush/20261127/rtns_5ec6a170-ea40-11f1-aa75-0e237ba2696d_085606873649.txt",
+        "headline": "Germania: tasso disoccupazione novembre al 6,4%",
+        "codes": "",
+        "file_alpha": "ISL6036",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "islt_sftppush",
+    "manifest_id": "islt_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 68,
+    "saved_as": "5ec6a170-ea40-11f1-aa75-0e237ba2696d.xml"
+  },
+  {
+    "id": "ucpp-409731a2-05c8-470d-b358-9d111cbdce4b",
+    "file_id": "5a391138-ea40-11f1-aa75-0e237ba2696d.xml",
+    "file_path": "islt_sftppush/20261127/5a391138-ea40-11f1-aa75-0e237ba2696d_0855583225769.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T08:55:58.325547Z",
+    "date_started_initial_processing": "2026-11-27T08:55:58.330772Z",
+    "date_started_most_recent_processing": "2026-11-27T08:55:58.330772Z",
+    "date_completed_processing": "2026-11-27T08:55:58.504415Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T08:55:58.504415Z",
+    "published_contents": [
+      {
+        "id": "islt_sftppush/20261127/5a391138-ea40-11f1-aa75-0e237ba2696d_085558409216.txt",
+        "headline": "Germania: tasso disoccupazione ottobre era a 6,4%",
+        "codes": "O/DJIT N/DJIT N/ITAL N/NENG P/ISL P/ISLT F/PROVIDER=\"ISLT\" F/ISLT_ID=\"5a391138-ea40-11f1-aa75-0e237ba2696d\" F/RT=\"2026-11-27T08:55:58.322581Z\" F/PT=\"2026-11-27T08:55:58.396928Z\" F/UN=UCPPISLT P/NONP P/UCPI F/UCPPID=\"409731a2-05c8-470d-b358-9d111cbdce4b\"",
+        "file_alpha": "ISL6025",
+        "publisher": "pubs",
+        "routing": "TRANSLATED_STORY PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "islt_sftppush/20261127/rtns_5a391138-ea40-11f1-aa75-0e237ba2696d_085558422570.txt",
+        "headline": "Germania: tasso disoccupazione ottobre era a 6,4%",
+        "codes": "",
+        "file_alpha": "ISL6026",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "islt_sftppush/20261127/rtns_5a391138-ea40-11f1-aa75-0e237ba2696d_085558428141.txt",
+        "headline": "Germania: tasso disoccupazione ottobre era a 6,4%",
+        "codes": "",
+        "file_alpha": "ISL6027",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "islt_sftppush/20261127/rtns_5a391138-ea40-11f1-aa75-0e237ba2696d_085558407255.txt",
+        "headline": "Germania: tasso disoccupazione ottobre era a 6,4%",
+        "codes": "",
+        "file_alpha": "ISL6028",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL5",
+        "publication_status": 1
+      },
+      {
+        "id": "islt_sftppush/20261127/rtns_5a391138-ea40-11f1-aa75-0e237ba2696d_085558434795.txt",
+        "headline": "Germania: tasso disoccupazione ottobre era a 6,4%",
+        "codes": "",
+        "file_alpha": "ISL6029",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "islt_sftppush/20261127/rtns_5a391138-ea40-11f1-aa75-0e237ba2696d_085558447101.txt",
+        "headline": "Germania: tasso disoccupazione ottobre era a 6,4%",
+        "codes": "",
+        "file_alpha": "ISL6030",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "islt_sftppush",
+    "manifest_id": "islt_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 74,
+    "saved_as": "5a391138-ea40-11f1-aa75-0e237ba2696d.xml"
+  }
+]

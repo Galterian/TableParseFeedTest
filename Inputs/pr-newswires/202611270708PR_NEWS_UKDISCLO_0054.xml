@@ -1,0 +1,90 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<NewsML Version="1.2">
+  <Catalog Href="http://www.prnewswire.com/newsml/catalog.xml" />
+  <NewsEnvelope>
+    <TransmissionId>202611270708PR_NEWS_UKDISCLO_0054</TransmissionId>
+    <SentFrom>
+      <Party FormalName="PR Newswire" />
+    </SentFrom>
+    <DateAndTime>20261127T070800-0500</DateAndTime>
+    <Priority FormalName="4" />
+  </NewsEnvelope>
+  <NewsItem xml:lang="en-US">
+    <Identification>
+      <NewsIdentifier>
+        <ProviderId>prnewswire.com</ProviderId>
+        <DateId>20261127</DateId>
+        <NewsItemId>0054</NewsItemId>
+        <RevisionId PreviousRevision="0" Update="N">1</RevisionId>
+        <PublicIdentifier>urn:newsml:prnewswire.com:20261127:0054:1</PublicIdentifier>
+      </NewsIdentifier>
+    </Identification>
+    <NewsManagement>
+      <NewsItemType FormalName="Press Release" />
+      <FirstCreated>20261127T070800-0500</FirstCreated>
+      <ThisRevisionCreated>20261127T070800-0500</ThisRevisionCreated>
+      <Status FormalName="Usable" />
+    </NewsManagement>
+    <NewsComponent Essential="yes" EquivalentsList="yes">
+      <Role FormalName="Main" />
+      <BasisForChoice>MimeType/@FormalName</BasisForChoice>
+      <NewsLines>
+        <HeadLine>BlackRock American Income Trust Plc - Net Asset Value(s)</HeadLine>
+        <DateLine>LONDON, United Kingdom, November 27</DateLine>
+        <SlugLine />
+      </NewsLines>
+      <AdministrativeMetadata>
+        <FileName>202611270708PR_NEWS_UKDISCLO_0054.xml</FileName>
+        <Provider>
+          <Party FormalName="PR Newswire" />
+        </Provider>
+        <Creator>
+          <Party FormalName="Name">
+            <Property FormalName="Name" Value="" />
+          </Party>
+          <Contribution FormalName="Supplier" />
+        </Creator>
+        <Contributor>
+          <Party FormalName="Name">
+            <Property FormalName="Name" Value="" />
+          </Party>
+          <Contribution FormalName="Editor" />
+        </Contributor>
+        <Property FormalName="Source" Value="BlackRock American Income Trust Plc" />
+      </AdministrativeMetadata>
+      <DescriptiveMetadata>
+        <Language FormalName="en-US" />
+        <Genre FormalName="Press Release" />
+        <SubjectCode>
+          <Subject FormalName="fsa.NAV" Scheme="SubjectCode" />
+        </SubjectCode>
+        <Property FormalName="StockSymbol" Value="LSE:BRAI" />
+      </DescriptiveMetadata>
+      <ContentItem>
+        <MimeType FormalName="application/xhtml+xml" />
+        <DataContent>
+          <html xmlns:xn="http://www.xmlnews.org/ns/" xmlns="http://www.w3.org/1999/xhtml">
+            <head>
+              <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+              <title>BlackRock American Income Trust Plc - Net Asset Value(s)</title>
+            </head>
+            <body><div class="xn-newslines"><h1 class="xn-hedline">BlackRock American Income Trust Plc - Net Asset Value(s)</h1><p class="xn-distributor">PR Newswire</p><p class="xn-dateline">LONDON, United Kingdom, November 27</p></div><div class="xn-content">
+  <div>
+    <p style="margin-bottom:11px;margin-top:12px"><span><span style="font-size:12pt"><span style="font-family:times new roman,times"><span style="font-size:11pt"><span style="font-family:arial,helvetica,sans-serif"><span style="color:#8497b0">NET ASSET VALUE</span></span></span></span></span></span></p>
+    <p style="margin-bottom:11px"><span><span style="font-size:12pt"><span style="font-family:times new roman,times"><span style="font-size:11pt"><span style="font-family:arial,helvetica,sans-serif"><span style="color:#8497b0">BLACKROCK AMERICAN INCOME TRUST PLC</span></span></span><br /><span style="font-size:11pt"><span style="font-family:arial,helvetica,sans-serif"><span style="color:#8497b0">549300WWOCXSC241W468</span></span></span></span></span></span></p>
+    <p style="margin-bottom:11px"><span><span style="font-size:12pt"><span style="font-family:times new roman,times"><span style="font-size:11pt"><span style="font-family:arial,helvetica,sans-serif">The unaudited net asset values for BlackRock American Income Trust PLC at close of business on 26 November 2026 were:</span></span></span></span></span></p>
+    <p style="margin-bottom:11px"><span><span style="font-size:12pt"><span style="font-family:times new roman,times"><span style="font-size:11pt"><span style="font-family:arial,helvetica,sans-serif">277.90p Capital only </span></span><br /><span style="font-size:11pt"><span style="font-family:arial,helvetica,sans-serif">278.34p Including current year income XD</span></span></span></span></span></p>
+    <p style="margin-bottom:11px"><span><span style="font-size:12pt"><span style="font-family:times new roman,times"><span style="font-size:11pt"><span style="font-family:arial,helvetica,sans-serif">Notes:</span></span></span></span></span></p>
+    <p style="margin-bottom:11px"><span><span style="font-size:12pt"><span style="font-family:times new roman,times"><span style="font-size:11pt"><span style="font-family:arial,helvetica,sans-serif">1.       Investments have been valued on a bid price basis.</span></span></span></span></span></p>
+    <p style="margin-bottom:11px"><span><span style="font-size:12pt"><span style="font-family:times new roman,times"><span style="font-size:11pt"><span style="font-family:arial,helvetica,sans-serif">2.       Revenue items included in net asset value, with dividends payable deducted on the ex-dividend date.</span></span></span></span></span></p>
+  </div>
+  <br />
+  <hr size="1" />
+  <hr size="1" />
+</div><img alt="" src="https://rt.prnewswire.com/rt.gif?NewsItemId=0054&amp;Transmission_Id=202611270708PR_NEWS_UKDISCLO_0054&amp;DateId=20261127" style="border:0px; width:1px; height:1px;" /></body>
+          </html>
+        </DataContent>
+      </ContentItem>
+    </NewsComponent>
+  </NewsItem>
+</NewsML>

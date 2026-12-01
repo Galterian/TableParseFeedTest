@@ -1,0 +1,502 @@
+[
+  {
+    "id": "ucpp-41f399e1-a3b6-40cf-a83d-f3c1c6ba0e1a",
+    "file_id": "20260829961096r1.xml",
+    "file_path": "bwf_sftppush/20260829/20260829961096r1_2018014587640.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T11:59:35.666596Z",
+    "date_started_initial_processing": "2026-11-27T11:59:35.674012Z",
+    "date_started_most_recent_processing": "2026-11-27T11:59:35.674012Z",
+    "date_completed_processing": "2026-11-27T11:59:35.731807Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T11:59:35.731807Z",
+    "published_contents": [
+      {
+        "headline": "No Stories based on story rules.",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "bwf_sftppush",
+    "manifest_id": "bwf_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 267,
+    "saved_as": "20260829961096r1.xml"
+  },
+  {
+    "id": "ucpp-b07bd3cb-f04f-41d1-8937-13ed7d256c70",
+    "file_id": "20260822562469r1.xml",
+    "file_path": "bwf_sftppush/20260823/20260822562469r1_0430016385624.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T11:56:48.719281Z",
+    "date_started_initial_processing": "2026-11-27T11:56:48.727059Z",
+    "date_started_most_recent_processing": "2026-11-27T11:56:48.727059Z",
+    "date_completed_processing": "2026-11-27T11:56:48.806433Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T11:56:48.806433Z",
+    "published_contents": [
+      {
+        "headline": "No Stories based on story rules.",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "bwf_sftppush",
+    "manifest_id": "bwf_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 162,
+    "saved_as": "20260822562469r1.xml"
+  },
+  {
+    "id": "ucpp-817c105e-5a5f-4ebc-8fa0-a4f822322360",
+    "file_id": "20261007242546r1.xml",
+    "file_path": "bwf_sftppush/20261008/20261007242546r1_0200017616559.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T10:55:51.969259Z",
+    "date_started_initial_processing": "2026-11-27T10:55:51.977064Z",
+    "date_started_most_recent_processing": "2026-11-27T10:55:51.977064Z",
+    "date_completed_processing": "2026-11-27T10:55:52.047439Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T10:55:52.047439Z",
+    "published_contents": [
+      {
+        "headline": "No Stories based on story rules.",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "bwf_sftppush",
+    "manifest_id": "bwf_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 125,
+    "saved_as": "20261007242546r1.xml"
+  },
+  {
+    "id": "ucpp-87e701ba-7967-4e34-9336-63e74db2e06a",
+    "file_id": "20261127400425r1.xml",
+    "file_path": "bwf_sftppush/20261127/20261127400425r1_1027001435604.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T10:27:00.149050Z",
+    "date_started_initial_processing": "2026-11-27T10:27:00.157228Z",
+    "date_started_most_recent_processing": "2026-11-27T10:27:00.157228Z",
+    "date_completed_processing": "2026-11-27T10:27:00.241946Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T10:27:00.241946Z",
+    "published_contents": [
+      {
+        "headline": "No Stories based on story rules.",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "bwf_sftppush",
+    "manifest_id": "bwf_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 98,
+    "saved_as": "20261127400425r1.xml"
+  },
+  {
+    "id": "ucpp-53094f6e-c8d5-4f22-8ca4-e6febd3cb377",
+    "file_id": "20261127400425r1.xml",
+    "file_path": "bwf_fs/20261127/20261127400425r1_1027000563663.xml",
+    "feed_type": "collector-filesystem",
+    "date_created": "2026-11-27T10:27:00.095076Z",
+    "date_started_initial_processing": "2026-11-27T10:27:00.104365Z",
+    "date_started_most_recent_processing": "2026-11-27T10:27:00.104365Z",
+    "date_completed_processing": "2026-11-27T10:27:00.169609Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T10:27:00.169609Z",
+    "published_contents": [
+      {
+        "headline": "No Stories based on story rules.",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "bwf_fs",
+    "manifest_id": "bwf_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 113,
+    "saved_as": "ucpp-53094f6e-c8d5-4f22-8ca4-e6febd3cb377_20261127400425r1.xml"
+  },
+  {
+    "id": "ucpp-3a7f6d35-8806-40ec-b83f-494c57ae87e3",
+    "file_id": "20261126523378r1.xml",
+    "file_path": "bwf_sftppush/20261127/20261126523378r1_0930001306739.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T09:30:00.134940Z",
+    "date_started_initial_processing": "2026-11-27T09:30:00.143058Z",
+    "date_started_most_recent_processing": "2026-11-27T09:30:00.143058Z",
+    "date_completed_processing": "2026-11-27T09:30:00.200798Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T09:30:00.200798Z",
+    "published_contents": [
+      {
+        "headline": "No Stories based on story rules.",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "bwf_sftppush",
+    "manifest_id": "bwf_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 70,
+    "saved_as": "20261126523378r1.xml"
+  },
+  {
+    "id": "ucpp-5d468d36-e2ff-4f4a-b713-3e7d89ba7356",
+    "file_id": "20261126523378r1.xml",
+    "file_path": "bwf_fs/20261127/20261126523378r1_0930000250650.xml",
+    "feed_type": "collector-filesystem",
+    "date_created": "2026-11-27T09:30:00.048944Z",
+    "date_started_initial_processing": "2026-11-27T09:30:00.058080Z",
+    "date_started_most_recent_processing": "2026-11-27T09:30:00.058080Z",
+    "date_completed_processing": "2026-11-27T09:30:00.130059Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T09:30:00.130059Z",
+    "published_contents": [
+      {
+        "headline": "No Stories based on story rules.",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "bwf_fs",
+    "manifest_id": "bwf_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 104,
+    "saved_as": "ucpp-5d468d36-e2ff-4f4a-b713-3e7d89ba7356_20261126523378r1.xml"
+  },
+  {
+    "id": "ucpp-2f358720-c021-4ddb-bdfa-8d8d72e954c0",
+    "file_id": "20261126682435r1.xml",
+    "file_path": "bwf_sftppush/20261127/20261126682435r1_0928001455537.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T09:28:00.150278Z",
+    "date_started_initial_processing": "2026-11-27T09:28:00.159025Z",
+    "date_started_most_recent_processing": "2026-11-27T09:28:00.159025Z",
+    "date_completed_processing": "2026-11-27T09:28:00.215872Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T09:28:00.215872Z",
+    "published_contents": [
+      {
+        "headline": "No Stories based on story rules.",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "bwf_sftppush",
+    "manifest_id": "bwf_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 70,
+    "saved_as": "20261126682435r1.xml"
+  },
+  {
+    "id": "ucpp-93282b11-b141-4b47-9869-07d57080fd74",
+    "file_id": "20261126682435r1.xml",
+    "file_path": "bwf_fs/20261127/20261126682435r1_0928000555721.xml",
+    "feed_type": "collector-filesystem",
+    "date_created": "2026-11-27T09:28:00.063580Z",
+    "date_started_initial_processing": "2026-11-27T09:28:00.072256Z",
+    "date_started_most_recent_processing": "2026-11-27T09:28:00.072256Z",
+    "date_completed_processing": "2026-11-27T09:28:00.135133Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T09:28:00.135133Z",
+    "published_contents": [
+      {
+        "headline": "No Stories based on story rules.",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "bwf_fs",
+    "manifest_id": "bwf_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 79,
+    "saved_as": "ucpp-93282b11-b141-4b47-9869-07d57080fd74_20261126682435r1.xml"
+  },
+  {
+    "id": "ucpp-760aee29-a8d1-4df4-a27b-5dfb7fe0b0fb",
+    "file_id": "20261126850898r1.xml",
+    "file_path": "bwf_sftppush/20261127/20261126850898r1_0845002144718.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T08:45:00.219733Z",
+    "date_started_initial_processing": "2026-11-27T08:45:00.227494Z",
+    "date_started_most_recent_processing": "2026-11-27T08:45:00.227494Z",
+    "date_completed_processing": "2026-11-27T08:45:00.296533Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T08:45:00.296533Z",
+    "published_contents": [
+      {
+        "headline": "No Stories based on story rules.",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "bwf_sftppush",
+    "manifest_id": "bwf_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 82,
+    "saved_as": "20261126850898r1.xml"
+  },
+  {
+    "id": "ucpp-ded27012-dd60-4ce4-ac0b-9b3c60989a9b",
+    "file_id": "20261126850898r1.xml",
+    "file_path": "bwf_fs/20261127/20261126850898r1_0845001457994.xml",
+    "feed_type": "collector-filesystem",
+    "date_created": "2026-11-27T08:45:00.172445Z",
+    "date_started_initial_processing": "2026-11-27T08:45:00.181881Z",
+    "date_started_most_recent_processing": "2026-11-27T08:45:00.181881Z",
+    "date_completed_processing": "2026-11-27T08:45:00.235408Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T08:45:00.235408Z",
+    "published_contents": [
+      {
+        "headline": "No Stories based on story rules.",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "bwf_fs",
+    "manifest_id": "bwf_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 89,
+    "saved_as": "ucpp-ded27012-dd60-4ce4-ac0b-9b3c60989a9b_20261126850898r1.xml"
+  },
+  {
+    "id": "ucpp-2e934f11-efc8-42ad-a823-2dd7e89be3e4",
+    "file_id": "20261127161525r1.xml",
+    "file_path": "bwf_fs/20261127/20261127161525r1_0845001344563.xml",
+    "feed_type": "collector-filesystem",
+    "date_created": "2026-11-27T08:45:00.146365Z",
+    "date_started_initial_processing": "2026-11-27T08:45:00.156443Z",
+    "date_started_most_recent_processing": "2026-11-27T08:45:00.156443Z",
+    "date_completed_processing": "2026-11-27T08:45:00.223937Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T08:45:00.223937Z",
+    "published_contents": [
+      {
+        "headline": "No Stories based on story rules.",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "bwf_fs",
+    "manifest_id": "bwf_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 89,
+    "saved_as": "20261127161525r1.xml"
+  },
+  {
+    "id": "ucpp-3c2dd5e5-7d3d-42cc-86f4-afa502a239b4",
+    "file_id": "20261127161525r1.xml",
+    "file_path": "bwf_sftppush/20261127/20261127161525r1_0845001397804.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T08:45:00.145876Z",
+    "date_started_initial_processing": "2026-11-27T08:45:00.156547Z",
+    "date_started_most_recent_processing": "2026-11-27T08:45:00.156547Z",
+    "date_completed_processing": "2026-11-27T08:45:00.230607Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T08:45:00.230607Z",
+    "published_contents": [
+      {
+        "headline": "No Stories based on story rules.",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "bwf_sftppush",
+    "manifest_id": "bwf_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 90,
+    "saved_as": "ucpp-3c2dd5e5-7d3d-42cc-86f4-afa502a239b4_20261127161525r1.xml"
+  },
+  {
+    "id": "ucpp-9e466ee2-afe3-46f9-823f-8587f7d283bd",
+    "file_id": "20261126690702r1.xml",
+    "file_path": "bwf_sftppush/20261127/20261126690702r1_0810001368855.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T08:10:00.142919Z",
+    "date_started_initial_processing": "2026-11-27T08:10:00.154514Z",
+    "date_started_most_recent_processing": "2026-11-27T08:10:00.154514Z",
+    "date_completed_processing": "2026-11-27T08:10:00.227469Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T08:10:00.227469Z",
+    "published_contents": [
+      {
+        "headline": "No Stories based on story rules.",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "bwf_sftppush",
+    "manifest_id": "bwf_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 90,
+    "saved_as": "20261126690702r1.xml"
+  },
+  {
+    "id": "ucpp-77f6da14-f1f2-4bc9-a8c9-130703124ffc",
+    "file_id": "20261126690702r1.xml",
+    "file_path": "bwf_fs/20261127/20261126690702r1_0810000916041.xml",
+    "feed_type": "collector-filesystem",
+    "date_created": "2026-11-27T08:10:00.127945Z",
+    "date_started_initial_processing": "2026-11-27T08:10:00.135636Z",
+    "date_started_most_recent_processing": "2026-11-27T08:10:00.135636Z",
+    "date_completed_processing": "2026-11-27T08:10:00.224689Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T08:10:00.224689Z",
+    "published_contents": [
+      {
+        "headline": "No Stories based on story rules.",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "bwf_fs",
+    "manifest_id": "bwf_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 133,
+    "saved_as": "ucpp-77f6da14-f1f2-4bc9-a8c9-130703124ffc_20261126690702r1.xml"
+  },
+  {
+    "id": "ucpp-9e726a50-2199-436e-b201-ae9de95356a8",
+    "file_id": "20261125243595r1.xml",
+    "file_path": "bwf_sftppush/20261127/20261125243595r1_0751002108391.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T07:51:00.219274Z",
+    "date_started_initial_processing": "2026-11-27T07:51:00.227873Z",
+    "date_started_most_recent_processing": "2026-11-27T07:51:00.227873Z",
+    "date_completed_processing": "2026-11-27T07:51:00.289058Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T07:51:00.289058Z",
+    "published_contents": [
+      {
+        "headline": "No Stories based on story rules.",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "bwf_sftppush",
+    "manifest_id": "bwf_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 78,
+    "saved_as": "20261125243595r1.xml"
+  },
+  {
+    "id": "ucpp-2e0d00f8-3ade-4028-afab-06ae5bd79de9",
+    "file_id": "20261125243595r1.xml",
+    "file_path": "bwf_fs/20261127/20261125243595r1_0751000767022.xml",
+    "feed_type": "collector-filesystem",
+    "date_created": "2026-11-27T07:51:00.087382Z",
+    "date_started_initial_processing": "2026-11-27T07:51:00.095708Z",
+    "date_started_most_recent_processing": "2026-11-27T07:51:00.095708Z",
+    "date_completed_processing": "2026-11-27T07:51:00.159200Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T07:51:00.159200Z",
+    "published_contents": [
+      {
+        "headline": "No Stories based on story rules.",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "bwf_fs",
+    "manifest_id": "bwf_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 81,
+    "saved_as": "ucpp-2e0d00f8-3ade-4028-afab-06ae5bd79de9_20261125243595r1.xml"
+  },
+  {
+    "id": "ucpp-029ffae3-3510-46ff-aaa6-4a22f2e2571d",
+    "file_id": "20261115609966r1.xml",
+    "file_path": "bwf_fs/20261115/20261115609966r1_2107000701536.xml",
+    "feed_type": "collector-filesystem",
+    "date_created": "2026-11-27T05:40:55.697722Z",
+    "date_started_initial_processing": "2026-11-27T05:40:55.706117Z",
+    "date_started_most_recent_processing": "2026-11-27T05:40:55.706117Z",
+    "date_completed_processing": "2026-11-27T05:40:55.770161Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T05:40:55.770161Z",
+    "published_contents": [
+      {
+        "headline": "No Stories based on story rules.",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "bwf_fs",
+    "manifest_id": "bwf_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 129,
+    "saved_as": "20261115609966r1.xml"
+  },
+  {
+    "id": "ucpp-8d343950-0cb3-417f-ba0a-d10a5b56b573",
+    "file_id": "20260916273255r1.xml",
+    "file_path": "bwf_fs/20260916/20260916273255r1_2344000438737.xml",
+    "feed_type": "collector-filesystem",
+    "date_created": "2026-11-27T05:36:49.091726Z",
+    "date_started_initial_processing": "2026-11-27T05:36:49.099190Z",
+    "date_started_most_recent_processing": "2026-11-27T05:36:49.099190Z",
+    "date_completed_processing": "2026-11-27T05:36:49.152502Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T05:36:49.152502Z",
+    "published_contents": [
+      {
+        "headline": "No Stories based on story rules.",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "bwf_fs",
+    "manifest_id": "bwf_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 108,
+    "saved_as": "20260916273255r1.xml"
+  },
+  {
+    "id": "ucpp-432162d4-9e63-4e64-a342-08d2328309da",
+    "file_id": "20260819649725r1.xml",
+    "file_path": "bwf_fs/20260820/20260819649725r1_0101000376975.xml",
+    "feed_type": "collector-filesystem",
+    "date_created": "2026-11-27T05:34:40.977841Z",
+    "date_started_initial_processing": "2026-11-27T05:34:40.985749Z",
+    "date_started_most_recent_processing": "2026-11-27T05:34:40.985749Z",
+    "date_completed_processing": "2026-11-27T05:34:41.080877Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T05:34:41.080877Z",
+    "published_contents": [
+      {
+        "headline": "No Stories based on story rules.",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "bwf_fs",
+    "manifest_id": "bwf_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 273,
+    "saved_as": "20260819649725r1.xml"
+  }
+]

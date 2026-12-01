@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<!DOCTYPE nitf SYSTEM "nitf-3-0.dtd">
+<nitf>
+    <head>
+        <title type ="main">
+            <![CDATA[ Pete Hegseth&#8217;s broadside against Canada&#8217;s military is nasty, but true ]]>
+        </title>
+
+        <meta name ="subject"   content = ""/>
+        <meta name ="search_id" content = "20261126_composer_FJA52IZUZBDBZJSWFRVFD3HC6I" />
+        <meta name ="url"       content = "https://www.theglobeandmail.com/opinion/editorials/article-pete-hegseths-broadside-against-canadas-military-is-nasty-but-true/" />
+
+        <docdata>
+            <doc-id        regsrc    = "Breaking News from globeandmail.com"
+                           id-string = "RTGAM.20261126.composer_FJA52IZUZBDBZJSWFRVFD3HC6I" />
+
+            <date.release  norm      = "20261127T073209-0500" />
+
+            <doc.copyright year      = "2026"
+                           holder    = "All material Copyright (c) The Globe and Mail Inc. and its licensors. All rights reserved. "/>
+
+            <correction    regsrc    = "Breaking News from globeandmail.com"
+                           id-string = "RTGAM.20261126.composer_FJA52IZUZBDBZJSWFRVFD3HC6I"
+                           info      = "CREATE" />
+
+            <key-list>
+                <keyword key = "" />
+            </key-list>
+
+            <identified-content>
+                <location> <![CDATA[  ]]> </location>
+                <org> <![CDATA[  ]]> </org>
+            </identified-content>
+        </docdata>
+
+        <pubdata  type              = "web"
+                  name              = "Breaking News from globeandmail.com"
+                  date.publication  = "20261127T073209-0500"
+                  position.section  = "Other"
+                  item-length       = "714"
+                  unit-of-measure   = "word" />
+
+        <revision-history  id       = "revision-history-creation-id"
+                           name     = "Breaking News from globeandmail.com"
+                           comment  = "creation"
+                           norm     = "20261126T064500-0500" />
+
+    </head>
+
+    <body>
+        <body.head>
+            <hedline>
+                <hl1> <![CDATA[ Pete Hegseth&#8217;s broadside against Canada&#8217;s military is nasty, but true ]]> </hl1>
+
+                <hl2><![CDATA[ The fact sheet issued by the Pentagon this week pokes at the many holes in this country&#8217;s defences  ]]> </hl2>
+            </hedline>
+
+            <byline> <![CDATA[ The Editorial Board ]]> </byline>
+            <dateline> <![CDATA[  ]]> </dateline>
+        </body.head>
+
+        <body.content>
+            <block>
+                <abstract>
+                    <p>
+                        <![CDATA[ The fact sheet issued by the Pentagon this week pokes at the many holes in this country&#8217;s defences ]]>
+                    </p>
+                </abstract>
+                <p>
+                    <![CDATA[  <p>The <a href="https://media.defense.gov/2026/Nov/23/2004037271/-1/-1/1/FACT-SHEET-CANADIAN-DEFENSE-SHORTFALLS.PDF" target="_self" rel="" title="https://media.defense.gov/2026/Nov/23/2004037271/-1/-1/1/FACT-SHEET-CANADIAN-DEFENSE-SHORTFALLS.PDF">fact sheet</a> from Pete Hegseth&#8217;s Pentagon issued this week is many things: arrogant, condescending and disrespectful, to name a few. It also happens to be, unfortunately, accurate for the most part.</p><p>The document is part of a not terribly subtle campaign of arm twisting by the Defence Secretary, who has been poking elbows at Canada in recent months. And it comes as Ottawa contemplates whether to buy an additional 72 F-35 advanced fighter aircraft in addition to the 16 already purchased.</p><p>Mr. Hegseth&#8217;s bully-boy memo needs to be read in that context. That said, the facts in the U.S. fact sheet are correct, even if pointing them out in public is rather undiplomatic.</p><p>It is true that Canada (and much of NATO) for too long rode on the coattails of the U.S. military, even though this country had formally committed in 2014 to boost defence spending to at least 2 per cent of gross domestic product. </p><p>The Trudeau government employed a combination of accounting legerdemain, delaying tactics and modest increases in spending to avoid the cost of fulfilling that pledge. To the credit of Prime Minister Mark Carney, he did boost spending shortly after last year&#8217;s federal election, pushing Canadian defence spending past the 2-per-cent mark for the first time since the end of the Cold War more than three decades ago.</p><p>But by that point, NATO members had already started talking about a more aggressive target, of 5 per cent of GDP on core and defence-adjacent spending by 2035. </p><p>The Carney government has, of late, reverted to Trudeau-style prevarication in how it plans to meet the 2035 target. The Nov. 5 budget did (to the government&#8217;s credit) finally provide <a href="https://budget.canada.ca/2026/report-rapport/pdf/budget-2026.pdf#page=285" target="_self" rel="" title="https://budget.canada.ca/2026/report-rapport/pdf/budget-2026.pdf#page=285">some detail on projections for defence spending</a> through to the end of the decade.</p><p>But to the Carney government&#8217;s discredit, that provides clarity that Ottawa has no intention of making much progress toward the NATO goal over the next four years. Core defence spending is to rise to 2.6 per cent of GDP in the coming fiscal year, up from 2.2 per cent this year. But there is no further projected increase on a percentage basis (although the dollar value of outlays rises along with nominal GDP).</p><p>Last month, the Parliamentary Budget Officer <a href="https://www.pbo-dpb.ca/en/publications/NT-2627-013-S--canada-defence-spending-commitments-primer--engagements-canada-matiere-depenses-defense-guide-introduction#:~:text=Under%20the%203.5%20per%20cent%20scenario%2C%20core%20defence%20spending%20reaches%20%24163.6%20billion%20in%202035%2D36%2C%20%2470.1%20billion%20higher%20than%20under%20the%20reference%20scenario%2C%20which%20has%20not%20yet%20been%20reflected%20in%20fiscal%20projections%20of%20recent%20Budget%20documents." target="_self" rel="" title="https://www.pbo-dpb.ca/en/publications/NT-2627-013-S--canada-defence-spending-commitments-primer--engagements-canada-matiere-depenses-defense-guide-introduction#:~:text=Under%20the%203.5%20per%20cent%20scenario%2C%20core%20defence%20spending%20reaches%20%24163.6%20billion%20in%202035%2D36%2C%20%2470.1%20billion%20higher%20than%20under%20the%20reference%20scenario%2C%20which%20has%20not%20yet%20been%20reflected%20in%20fiscal%20projections%20of%20recent%20Budget%20documents.">projected</a> that Canada would need to spend $163-billion (on a cash basis) on core defence needs in fiscal 2035-36 to meet the NATO target. The November budget forecast cash outlays for defence in 2030-31 of $99.2-billion, notionally leaving a nearly $64-billion gap to close in five years.</p><p>The Carney government has not said how it plans to close that gap, another uncomfortable reality noted in Mr. Hegseth&#8217;s fact sheet. </p><p>Similarly, Canadians might not like that the Trump administration publicly pointed out the sorry state of this country&#8217;s military preparedness. That does not make the state any less sorry. It is, appallingly, true that just 41.9 per cent of key aerospace fleets were able to meet training, readiness and operational requirements in fiscal 2025-26, according to a <a href="https://www.canada.ca/en/department-national-defence/corporate/reports-publications/departmental-results-report/drr-2025-26.html#ready-forces:~:text=Table%202.2%3A%20Military%20equipment%20is%20ready%20for%20training%20and%20operations" rel="" title="https://www.canada.ca/en/department-national-defence/corporate/reports-publications/departmental-results-report/drr-2025-26.html#ready-forces:~:text=Table%202.2%3A%20Military%20equipment%20is%20ready%20for%20training%20and%20operations">Department of Defence report</a> issued this month. Key fleets for the army and navy were at slightly higher, but still miserable, levels of readiness. All were far below targets that have been repeatedly pushed back, most recently to 2036.</p><p>The Trump administration is all too happy to highlight these dismal statistics, perhaps to exert pressure on the Carney government to opt for F-35s over Sweden&#8217;s Gripen, or perhaps just to bully an ally for the sheer mean pleasure of it.</p><p>To be clear, that decision is Canada&#8217;s to make. As Defence Minister David McGuinty told reporters on Tuesday, &#8220;We don&#8217;t report to the United States.&#8221;</p><p>That is not the question. What is at issue is the vulnerability created by years of willful neglect of defence. The Conservatives played their part in that failure, but it is the Liberals who have been in power for the last 11 years. </p><p>They bear primary responsibility for a situation in which the United States, under a hostile President, can justifiably claim that Canada has failed to keep a vigilant watch and can use that shortcoming to put pressure on this country.</p><p>The Carney government is, unlike its predecessors, starting to address that vulnerability. But it is not moving fast enough. That is a fact, a most worrying one.</p><p>Follow this link to view this story on globeandmail.com: <a href="https://www.theglobeandmail.com/opinion/editorials/article-pete-hegseths-broadside-against-canadas-military-is-nasty-but-true/">Pete Hegseth&#8217;s broadside against Canada&#8217;s military is nasty, but true</a></p>  ]]>
+                </p>
+                <datasource>
+                    The Globe and Mail
+                </datasource>
+            </block>
+        </body.content>
+
+        <body.end>
+            <tagline> <![CDATA[  ]]> </tagline>
+        </body.end>
+    </body>
+</nitf>

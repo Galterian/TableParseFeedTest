@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="utf-8"?>
+<newsItem xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:sens="http://JSE/Schemas/SENS/NewsML/Extensions/" xmlns="http://iptc.org/std/nar/2006-10-01/" guid="urn:newsml:jse.co.za:2026-11-27:SENS:S607475:ITNI" version="1" standard="NewsML-G2" standardversion="2.9" conformance="power" xml:lang="en">
+    <catalogRef href="http://www.jse.co.za/is/sens/newsml/catalog/JSE_NewsML_Catalog_1.xml" />
+    <catalogRef href="http://www.iptc.org/std/catalog/catalog.IPTC-G2-Standards_17.xml" />
+    <rightsInfo>
+        <usageTerms>Produced by the JSE SENS Department. The SENS service is an information dissemination service administered by the JSE Limited ('JSE'). 
+The JSE does not, whether expressly, tacitly or implicitly, represent, warrant or in any way guarantee the truth, accuracy or completeness of
+the information published on SENS. The JSE, their officers, employees and agents accept no liability for (or in respect of) any direct, 
+indirect, incidental or consequential loss or damage of any kind or nature, howsoever arising, from the use of SENS or the use of, or reliance on,
+information disseminated through SENS.</usageTerms>
+    </rightsInfo>
+    <itemMeta>
+        <itemClass qcode="ninat:composite" />
+        <provider literal="JSE Ltd" />
+        <versionCreated>2026-11-27T11:00:00.334Z</versionCreated>
+        <firstCreated>2026-11-27T11:00:00.334Z</firstCreated>
+        <embargoed>2026-11-27T11:00:00.000Z</embargoed>
+        <pubStatus qcode="stat:usable" />
+        <fileName>SENS_20261127_S607475_ITNI.XML</fileName>
+        <generator versioninfo="1.0.0.0">JSE.IS.Sens.NewsML</generator>
+        <service qcode="SrvTyp:SENS" />
+    </itemMeta>
+    <contentMeta>
+        <urgency>4</urgency>
+        <contentCreated>2026-11-27T09:50:13.631Z</contentCreated>
+        <located literal="Johannesburg" />
+        <infoSource qcode="OrgId:2254" />
+        <creator qcode="OrgId:2254" />
+        <audience qcode="PrdCde:ITNI" />
+        <altId type="AltIdTyp:AnnNo">202611270052A</altId>
+        <altId type="AltIdTyp:AnnRefNo">S607475</altId>
+        <language tag="en" />
+        <genre qcode="RelTyp:101" />
+        <headline>Dealings in Securities by CFM Deferred Remuneration Trust</headline>
+        <subject qcode="AnnTyp:123">
+            <name>Dealings</name>
+            <narrower qcode="AnnSubTyp:330">
+                <name>Share Incentive schemes</name>
+            </narrower>
+        </subject>
+        <subject qcode="OrgId:2254" />
+        <subject qcode="InsNumCde:5098" />
+        <sens:AnnouncementRegulatoryCode qcode="AnnRegCde:N" />
+        <sens:PriceSensitivityIndicator qcode="PrcSenInd:N" />
+    </contentMeta>
+    <assert qcode="OrgId:2254">
+        <related rel="RelNat:hasRelSeq" literal="1" />
+        <related rel="RelNat:hasRole" qcode="AnnRol:ISSE" />
+        <related rel="RelNat:hasRoleOn" qcode="MIC:XJSE" />
+        <related rel="RelNat:isRegisteredIn" qcode="iso3166-1a2:ZA" />
+        <sameAs qcode="OrgAlphaCde:CML" />
+        <name role="nrol:short">CORONAT</name>
+        <name role="nrol:full">CORONATION FUND MANAGERS LIMITED</name>
+    </assert>
+    <assert qcode="InsNumCde:5098">
+        <related rel="RelNat:hasRelSeq" literal="1" />
+        <related rel="RelNat:isIssuedBy" qcode="OrgId:2254" />
+        <related rel="RelNat:isIssuedIn" qcode="iso3166-1a2:ZA" />
+        <related rel="RelNat:hasListingType" qcode="LstTyp:Primary" />
+        <related rel="RelNat:isListedOn" qcode="MIC:XJSE" />
+        <related rel="RelNat:isListedOn" qcode="MktTyp:EM" />
+        <related rel="RelNat:isListedOn" qcode="BrdTyp:Main" />
+        <related rel="RelNat:hasSubSector" qcode="ICBSubSec:30202010" />
+        <sameAs qcode="isin:ZAE000047353" />
+        <sameAs qcode="TIDM:null" />
+        <sameAs qcode="InsAlphaCde:CML" />
+        <name role="nrol:short">CORONAT</name>
+        <name role="nrol:full">Coronation Fund Mngrs Ld</name>
+    </assert>
+    <contentSet>
+        <remoteContent contenttype="application/pdf" size="177540" href="file/jse/regulatory/news/standard/pdf/2026/202611/20261127/v1/S607475/S607475-Announcement.pdf" />
+        <inlineData contenttype="text/plain" xml:space="preserve">Dealings in Securities by CFM Deferred Remuneration Trust
+
+CORONATION FUND MANAGERS LIMITED
+(Incorporated in the Republic of South Africa)
+(Registration number: 1973/009318/06)
+Share code: CML
+ISIN: ZAE000047353
+LEI: 3789001BC9A294E6FF77
+(“Coronation” or “the Company”)
+
+
+DEALINGS IN SECURITIES BY CFM DEFERRED REMUNERATION TRUST
+
+
+In compliance with paragraph 6.90 as read with paragraphs 6.78 to 6.89 of the JSE Limited Listings
+Requirements (“Listings Requirements”), disclosure is hereby made that the CFM Deferred
+Remuneration     Trust    has    notified   Coronation     of     its   on-market purchases     of
+267 825 Coronation ordinary shares. The relevant details are set out below:
+
+ DATES OF TRANSACTIONS                                23 November 2026                        (1)
+                                                      24 November 2026                        (2)
+                                                      25 November 2026                        (3)
+                                                      26 November 2026                        (4)
+
+ PRICE PER SECURITY (CENTS)                           High: 3 854                             (1)
+                                                      Low: 3 783
+                                                      VWAP: 3 834.63
+
+                                                      High: 3 907                             (2)
+                                                      Low: 3 869
+                                                      VWAP: 3 891.23
+
+                                                      High: 3 898                             (3)
+                                                      Low: 3 835
+                                                      VWAP: 3 863.17
+
+                                                      High: 3 922                             (4)
+                                                      Low: 3 869
+                                                      VWAP: 3 893.37
+
+ NUMBER OF SECURITIES TRANSACTED                      113 466                                 (1)
+                                                       35 800                                 (2)
+                                                       76 128                                 (3)
+                                                       42 431                                 (4)
+
+ TOTAL RAND VALUE OF SECURITIES                       R   4 351 001.28                        (1)
+ TRANSACTED                                           R   1 393 060.34                        (2)
+                                                      R   2 940 954.06                        (3)
+                                                      R   1 651 995.82                        (4)
+
+ NATURE AND EXTENT OF INTEREST IN THE                 Direct, beneficial                     (1-4)
+ TRANSACTIONS
+
+
+To the extent required, clearance for the above was obtained in terms of paragraph 6.83 of the Listings
+Requirements.
+
+Cape Town
+27 November 2026
+
+Sponsor
+Valeo Capital (Pty) Ltd
+
+Date: 27/11/2026 01:00:00
+Produced by the JSE SENS Department. The SENS service is an information dissemination service administered by the JSE Limited ('JSE'). 
+The JSE does not, whether expressly, tacitly or implicitly, represent, warrant or in any way guarantee the truth, accuracy or completeness of
+the information published on SENS. The JSE, their officers, employees and agents accept no liability for (or in respect of) any direct, 
+indirect, incidental or consequential loss or damage of any kind or nature, howsoever arising, from the use of SENS or the use of, or reliance on,
+information disseminated through SENS.</inlineData>
+    </contentSet>
+</newsItem>

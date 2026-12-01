@@ -1,0 +1,266 @@
+<?xml version="1.0" encoding="utf-8"?>
+<newsMessage xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://iptc.org/std/nar/2006-10-01/ https://www.iptc.org/std/NewsML-G2/2.24/specification/NewsML-G2_2.24-spec-All-Power.xsd" xmlns="http://iptc.org/std/nar/2006-10-01/">
+	<header>
+		<sent>2026-11-27T11:31:32.57Z</sent>
+		<sender qcode="PBLorg:62840">PubT</sender>
+		<transmitId>urn:newsml:publicnow.com:20261127-217</transmitId>
+		<destination qcode="PBLdist:217" />
+	</header>
+	<itemSet>
+		<newsItem standard="NewsML-G2" standardversion="2.24" conformance="power" guid="urn:newsml:publicnow.com:20261127:136481230" xml:lang="en">
+			<catalogRef href="http://www.iptc.org/std/catalog/catalog.IPTC-G2-Standards_3.xml" />
+			<rightsInfo>
+				<copyrightHolder qcode="PBLorg:169898" literal="Iceland Seafood International hf" />
+				<copyrightNotice xml:lang="en">(C) Copyright 2026 - Iceland Seafood International hf</copyrightNotice>
+			</rightsInfo>
+			<itemMeta>
+				<itemClass qcode="icls:text" />
+				<provider qcode="PBLorg:62840" />
+				<versionCreated>2026-11-27T11:31:32.57Z</versionCreated>
+				<firstCreated>2026-11-27T11:31:32.57Z</firstCreated>
+				<pubStatus qcode="stat:usable" />
+				<fileName>npbl_nml_20261127_01_136481230_217.xml</fileName>
+				<incomingFeedId qcode="PBLfeedId:CFD000042239003" role="feedIdRole:provFeedId" />
+			</itemMeta>
+			<contentMeta>
+				<contentCreated>2026-11-27T00:00:00.0000000Z</contentCreated>
+				<located>
+					<name>Iceland</name>
+				</located>
+				<infoSource qcode="PBLorg:169898" role="cRole:source" />
+				<creator qcode="PBLorg:169898" role="cRole:source" />
+				<contributor qcode="PBLorg:62840" role="cRole:enhancer" />
+				<altId type="idType:TPCID">136481230</altId>
+				<language tag="en" />
+				<headline>Iceland Seafood International hf - Iceland Seafood strengthens its presence in Argentina with the incorporation of two fishing vessels</headline>
+				<creditline>Iceland Seafood International hf published this content on November 27, 2026, and is solely responsible for the information contained herein. Distributed via Public Technologies (PUBT), unedited and unaltered, on November 27, 2026 at 11:31 UTC.</creditline>
+				<description role="descRole:caption">Iceland Seafood International hf:27/11/2026 The investment strengthens the Group's vertical integration in Argentina, securing long-term access to Argentine shrimp and connecting fishing, processing, and international markets.
+ [...]</description>
+				<subject qcode="subj:04000000" />
+				<subject qcode="subj:04008026" />
+				<subject qcode="subj:04016000" />
+				<subject qcode="subj:04016005" />
+				<subject qcode="PBLptg:GTG000002" />
+				<subject qcode="PBLptg:GTG000004" />
+				<subject qcode="PBLptg:GTG000007" />
+				<subject qcode="PBLptg:GTG000008" />
+				<subject qcode="PBLptg:GTG000017" />
+				<subject qcode="PBLptg:GTG000018" />
+				<subject qcode="PBLptg:GTG002" />
+				<subject qcode="PBLptg:GTG002004" />
+				<subject qcode="PBLptg:GTG004" />
+				<subject qcode="PBLptg:GTG004021" />
+				<subject qcode="PBLptg:GTG004170" />
+				<subject qcode="PBLptg:GTG004180" />
+				<subject qcode="PBLptg:GTG004220" />
+				<subject qcode="PBLptg:NTG000076" />
+				<subject qcode="PBLptg:NTG000367" />
+				<subject qcode="PBLptg:NTG000697" />
+				<subject qcode="PBLptg:NTG000719" />
+				<subject qcode="PBLptg:NTG000796" />
+				<subject qcode="PBLptg:NTG001021" />
+				<subject qcode="PBLptg:NTG001087" />
+				<subject qcode="PBLptg:NTG001318" />
+				<subject qcode="PBLptg:NTG001359" />
+				<subject qcode="PBLptg:NTG001477" />
+				<subject qcode="PBLptg:NTG001890" />
+				<subject qcode="PBLptg:NTG002024" />
+				<subject qcode="PBLptg:NTG002188" />
+				<subject qcode="PBLptg:NTG002440" />
+				<subject qcode="PBLptg:NTG002671" />
+				<subject qcode="PBLptg:NTG005000" />
+				<subject qcode="PBLptg:NTG010110" />
+				<subject qcode="PBLptg:NTG049000" />
+				<subject qcode="PBLptg:NTG101030" />
+				<subject qcode="PBLptg:NTG101040" />
+				<subject qcode="PBLptg:NTG102011" />
+				<subject qcode="PBLptg:NTG102100" />
+				<subject qcode="PBLptg:NTG102102" />
+				<subject qcode="PBLptg:NTG102200" />
+				<subject qcode="PBLptg:NTG102205" />
+				<subject qcode="PBLptg:NTG102301" />
+				<subject qcode="PBLptg:NTG102300" />
+				<subject qcode="PBLptg:NTG060000" />
+				<subject qcode="PBLsch:THE003040020010" />
+				<subject qcode="PBLsch:THE003040140" />
+				<subject qcode="PBLsch:THE003040120" />
+				<subject qcode="PBLsch:THE003020020" />
+				<subject qcode="PBLsch:THE003030" />
+				<subject qcode="PBLsco:GEO004021" />
+				<subject qcode="PBLsgr:AZN001015" />
+				<subject qcode="PBLsgr:AZN001003001016020050" />
+				<subject qcode="PBLsgr:AZN001015013030" />
+				<subject qcode="PBLsgr:AZN001015650" />
+				<subject qcode="PBLsgr:AZN001015950" />
+				<subject qcode="PBLspl:GEO004021" />
+				<subject qcode="PBLspl:GEO000008" />
+				<subject qcode="PBLspl:GEO000017" />
+				<subject qcode="PBLspl:GEO000018" />
+				<subject qcode="PBLspl:GEO004220" />
+				<subject qcode="PBLspl:GEO004180" />
+				<subject qcode="PBLspl:GEO004170" />
+				<subject qcode="PBLspl:GEO004240" />
+			</contentMeta>
+			<assert qcode="PBLorg:62840" uri="http://www.publicnow.com/">
+				<name>Public Technologies (PUBT)</name>
+				<type qcode="cptType:8" />
+			</assert>
+			<assert qcode="PBLorg:169898" uri="http://icelandseafood.com">
+				<name>Iceland Seafood International hf</name>
+				<organisationDetails>
+					<hasInstrument symbol="IS0000026961" symbolsrc="symSrc:PBL" market="ISIN" marketlabel="ISIN" marketlabelsrc="mktLblSrc:PBL" type="symType:ISIN" rank="0" />
+					<hasInstrument symbol="ICESEA" symbolsrc="symSrc:PBL" market="mic:XICE" marketlabel="Nasdaq Iceland" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="1" />
+					<hasInstrument symbol="ICESEA.XICE" symbolsrc="symSrc:PBL" market="mic:BOAT" marketlabel="Cinnober BOAT" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="254900CJS0OI5B8GO668" symbolsrc="symSrc:PBL" market="LEI" marketlabel="Legal Entity Identifier (LEI)" marketlabelsrc="mktLblSrc:PBL" type="symType:Custom" rank="0" />
+				</organisationDetails>
+				<type qcode="cptType:8" />
+				<sameAs qcode="P:4297172674" uri="https://permid.org/1-4297172674" />
+			</assert>
+			<contentSet>
+				<inlineXML contenttype="application/xhtml+html">
+					<html xmlns="http://www.w3.org/1999/xhtml">
+  <head>
+    <meta name="generator" content="HTML Tidy, see www.w3.org" />
+    <meta charset="utf-8" />
+    <title>
+      Iceland Seafood strengthens its presence in Argentina with the incorporation of two fishing vessels
+    </title>
+  </head>
+  <body>
+    <div dir="auto">
+      <div>
+        <div>
+          <ul>
+            <li>
+              <span>27/11/2026</span>
+            </li>
+          </ul>
+        </div>
+        <div>
+          <h4>
+            Iceland Seafood strengthens its presence in Argentina with the incorporation of two fishing vessels
+          </h4>
+        </div>
+        <div>
+          <p dir="auto">
+            The investment strengthens the Group's vertical integration in Argentina, securing long-term access to Argentine shrimp and connecting fishing, processing, and international markets.
+          </p>
+        </div>
+        <div>
+          <span>Share on:</span>
+        </div>
+      </div>
+      <div>
+        <div>
+          <div>
+            <p dir="auto">
+              <span>Iceland Seafood has strengthened its presence in Argentina through Thorpesca S.A.S., its local fishing company, by incorporating two freezer trawlers, Entrena Uno and Entrena Dos. The investment reinforces the Group's long-term commitment to the Argentine red shrimp sector and further integrates its supply chain, from fishing to processing, to international markets.</span>
+            </p>
+            <p dir="auto">
+              Through Thorpesca, established by Iceland Seafood Ibérica, the Group has acquired the two vessels from Food Arts S.A. together with the associated historical fishing rights. The transaction, completed in 2025, represents an important step in Iceland Seafood's strategy to secure reliable access to Argentine red shrimp and strengthen its vertical integration in the country.
+            </p>
+            <p dir="auto">
+              Both vessels are freezer trawlers dedicated to the harvesting and onboard freezing of Argentine red shrimp (Pleoticus muelleri), one of Argentina's most important seafood resources. The catch is processed and frozen on board, allowing the product to maintain its quality and traceability from the fishing grounds to the final customer.
+            </p>
+          </div>
+          <div>
+            <p dir="auto">
+              The incorporation of the vessels complements Iceland Seafood's existing activities in Argentina through Achernar, its shrimp processing and export operation based in Puerto Madryn, Chubut.
+            </p>
+          </div>
+          <div>
+            <p dir="auto">
+              The incorporation of the vessels complements Iceland Seafood's existing activities in Argentina through Achernar, its shrimp processing and export operation based in Puerto Madryn, Chubut.
+            </p>
+            <p dir="auto">
+              With operations spanning fishing, processing and international commercialisation, Iceland Seafood is strengthening its ability to manage the shrimp value chain locally while serving customers in key international markets.
+            </p>
+            <p dir="auto">
+              This investment represents an important milestone for Iceland Seafood in Argentina and strengthens our long-term commitment to the Argentine seafood industry. By combining our fishing operations through Thorpesca with Achernar's processing capabilities, we are strengthening our supply chain and our ability to deliver high-quality Argentine red shrimp to customers worldwide.
+            </p>
+            <p dir="auto">
+              The acquisition of Entrena Uno and Entrena Dos forms part of Iceland Seafood's broader strategy to build a resilient and integrated seafood value chain, while maintaining a strong focus on product quality, responsible sourcing, and long-term relationships with customers and partners.
+            </p>
+            <p dir="auto">
+              With this investment, Iceland Seafood continues to develop its presence in Argentina and reinforce the country's role within its international seafood business.
+            </p>
+          </div>
+        </div>
+        <div>
+          <span>Share on:</span>
+        </div>
+      </div>
+      <div>
+        <div>
+          <div>
+            <h4>
+              More news
+            </h4>
+          </div>
+          <div>
+            <span><a href="https://icelandseafood.com/newsroom">All news</a></span>
+          </div>
+        </div>
+        <div>
+          <div>
+            <h4>
+              <a href="https://icelandseafood.com/iceland-seafood-strengthens-its-presence-in-argentina-with-the-incorporation-of-two-fishing-vessels/">Iceland Seafood strengthens its presence in Argentina with the incorporation of two fishing vessels</a>
+            </h4>
+            <div>
+              <span>November 27, 2026</span>
+            </div>
+          </div>
+          <div>
+            <h4>
+              <a href="https://icelandseafood.com/iceland-seafood-international-hf-date-of-transaction-25-10-2026/">Iceland Seafood International hf: Date of transaction 25.10.2026</a>
+            </h4>
+            <div>
+              <span>November 25, 2026</span>
+            </div>
+          </div>
+          <div>
+            <h4>
+              <a href="https://icelandseafood.com/iceland-seafood-international-hf/">Iceland Seafood International hf</a>
+            </h4>
+            <div>
+              <span>November 25, 2026</span>
+            </div>
+          </div>
+        </div>
+        <div>
+          <span><a href="https://icelandseafood.com/iceland-seafood-international-hf-date-of-transaction-25-10-2026/">Prev</a></span><span><a href="https://icelandseafood.com/iceland-seafood-international-hf-date-of-transaction-25-10-2026/">Previous</a></span><span><a href="https://icelandseafood.com/iceland-seafood-international-hf-date-of-transaction-25-10-2026/">Iceland Seafood International hf: Date of transaction 25.10.2026</a></span>
+        </div>
+      </div>
+    </div>
+    <div id="public_attachments">
+      <p>
+        <strong>Attachments</strong>
+      </p>
+      <ul>
+        <li>
+          <a target="_blank" href="https://icelandseafood.com/iceland-seafood-strengthens-its-presence-in-argentina-with-the-incorporation-of-two-fishing-vessels/" alt="https://icelandseafood.com/iceland-seafood-strengthens-its-presence-in-argentina-with-the-incorporation-of-two-fishing-vessels/">Original document</a>
+        </li>
+        <li>
+          <a target="_blank" href="https://www.publicnow.com/view/2D6E5CAE6E6A68D06CE63A14964B506E87989884" alt="https://www.publicnow.com/view/2D6E5CAE6E6A68D06CE63A14964B506E87989884">Permalink</a>
+        </li>
+      </ul>
+    </div>
+    <div id="public_disclaimer">
+      <p>
+        <strong>Disclaimer</strong>
+      </p>
+      <p id="disclaimer_value">
+        Iceland Seafood International hf published this content on <strong>November 27, 2026</strong>, and is solely responsible for the information contained herein. Distributed via <a href="https://www.publicnow.com" target="_blank">Public Technologies (PUBT)</a>, unedited and unaltered, on <strong>November 27, 2026</strong> at <strong>11:31 UTC</strong>.
+      </p>
+    </div>
+  </body>
+</html>
+				</inlineXML>
+				<remoteContent href="https://icelandseafood.com/iceland-seafood-strengthens-its-presence-in-argentina-with-the-incorporation-of-two-fishing-vessels/" contenttype="text/html">
+					<altLoc type="locType:http" role="locRole:permalink">https://www.publicnow.com/view/2D6E5CAE6E6A68D06CE63A14964B506E87989884</altLoc>
+					<remoteContentExtProperty qcode="PBLorg:169898" rel="extCptRel:wasProvidedBy" />
+				</remoteContent>
+			</contentSet>
+		</newsItem>
+	</itemSet>
+</newsMessage>

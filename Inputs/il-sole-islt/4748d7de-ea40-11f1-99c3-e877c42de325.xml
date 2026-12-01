@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?><doc>
+<articolo>
+<titolazione>
+<titolo>
+<p>Le compagnie assicurative europee potrebbero affrontare un 2027 difficile -- Market Talk<chain/>
+</p>
+</titolo>
+</titolazione>
+<testo>
+<p> (Il Sole 24 Ore Radiocor) - Milano, <data>27 nov</data> - Nel 2027 le compagnie assicurative europee potrebbero trovarsi ad affrontare delle sfide, con le valutazioni relative ai massimi storici, secondo gli analisti di J.P. Morgan. </p>
+<p>Il settore ha registrato una performance superiore alla media nel 2026 nonostante la visione cauta di JPM, osservano gli analisti, con un forte rialzo delle valutazioni nella seconda metà dell’anno. </p>
+<p>Di conseguenza, le valutazioni sono ora elevate, ma le revisioni degli utili sono in ritardo e il contesto dei prezzi nel settore del ramo danni e nel settore della riassicurazione è sfavorevole, osservano gli analisti.</p>
+<p> JPM afferma che è difficile essere ottimisti riguardo alle compagnie assicurative in vista del 2027 e mantiene la propria posizione cauta. </p>
+<p>JPM privilegia i titoli del settore delle assicurazioni sulla vita, che potrebbero beneficiare di fattori di crescita strutturali. (michael.hennessey@wsj.com) </p>
+</testo>
+</articolo>
+<dbMetadata>
+<sys>
+<dbid>33</dbid>
+<loid>9.0.2133423400</loid>
+<uuid>4748d7de-ea40-11f1-99c3-e877c42de325</uuid>
+<path>/Radiocor/2026/11/27/Testi/DN20261127001196.xml/DN20261127001196@Radiocor-Agenzie-TRL.xml</path>
+<name>DN20261127001196@Radiocor-Agenzie-TRL.xml</name>
+<description/>
+<type>EOM::CompoundStory</type>
+<owner>SCHYAE99</owner>
+<creator>SCHYAE99</creator>
+<timeCreated>1795769721</timeCreated>
+<lastModifier>WEBPHI99</lastModifier>
+<timeModified>1795773464</timeModified>
+<locker>WEBPHI99</locker>
+<timeLocked>1795773363</timeLocked>
+<statusName>RCO-Articoli/Redazione_DJ</statusName>
+<statusIdentifier>RGB(255,0,0)</statusIdentifier>
+<size>2024</size>
+<updateCounter>74</updateCounter>
+<props>
+	<workFolder>/Radiocor-Agenzie/Dow Jones Radiocor</workFolder>
+	<productInfo>
+		<name>Radiocor-Agenzie</name>
+		<edition>TRL</edition>
+		<issueDate>20261127</issueDate>
+		<section/>
+	</productInfo>
+	<process>
+		<type>spelling</type>
+		<user>SCHYAE99</user>
+	</process>
+	<inherit>Radiocor-Agenzie</inherit>
+	<charsCount>964</charsCount>
+	<wordCount>146</wordCount>
+	<summary>(Il Sole 24 Ore Radiocor) - , 27 nov - Nel 2027 le compagnie assicurative europee potrebbero trovarsi ad affrontare delle sfide, con le valutazioni relative ai massimi storici, secondo gli analisti di J.P. Morgan.</summary>
+	<templateName>/SysConfig/Radiocor/Templates/Standard/Articolo.xml</templateName>
+	<title>(DJR) Le compagnie assicurative europee potrebbero affrontare un 2027 difficile -- Market Talk</title>
+</props>
+</sys>
+<Metadata>    <DowJonesMetadata>      <djn-mdata accession-number="20261127001196" brand="DJ" display-date="20261127T0823Z" hot="N" original-source="FW" page-citation="" retention="N" temp-perm="P">        <djn-coding>          <djn-industry>            <c>I/INS</c>          </djn-industry>          <djn-subject>            <c>N/BKG</c>            <c>N/CMDI</c>            <c>N/CMR</c>            <c>N/DJG</c>            <c>N/DJI</c>            <c>N/DJMS</c>            <c>N/DJN</c>            <c>N/DJRT</c>            <c>N/DN</c>            <c>N/EUCM</c>            <c>N/EWR</c>            <c>N/FXW</c>            <c>N/OSOV</c>            <c>N/WED</c>            <c>N/WER</c>            <c>N/ALMT</c>            <c>N/ANL</c>            <c>N/CAC</c>            <c>N/DJMT</c>            <c>N/DJWI</c>            <c>N/ENTR</c>            <c>N/ERP</c>            <c>N/STK</c>          </djn-subject>          <djn-market>            <c>M/FCL</c>            <c>M/NND</c>          </djn-market>          <djn-product>            <c>P/ACTW</c>            <c>P/AEQI</c>            <c>P/AFXI</c>            <c>P/BCL</c>            <c>P/E2LL</c>            <c>P/ENFN</c>            <c>P/LLM</c>            <c>P/MC1</c>            <c>P/MTFS</c>            <c>P/MTSN</c>            <c>P/PACT</c>            <c>P/PSH</c>            <c>P/RCC</c>            <c>P/WMMI</c>          </djn-product>          <djn-geo>            <c>R/EU</c>          </djn-geo>        </djn-coding>      </djn-mdata>    </DowJonesMetadata>    <General>      <DocCategory>Dow Jones Radiocor</DocCategory>      <DocKeywords>        <DocKeyword/>      </DocKeywords>      <DocDesk>Milano</DocDesk>      <DocTitle>Le compagnie assicurative europee potrebbero affrontare un 2027 difficile -- Market Talk</DocTitle>      <DocAuthor/>      <Custom_Source>RCO</Custom_Source>      <DocType>Take</DocType>      <fromMail/>      <Swing_Footer>PROD- 10:57 27/11</Swing_Footer>      <Publish>TRUE</Publish>      <Note/>      <ConvertToDigital/>    </General>    <PubInfo>      <PubData>        <BusinessUnit>Radiocor-Agenzie</BusinessUnit>        <DocTypology>Notiziario</DocTypology>        <Product>RCO</Product>        <ProgressiveNumber/>        <DateTimePublication/>        <DocDateEmbargo/>        <ClearEmbargo/>        <AlertInterval/>      </PubData>    </PubInfo>    <CogitoManagement>      <SendCogito>Si</SendCogito>      <ResetClassify>No</ResetClassify>      <IsClassified>Si</IsClassified>      <ArticleCreationDate/>      <ClassificationReviewed>false</ClassificationReviewed>    </CogitoManagement>    <TechnicalData>      <ReferenceDate>20261127</ReferenceDate>      <DocCreator>SCHYAE99</DocCreator>      <CreationDate>1795769721</CreationDate>      <DocLastModifier>WEBPHI99</DocLastModifier>      <LastModifiedDate>1795773459</LastModifiedDate>      <DocAbbreviation>DJR</DocAbbreviation>      <SwingModified>20261127</SwingModified>    </TechnicalData>    <ClassificationData>      <GlobalPrimaryArgument/>      <PrimaryArgument/>      <DocPeople/>      <DocCompanies cogito="OK" ranking="100">JP Morgan</DocCompanies>      <DocArgument cogito="APPROX" id="-1" ranking="26">performance</DocArgument>      <DocArgument cogito="APPROX" id="-1" ranking="28">contesto</DocArgument>      <DocArgument cogito="APPROX" id="-1" ranking="30">ufficio</DocArgument>      <DocArgument cogito="APPROX" id="-1" ranking="43">analista</DocArgument>      <DocArgument cogito="OK" id="-1" ranking="57">valutazione</DocArgument>      <DocArgument cogito="OK" id="-1" ranking="66">settore</DocArgument>      <DocArgument cogito="OK" id="-1" ranking="85">assicurazione</DocArgument>      <DocBrand/>      <DocProduct/>      <GeographicalPlaces/>      <ClassificationTypology/>      <Typologies/>      <IndustrialSectors/>      <Authors>        <Author>          <AuthorName/>          <AuthorFirstName/>          <AuthorLastName/>          <Signature/>          <Twitter/>          <Gender/>          <Known/>        </Author>      </Authors>      <ClassificationTag RANK="14" TYPE="ORGANIZATIONS" URL="jpm.html" WIKIID="" cogito="OK" ranking="59">JPM</ClassificationTag>      <ClassificationTag RANK="13" TYPE="CONCEPTS" URL="assicurazione-sulla-vita.html" WIKIID="" cogito="OK" ranking="69">assicurazione sulla vita</ClassificationTag>      <ClassificationTag RANK="12" TYPE="CONCEPTS" URL="riassicurazione.html" WIKIID="" cogito="OK" ranking="69">riassicurazione</ClassificationTag>      <ClassificationTag RANK="11" TYPE="CONCEPTS" URL="ramo-danni.html" WIKIID="" cogito="OK" ranking="72">ramo danni</ClassificationTag>      <ClassificationTag RANK="10" TYPE="CONCEPTS" URL="revisione.html" WIKIID="" cogito="OK" ranking="75">revisione</ClassificationTag>      <ClassificationTag RANK="9" TYPE="CONCEPTS" URL="titolo.html" WIKIID="" cogito="OK" ranking="99">titolo</ClassificationTag>      <ClassificationTag RANK="8" TYPE="ORGANIZATIONS" URL="jp-morgan.html" WIKIID="Q192314" cogito="OK" ranking="120">JP Morgan</ClassificationTag>      <ClassificationTag RANK="7" TYPE="CONCEPTS" URL="performance.html" WIKIID="" cogito="OK" ranking="135">performance</ClassificationTag>      <ClassificationTag RANK="6" TYPE="CONCEPTS" URL="contesto.html" WIKIID="" cogito="OK" ranking="147">contesto</ClassificationTag>      <ClassificationTag RANK="5" TYPE="CONCEPTS" URL="ufficio.html" WIKIID="" cogito="OK" ranking="157">ufficio</ClassificationTag>      <ClassificationTag RANK="4" TYPE="CONCEPTS" URL="analista.html" WIKIID="" cogito="OK" ranking="225">analista</ClassificationTag>      <ClassificationTag RANK="3" TYPE="CONCEPTS" URL="valutazione.html" WIKIID="" cogito="OK" ranking="297">valutazione</ClassificationTag>      <ClassificationTag RANK="2" TYPE="CONCEPTS" URL="settore.html" WIKIID="" cogito="OK" ranking="342">settore</ClassificationTag>      <ClassificationTag RANK="1" TYPE="CONCEPTS" URL="assicurazione.html" WIKIID="" cogito="OK" ranking="443">assicurazione</ClassificationTag>      <Topic/>      <StrumentiFinanziari>        <Societa>          <descrizione/>          <codice/>          <strumento>            <descrizioneStrumento/>            <codice/>          </strumento>        </Societa>      </StrumentiFinanziari>    </ClassificationData>    <DescriptiveMetadata>      <IndustrialSectors/>      <DocPeople/>      <GeographicalPlaces/>      <Category/>      <Concept>assicurazione</Concept>      <Concept>settore</Concept>      <Concept>valutazione</Concept>      <Concept>analista</Concept>      <Concept>ufficio</Concept>      <Concept>contesto</Concept>      <Concept>performance</Concept>      <Concept>titolo</Concept>      <Concept>revisione</Concept>      <Concept>ramo_danni</Concept>      <Concept>riassicurazione</Concept>      <Concept>assicurazione_sulla_vita</Concept>    </DescriptiveMetadata>  <DateTimeSent>20261127105745</DateTimeSent>
+</Metadata>
+</dbMetadata>
+</doc>

@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?><doc>
+<articolo>
+<titolazione>
+<titolo>
+<p>La generazione di flusso di cassa libero di Serica Energy sostiene la crescita -- Market Talk<chain/>
+</p>
+</titolo>
+</titolazione>
+<testo>
+<p> (Il Sole 24 Ore Radiocor) - Milano, <data>27 nov</data> - Le prospettive positive di Serica Energy sono sostenute da una forte generazione di flusso di cassa libero, dal miglioramento delle prestazioni operative e da un interessante portafoglio di investimenti organici, scrive James Carmichael di Berenberg. </p>
+<p>La generazione di liquidità rafforzerà il bilancio e darà alla società la flessibilità necessaria per perseguire operazioni nel Regno Unito e all’estero, afferma.</p>
+<p> La banca alza la sua stima di produzione per il 2027 a circa 45.000 barili equivalenti di petrolio al giorno, il che rappresenterebbe una crescita del 14% su base annua. </p>
+<p>La produzione di Serica crescerà poi fino a raggiungere i 50.000 barili equivalenti di petrolio al giorno nel 2028, afferma l’analista. (adam.whittaker@wsj.com) </p>
+</testo>
+</articolo>
+<dbMetadata>
+<sys>
+<dbid>33</dbid>
+<loid>9.0.2133417774</loid>
+<uuid>2afed962-ea3f-11f1-99c3-e877c42de325</uuid>
+<path>/Radiocor/2026/11/27/Testi/DN20261127001168.xml/DN20261127001168@Radiocor-Agenzie-TRL.xml</path>
+<name>DN20261127001168@Radiocor-Agenzie-TRL.xml</name>
+<description/>
+<type>EOM::CompoundStory</type>
+<owner>SCHYAE99</owner>
+<creator>SCHYAE99</creator>
+<timeCreated>1795769245</timeCreated>
+<lastModifier>OBRHEA99</lastModifier>
+<timeModified>1795770402</timeModified>
+<locker/>
+<timeLocked>1795770402</timeLocked>
+<statusName>RCO-Articoli/Redazione_DJ</statusName>
+<statusIdentifier>RGB(255,0,0)</statusIdentifier>
+<size>1880</size>
+<updateCounter>56</updateCounter>
+<props>
+	<workFolder>/Radiocor-Agenzie/Dow Jones Radiocor</workFolder>
+	<productInfo>
+		<name>Radiocor-Agenzie</name>
+		<edition>TRL</edition>
+		<issueDate>20261127</issueDate>
+		<section/>
+	</productInfo>
+	<process>
+		<type>spelling</type>
+		<user>SCHYAE99</user>
+	</process>
+	<inherit>Radiocor-Agenzie</inherit>
+	
+	
+	
+	
+	
+<charsCount>818</charsCount>
+<wordCount>126</wordCount>
+<summary>(Il Sole 24 Ore Radiocor) - , 27 nov - Le prospettive positive di Serica Energy sono sostenute da una forte generazione di flusso di cassa libero, dal miglioramento delle prestazioni operative e da un interessante portafoglio di investimenti organici, scrive James Carmichael di Berenberg.</summary>
+<templateName>/SysConfig/Radiocor/Templates/Standard/Articolo.xml</templateName>
+<title>(DJR) La generazione di flusso di cassa libero di Serica Energy sostiene la crescita -- Market Talk</title>
+</props>
+</sys>
+<Metadata>    <DowJonesMetadata>      <djn-mdata accession-number="20261127001168" brand="DJ" display-date="20261127T0817Z" hot="N" original-source="NRG" page-citation="" retention="N" temp-perm="P">        <djn-coding>          <djn-company>            <c>SER.LN</c>          </djn-company>          <djn-isin>            <c>GB00B0CY5V57</c>          </djn-isin>          <djn-industry>            <c>I/FSL</c>            <c>I/OIS</c>          </djn-industry>          <djn-page>            <c>5015</c>            <c>8764</c>          </djn-page>          <djn-subject>            <c>N/DJG</c>            <c>N/DJGP</c>            <c>N/DJI</c>            <c>N/DJN</c>            <c>N/DJRT</c>            <c>N/DN</c>            <c>N/DOI</c>            <c>N/ECR</c>            <c>N/FNVW</c>            <c>N/IPR</c>            <c>N/MADN</c>            <c>N/NRG</c>            <c>N/OSOV</c>            <c>N/UKMR</c>            <c>N/WED</c>            <c>N/WER</c>            <c>N/ALMT</c>            <c>N/ANL</c>            <c>N/CMKT</c>            <c>N/CNW</c>            <c>N/DJMT</c>            <c>N/DJWI</c>            <c>N/EGY</c>            <c>N/ENTR</c>            <c>N/ENY</c>            <c>N/MKT</c>            <c>N/PET</c>            <c>N/SMC</c>            <c>N/STK</c>          </djn-subject>          <djn-market>            <c>M/ENE</c>            <c>M/NND</c>          </djn-market>          <djn-product>            <c>P/ABO</c>            <c>P/ACTW</c>            <c>P/AENE</c>            <c>P/AEQI</c>            <c>P/BCL</c>            <c>P/DJCE</c>            <c>P/E2LL</c>            <c>P/ENFN</c>            <c>P/EQE</c>            <c>P/FNVW</c>            <c>P/LLM</c>            <c>P/MAAD</c>            <c>P/MC1</c>            <c>P/MCT</c>            <c>P/MTEN</c>            <c>P/MTES</c>            <c>P/MTSN</c>            <c>P/NIP</c>            <c>P/NRG</c>            <c>P/PACT</c>            <c>P/PSH</c>            <c>P/RCC</c>            <c>P/SGN</c>            <c>P/UKMC</c>            <c>P/WMMI</c>          </djn-product>          <djn-geo>            <c>R/EU</c>            <c>R/UK</c>            <c>R/WEU</c>          </djn-geo>        </djn-coding>      </djn-mdata>    </DowJonesMetadata>    <General>      <DocKeywords/>      <DocDesk>Milano</DocDesk>      <DocTitle>La generazione di flusso di cassa libero di Serica Energy sostiene la crescita -- Market Talk</DocTitle>      <DocAuthor/>      <Custom_Source>RCO</Custom_Source>      <DocType>Take</DocType>      <fromMail/>      <Swing_Footer>PROD- 09:48 27/11</Swing_Footer>      <Publish>TRUE</Publish>      <Note/>      <ConvertToDigital/>      <DocCategory>Dow Jones Radiocor</DocCategory>    </General>    <PubInfo>      <PubData>        <BusinessUnit>Radiocor-Agenzie</BusinessUnit>        <DocTypology>Notiziario</DocTypology>        <Product>RCO</Product>        <ProgressiveNumber/>        <DateTimePublication/>        <DocDateEmbargo/>        <ClearEmbargo/>        <AlertInterval/>      </PubData>    </PubInfo>    <CogitoManagement>      <SendCogito>Si</SendCogito>      <ResetClassify>No</ResetClassify>      <IsClassified>Si</IsClassified>      <ArticleCreationDate/>      <ClassificationReviewed>false</ClassificationReviewed>    </CogitoManagement>    <TechnicalData>      <ReferenceDate>20261127</ReferenceDate>      <DocCreator>SCHYAE99</DocCreator>      <CreationDate>1795769245</CreationDate>      <DocLastModifier>SCHYAE99</DocLastModifier>      <LastModifiedDate>1795769322</LastModifiedDate>      <DocAbbreviation>DJR</DocAbbreviation>      <SwingModified>20261127</SwingModified>    </TechnicalData>    <ClassificationData>      <GlobalPrimaryArgument/>      <PrimaryArgument RANK="100">Economia, imprese e finanza/Economia/Macroeconomia/Indicatore economico/Produzione industriale</PrimaryArgument>      <PrimaryArgument RANK="75">Economia, imprese e finanza/Economia/Macroeconomia/Indicatore economico</PrimaryArgument>      <DocPeople/>      <DocCompanies cogito="OK" ranking="100">Energy</DocCompanies>      <DocArgument cogito="APPROX" id="-1" ranking="34">banca</DocArgument>      <DocArgument cogito="APPROX" id="-1" ranking="35">stima</DocArgument>      <DocArgument cogito="APPROX" id="-1" ranking="48">produzione</DocArgument>      <DocArgument cogito="APPROX" id="-1" ranking="50">sviluppo</DocArgument>      <DocArgument cogito="OK" id="-1" ranking="68">cash flow</DocArgument>      <DocArgument cogito="OK" id="-1" ranking="85">generazione</DocArgument>      <DocBrand/>      <DocProduct/>      <GeographicalPlaces cogito="OK" ranking="80">Europa/Regno Unito</GeographicalPlaces>      <ClassificationTypology/>      <Typologies/>      <IndustrialSectors/>      <Authors>        <Author>          <AuthorName/>          <AuthorFirstName/>          <AuthorLastName/>          <Signature/>          <Twitter/>          <Gender/>          <Known/>        </Author>      </Authors>      <ClassificationTag RANK="14" TYPE="PLACES" URL="regno-unito.html" WIKIID="Q145" cogito="APPROX" ranking="50">Regno Unito</ClassificationTag>      <ClassificationTag RANK="13" TYPE="CONCEPTS" URL="impresa.html" WIKIID="" cogito="OK" ranking="68">impresa</ClassificationTag>      <ClassificationTag RANK="12" TYPE="CONCEPTS" URL="liquidita.html" WIKIID="" cogito="OK" ranking="69">liquidità</ClassificationTag>      <ClassificationTag RANK="11" TYPE="CONCEPTS" URL="punto-di-vista.html" WIKIID="" cogito="OK" ranking="75">punto di vista</ClassificationTag>      <ClassificationTag RANK="10" TYPE="CONCEPTS" URL="flessibilita.html" WIKIID="" cogito="OK" ranking="77">flessibilità</ClassificationTag>      <ClassificationTag RANK="9" TYPE="CONCEPTS" URL="bilancio.html" WIKIID="" cogito="OK" ranking="79">bilancio</ClassificationTag>      <ClassificationTag RANK="8" TYPE="CONCEPTS" URL="festivita.html" WIKIID="" cogito="OK" ranking="97">festività</ClassificationTag>      <ClassificationTag RANK="7" TYPE="CONCEPTS" URL="petrolio.html" WIKIID="" cogito="OK" ranking="98">petrolio</ClassificationTag>      <ClassificationTag RANK="6" TYPE="CONCEPTS" URL="banca.html" WIKIID="" cogito="OK" ranking="156">banca</ClassificationTag>      <ClassificationTag RANK="5" TYPE="CONCEPTS" URL="stima.html" WIKIID="" cogito="OK" ranking="163">stima</ClassificationTag>      <ClassificationTag RANK="4" TYPE="CONCEPTS" URL="produzione.html" WIKIID="" cogito="OK" ranking="220">produzione</ClassificationTag>      <ClassificationTag RANK="3" TYPE="CONCEPTS" URL="sviluppo.html" WIKIID="" cogito="OK" ranking="229">sviluppo</ClassificationTag>      <ClassificationTag RANK="2" TYPE="CONCEPTS" URL="cash-flow.html" WIKIID="" cogito="OK" ranking="311">cash flow</ClassificationTag>      <ClassificationTag RANK="1" TYPE="CONCEPTS" URL="generazione.html" WIKIID="" cogito="OK" ranking="391">generazione</ClassificationTag>      <Topic/>      <StrumentiFinanziari>        <Societa>          <descrizione>Energy</descrizione>          <codice>10702</codice>          <strumento>            <descrizioneStrumento>ENY.MI</descrizioneStrumento>            <codice>IT0005500712</codice>          </strumento>        </Societa>      </StrumentiFinanziari>    </ClassificationData>    <DescriptiveMetadata>      <IndustrialSectors/>      <DocPeople/>      <GeographicalPlaces>Europa</GeographicalPlaces>      <GeographicalPlaces>Regno_Unito</GeographicalPlaces>      <DocCompanies>ENERGY</DocCompanies>      <Concept>generazione</Concept>      <Concept>cash_flow</Concept>      <Concept>sviluppo</Concept>      <Concept>produzione</Concept>      <Concept>stima</Concept>      <Concept>banca</Concept>      <Concept>petrolio</Concept>      <Concept>festivita</Concept>      <Concept>bilancio</Concept>      <Concept>flessibilita</Concept>      <Concept>punto_di_vista</Concept>      <Concept>liquidita</Concept>      <Concept>impresa</Concept>      <Category>ECONOMIA</Category>      <Category>INDICATORI_ECONOMICI</Category>      <Category>PRODUZIONE</Category>      <Category>CONGIUNTURA</Category>      <Category>PRODUZIONE_INDUSTRIALE</Category>    </DescriptiveMetadata>  <DateTimeSent>20261127100643</DateTimeSent>
+</Metadata>
+</dbMetadata>
+</doc>

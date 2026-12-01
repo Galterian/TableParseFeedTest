@@ -1,0 +1,784 @@
+[
+  {
+    "id": "ucpp-edc43091-4614-41c3-b232-734f49460aa4",
+    "file_id": "20261127134502-4308802.xml",
+    "file_path": "bnl_ftppull/20261127/20261127134502-4308802_1251469108747.xml",
+    "feed_type": "collector-sftp",
+    "date_created": "2026-11-27T12:51:46.935224Z",
+    "date_started_initial_processing": "2026-11-27T12:51:46.940893Z",
+    "date_started_most_recent_processing": "2026-11-27T12:51:46.940893Z",
+    "date_completed_processing": "2026-11-27T12:51:47.145409Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T12:51:47.145409Z",
+    "published_contents": [
+      {
+        "id": "bnl_ftppull/20261127/rtns_20261127134502-4308802_125146980966.txt",
+        "headline": "Studie/Fehlendes Kapital ist nicht Grund f\u00fcr fehlende Innovation in Europa",
+        "codes": "",
+        "file_alpha": "BNL5521",
+        "publisher": "uk",
+        "routing": "UCPP_EU7",
+        "publication_status": 1
+      },
+      {
+        "id": "bnl_ftppull/20261127/20261127134502-4308802_125146974555.txt",
+        "headline": "Studie/Fehlendes Kapital ist nicht Grund f\u00fcr fehlende Innovation in Europa",
+        "codes": "F/GRUSEL=\"EUR\" A/90806 O/DJGE N/DJGE N/GERM N/NENG N/BNL F/PROVIDER=\"DJG\" F/RT=\"2026-11-27T12:51:46.910911Z\" F/PT=\"2026-11-27T12:51:46.972486Z\" F/UN=UCPPBNL P/NONP P/UCPI F/UCPPID=\"edc43091-4614-41c3-b232-734f49460aa4\"",
+        "file_alpha": "BNL5522",
+        "publisher": "pubs",
+        "routing": "PRPRODUCTPUB NDF",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "bnl_ftppull",
+    "manifest_id": "bnl_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 61,
+    "saved_as": "20261127134502-4308802.xml"
+  },
+  {
+    "id": "ucpp-1df25124-36e1-4da1-b793-aaa00fb2e154",
+    "file_id": "20261127134502-4308801.xml",
+    "file_path": "bnl_ftppull/20261127/20261127134502-4308801_1251469076602.xml",
+    "feed_type": "collector-sftp",
+    "date_created": "2026-11-27T12:51:46.935304Z",
+    "date_started_initial_processing": "2026-11-27T12:51:46.940886Z",
+    "date_started_most_recent_processing": "2026-11-27T12:51:46.940886Z",
+    "date_completed_processing": "2026-11-27T12:51:47.138137Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T12:51:47.138137Z",
+    "published_contents": [
+      {
+        "id": "bnl_ftppull/20261127/rtns_20261127134502-4308801_125146976274.txt",
+        "headline": "EU-Kommission will Sicherheitspaket f\u00fcr Energieversorgung vorlegen",
+        "codes": "",
+        "file_alpha": "BNL5519",
+        "publisher": "uk",
+        "routing": "UCPP_EU7",
+        "publication_status": 1
+      },
+      {
+        "id": "bnl_ftppull/20261127/20261127134502-4308801_125146974464.txt",
+        "headline": "EU-Kommission will Sicherheitspaket f\u00fcr Energieversorgung vorlegen",
+        "codes": "F/GRUSEL=\"EUR\" A/90806 O/DJGE N/DJGE N/GERM N/NENG N/BNL F/PROVIDER=\"DJG\" F/RT=\"2026-11-27T12:51:46.908582Z\" F/PT=\"2026-11-27T12:51:46.971976Z\" F/UN=UCPPBNL P/NONP P/UCPI F/UCPPID=\"1df25124-36e1-4da1-b793-aaa00fb2e154\"",
+        "file_alpha": "BNL5520",
+        "publisher": "pubs",
+        "routing": "PRPRODUCTPUB NDF",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "bnl_ftppull",
+    "manifest_id": "bnl_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 62,
+    "saved_as": "20261127134502-4308801.xml"
+  },
+  {
+    "id": "ucpp-77ee9aec-caf5-4c75-a438-3378c8f86160",
+    "file_id": "20261127133002-4308799.xml",
+    "file_path": "bnl_ftppull/20261127/20261127133002-4308799_1236493972795.xml",
+    "feed_type": "collector-sftp",
+    "date_created": "2026-11-27T12:36:49.400329Z",
+    "date_started_initial_processing": "2026-11-27T12:36:49.406552Z",
+    "date_started_most_recent_processing": "2026-11-27T12:36:49.406552Z",
+    "date_completed_processing": "2026-11-27T12:36:49.573776Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T12:36:49.573776Z",
+    "published_contents": [
+      {
+        "id": "bnl_ftppull/20261127/rtns_20261127133002-4308799_123649459356.txt",
+        "headline": "Grenze zu Myanmar/Thailand besorgt \u00fcber Umweltverschmutzung durch Bergbau",
+        "codes": "",
+        "file_alpha": "BNL5823",
+        "publisher": "uk",
+        "routing": "UCPP_EU5",
+        "publication_status": 1
+      },
+      {
+        "id": "bnl_ftppull/20261127/20261127133002-4308799_123649448275.txt",
+        "headline": "Grenze zu Myanmar/Thailand besorgt \u00fcber Umweltverschmutzung durch Bergbau",
+        "codes": "F/GRUSEL=\"NE\" A/90848 A/90131 O/DJGE N/DJGE N/GERM N/NENG N/BNL F/PROVIDER=\"DJG\" F/RT=\"2026-11-27T12:36:49.397286Z\" F/PT=\"2026-11-27T12:36:49.446822Z\" F/UN=UCPPBNL P/NONP P/UCPI F/UCPPID=\"77ee9aec-caf5-4c75-a438-3378c8f86160\"",
+        "file_alpha": "BNL5824",
+        "publisher": "pubs",
+        "routing": "PRPRODUCTPUB NDF",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "bnl_ftppull",
+    "manifest_id": "bnl_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 49,
+    "saved_as": "20261127133002-4308799.xml"
+  },
+  {
+    "id": "ucpp-69db4f3d-9b50-453f-a002-7579f99f718c",
+    "file_id": "20261127132503-4308798.xml",
+    "file_path": "bnl_ftppull/20261127/20261127132503-4308798_1236493970149.xml",
+    "feed_type": "collector-sftp",
+    "date_created": "2026-11-27T12:36:49.400116Z",
+    "date_started_initial_processing": "2026-11-27T12:36:49.405897Z",
+    "date_started_most_recent_processing": "2026-11-27T12:36:49.405897Z",
+    "date_completed_processing": "2026-11-27T12:36:49.579134Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T12:36:49.579134Z",
+    "published_contents": [
+      {
+        "id": "bnl_ftppull/20261127/rtns_20261127132503-4308798_123649457874.txt",
+        "headline": "Niedersachen/Gewinne der Landwirte sinken sp\u00fcrbar",
+        "codes": "",
+        "file_alpha": "BNL6305",
+        "publisher": "uk",
+        "routing": "UCPP_EU6",
+        "publication_status": 1
+      },
+      {
+        "id": "bnl_ftppull/20261127/20261127132503-4308798_123649446027.txt",
+        "headline": "Niedersachen/Gewinne der Landwirte sinken sp\u00fcrbar",
+        "codes": "F/GRUSEL=\"VUF\" A/90840 A/90106 N/DJGA A/90114 A/90846 A/90838 A/90844 A/90117 A/90845 A/90847 N/DJGR O/DJGE N/DJGE N/GERM N/NENG N/BNL F/PROVIDER=\"DJG\" F/RT=\"2026-11-27T12:36:49.397019Z\" F/PT=\"2026-11-27T12:36:49.444484Z\" F/UN=UCPPBNL P/NONP P/UCPI F/UCPPID=\"69db4f3d-9b50-453f-a002-7579f99f718c\"",
+        "file_alpha": "BNL6306",
+        "publisher": "pubs",
+        "routing": "PRPRODUCTPUB NDF",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "bnl_ftppull",
+    "manifest_id": "bnl_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 47,
+    "saved_as": "20261127132503-4308798.xml"
+  },
+  {
+    "id": "ucpp-11a772b7-3a91-4149-a277-e4952bb3cadd",
+    "file_id": "20261127132503-4308797.xml",
+    "file_path": "bnl_ftppull/20261127/20261127132503-4308797_1236493969017.xml",
+    "feed_type": "collector-sftp",
+    "date_created": "2026-11-27T12:36:49.400108Z",
+    "date_started_initial_processing": "2026-11-27T12:36:49.405896Z",
+    "date_started_most_recent_processing": "2026-11-27T12:36:49.405896Z",
+    "date_completed_processing": "2026-11-27T12:36:49.555089Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T12:36:49.555089Z",
+    "published_contents": [
+      {
+        "id": "bnl_ftppull/20261127/rtns_20261127132503-4308797_123649451635.txt",
+        "headline": "Niedersachen/Gewinne der Landwirte sinken sp\u00fcrbar",
+        "codes": "",
+        "file_alpha": "BNL6303",
+        "publisher": "uk",
+        "routing": "UCPP_EU1",
+        "publication_status": 1
+      },
+      {
+        "id": "bnl_ftppull/20261127/20261127132503-4308797_123649443577.txt",
+        "headline": "Niedersachen/Gewinne der Landwirte sinken sp\u00fcrbar",
+        "codes": "F/GRUSEL=\"GUF\" A/90837 A/90114 A/90115 A/90106 N/DJGA A/90839 A/90824 O/DJGE N/DJGE N/GERM N/NENG N/BNL F/PROVIDER=\"DJG\" F/RT=\"2026-11-27T12:36:49.396916Z\" F/PT=\"2026-11-27T12:36:49.442066Z\" F/UN=UCPPBNL P/NONP P/UCPI F/UCPPID=\"11a772b7-3a91-4149-a277-e4952bb3cadd\"",
+        "file_alpha": "BNL6304",
+        "publisher": "pubs",
+        "routing": "PRPRODUCTPUB NDF",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "bnl_ftppull",
+    "manifest_id": "bnl_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 45,
+    "saved_as": "20261127132503-4308797.xml"
+  },
+  {
+    "id": "ucpp-b46322de-0baf-49be-926d-18af391e2e05",
+    "file_id": "20261127133002-4308800.xml",
+    "file_path": "bnl_ftppull/20261127/20261127133002-4308800_1236493973571.xml",
+    "feed_type": "collector-sftp",
+    "date_created": "2026-11-27T12:36:49.400096Z",
+    "date_started_initial_processing": "2026-11-27T12:36:49.405936Z",
+    "date_started_most_recent_processing": "2026-11-27T12:36:49.405936Z",
+    "date_completed_processing": "2026-11-27T12:36:49.569519Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T12:36:49.569519Z",
+    "published_contents": [
+      {
+        "id": "bnl_ftppull/20261127/rtns_20261127133002-4308800_123649446573.txt",
+        "headline": "Grenze zu Myanmar/Thailand besorgt \u00fcber Umweltverschmutzung durch Bergbau",
+        "codes": "",
+        "file_alpha": "BNL5517",
+        "publisher": "uk",
+        "routing": "UCPP_EU4",
+        "publication_status": 1
+      },
+      {
+        "id": "bnl_ftppull/20261127/20261127133002-4308800_123649443203.txt",
+        "headline": "Grenze zu Myanmar/Thailand besorgt \u00fcber Umweltverschmutzung durch Bergbau",
+        "codes": "F/GRUSEL=\"NEM\" O/DJGE N/DJGE N/GERM N/NENG N/BNL F/PROVIDER=\"DJG\" F/RT=\"2026-11-27T12:36:49.397361Z\" F/PT=\"2026-11-27T12:36:49.437917Z\" F/UN=UCPPBNL P/NONP P/UCPI F/UCPPID=\"b46322de-0baf-49be-926d-18af391e2e05\"",
+        "file_alpha": "BNL5518",
+        "publisher": "pubs",
+        "routing": "PRPRODUCTPUB NDF",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "bnl_ftppull",
+    "manifest_id": "bnl_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 40,
+    "saved_as": "20261127133002-4308800.xml"
+  },
+  {
+    "id": "ucpp-119af8a8-3e3b-4ee7-b758-a769f0f9c829",
+    "file_id": "20261127130604-4308795.xml",
+    "file_path": "bnl_ftppull/20261127/20261127130604-4308795_1216471802516.xml",
+    "feed_type": "collector-sftp",
+    "date_created": "2026-11-27T12:16:47.183370Z",
+    "date_started_initial_processing": "2026-11-27T12:16:47.189025Z",
+    "date_started_most_recent_processing": "2026-11-27T12:16:47.189025Z",
+    "date_completed_processing": "2026-11-27T12:16:47.323821Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T12:16:47.323821Z",
+    "published_contents": [
+      {
+        "id": "bnl_ftppull/20261127/rtns_20261127130604-4308795_121647227130.txt",
+        "headline": "22. Sanktionspaket der EU/WVMetalle warnt vor Gef\u00e4hrdung der Produktion",
+        "codes": "",
+        "file_alpha": "BNL5821",
+        "publisher": "uk",
+        "routing": "UCPP_EU6",
+        "publication_status": 1
+      },
+      {
+        "id": "bnl_ftppull/20261127/20261127130604-4308795_121647221897.txt",
+        "headline": "22. Sanktionspaket der EU/WVMetalle warnt vor Gef\u00e4hrdung der Produktion",
+        "codes": "F/GRUSEL=\"NE\" A/90848 A/90131 O/DJGE N/DJGE N/GERM N/NENG N/BNL F/PROVIDER=\"DJG\" F/RT=\"2026-11-27T12:16:47.180266Z\" F/PT=\"2026-11-27T12:16:47.220365Z\" F/UN=UCPPBNL P/NONP P/UCPI F/UCPPID=\"119af8a8-3e3b-4ee7-b758-a769f0f9c829\"",
+        "file_alpha": "BNL5822",
+        "publisher": "pubs",
+        "routing": "PRPRODUCTPUB NDF",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "bnl_ftppull",
+    "manifest_id": "bnl_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 40,
+    "saved_as": "20261127130604-4308795.xml"
+  },
+  {
+    "id": "ucpp-c6af4d45-69af-44ac-b265-690f4a1a9a8d",
+    "file_id": "20261127130604-4308796.xml",
+    "file_path": "bnl_ftppull/20261127/20261127130604-4308796_1216471803811.xml",
+    "feed_type": "collector-sftp",
+    "date_created": "2026-11-27T12:16:47.183302Z",
+    "date_started_initial_processing": "2026-11-27T12:16:47.189258Z",
+    "date_started_most_recent_processing": "2026-11-27T12:16:47.189258Z",
+    "date_completed_processing": "2026-11-27T12:16:47.325582Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T12:16:47.325582Z",
+    "published_contents": [
+      {
+        "id": "bnl_ftppull/20261127/rtns_20261127130604-4308796_121647231884.txt",
+        "headline": "22. Sanktionspaket der EU/WVMetalle warnt vor Gef\u00e4hrdung der Produktion",
+        "codes": "",
+        "file_alpha": "BNL6403",
+        "publisher": "uk",
+        "routing": "UCPP_EU2",
+        "publication_status": 1
+      },
+      {
+        "id": "bnl_ftppull/20261127/20261127130604-4308796_121647223985.txt",
+        "headline": "22. Sanktionspaket der EU/WVMetalle warnt vor Gef\u00e4hrdung der Produktion",
+        "codes": "F/GRUSEL=\"NEM\" O/DJGE N/DJGE N/GERM N/NENG N/BNL F/PROVIDER=\"DJG\" F/RT=\"2026-11-27T12:16:47.180385Z\" F/PT=\"2026-11-27T12:16:47.222518Z\" F/UN=UCPPBNL P/NONP P/UCPI F/UCPPID=\"c6af4d45-69af-44ac-b265-690f4a1a9a8d\"",
+        "file_alpha": "BNL6404",
+        "publisher": "pubs",
+        "routing": "PRPRODUCTPUB NDF",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "bnl_ftppull",
+    "manifest_id": "bnl_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 42,
+    "saved_as": "20261127130604-4308796.xml"
+  },
+  {
+    "id": "ucpp-6d6e8e25-00fb-4219-9e42-f6a4647a8ebf",
+    "file_id": "20261127130002-4308794.xml",
+    "file_path": "bnl_ftppull/20261127/20261127130002-4308794_1206483562171.xml",
+    "feed_type": "collector-sftp",
+    "date_created": "2026-11-27T12:06:48.359423Z",
+    "date_started_initial_processing": "2026-11-27T12:06:48.365016Z",
+    "date_started_most_recent_processing": "2026-11-27T12:06:48.365016Z",
+    "date_completed_processing": "2026-11-27T12:06:48.938404Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T12:06:48.938404Z",
+    "published_contents": [
+      {
+        "id": "bnl_ftppull/20261127/rtns_20261127130002-4308794_120648430273.txt",
+        "headline": "Ergebnisloses Treffen/EU-Haushaltsverhandlungen zwischen Zuversicht und Zweifel",
+        "codes": "",
+        "file_alpha": "BNL6401",
+        "publisher": "uk",
+        "routing": "UCPP_EU6",
+        "publication_status": 1
+      },
+      {
+        "id": "bnl_ftppull/20261127/20261127130002-4308794_120648422943.txt",
+        "headline": "Ergebnisloses Treffen/EU-Haushaltsverhandlungen zwischen Zuversicht und Zweifel",
+        "codes": "F/GRUSEL=\"VUF\" A/90840 A/90106 N/DJGA A/90114 A/90846 A/90838 A/90844 A/90117 A/90845 A/90847 N/DJGR O/DJGE N/DJGE N/GERM N/NENG N/BNL F/PROVIDER=\"DJG\" F/RT=\"2026-11-27T12:06:48.356221Z\" F/PT=\"2026-11-27T12:06:48.421467Z\" F/UN=UCPPBNL P/NONP P/UCPI F/UCPPID=\"6d6e8e25-00fb-4219-9e42-f6a4647a8ebf\"",
+        "file_alpha": "BNL6402",
+        "publisher": "pubs",
+        "routing": "PRPRODUCTPUB NDF",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "bnl_ftppull",
+    "manifest_id": "bnl_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 65,
+    "saved_as": "20261127130002-4308794.xml"
+  },
+  {
+    "id": "ucpp-546ce4fb-4c5d-407d-b311-71c7b05b953b",
+    "file_id": "20261127130002-4308793.xml",
+    "file_path": "bnl_ftppull/20261127/20261127130002-4308793_1206483561248.xml",
+    "feed_type": "collector-sftp",
+    "date_created": "2026-11-27T12:06:48.359490Z",
+    "date_started_initial_processing": "2026-11-27T12:06:48.365249Z",
+    "date_started_most_recent_processing": "2026-11-27T12:06:48.365249Z",
+    "date_completed_processing": "2026-11-27T12:06:48.936506Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T12:06:48.936506Z",
+    "published_contents": [
+      {
+        "id": "bnl_ftppull/20261127/rtns_20261127130002-4308793_120648428122.txt",
+        "headline": "Ergebnisloses Treffen/EU-Haushaltsverhandlungen zwischen Zuversicht und Zweifel",
+        "codes": "",
+        "file_alpha": "BNL6205",
+        "publisher": "uk",
+        "routing": "UCPP_EU4",
+        "publication_status": 1
+      },
+      {
+        "id": "bnl_ftppull/20261127/20261127130002-4308793_120648428754.txt",
+        "headline": "Ergebnisloses Treffen/EU-Haushaltsverhandlungen zwischen Zuversicht und Zweifel",
+        "codes": "F/GRUSEL=\"GUF\" A/90837 A/90114 A/90115 A/90106 N/DJGA A/90839 A/90824 O/DJGE N/DJGE N/GERM N/NENG N/BNL F/PROVIDER=\"DJG\" F/RT=\"2026-11-27T12:06:48.356139Z\" F/PT=\"2026-11-27T12:06:48.423389Z\" F/UN=UCPPBNL P/NONP P/UCPI F/UCPPID=\"546ce4fb-4c5d-407d-b311-71c7b05b953b\"",
+        "file_alpha": "BNL6206",
+        "publisher": "pubs",
+        "routing": "PRPRODUCTPUB NDF",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "bnl_ftppull",
+    "manifest_id": "bnl_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 67,
+    "saved_as": "20261127130002-4308793.xml"
+  },
+  {
+    "id": "ucpp-e212e919-9881-45ec-b3e3-8762893b6715",
+    "file_id": "20261127122502-4308791.xml",
+    "file_path": "bnl_ftppull/20261127/20261127122502-4308791_1131468855139.xml",
+    "feed_type": "collector-sftp",
+    "date_created": "2026-11-27T11:31:46.913520Z",
+    "date_started_initial_processing": "2026-11-27T11:31:46.919436Z",
+    "date_started_most_recent_processing": "2026-11-27T11:31:46.919436Z",
+    "date_completed_processing": "2026-11-27T11:31:47.062804Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T11:31:47.062804Z",
+    "published_contents": [
+      {
+        "id": "bnl_ftppull/20261127/rtns_20261127122502-4308791_113146969886.txt",
+        "headline": "EU-Wochenkalender f\u00fcr den 30. November bis 4. Dezember",
+        "codes": "",
+        "file_alpha": "BNL6301",
+        "publisher": "uk",
+        "routing": "UCPP_EU2",
+        "publication_status": 1
+      },
+      {
+        "id": "bnl_ftppull/20261127/20261127122502-4308791_113146965054.txt",
+        "headline": "EU-Wochenkalender f\u00fcr den 30. November bis 4. Dezember",
+        "codes": "F/GRUSEL=\"EUR\" A/90806 O/DJGE N/DJGE N/GERM N/NENG N/BNL F/PROVIDER=\"DJG\" F/RT=\"2026-11-27T11:31:46.886478Z\" F/PT=\"2026-11-27T11:31:46.963480Z\" F/UN=UCPPBNL P/NONP P/UCPI F/UCPPID=\"e212e919-9881-45ec-b3e3-8762893b6715\"",
+        "file_alpha": "BNL6302",
+        "publisher": "pubs",
+        "routing": "PRPRODUCTPUB NDF",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "bnl_ftppull",
+    "manifest_id": "bnl_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 77,
+    "saved_as": "20261127122502-4308791.xml"
+  },
+  {
+    "id": "ucpp-6550211a-94d9-4fd7-83be-8fce5b8892e4",
+    "file_id": "20261127122502-4308792.xml",
+    "file_path": "bnl_ftppull/20261127/20261127122502-4308792_1131468888187.xml",
+    "feed_type": "collector-sftp",
+    "date_created": "2026-11-27T11:31:46.913726Z",
+    "date_started_initial_processing": "2026-11-27T11:31:46.919351Z",
+    "date_started_most_recent_processing": "2026-11-27T11:31:46.919351Z",
+    "date_completed_processing": "2026-11-27T11:31:47.475910Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T11:31:47.475910Z",
+    "published_contents": [
+      {
+        "id": "bnl_ftppull/20261127/rtns_20261127122502-4308792_113146962937.txt",
+        "headline": "Verbrauchsanalyse/Eon und Obi kooperieren beim Stromvertrieb",
+        "codes": "",
+        "file_alpha": "BNL5819",
+        "publisher": "uk",
+        "routing": "UCPP_EU2",
+        "publication_status": 1
+      },
+      {
+        "id": "bnl_ftppull/20261127/20261127122502-4308792_113146956713.txt",
+        "headline": "Verbrauchsanalyse/Eon und Obi kooperieren beim Stromvertrieb",
+        "codes": "F/GRUSEL=\"ST\" A/90823 A/90493 A/90821 O/DJGE N/DJGE N/GERM N/NENG N/BNL F/PROVIDER=\"DJG\" F/RT=\"2026-11-27T11:31:46.888863Z\" F/PT=\"2026-11-27T11:31:46.954795Z\" F/UN=UCPPBNL P/NONP P/UCPI F/UCPPID=\"6550211a-94d9-4fd7-83be-8fce5b8892e4\"",
+        "file_alpha": "BNL5820",
+        "publisher": "pubs",
+        "routing": "PRPRODUCTPUB NDF",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "bnl_ftppull",
+    "manifest_id": "bnl_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 65,
+    "saved_as": "20261127122502-4308792.xml"
+  },
+  {
+    "id": "ucpp-d3aa1ffb-b9e7-4e1a-afef-896d41a14e96",
+    "file_id": "20261127121502-4308790.xml",
+    "file_path": "bnl_ftppull/20261127/20261127121502-4308790_1121462507228.xml",
+    "feed_type": "collector-sftp",
+    "date_created": "2026-11-27T11:21:46.278584Z",
+    "date_started_initial_processing": "2026-11-27T11:21:46.283867Z",
+    "date_started_most_recent_processing": "2026-11-27T11:21:46.283867Z",
+    "date_completed_processing": "2026-11-27T11:21:46.721264Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T11:21:46.721264Z",
+    "published_contents": [
+      {
+        "id": "bnl_ftppull/20261127/rtns_20261127121502-4308790_112146333946.txt",
+        "headline": "EZB-Personalie/Klingbeil lobt \"Expertise\" von Hernandez de Cos",
+        "codes": "",
+        "file_alpha": "BNL5515",
+        "publisher": "uk",
+        "routing": "UCPP_EU5",
+        "publication_status": 1
+      },
+      {
+        "id": "bnl_ftppull/20261127/20261127121502-4308790_112146318382.txt",
+        "headline": "EZB-Personalie/Klingbeil lobt \"Expertise\" von Hernandez de Cos",
+        "codes": "F/GRUSEL=\"EUR\" A/90806 O/DJGE N/DJGE N/GERM N/NENG N/BNL F/PROVIDER=\"DJG\" F/RT=\"2026-11-27T11:21:46.251663Z\" F/PT=\"2026-11-27T11:21:46.316988Z\" F/UN=UCPPBNL P/NONP P/UCPI F/UCPPID=\"d3aa1ffb-b9e7-4e1a-afef-896d41a14e96\"",
+        "file_alpha": "BNL5516",
+        "publisher": "pubs",
+        "routing": "PRPRODUCTPUB NDF",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "bnl_ftppull",
+    "manifest_id": "bnl_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 65,
+    "saved_as": "20261127121502-4308790.xml"
+  },
+  {
+    "id": "ucpp-c0b9680d-7099-4fb7-97b3-869c1822d31b",
+    "file_id": "20261127115502-4308786.xml",
+    "file_path": "bnl_ftppull/20261127/20261127115502-4308786_1106549827435.xml",
+    "feed_type": "collector-sftp",
+    "date_created": "2026-11-27T11:06:55.189918Z",
+    "date_started_initial_processing": "2026-11-27T11:06:55.593556Z",
+    "date_started_most_recent_processing": "2026-11-27T11:06:55.593556Z",
+    "date_completed_processing": "2026-11-27T11:07:00.820262Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T11:07:00.820262Z",
+    "published_contents": [
+      {
+        "id": "bnl_ftppull/20261127/rtns_20261127115502-4308786_110655628253.txt",
+        "headline": "Studie/Fehlendes Kapital ist nicht Grund f\u00fcr fehlende Innovation in Europa",
+        "codes": "",
+        "file_alpha": "BNL5815",
+        "publisher": "uk",
+        "routing": "UCPP_EU4",
+        "publication_status": 1
+      },
+      {
+        "id": "bnl_ftppull/20261127/rtns_20261127115502-4308786_110700728818.txt",
+        "headline": "Studie/Fehlendes Kapital ist nicht Grund f\u00fcr fehlende Innovation in Europa",
+        "codes": "F/GRUSEL=\"STM\" O/DJGE N/DJGE N/GERM N/NENG N/BNL F/PROVIDER=\"DJG\" F/RT=\"2026-11-27T11:06:54.982749Z\" F/PT=\"2026-11-27T11:07:00.727461Z\" F/UN=UCPPBNL P/NONP P/UCPI F/UCPPID=\"c0b9680d-7099-4fb7-97b3-869c1822d31b\"",
+        "file_alpha": "BNL5711",
+        "publisher": "pubs",
+        "routing": "PRPRODUCTPUB NDF",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "bnl_ftppull",
+    "manifest_id": "bnl_generic_manifest",
+    "error": "Generic Story Producer: gRPC communication error Additional information: service 'publisher-pubs(http://ucpp-publisher-pubs:5000)'. Transaction: ucpp-c0b9680d-7099-4fb7-97b3-869c1822d31b;",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 640,
+    "saved_as": "20261127115502-4308786.xml"
+  },
+  {
+    "id": "ucpp-b2558583-52a0-4966-a100-e261bc5b295e",
+    "file_id": "20261127115502-4308787.xml",
+    "file_path": "bnl_ftppull/20261127/20261127115502-4308787_1106549827854.xml",
+    "feed_type": "collector-sftp",
+    "date_created": "2026-11-27T11:06:55.122269Z",
+    "date_started_initial_processing": "2026-11-27T11:06:55.936174Z",
+    "date_started_most_recent_processing": "2026-11-27T11:06:55.936174Z",
+    "date_completed_processing": "2026-11-27T11:06:56.347538Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T11:06:56.347538Z",
+    "published_contents": [
+      {
+        "id": "bnl_ftppull/20261127/rtns_20261127115502-4308787_110656242398.txt",
+        "headline": "Nach weiterer Annahmefrist/Uber sichert sich 87 Prozent an Delivery Hero",
+        "codes": "",
+        "file_alpha": "BNL5513",
+        "publisher": "uk",
+        "routing": "UCPP_EU3",
+        "publication_status": 1
+      },
+      {
+        "id": "bnl_ftppull/20261127/20261127115502-4308787_110656237856.txt",
+        "headline": "Nach weiterer Annahmefrist/Uber sichert sich 87 Prozent an Delivery Hero",
+        "codes": "F/GRUSEL=\"VUF\" A/90840 A/90106 N/DJGA A/90114 A/90846 A/90838 A/90844 A/90117 A/90845 A/90847 N/DJGR O/DJGE N/DJGE N/GERM N/NENG N/BNL F/PROVIDER=\"DJG\" F/RT=\"2026-11-27T11:06:54.982790Z\" F/PT=\"2026-11-27T11:06:56.232297Z\" F/UN=UCPPBNL P/NONP P/UCPI F/UCPPID=\"b2558583-52a0-4966-a100-e261bc5b295e\"",
+        "file_alpha": "BNL5514",
+        "publisher": "pubs",
+        "routing": "PRPRODUCTPUB NDF",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "bnl_ftppull",
+    "manifest_id": "bnl_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 1249,
+    "saved_as": "20261127115502-4308787.xml"
+  },
+  {
+    "id": "ucpp-5c1c4f2b-a755-4273-b20e-f1f8ea66defd",
+    "file_id": "20261127120002-4308789.xml",
+    "file_path": "bnl_ftppull/20261127/20261127120002-4308789_1106549828561.xml",
+    "feed_type": "collector-sftp",
+    "date_created": "2026-11-27T11:06:55.122265Z",
+    "date_started_initial_processing": "2026-11-27T11:06:55.630929Z",
+    "date_started_most_recent_processing": "2026-11-27T11:06:55.630929Z",
+    "date_completed_processing": "2026-11-27T11:06:55.762356Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T11:06:55.762356Z",
+    "published_contents": [
+      {
+        "id": "bnl_ftppull/20261127/rtns_20261127120002-4308789_110655671199.txt",
+        "headline": "Canola/Gegens\u00e4tzliche Kr\u00e4fte sorgen f\u00fcr Seitw\u00e4rtsbewegung",
+        "codes": "",
+        "file_alpha": "BNL5817",
+        "publisher": "uk",
+        "routing": "UCPP_EU7",
+        "publication_status": 1
+      },
+      {
+        "id": "bnl_ftppull/20261127/20261127120002-4308789_110655661203.txt",
+        "headline": "Canola/Gegens\u00e4tzliche Kr\u00e4fte sorgen f\u00fcr Seitw\u00e4rtsbewegung",
+        "codes": "F/GRUSEL=\"GUF\" A/90837 A/90114 A/90115 A/90106 N/DJGA A/90839 A/90824 O/DJGE N/DJGE N/GERM N/NENG N/BNL F/PROVIDER=\"DJG\" F/RT=\"2026-11-27T11:06:54.982862Z\" F/PT=\"2026-11-27T11:06:55.659636Z\" F/UN=UCPPBNL P/NONP P/UCPI F/UCPPID=\"5c1c4f2b-a755-4273-b20e-f1f8ea66defd\"",
+        "file_alpha": "BNL5818",
+        "publisher": "pubs",
+        "routing": "PRPRODUCTPUB NDF",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "bnl_ftppull",
+    "manifest_id": "bnl_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 676,
+    "saved_as": "20261127120002-4308789.xml"
+  },
+  {
+    "id": "ucpp-c1607523-9249-42ef-9507-20f68382542c",
+    "file_id": "20261127115502-4308785.xml",
+    "file_path": "bnl_ftppull/20261127/20261127115502-4308785_1106549826719.xml",
+    "feed_type": "collector-sftp",
+    "date_created": "2026-11-27T11:06:55.075739Z",
+    "date_started_initial_processing": "2026-11-27T11:06:55.081361Z",
+    "date_started_most_recent_processing": "2026-11-27T11:06:55.081361Z",
+    "date_completed_processing": "2026-11-27T11:06:55.492416Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T11:06:55.492416Z",
+    "published_contents": [
+      {
+        "id": "bnl_ftppull/20261127/rtns_20261127115502-4308785_110655120232.txt",
+        "headline": "Studie/Fehlendes Kapital ist nicht Grund f\u00fcr fehlende Innovation in Europa",
+        "codes": "",
+        "file_alpha": "BNL5813",
+        "publisher": "uk",
+        "routing": "UCPP_EU5",
+        "publication_status": 1
+      },
+      {
+        "id": "bnl_ftppull/20261127/20261127115502-4308785_110655117173.txt",
+        "headline": "Studie/Fehlendes Kapital ist nicht Grund f\u00fcr fehlende Innovation in Europa",
+        "codes": "F/GRUSEL=\"MON\" O/DJGE N/DJGE N/GERM N/NENG N/BNL F/PROVIDER=\"DJG\" F/RT=\"2026-11-27T11:06:54.982678Z\" F/PT=\"2026-11-27T11:06:55.115619Z\" F/UN=UCPPBNL P/NONP P/UCPI F/UCPPID=\"c1607523-9249-42ef-9507-20f68382542c\"",
+        "file_alpha": "BNL5814",
+        "publisher": "pubs",
+        "routing": "PRPRODUCTPUB NDF",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "bnl_ftppull",
+    "manifest_id": "bnl_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 132,
+    "saved_as": "20261127115502-4308785.xml"
+  },
+  {
+    "id": "ucpp-cc86fa61-4182-4688-ae69-bdb06b2b4986",
+    "file_id": "20261127115502-4308782.xml",
+    "file_path": "bnl_ftppull/20261127/20261127115502-4308782_1106549792335.xml",
+    "feed_type": "collector-sftp",
+    "date_created": "2026-11-27T11:06:55.075496Z",
+    "date_started_initial_processing": "2026-11-27T11:06:55.080914Z",
+    "date_started_most_recent_processing": "2026-11-27T11:06:55.080914Z",
+    "date_completed_processing": "2026-11-27T11:06:55.680732Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T11:06:55.680732Z",
+    "published_contents": [
+      {
+        "id": "bnl_ftppull/20261127/rtns_20261127115502-4308782_110655126043.txt",
+        "headline": "Studie/Fehlendes Kapital ist nicht Grund f\u00fcr fehlende Innovation in Europa",
+        "codes": "",
+        "file_alpha": "BNL5709",
+        "publisher": "uk",
+        "routing": "UCPP_EU5",
+        "publication_status": 1
+      },
+      {
+        "id": "bnl_ftppull/20261127/20261127115502-4308782_110655247551.txt",
+        "headline": "Studie/Fehlendes Kapital ist nicht Grund f\u00fcr fehlende Innovation in Europa",
+        "codes": "F/GRUSEL=\"NE\" A/90848 A/90131 O/DJGE N/DJGE N/GERM N/NENG N/BNL F/PROVIDER=\"DJG\" F/RT=\"2026-11-27T11:06:54.980144Z\" F/PT=\"2026-11-27T11:06:55.167725Z\" F/UN=UCPPBNL P/NONP P/UCPI F/UCPPID=\"cc86fa61-4182-4688-ae69-bdb06b2b4986\"",
+        "file_alpha": "BNL5710",
+        "publisher": "pubs",
+        "routing": "PRPRODUCTPUB NDF",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "bnl_ftppull",
+    "manifest_id": "bnl_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 187,
+    "saved_as": "20261127115502-4308782.xml"
+  },
+  {
+    "id": "ucpp-a8e94c8c-139f-459d-838a-554d9bc181a4",
+    "file_id": "20261127120002-4308788.xml",
+    "file_path": "bnl_ftppull/20261127/20261127120002-4308788_1106549828214.xml",
+    "feed_type": "collector-sftp",
+    "date_created": "2026-11-27T11:06:55.075465Z",
+    "date_started_initial_processing": "2026-11-27T11:06:55.080896Z",
+    "date_started_most_recent_processing": "2026-11-27T11:06:55.080896Z",
+    "date_completed_processing": "2026-11-27T11:06:55.680852Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T11:06:55.680852Z",
+    "published_contents": [
+      {
+        "id": "bnl_ftppull/20261127/rtns_20261127120002-4308788_110655230495.txt",
+        "headline": "Argentinien/B\u00f6rse rechnet mit noch h\u00f6herer Weizenernte",
+        "codes": "",
+        "file_alpha": "BNL6203",
+        "publisher": "uk",
+        "routing": "UCPP_EU5",
+        "publication_status": 1
+      },
+      {
+        "id": "bnl_ftppull/20261127/20261127120002-4308788_110655247543.txt",
+        "headline": "Argentinien/B\u00f6rse rechnet mit noch h\u00f6herer Weizenernte",
+        "codes": "F/GRUSEL=\"GUF\" A/90837 A/90114 A/90115 A/90106 N/DJGA A/90839 A/90824 O/DJGE N/DJGE N/GERM N/NENG N/BNL F/PROVIDER=\"DJG\" F/RT=\"2026-11-27T11:06:54.982828Z\" F/PT=\"2026-11-27T11:06:55.167720Z\" F/UN=UCPPBNL P/NONP P/UCPI F/UCPPID=\"a8e94c8c-139f-459d-838a-554d9bc181a4\"",
+        "file_alpha": "BNL6204",
+        "publisher": "pubs",
+        "routing": "PRPRODUCTPUB NDF",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "bnl_ftppull",
+    "manifest_id": "bnl_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 184,
+    "saved_as": "20261127120002-4308788.xml"
+  },
+  {
+    "id": "ucpp-9102e72c-19ef-4544-89a0-37d9579044a2",
+    "file_id": "20261127115502-4308784.xml",
+    "file_path": "bnl_ftppull/20261127/20261127115502-4308784_1106549826345.xml",
+    "feed_type": "collector-sftp",
+    "date_created": "2026-11-27T11:06:55.075578Z",
+    "date_started_initial_processing": "2026-11-27T11:06:55.081383Z",
+    "date_started_most_recent_processing": "2026-11-27T11:06:55.081383Z",
+    "date_completed_processing": "2026-11-27T11:07:00.380341Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T11:07:00.380341Z",
+    "published_contents": [
+      {
+        "id": "bnl_ftppull/20261127/rtns_20261127115502-4308784_110655227147.txt",
+        "headline": "Studie/Fehlendes Kapital ist nicht Grund f\u00fcr fehlende Innovation in Europa",
+        "codes": "",
+        "file_alpha": "BNL5903",
+        "publisher": "uk",
+        "routing": "UCPP_EU8",
+        "publication_status": 1
+      },
+      {
+        "id": "bnl_ftppull/20261127/rtns_20261127115502-4308784_110700327024.txt",
+        "headline": "Studie/Fehlendes Kapital ist nicht Grund f\u00fcr fehlende Innovation in Europa",
+        "codes": "F/GRUSEL=\"STA\" A/90849 O/DJGE N/DJGE N/GERM N/NENG N/BNL F/PROVIDER=\"DJG\" F/RT=\"2026-11-27T11:06:54.982641Z\" F/PT=\"2026-11-27T11:07:00.325635Z\" F/UN=UCPPBNL P/NONP P/UCPI F/UCPPID=\"9102e72c-19ef-4544-89a0-37d9579044a2\"",
+        "file_alpha": "BNL5905",
+        "publisher": "pubs",
+        "routing": "PRPRODUCTPUB NDF",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "bnl_ftppull",
+    "manifest_id": "bnl_generic_manifest",
+    "error": "Generic Story Producer: gRPC communication error Additional information: service 'publisher-pubs(http://ucpp-publisher-pubs:5000)'. Transaction: ucpp-9102e72c-19ef-4544-89a0-37d9579044a2;",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 234,
+    "saved_as": "20261127115502-4308784.xml"
+  }
+]

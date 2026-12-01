@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<isdmeldung>
+  <sidstory>
+    <id>http://doc.afp.com/D8T68KE</id>
+    <status>usable</status>
+    <version>1</version>
+    <verein1></verein1>
+    <verein2></verein2>
+    <datetime>20261127120423</datetime>
+    <rubrik>
+      <value id='1'>Sport Allgemein</value>
+    </rubrik>
+    <sportart>Tischtennis</sportart>
+    <disziplin></disziplin>
+    <kategorie>Bundesliga</kategorie>
+    <headline>Fulda-Maberzell holt Ex-Vizeweltmeister Fang Bo</headline>
+    <subteaser>Der 34-jährige Chinese unterschreibt beim Klub von Dimitrij Ovtcharov bis Saisonende. International startet er inzwischen für Kasachstan.</subteaser>
+    <meldung>
+      <p>Der ehemalige chinesische Nationalspieler und frühere Vize-Weltmeister Fang Bo wechselt in die Tischtennis Bundesliga (TTBL). Der TTC RhönSprudel Fulda-Maberzell, Klub des ehemaligen Weltranglistenersten Dimitrij Ovtcharov, nimmt den 34-Jährigen ab Beginn der Rückrunde bis Saisonende unter Vertrag.</p>
+      <p>Fang nimmt bei den Hessen den Kaderplatz von Andrei Istrate ein, der den Verein nach einem halben Jahr auf eigenen Wunsch wieder verlassen wird.</p>
+      <p>In seiner Karriere erreichte Fang Bo zwischenzeitlich Platz acht der Weltrangliste und gewann mit der chinesischen Nationalmannschaft mehrere internationale Titel, unter anderem war er Weltmeister 2016 mit der Mannschaft. Im Jahr zuvor unterlag er bei der Einzel-WM erst im Finale seinem Landsmann Ma Long. Mittlerweile tritt Fang bei internationalen Wettbewerben für Kasachstan an.</p>
+    </meldung>
+    <editor></editor>
+    <geschlecht>M</geschlecht>
+    <ort>Fulda</ort>
+    <land>Deutschland</land>
+  </sidstory>
+  <timestamp>
+    <datum>2026-11-27</datum>
+    <zeit>12:04</zeit>
+  </timestamp>
+  <copyright>
+    <ctext>© 2026 Sport-Informations-Dienst, Köln</ctext>
+    <clink>https://www.sid.de</clink>
+    <cmail>info@sid.de</cmail>
+  </copyright>
+</isdmeldung>

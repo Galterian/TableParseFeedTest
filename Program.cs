@@ -22,8 +22,12 @@ public static class Program
 
           --input <file>          feed file            (default: the BWF 20261108962633r1 regression input)
           --expected <file>       expected UCPP story  (default: its int regression output)
+          --no-compare            no fixture: write the artifacts and every story (stories/NN.txt), skip the comparison
           --engine <e>            native (libTableParser.so, default) or managed (the C# port in
-                                  ucpp-parser-table-parse/Com.Dowjones.Ucpp.Mesh.TableParser.Managed)
+                                  ucpp-parser-table-parse/Com.Dowjones.Ucpp.Mesh.TableParser.Managed), or
+                                  compare: native results, each transaction repeated on ucpp-tableparse's
+                                  managed engine (TableParser:Mode=Compare) and the differences logged, or
+                                  service-managed: ucpp-tableparse's managed engine only (TableParser:Mode=Managed)
           --lib <file>            libTableParser.so    (default: newest ucpp-table-parse-lib/build*/LIBRARY/TABLE_PARSER/libTableParser.so)
           --config-path <dir>     PARSER_CONFIG_PATH, holds utf8-character-mappings.<UTFEXT>
                                   (default: ucpp-table-parse-lib/.regress_env/config-gbl)
@@ -33,6 +37,7 @@ public static class Program
           --story <file>          story definition     (default: Fixtures/int/bwf_story.json)
           --lookups <file>        offline tables for the Redis-backed 'lookup'/'lookup-exists' operators
                                   (default: Fixtures/lookups.json, shape {"exchange": {"NYSE": {"ilxsuffix": ""}}})
+          --modules <dir>         module definitions for 'use-module' (default: ucpp-management/configs/int/us/modules)
           --provider-symbol <s>   (default: bwu)
           --provider-id <s>       (default: bwf_sftppush)
           --transaction-id <s>    (default: F/UCPPID of the expected story, so the generated E/ and F/UCPPID codes line up)
@@ -74,6 +79,14 @@ public static class Program
         Console.WriteLine(options.Managed
             ? "engine     managed (C# port of libTableParser.so)"
             : $"library    {options.Library}  ({File.GetLastWriteTime(options.Library):yyyy-MM-dd HH:mm:ss})");
+        if (options.ServiceManaged)
+        {
+            Console.WriteLine("           ucpp-tableparse Managed/ (TableParser:Mode=Managed)");
+        }
+        if (options.Compare)
+        {
+            Console.WriteLine("compare    ucpp-tableparse managed engine (TableParser:Mode=Compare)");
+        }
         Console.WriteLine($"config     {options.ConfigPath}");
         Console.WriteLine($"database   {options.DatabasePath}");
         Console.WriteLine($"manifest   {options.Manifest}");
@@ -107,7 +120,8 @@ public static class Program
             ?? (expectedUcppId.Length > 0 ? expectedUcppId : Guid.NewGuid().ToString());
         var headers = CreateHeaders(options, transactionId, manifest.Id);
 
-        var pipeline = new FeedPipeline(manifest, storyRules, lookups, options.DatabasePath, options.Managed);
+        var pipeline = new FeedPipeline(manifest, storyRules, lookups, options.DatabasePath, options.Managed, options.Modules,
+            options.Compare ? options.ConfigPath : null, options.ServiceManaged ? options.ConfigPath : null);
         PipelineResult result;
         try
         {
@@ -132,6 +146,20 @@ public static class Program
         }
 
         var failedTableParse = result.TableParseCalls.Where(c => c.Response.ContainsKey("error")).ToList();
+        if (options.NoCompare)
+        {
+            if (result.Stories.Count == 1)
+            {
+                await File.WriteAllTextAsync(Path.Combine(options.OutputDirectory, "actual-story.txt"), result.Stories[0].StoryContent);
+            }
+            var storiesDirectory = Path.Combine(options.OutputDirectory, "stories");
+            Directory.CreateDirectory(storiesDirectory);
+            for (var i = 0; i < result.Stories.Count; i++)
+            {
+                await File.WriteAllTextAsync(Path.Combine(storiesDirectory, $"{i + 1:D2}.txt"), result.Stories[i].StoryContent);
+            }
+            return 0;
+        }
         if (result.Stories.Count != 1)
         {
             Console.WriteLine();
@@ -173,6 +201,13 @@ public class Options
     public bool Help { get; private set; }
     public bool Verbose { get; private set; }
     public bool Managed { get; private set; }
+
+    /// <summary>--engine compare: native results, compared with ucpp-tableparse's managed engine.</summary>
+    public bool Compare { get; private set; }
+
+    /// <summary>--engine service-managed: ucpp-tableparse's managed engine (TableParser:Mode=Managed).</summary>
+    public bool ServiceManaged { get; private set; }
+    public bool NoCompare { get; private set; }
     public string Input { get; private set; } = string.Empty;
     public string Expected { get; private set; } = string.Empty;
     public string Library { get; private set; } = string.Empty;
@@ -181,6 +216,7 @@ public class Options
     public string Manifest { get; private set; } = string.Empty;
     public string Story { get; private set; } = string.Empty;
     public string Lookups { get; private set; } = string.Empty;
+    public string Modules { get; private set; } = string.Empty;
     public string ProviderSymbol { get; private set; } = "bwu";
     public string ProviderId { get; private set; } = "bwf_sftppush";
     public string? TransactionId { get; private set; }
@@ -202,6 +238,7 @@ public class Options
             Manifest = Path.Combine(tool, "Fixtures", "int", "bwf_manifest_1.0.json"),
             Story = Path.Combine(tool, "Fixtures", "int", "bwf_story.json"),
             Lookups = Path.Combine(tool, "Fixtures", "lookups.json"),
+            Modules = Path.Combine(workspace, "ucpp-management", "configs", "int", "us", "modules"),
         };
         string? library = null, output = null;
 
@@ -214,15 +251,19 @@ public class Options
             {
                 case "-h" or "--help": o.Help = true; break;
                 case "--verbose": o.Verbose = true; break;
+                case "--no-compare": o.NoCompare = true; break;
                 case "--input": o.Input = Value(); break;
                 case "--expected": o.Expected = Value(); break;
                 case "--engine":
-                    o.Managed = Text() switch
+                    var engine = Text();
+                    o.Managed = engine switch
                     {
-                        "native" => false,
-                        "managed" => true,
-                        var e => throw new ArgumentException($"--engine: native or managed, not {e}"),
+                        "native" or "compare" => false,
+                        "managed" or "service-managed" => true,
+                        var e => throw new ArgumentException($"--engine: native, managed, compare or service-managed, not {e}"),
                     };
+                    o.Compare = engine == "compare";
+                    o.ServiceManaged = engine == "service-managed";
                     break;
                 case "--lib": library = Value(); break;
                 case "--config-path": o.ConfigPath = Value(); break;
@@ -230,6 +271,7 @@ public class Options
                 case "--manifest": o.Manifest = Value(); break;
                 case "--story": o.Story = Value(); break;
                 case "--lookups": o.Lookups = Value(); break;
+                case "--modules": o.Modules = Value(); break;
                 case "--provider-symbol": o.ProviderSymbol = Text(); break;
                 case "--provider-id": o.ProviderId = Text(); break;
                 case "--transaction-id": o.TransactionId = Text(); break;

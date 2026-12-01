@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <title>SHEIN to Pay $100 Million Over Allegations of Deceptive and Unfair Practices</title>
+  <description>FTC alleges SHEIN generated billions while engaging in unfair customer service practices and deceiving millions of American consumers about its products, suppliers and consumer reviews
+&lt;p&gt;SHEIN will pay $100 million in consumer redress to settle Federal Trade Commission allegations that the fast-fashion retailer made it unreasonably difficult for consumers to resolve purchase issues, failed to keep its shipping promises, suppressed negative reviews and made deceptive supply chain and cotton-origin claims, all in violation of the law.&lt;/p&gt;&lt;a href="https://www.ftc.gov/news-events/news/press-releases/2026/11/shein-pay-100-million-over-allegations-deceptive-unfair-practices"&gt;View Press Release&lt;/a&gt;
+</description>
+  <link>https://www.ftc.gov/news-events/news/press-releases/2026/11/shein-pay-100-million-over-allegations-deceptive-unfair-practices</link>
+  <pubDate>Mon, 23 Nov 2026 07:00:00 -0500</pubDate>
+  <guid>339393</guid>
+  <creator xmlns="http://purl.org/dc/elements/1.1/">eweiner</creator>
+</item>

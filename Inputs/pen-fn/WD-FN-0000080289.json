@@ -1,0 +1,398 @@
+{
+  "sqs": {
+    "Message": "{\"source\":\"pubedit_intlzv\",\"status\":\"Create\",\"republished\":false,\"contentId\":\"WD-FN-0000080289\",\"correlationId\":\"479129de-16bc-4db6-a1a4-0bd75d85e6e8\",\"type\":\"Content\",\"datetime\":\"08/29/2026 23:13:00\",\"publishDatetime\":\"08/29/2026 23:13:00\",\"publishDatetimeUtc\":\"08/30/2026 03:13:00\",\"liveDatetime\":\"08/29/2026 23:13:00\",\"liveDatetimeUtc\":\"08/30/2026 03:13:00\",\"datetimeUtc\":\"08/30/2026 03:13:00\",\"sourceUrl\":\"https://www.dev.fnlondon.com/articles/test-regression-test-0ec0e606\",\"user\":\"svc_dj_cms_qa\",\"minorRevision\":false,\"meta\":{\"articleType\":\"Brexit\",\"language\":\"en-gb\",\"product\":\"FN Online\",\"publisher\":\"Financial News\",\"docType\":\"438\",\"rootId\":\"WD-FN-0000080289\",\"sectionType\":\"Brexit\"}}",
+    "MessageAttributes": {
+      "Codes": {
+        "Type": "String.Array",
+        "Value": "[\"djn|N/DJN\",\"djn|N/WER\",\"hstopic|tech\",\"relay|SYND\",\"relay|WSJ-PRO-FN Online\",\"relay|GCAPI\",\"pdjething|tech\",\"djething|tech\",\"djething|Tech\"]"
+      },
+      "SectionType": {
+        "Type": "String",
+        "Value": "Brexit"
+      },
+      "ContentType": {
+        "Type": "String",
+        "Value": "article"
+      },
+      "EventType": {
+        "Type": "String",
+        "Value": "Create"
+      },
+      "Product": {
+        "Type": "String",
+        "Value": "FN Online"
+      },
+      "SectionName": {
+        "Type": "String",
+        "Value": "Brexit"
+      },
+      "ArticleType": {
+        "Type": "String",
+        "Value": "Brexit"
+      }
+    }
+  },
+  "api": {
+    "jsonapi": {
+      "version": "1.0"
+    },
+    "data": {
+      "id": "WD-FN-0000080289",
+      "type": "article",
+      "attributes": {
+        "type": "article",
+        "body": [
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": " This content text is added inside paragraph"
+              }
+            ]
+          }
+        ],
+        "headline": {
+          "text": "TEST: Regression Test"
+        },
+        "published_datetime": "2026-08-29T23:13:00",
+        "published_datetime_utc": "2026-08-30T03:13:00Z",
+        "seo_id": "test-regression-test-0ec0e606",
+        "snippet": null,
+        "id": "4e6771ba-fda4-454d-a5db-6f5f2e596119",
+        "associations": {
+          "root_id": "WD-FN-0000080289"
+        },
+        "type_display_name": "Brexit",
+        "date_type": "auto",
+        "copyright": "Dow Jones & Company, Inc.",
+        "first_paragraph": {
+          "type": "paragraph"
+        },
+        "keywords": [],
+        "upstream_origin_id": "WD-FN-0000080289",
+        "content_status": "live",
+        "ads_allowed": true,
+        "doc_type": 438,
+        "availability_flags": [
+          "DISABLEUSERCOMMENTS"
+        ],
+        "source_url": "https://www.dev.fnlondon.com/articles/test-regression-test-0ec0e606",
+        "text_to_speech": [
+          {
+            "voice_id": "us-female",
+            "type": "full",
+            "clip": {
+              "file_name": "ele-wd-fn-0000080289-full",
+              "encodings": [
+                {
+                  "bitrate": 128,
+                  "format": "mp3"
+                }
+              ],
+              "date_path": "20260830",
+              "revision": 1
+            },
+            "duration": 11,
+            "audio_url": "https://m.dev.shdsvc.dowjones.io/audio/20260830/wd-fn-0000080289/1/ele-wd-fn-0000080289-full.mp3"
+          }
+        ],
+        "language_code": "en-gb",
+        "upstream_origin": "FN Authoring DEV",
+        "related_page": [],
+        "section_type": "Brexit",
+        "seo_path": {
+          "value": "tech",
+          "score": "0.14",
+          "code_type": "seo-path",
+          "source": "MONDECA",
+          "uid": "seo-path:seo_path",
+          "timestamp": "2026-08-29T23:13:03"
+        },
+        "do_not_archive": false,
+        "live_datetime_utc": "2026-08-30T03:13:00Z",
+        "updated_datetime": "2026-08-29T23:31:00",
+        "newscloud_id": "20805574-4464-E139-A108-B38B86C9D1BF",
+        "alt_summaries": [
+          {
+            "content": [
+              {
+                "type": "paragraph",
+                "content": [
+                  {
+                    "type": "headline",
+                    "content": [
+                      {
+                        "text": "Regression Test"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "paragraph",
+                "content": [
+                  {
+                    "text": "Regression Test"
+                  }
+                ]
+              }
+            ],
+            "variant": "|SEO|"
+          },
+          {
+            "content": [
+              {
+                "type": "paragraph",
+                "content": [
+                  {
+                    "type": "headline",
+                    "content": [
+                      {
+                        "text": "Regression Test"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "variant": "|Article Card|"
+          },
+          {
+            "content": [
+              {
+                "type": "paragraph",
+                "content": [
+                  {
+                    "type": "headline"
+                  }
+                ]
+              }
+            ],
+            "variant": "|Social|"
+          }
+        ],
+        "minor_revision": true,
+        "byline": [
+          {
+            "type": "phrase",
+            "phrase_type": "author",
+            "id": "9006_FN",
+            "text": "ÑéwsPrèss Special-ÇÿpréssTèstïñg"
+          }
+        ],
+        "updated_tz_offset": -4,
+        "summary": {
+          "content": [
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "type": "headline",
+                  "content": [
+                    {
+                      "text": "Regression Test"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "text": ""
+                }
+              ]
+            }
+          ]
+        },
+        "product": "FN Online",
+        "source_credit": "",
+        "major_revision_date": "2026-08-29T23:13:00",
+        "section_name": "Brexit",
+        "source_publication": "Financial News",
+        "standfirst": {
+          "type": "paragraph"
+        },
+        "updated_datetime_utc": "2026-08-30T03:31:00Z",
+        "canonical_url": "",
+        "sub_headline": [],
+        "version": "1",
+        "relay_codes": [
+          {
+            "type": "relay",
+            "value": "SYND",
+            "item_id": "relay|SYND",
+            "properties": {
+              "codetype": "RELAY",
+              "origin": "visualmetadata",
+              "name": "Syndication",
+              "source": "visualmetadata",
+              "value": "SYND",
+              "_timestamp": "2026-08-29 23:13:02",
+              "_uid": "RELAY:SYND",
+              "status": "modified"
+            }
+          },
+          {
+            "type": "relay",
+            "value": "WSJ-PRO-FN Online",
+            "item_id": "relay|WSJ-PRO-FN Online",
+            "properties": {
+              "codetype": "RELAY",
+              "name": "WSJ-PRO-FN Online",
+              "source": "MANUAL",
+              "value": "WSJ-PRO-FN Online",
+              "status": "modified"
+            }
+          },
+          {
+            "type": "relay",
+            "value": "GCAPI",
+            "item_id": "relay|GCAPI",
+            "properties": {
+              "name": "GCAPI",
+              "seoname": "GCAPI"
+            }
+          }
+        ],
+        "live_datetime": "2026-08-29T23:13:00",
+        "original_headline": {
+          "text": "TEST: Regression Test"
+        },
+        "publisher": "Financial News",
+        "page": "Brexit",
+        "authors": [
+          {
+            "id": "9006_FN",
+            "text": "ÑéwsPrèss Special-ÇÿpréssTèstïñg"
+          }
+        ]
+      }
+    },
+    "links": {
+      "self": "https://mesh.dsv.int.pib.dowjones.io/onefetch-api/content/WD-FN-0000080289",
+      "related": [
+        {
+          "name": "ÑéwsPrèss Special-ÇÿpréssTèstïñg",
+          "id": "author|ÑéwsPrèss Special-ÇÿpréssTèstïñg",
+          "type": "author"
+        }
+      ]
+    },
+    "meta": {
+      "metrics": {
+        "paragraph_count": 1,
+        "character_count": 65,
+        "word_count": 10,
+        "image_count": 0,
+        "video_count": 0,
+        "chart_count": 0,
+        "audio_count": 0,
+        "chunk_count": 0
+      },
+      "source": null,
+      "codes": {
+        "code": [
+          "djn|N/DJN",
+          "djn|N/WER",
+          "hstopic|tech",
+          "relay|SYND",
+          "relay|WSJ-PRO-FN Online",
+          "relay|GCAPI",
+          "pdjething|tech",
+          "djething|tech",
+          "djething|Tech",
+          "ttstype|full"
+        ],
+        "code_with_significance": [
+          "djething|tech|significant",
+          "djething|Tech|mention"
+        ]
+      },
+      "parser_version": "1.0.0.0",
+      "type": "article",
+      "properties": [
+        {
+          "type": "code",
+          "symbol": "ÑéwsPrèss Special-ÇÿpréssTèstïñg",
+          "codeType": "author",
+          "properties": {
+            "topicid": "9006_FN",
+            "author": "ÑéwsPrèss Special-ÇÿpréssTèstïñg",
+            "name": "ÑéwsPrèss Special-ÇÿpréssTèstïñg",
+            "rank": "1",
+            "id": "_wspr_ss_special_pr_sst_st_g",
+            "seoname": "NULL"
+          }
+        },
+        {
+          "type": "code",
+          "symbol": "Tech",
+          "codeType": "highest-scoring-topic",
+          "properties": {
+            "process-id": "4708158",
+            "score": "0.14",
+            "seopath": "tech",
+            "codetype": "highest-scoring-topic",
+            "origin": "MONDECA",
+            "source": "MONDECA",
+            "uri": "http://dje.ai/Thing/Tech",
+            "_uid": "highest-scoring-topic:highest_scoring_topic",
+            "_timestamp": "2026-08-29 23:13:03",
+            "value": "Tech"
+          }
+        },
+        {
+          "type": "code",
+          "symbol": "tech",
+          "codeType": "seo-path",
+          "properties": {
+            "process-id": "4708158",
+            "score": "0.14",
+            "codetype": "seo-path",
+            "origin": "MONDECA",
+            "source": "MONDECA",
+            "_uid": "seo-path:seo_path",
+            "_timestamp": "2026-08-29 23:13:03",
+            "value": "tech"
+          }
+        },
+        {
+          "type": "code",
+          "symbol": "Tech",
+          "codeType": "thing",
+          "properties": {
+            "process-id": "4708158",
+            "score": "0.14",
+            "folder": "true",
+            "seopath": "tech",
+            "codetype": "Thing",
+            "origin": "MONDECA",
+            "name": "Tech",
+            "source": "MONDECA",
+            "uri": "http://dje.ai/Thing/Tech",
+            "_uid": "Thing:thing_tech",
+            "value": "Tech",
+            "_timestamp": "2026-08-29 23:13:03"
+          }
+        },
+        {
+          "type": "DJII",
+          "dJII": [
+            "DJII-INDUSTRY ",
+            "DJII-REGION ",
+            "DJII-SUBJECT "
+          ]
+        },
+        {
+          "type": "DJN",
+          "dJN": [
+            "DJN N/DJN,N/WER, "
+          ]
+        }
+      ],
+      "problems": []
+    }
+  }
+}

@@ -1,0 +1,268 @@
+<?xml version="1.0" encoding="utf-8"?>
+<newsMessage xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://iptc.org/std/nar/2006-10-01/ https://www.iptc.org/std/NewsML-G2/2.24/specification/NewsML-G2_2.24-spec-All-Power.xsd" xmlns="http://iptc.org/std/nar/2006-10-01/">
+	<header>
+		<sent>2026-11-27T10:51:44.82Z</sent>
+		<sender qcode="PBLorg:62840">PubT</sender>
+		<transmitId>urn:newsml:publicnow.com:20261127-217</transmitId>
+		<destination qcode="PBLdist:217" />
+	</header>
+	<itemSet>
+		<newsItem standard="NewsML-G2" standardversion="2.24" conformance="power" guid="urn:newsml:publicnow.com:20261127:136479564" xml:lang="en">
+			<catalogRef href="http://www.iptc.org/std/catalog/catalog.IPTC-G2-Standards_3.xml" />
+			<rightsInfo>
+				<copyrightHolder qcode="PBLorg:33748" literal="Fortum Oyj" />
+				<copyrightNotice xml:lang="en">(C) Copyright 2026 - Fortum Oyj</copyrightNotice>
+			</rightsInfo>
+			<itemMeta>
+				<itemClass qcode="icls:text" />
+				<provider qcode="PBLorg:62840" />
+				<versionCreated>2026-11-27T10:51:44.82Z</versionCreated>
+				<firstCreated>2026-11-27T10:51:44.82Z</firstCreated>
+				<pubStatus qcode="stat:usable" />
+				<fileName>npbl_nml_20261127_01_136479564_217.xml</fileName>
+				<incomingFeedId qcode="PBLfeedId:CFD000042239003" role="feedIdRole:provFeedId" />
+			</itemMeta>
+			<contentMeta>
+				<contentCreated>2026-11-27T00:00:00.0000000Z</contentCreated>
+				<located>
+					<name>Finland</name>
+				</located>
+				<infoSource qcode="PBLorg:33748" role="cRole:source" />
+				<creator qcode="PBLorg:33748" role="cRole:source" />
+				<contributor qcode="PBLorg:62840" role="cRole:enhancer" />
+				<altId type="idType:TPCID">136479564</altId>
+				<language tag="en" />
+				<headline>Fortum Oyj - What we saw and heard at Slush 2026</headline>
+				<creditline>Fortum Oyj published this content on November 27, 2026, and is solely responsible for the information contained herein. Distributed via Public Technologies (PUBT), unedited and unaltered, on November 27, 2026 at 10:51 UTC.</creditline>
+				<description role="descRole:caption">Fortum Oyj:Slush brings thousands of startups, investors and technology leaders from around the world to Helsinki each year. For Fortum, it's an opportunity to see where technology and investment are moving, and what that could mean for our company and our customers. Looking ahead helps us understand which technologies and business models could create value beyond tomorrow. Three themes stood out across the program and our conversations with founders, investors and partners.
+ [...]</description>
+				<subject qcode="subj:04000000" />
+				<subject qcode="subj:04008026" />
+				<subject qcode="subj:04016000" />
+				<subject qcode="subj:04018000" />
+				<subject qcode="subj:13000000" />
+				<subject qcode="PBLptg:GTG000008" />
+				<subject qcode="PBLptg:GTG000018" />
+				<subject qcode="PBLptg:GTG004" />
+				<subject qcode="PBLptg:GTG004013" />
+				<subject qcode="PBLptg:GTG004150" />
+				<subject qcode="PBLptg:GTG004160" />
+				<subject qcode="PBLptg:GTG004170" />
+				<subject qcode="PBLptg:GTG004180" />
+				<subject qcode="PBLptg:GTG004220" />
+				<subject qcode="PBLptg:NTG000100" />
+				<subject qcode="PBLptg:NTG000102" />
+				<subject qcode="PBLptg:NTG000343" />
+				<subject qcode="PBLptg:NTG000365" />
+				<subject qcode="PBLptg:NTG000697" />
+				<subject qcode="PBLptg:NTG001014" />
+				<subject qcode="PBLptg:NTG001021" />
+				<subject qcode="PBLptg:NTG001087" />
+				<subject qcode="PBLptg:NTG001318" />
+				<subject qcode="PBLptg:NTG001359" />
+				<subject qcode="PBLptg:NTG001409" />
+				<subject qcode="PBLptg:NTG001435" />
+				<subject qcode="PBLptg:NTG001477" />
+				<subject qcode="PBLptg:NTG002024" />
+				<subject qcode="PBLptg:NTG002183" />
+				<subject qcode="PBLptg:NTG002188" />
+				<subject qcode="PBLptg:NTG002671" />
+				<subject qcode="PBLptg:NTG002703" />
+				<subject qcode="PBLptg:NTG005000" />
+				<subject qcode="PBLptg:NTG010110" />
+				<subject qcode="PBLptg:NTG049000" />
+				<subject qcode="PBLptg:NTG101030" />
+				<subject qcode="PBLptg:NTG101040" />
+				<subject qcode="PBLptg:NTG102011" />
+				<subject qcode="PBLptg:NTG102100" />
+				<subject qcode="PBLptg:NTG102102" />
+				<subject qcode="PBLptg:NTG102200" />
+				<subject qcode="PBLptg:NTG102205" />
+				<subject qcode="PBLptg:NTG102211" />
+				<subject qcode="PBLptg:NTG102301" />
+				<subject qcode="PBLptg:NTG102300" />
+				<subject qcode="PBLptg:NTG060000" />
+				<subject qcode="PBLsch:THE003040220" />
+				<subject qcode="PBLsch:THE003040080" />
+				<subject qcode="PBLsch:THE003020020" />
+				<subject qcode="PBLsch:THE003030" />
+				<subject qcode="PBLsco:GEO004013" />
+				<subject qcode="PBLsgr:AZN001015001" />
+				<subject qcode="PBLsgr:AZN001015" />
+				<subject qcode="PBLsgr:AZN001015002" />
+				<subject qcode="PBLsgr:AZN001015007" />
+				<subject qcode="PBLsgr:AZN001015029" />
+				<subject qcode="PBLsgr:AZN001015030" />
+				<subject qcode="PBLsgr:AZN001015031" />
+				<subject qcode="PBLsgr:AZN001015032" />
+				<subject qcode="PBLsgr:AZN001015033" />
+				<subject qcode="PBLsgr:AZN001015058" />
+				<subject qcode="PBLsgr:AZN001015111" />
+				<subject qcode="PBLsgr:AZN001015181" />
+				<subject qcode="PBLsgr:AZN001015007010" />
+				<subject qcode="PBLsgr:AZN001004010" />
+				<subject qcode="PBLsgr:AZN001015013020" />
+				<subject qcode="PBLsgr:AZN001015190010050" />
+				<subject qcode="PBLsgr:AZN001015190010060" />
+				<subject qcode="PBLsgr:AZN001015190010040" />
+				<subject qcode="PBLsgr:AZN001015550" />
+				<subject qcode="PBLsgr:AZN001015590" />
+				<subject qcode="PBLsgr:AZN001015610" />
+				<subject qcode="PBLsgr:AZN001015665" />
+				<subject qcode="PBLsgr:AZN001015550010" />
+				<subject qcode="PBLsgr:AZN001015091" />
+				<subject qcode="PBLsgr:AZN001015740" />
+				<subject qcode="PBLsgr:AZN001015940" />
+				<subject qcode="PBLsgr:AZN001015950" />
+				<subject qcode="PBLspl:GEO004013" />
+				<subject qcode="PBLspl:GEO000008" />
+				<subject qcode="PBLspl:GEO000018" />
+				<subject qcode="PBLspl:GEO004220" />
+				<subject qcode="PBLspl:GEO004180" />
+				<subject qcode="PBLspl:GEO004170" />
+				<subject qcode="PBLspl:GEO004160" />
+				<subject qcode="PBLspl:GEO004150" />
+				<subject qcode="PBLspl:GEO004240" />
+			</contentMeta>
+			<assert qcode="PBLorg:62840" uri="http://www.publicnow.com/">
+				<name>Public Technologies (PUBT)</name>
+				<type qcode="cptType:8" />
+			</assert>
+			<assert qcode="PBLorg:33748" uri="http://www.fortum.com">
+				<name>Fortum Oyj</name>
+				<organisationDetails>
+					<hasInstrument symbol="1FORT" symbolsrc="symSrc:PBL" market="mic:XMIL" marketlabel="Borsa Italiana" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="2FORT" symbolsrc="symSrc:PBL" market="mic:XMIL" marketlabel="Borsa Italiana" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="0HAH" symbolsrc="symSrc:PBL" market="mic:XLON" marketlabel="London Stock Exchange (LSE)" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="FOT" symbolsrc="symSrc:PBL" market="mic:XFRA" marketlabel="Frankfurt Stock Exchange" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="FOT0" symbolsrc="symSrc:PBL" market="mic:XFRA" marketlabel="Frankfurt Stock Exchange" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="FOT" symbolsrc="symSrc:PBL" market="mic:XDUS" marketlabel="Dusseldorf Stock Exchange" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="FOT0" symbolsrc="symSrc:PBL" market="mic:XDUS" marketlabel="Dusseldorf Stock Exchange" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="FOT" symbolsrc="symSrc:PBL" market="mic:XMUN" marketlabel="Munich Stock Exchange" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="FOT" symbolsrc="symSrc:PBL" market="mic:XSTU" marketlabel="Stuttgart Stock Exchange" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="FOT" symbolsrc="symSrc:PBL" market="mic:XETR" marketlabel="XETRA" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="FOJCF" symbolsrc="symSrc:PBL" market="mic:OTCM" marketlabel="OTC Markets" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="FOJCY" symbolsrc="symSrc:PBL" market="mic:OTCM" marketlabel="OTC Markets" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="FORTMh" symbolsrc="symSrc:PBL" market="mic:TRQX" marketlabel="Turquoise" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="FI0009007132" symbolsrc="symSrc:PBL" market="ISIN" marketlabel="ISIN" marketlabelsrc="mktLblSrc:PBL" type="symType:ISIN" rank="0" />
+					<hasInstrument symbol="FOT" symbolsrc="symSrc:PBL" market="mic:XBRN" marketlabel="BX Swiss" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="FOT" symbolsrc="symSrc:PBL" market="mic:XGAT" marketlabel="Tradegate BSX" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="FORTUM" symbolsrc="symSrc:PBL" market="mic:XHEL" marketlabel="Nasdaq Helsinki" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="1" />
+					<hasInstrument symbol="FOT" symbolsrc="symSrc:PBL" market="mic:XHAM" marketlabel="Hamburg Stock Exchange" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="FOT" symbolsrc="symSrc:PBL" market="mic:XHAN" marketlabel="Hannover Stock Exchange" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="FORTMh" symbolsrc="symSrc:PBL" market="mic:BATE" marketlabel="Cboe BXE Europe" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="FORTMh" symbolsrc="symSrc:PBL" market="mic:CHIX" marketlabel="Cboe CXE Europe" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="FOJCFn" symbolsrc="symSrc:PBL" market="mic:BOTC" marketlabel="Cboe Off Exchange" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="FORTMh" symbolsrc="symSrc:PBL" market="mic:BOTC" marketlabel="Cboe Off Exchange" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="FORTMh" symbolsrc="symSrc:PBL" market="mic:XEQT" marketlabel="Equiduct" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="FORTMh" symbolsrc="symSrc:PBL" market="mic:AQXE" marketlabel="Aquis Exchange" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="FORTUh" symbolsrc="symSrc:PBL" market="mic:SGMX" marketlabel="SIGMA X MTF" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="FORTMh" symbolsrc="symSrc:PBL" market="mic:SGMX" marketlabel="SIGMA X MTF" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="FOT" symbolsrc="symSrc:PBL" market="mic:ETLX" marketlabel="EuroTLX" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="4FORT" symbolsrc="symSrc:PBL" market="mic:ETLX" marketlabel="EuroTLX" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="FORTUMN" symbolsrc="symSrc:PBL" market="mic:BIVA" marketlabel="Bolsa Institucional de Valores (BIVA)" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="635400IUIZZIUJSAMF76" symbolsrc="symSrc:PBL" market="LEI" marketlabel="Legal Entity Identifier (LEI)" marketlabelsrc="mktLblSrc:PBL" type="symType:Custom" rank="0" />
+					<hasInstrument symbol="FORTMh" symbolsrc="symSrc:PBL" market="mic:AQEU" marketlabel="Aquis Exchange Europe" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+				</organisationDetails>
+				<type qcode="cptType:8" />
+				<sameAs qcode="P:4295866494" uri="https://permid.org/1-4295866494" />
+			</assert>
+			<contentSet>
+				<inlineXML contenttype="application/xhtml+html">
+					<html xmlns="http://www.w3.org/1999/xhtml">
+  <head>
+    <meta name="generator" content="HTML Tidy, see www.w3.org" />
+    <meta charset="utf-8" />
+    <title>
+      What we saw and heard at Slush 2026
+    </title>
+  </head>
+  <body>
+    <div dir="auto">
+      <p dir="auto">
+        Slush brings thousands of startups, investors and technology leaders from around the world to Helsinki each year. For Fortum, it's an opportunity to see where technology and investment are moving, and what that could mean for our company and our customers. Looking ahead helps us understand which technologies and business models could create value beyond tomorrow.
+      </p>
+      <p dir="auto">
+        Three themes stood out across the program and our conversations with founders, investors and partners.
+      </p>
+      <p dir="auto">
+        AI is moving into the physical world
+      </p>
+      <p dir="auto">
+        Some of the most interesting AI developments at Slush were happening where AI meets the physical world. Industrial AI, robotics, embodied AI and scientific applications showed how AI is moving beyond predominantly digital use cases.
+      </p>
+      <p dir="auto">
+        As AI becomes more widely available, competitive advantage increasingly comes from what is harder to replicate: computing capacity, unique data, deep industry expertise and the ability to make AI work in real operating environments.
+      </p>
+      <p dir="auto">
+        From fusion to space: the energy landscape is expanding
+      </p>
+      <p dir="auto">
+        From fusion and home energy management to peer-to-peer electricity markets and even energy solutions for space, energy innovation showed up in very different forms at Slush this year.
+      </p>
+      <p dir="auto">
+        Fusion energy had a particularly visible presence, with several startups representing different parts of the value chain, some even taking the main stage. On the customer side, companies were exploring integrated home energy management, peer-to-peer electricity trading and new ways of offering energy services. Industrial heat decarbonization was another visible theme, with many startups focusing on metal-based energy storage for heat generation.
+      </p>
+      <p dir="auto">
+        Energy is clearly becoming more important beyond the sector itself. AI, computing and other growing industries need electricity and infrastructure, while advances in materials and industrial technologies are opening new possibilities across the energy system. Reliable and competitive energy will increasingly matter for where new industries can grow and scale.
+      </p>
+      <p dir="auto">
+        Europe has the innovation. Now it needs to scale.
+      </p>
+      <p dir="auto">
+        European competitiveness was a recurring theme at Slush, particularly across AI, energy, quantum, advanced manufacturing and other hard technologies.
+      </p>
+      <p dir="auto">
+        Our investor conversations reflected strong belief in Nordic startup potential, but also questions around capital, returns and Europe's ability to build globally competitive companies. The challenge is whether Europe's investment and business environment can match the ambition of its founders.
+      </p>
+      <p dir="auto">
+        In science- and engineering-intensive industries, funding alone is not enough. Capital, customers, industrial partners and supportive regulation all play a role in moving technologies from research to commercial scale. And ultimately, European solutions need to compete on the value they create, not simply on being European.
+      </p>
+      <p dir="auto">
+        This is where collaboration between startups, investors and established companies can make a difference.
+      </p>
+      <p dir="auto">
+        Looking beyond Slush
+      </p>
+      <p dir="auto">
+        For Fortum, meeting customers' energy needs also means looking ahead: understanding what could create value tomorrow and beyond. The future of energy will increasingly be shaped by changes in technology, industry and infrastructure.
+      </p>
+      <p dir="auto">
+        Through Fortum Innovation &amp; Venturing, we explore what could come next through foresight, innovation, partnerships and investments.
+      </p>
+      <p dir="auto">
+        <strong>Are you building or investing in solutions that could shape the future of energy?</strong> <a href="https://www.fortum.com/about-us/innovation#contacts" rel="nofollow"><strong>Get in touch with the Fortum Innovation &amp; Venturing team</strong></a> <strong>to explore how we could work together.</strong>
+      </p>
+    </div>
+    <div id="public_attachments">
+      <p>
+        <strong>Attachments</strong>
+      </p>
+      <ul>
+        <li>
+          <a target="_blank" href="https://www.fortum.com/what-we-saw-and-heard-slush-2026" alt="https://www.fortum.com/what-we-saw-and-heard-slush-2026">Original document</a>
+        </li>
+        <li>
+          <a target="_blank" href="https://www.publicnow.com/view/24A4484B8D28A9E0FB7213B04805F6C512347654" alt="https://www.publicnow.com/view/24A4484B8D28A9E0FB7213B04805F6C512347654">Permalink</a>
+        </li>
+      </ul>
+    </div>
+    <div id="public_disclaimer">
+      <p>
+        <strong>Disclaimer</strong>
+      </p>
+      <p id="disclaimer_value">
+        Fortum Oyj published this content on <strong>November 27, 2026</strong>, and is solely responsible for the information contained herein. Distributed via <a href="https://www.publicnow.com" target="_blank">Public Technologies (PUBT)</a>, unedited and unaltered, on <strong>November 27, 2026</strong> at <strong>10:51 UTC</strong>.
+      </p>
+    </div>
+  </body>
+</html>
+				</inlineXML>
+				<remoteContent href="https://www.fortum.com/what-we-saw-and-heard-slush-2026" contenttype="text/html">
+					<altLoc type="locType:http" role="locRole:permalink">https://www.publicnow.com/view/24A4484B8D28A9E0FB7213B04805F6C512347654</altLoc>
+					<remoteContentExtProperty qcode="PBLorg:33748" rel="extCptRel:wasProvidedBy" />
+				</remoteContent>
+			</contentSet>
+		</newsItem>
+	</itemSet>
+</newsMessage>

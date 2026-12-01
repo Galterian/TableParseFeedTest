@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?><doc>
+<articolo>
+<titolazione>
+<titolo>
+<p>AB InBev potrebbe acquistare le azioni detenute da Altria se fossero messe in vendita -- Market Talk<chain/>
+</p>
+</titolo>
+</titolazione>
+<testo>
+<p> (Il Sole 24 Ore Radiocor) - Milano, <data>27 nov</data> -Anheuser-Busch InBev potrebbe voler riacquistare una parte, o la totalità, della partecipazione da 12 miliardi di dollari detenuta da Altria, produttrice di Marlboro, qualora questa venisse messa in vendita, scrivono Simon Hales e Sunny Wadhwani di Citi. </p>
+<p>L’azienda statunitense potrebbe vendere la partecipazione per finanziare un’eventuale acquisizione della concorrente Imperial Brands, quotata alla Borsa di Londra, affermano.</p>
+<p> Gli analisti aggiungono che, qualora il produttore della birra Budweiser riacquistasse le azioni, ciò potrebbe limitare la sua capacità di espandersi o di aumentare i riacquisti di azioni nel breve termine.</p>
+<p>  (ian.walker@wsj.com) </p>
+</testo>
+</articolo>
+<dbMetadata>
+<sys>
+<dbid>33</dbid>
+<loid>9.0.2134148904</loid>
+<uuid>4df0436e-ea46-11f1-99c3-e877c42de325</uuid>
+<path>/Radiocor/2026/11/27/Testi/DN20261127001090.xml/DN20261127001090@Radiocor-Agenzie-TRL.xml</path>
+<name>DN20261127001090@Radiocor-Agenzie-TRL.xml</name>
+<description/>
+<type>EOM::CompoundStory</type>
+<owner>SCHYAE99</owner>
+<creator>SCHYAE99</creator>
+<timeCreated>1795772310</timeCreated>
+<lastModifier>WEBPHI99</lastModifier>
+<timeModified>1795773555</timeModified>
+<locker>WEBPHI99</locker>
+<timeLocked>1795773481</timeLocked>
+<statusName>RCO-Articoli/Redazione_DJ</statusName>
+<statusIdentifier>RGB(255,0,0)</statusIdentifier>
+<size>1796</size>
+<updateCounter>68</updateCounter>
+<props>
+	<workFolder>/Radiocor-Agenzie/Dow Jones Radiocor</workFolder>
+	<productInfo>
+		<name>Radiocor-Agenzie</name>
+		<edition>TRL</edition>
+		<issueDate>20261127</issueDate>
+		<section/>
+	</productInfo>
+	<process>
+		<type>spelling</type>
+		<user>SCHYAE99</user>
+	</process>
+	<inherit>Radiocor-Agenzie</inherit>
+	<charsCount>730</charsCount>
+	<wordCount>104</wordCount>
+	<summary>(Il Sole 24 Ore Radiocor) - , 27 nov -Anheuser-Busch InBev potrebbe voler riacquistare una parte, o la totalità, della partecipazione da 12 miliardi di dollari detenuta da Altria, produttrice di Marlboro, qualora questa venisse messa in vendita, scrivono Simon Hales e Sunny Wadhwani di Citi.</summary>
+	<templateName>/SysConfig/Radiocor/Templates/Standard/Articolo.xml</templateName>
+	<title>(DJR) AB InBev potrebbe acquistare le azioni detenute da Altria se fossero messe in vendita -- Market Talk</title>
+</props>
+</sys>
+<Metadata>    <DowJonesMetadata>      <djn-mdata accession-number="20261127001090" brand="DJ" display-date="20261127T0800Z" hot="N" original-source="FW" page-citation="" retention="N" temp-perm="P">        <djn-coding>          <djn-company>            <c>ABI.BT</c>            <c>BUD</c>          </djn-company>          <djn-isin>            <c>BE0974293251</c>            <c>US03524A1088</c>          </djn-isin>          <djn-industry>            <c>I/BVG</c>            <c>I/DST</c>            <c>I/FBT</c>            <c>I/XB20</c>            <c>I/XDJGI</c>            <c>I/XENX</c>            <c>I/XES</c>            <c>I/XEX6</c>            <c>I/XFBT</c>            <c>I/XGDW</c>            <c>I/XNYA</c>            <c>I/XSLI</c>            <c>I/XST5</c>          </djn-industry>          <djn-page>            <c>5020</c>          </djn-page>          <djn-subject>            <c>N/BKG</c>            <c>N/CMDI</c>            <c>N/CMR</c>            <c>N/DJG</c>            <c>N/DJGP</c>            <c>N/DJI</c>            <c>N/DJN</c>            <c>N/DJRT</c>            <c>N/DN</c>            <c>N/ECR</c>            <c>N/EUCM</c>            <c>N/EWR</c>            <c>N/FNVW</c>            <c>N/FXW</c>            <c>N/MADN</c>            <c>N/OSOV</c>            <c>N/WED</c>            <c>N/WER</c>            <c>N/ADR</c>            <c>N/ALMT</c>            <c>N/ANL</c>            <c>N/CAC</c>            <c>N/CNW</c>            <c>N/DJMT</c>            <c>N/DJWI</c>            <c>N/ENTR</c>            <c>N/ERN</c>            <c>N/ERP</c>            <c>N/SMC</c>            <c>N/STK</c>            <c>N/WEI</c>          </djn-subject>          <djn-market>            <c>M/NCY</c>            <c>M/NND</c>          </djn-market>          <djn-product>            <c>P/ABO</c>            <c>P/ACTW</c>            <c>P/AEI</c>            <c>P/AEQI</c>            <c>P/AFXI</c>            <c>P/BCL</c>            <c>P/E2LL</c>            <c>P/ENFN</c>            <c>P/EQE</c>            <c>P/FNVW</c>            <c>P/LLM</c>            <c>P/MAAD</c>            <c>P/MC1</c>            <c>P/MEN</c>            <c>P/MTSN</c>            <c>P/PACT</c>            <c>P/PSH</c>            <c>P/RCC</c>            <c>P/SGN</c>            <c>P/WMMI</c>          </djn-product>          <djn-geo>            <c>R/BEL</c>            <c>R/EC</c>            <c>R/EU</c>            <c>R/EZN</c>            <c>R/NL</c>            <c>R/WEU</c>          </djn-geo>        </djn-coding>      </djn-mdata>    </DowJonesMetadata>    <General>      <DocCategory>Dow Jones Radiocor</DocCategory>      <DocKeywords>        <DocKeyword/>      </DocKeywords>      <DocDesk>Milano</DocDesk>      <DocTitle>AB InBev potrebbe acquistare le azioni detenute da Altria se fossero messe in vendita -- Market Talk</DocTitle>      <DocAuthor/>      <Custom_Source>RCO</Custom_Source>      <DocType>Take</DocType>      <fromMail/>      <Swing_Footer>PROD- 10:59 27/11</Swing_Footer>      <Publish>TRUE</Publish>      <Note/>      <ConvertToDigital/>    </General>    <PubInfo>      <PubData>        <BusinessUnit>Radiocor-Agenzie</BusinessUnit>        <DocTypology>Notiziario</DocTypology>        <Product>RCO</Product>        <ProgressiveNumber/>        <DateTimePublication/>        <DocDateEmbargo/>        <ClearEmbargo/>        <AlertInterval/>      </PubData>    </PubInfo>    <CogitoManagement>      <SendCogito>Si</SendCogito>      <ResetClassify>No</ResetClassify>      <IsClassified>Si</IsClassified>      <ArticleCreationDate/>      <ClassificationReviewed>false</ClassificationReviewed>    </CogitoManagement>    <TechnicalData>      <ReferenceDate>20261127</ReferenceDate>      <DocCreator>SCHYAE99</DocCreator>      <CreationDate>1795772310</CreationDate>      <DocLastModifier>WEBPHI99</DocLastModifier>      <LastModifiedDate>1795773550</LastModifiedDate>      <DocAbbreviation>DJR</DocAbbreviation>      <SwingModified>20261127</SwingModified>    </TechnicalData>    <ClassificationData>      <GlobalPrimaryArgument/>      <PrimaryArgument/>      <DocPeople/>      <DocCompanies cogito="OK" ranking="63">Inbev</DocCompanies>      <DocCompanies cogito="OK" ranking="100">Altria Group</DocCompanies>      <DocCompanies cogito="OK" ranking="89">Anheuser-Busch InBev</DocCompanies>      <DocCompanies cogito="OK" ranking="65">Imperial Tobacco</DocCompanies>      <DocCompanies cogito="OK" ranking="63">Marlboro</DocCompanies>      <DocCompanies cogito="OK" ranking="63">AB InBev</DocCompanies>      <DocArgument cogito="APPROX" id="-1" ranking="25">insieme</DocArgument>      <DocArgument cogito="APPROX" id="-1" ranking="30">produttore</DocArgument>      <DocArgument cogito="APPROX" id="-1" ranking="32">Marlboro</DocArgument>      <DocArgument cogito="APPROX" id="-1" ranking="42">acquisizione</DocArgument>      <DocArgument cogito="OK" id="-1" ranking="62">partecipazione</DocArgument>      <DocArgument cogito="OK" id="-1" ranking="85">titolo azionario</DocArgument>      <DocBrand/>      <DocProduct/>      <GeographicalPlaces/>      <ClassificationTypology/>      <Typologies/>      <IndustrialSectors/>      <Authors>        <Author>          <AuthorName/>          <AuthorFirstName/>          <AuthorLastName/>          <Signature/>          <Twitter/>          <Gender/>          <Known/>        </Author>      </Authors>      <ClassificationTag RANK="13" TYPE="CONCEPTS" URL="budweiser.html" WIKIID="Q610672" cogito="APPROX" ranking="50">Budweiser</ClassificationTag>      <ClassificationTag RANK="12" TYPE="ORGANIZATIONS" URL="ab-inbev.html" WIKIID="" cogito="OK" ranking="52">AB InBev</ClassificationTag>      <ClassificationTag RANK="11" TYPE="CONCEPTS" URL="analista.html" WIKIID="" cogito="OK" ranking="68">analista</ClassificationTag>      <ClassificationTag RANK="10" TYPE="CONCEPTS" URL="insieme.html" WIKIID="" cogito="OK" ranking="95">insieme</ClassificationTag>      <ClassificationTag RANK="9" TYPE="ORGANIZATIONS" URL="london-stock-exchange.html" WIKIID="Q171240" cogito="OK" ranking="106">London Stock Exchange</ClassificationTag>      <ClassificationTag RANK="8" TYPE="CONCEPTS" URL="produttore.html" WIKIID="" cogito="OK" ranking="113">produttore</ClassificationTag>      <ClassificationTag RANK="7" TYPE="ORGANIZATIONS" URL="imperial-tobacco.html" WIKIID="Q1471161" cogito="OK" ranking="120">Imperial Tobacco</ClassificationTag>      <ClassificationTag RANK="6" TYPE="CONCEPTS" URL="marlboro.html" WIKIID="Q15075" cogito="OK" ranking="120">Marlboro</ClassificationTag>      <ClassificationTag RANK="5" TYPE="CONCEPTS" URL="acquisizione.html" WIKIID="" cogito="OK" ranking="158">acquisizione</ClassificationTag>      <ClassificationTag RANK="4" TYPE="CONCEPTS" URL="partecipazione.html" WIKIID="" cogito="OK" ranking="232">partecipazione</ClassificationTag>      <ClassificationTag RANK="3" TYPE="ORGANIZATIONS" URL="anheuser-busch-inbev.html" WIKIID="Q128738" cogito="OK" ranking="312">Anheuser-Busch InBev</ClassificationTag>      <ClassificationTag RANK="2" TYPE="CONCEPTS" URL="titolo-azionario.html" WIKIID="" cogito="OK" ranking="318">titolo azionario</ClassificationTag>      <ClassificationTag RANK="1" TYPE="ORGANIZATIONS" URL="altria-group.html" WIKIID="Q445007" cogito="OK" ranking="398">Altria Group</ClassificationTag>      <Topic/>      <StrumentiFinanziari>        <Societa>          <descrizione>Altria Group Inc</descrizione>          <codice>60029</codice>          <strumento>            <descrizioneStrumento>MO.NY</descrizioneStrumento>            <codice>US02209S1033</codice>          </strumento>        </Societa>        <Societa>          <descrizione>Imperial Tobacco Group</descrizione>          <codice>60239</codice>          <strumento>            <descrizioneStrumento>E:IMT.LSE</descrizioneStrumento>            <codice>GB0004544929</codice>          </strumento>        </Societa>        <Societa>          <descrizione>Inbev</descrizione>          <codice>60241</codice>          <strumento>            <descrizioneStrumento>BINB.BRS</descrizioneStrumento>            <codice>BE0003793107</codice>          </strumento>        </Societa>      </StrumentiFinanziari>    </ClassificationData>    <DescriptiveMetadata>      <IndustrialSectors/>      <DocPeople/>      <GeographicalPlaces/>      <Category/>      <DocCompanies>ALTRIA_GROUP_INC</DocCompanies>      <DocCompanies>IMPERIAL_TOBACCO_GROUP</DocCompanies>      <DocCompanies>INBEV</DocCompanies>      <Concept>titolo_azionario</Concept>      <Concept>partecipazione</Concept>      <Concept>acquisizione</Concept>      <Concept>Marlboro</Concept>      <Concept>produttore</Concept>      <Concept>insieme</Concept>      <Concept>analista</Concept>      <Concept>Budweiser</Concept>    </DescriptiveMetadata>  <DateTimeSent>20261127105916</DateTimeSent>
+</Metadata>
+</dbMetadata>
+</doc>

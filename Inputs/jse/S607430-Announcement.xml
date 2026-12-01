@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="utf-8"?>
+<newsItem xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:sens="http://JSE/Schemas/SENS/NewsML/Extensions/" xmlns="http://iptc.org/std/nar/2006-10-01/" guid="urn:newsml:jse.co.za:2026-11-27:SENS:S607430:ITNI" version="1" standard="NewsML-G2" standardversion="2.9" conformance="power" xml:lang="en">
+    <catalogRef href="http://www.jse.co.za/is/sens/newsml/catalog/JSE_NewsML_Catalog_1.xml" />
+    <catalogRef href="http://www.iptc.org/std/catalog/catalog.IPTC-G2-Standards_17.xml" />
+    <rightsInfo>
+        <usageTerms>Produced by the JSE SENS Department. The SENS service is an information dissemination service administered by the JSE Limited ('JSE'). 
+The JSE does not, whether expressly, tacitly or implicitly, represent, warrant or in any way guarantee the truth, accuracy or completeness of
+the information published on SENS. The JSE, their officers, employees and agents accept no liability for (or in respect of) any direct, 
+indirect, incidental or consequential loss or damage of any kind or nature, howsoever arising, from the use of SENS or the use of, or reliance on,
+information disseminated through SENS.</usageTerms>
+    </rightsInfo>
+    <itemMeta>
+        <itemClass qcode="ninat:composite" />
+        <provider literal="JSE Ltd" />
+        <versionCreated>2026-11-27T10:35:00.287Z</versionCreated>
+        <firstCreated>2026-11-27T10:35:00.287Z</firstCreated>
+        <embargoed>2026-11-27T10:35:00.000Z</embargoed>
+        <pubStatus qcode="stat:usable" />
+        <fileName>SENS_20261127_S607430_ITNI.XML</fileName>
+        <generator versioninfo="1.0.0.0">JSE.IS.Sens.NewsML</generator>
+        <service qcode="SrvTyp:SENS" />
+    </itemMeta>
+    <contentMeta>
+        <urgency>4</urgency>
+        <contentCreated>2026-11-27T10:24:55.812Z</contentCreated>
+        <located literal="Johannesburg" />
+        <infoSource qcode="OrgId:1436" />
+        <creator qcode="OrgId:1436" />
+        <audience qcode="PrdCde:ITNI" />
+        <altId type="AltIdTyp:AnnNo">202611270049A</altId>
+        <altId type="AltIdTyp:AnnRefNo">S607430</altId>
+        <language tag="en" />
+        <genre qcode="RelTyp:101" />
+        <headline>Dealings in securities</headline>
+        <subject qcode="AnnTyp:123">
+            <name>Dealings</name>
+            <narrower qcode="AnnSubTyp:125">
+                <name>by Director</name>
+            </narrower>
+            <narrower qcode="AnnSubTyp:317">
+                <name>by Company Secretary</name>
+            </narrower>
+            <narrower qcode="AnnSubTyp:318">
+                <name>by Director of Subsidiary</name>
+            </narrower>
+            <narrower qcode="AnnSubTyp:321">
+                <name>by other</name>
+            </narrower>
+        </subject>
+        <subject qcode="OrgId:1436" />
+        <subject qcode="InsNumCde:525" />
+        <sens:AnnouncementRegulatoryCode qcode="AnnRegCde:N" />
+        <sens:PriceSensitivityIndicator qcode="PrcSenInd:N" />
+    </contentMeta>
+    <assert qcode="OrgId:1436">
+        <related rel="RelNat:hasRelSeq" literal="1" />
+        <related rel="RelNat:hasRole" qcode="AnnRol:ISSE" />
+        <related rel="RelNat:hasRoleOn" qcode="MIC:XJSE" />
+        <related rel="RelNat:isRegisteredIn" qcode="iso3166-1a2:ZA" />
+        <sameAs qcode="OrgAlphaCde:RLO" />
+        <name role="nrol:short">REUNERT</name>
+        <name role="nrol:full">REUNERT LIMITED</name>
+    </assert>
+    <assert qcode="InsNumCde:525">
+        <related rel="RelNat:hasRelSeq" literal="1" />
+        <related rel="RelNat:isIssuedBy" qcode="OrgId:1436" />
+        <related rel="RelNat:isIssuedIn" qcode="iso3166-1a2:ZA" />
+        <related rel="RelNat:hasListingType" qcode="LstTyp:Primary" />
+        <related rel="RelNat:isListedOn" qcode="MIC:XJSE" />
+        <related rel="RelNat:isListedOn" qcode="MktTyp:EM" />
+        <related rel="RelNat:isListedOn" qcode="BrdTyp:Main" />
+        <related rel="RelNat:hasSubSector" qcode="ICBSubSec:50202010" />
+        <sameAs qcode="isin:ZAE000057428" />
+        <sameAs qcode="TIDM:null" />
+        <sameAs qcode="InsAlphaCde:RLO" />
+        <name role="nrol:short">REUNERT</name>
+        <name role="nrol:full">Reunert Ltd</name>
+    </assert>
+    <contentSet>
+        <remoteContent contenttype="application/pdf" size="115325" href="file/jse/regulatory/news/standard/pdf/2026/202611/20261127/v1/S607430/S607430-Announcement.pdf" />
+        <inlineData contenttype="text/plain" xml:space="preserve">Dealings in securities
+
+REUNERT LIMITED
+(Incorporated in the Republic of South Africa)
+(Registration number: 1913/004355/06)
+ISIN: ZAE000057428
+JSE and A2X share code: RLO
+(“Reunert” or the “Company” or the “Group”)
+
+DEALINGS IN SECURITIES
+
+In accordance with the requirements of paragraphs 6.77 to 6.83 of the JSE Listings Requirements, the
+following transactions by executive directors and prescribed officers of the Company, the Group
+company secretary and directors of a major subsidiary (“Officers”) are hereby disclosed.
+
+Vesting of awards in terms of the Reunert Conditional Share Plan 2019 (“CSP”) and subsequent
+sale of vested ordinary shares in the Company (“Shares”)
+
+Shareholders of the Company are hereby advised of:
+
+•     the vesting of Shares in the Officers on 23 November 2026 in terms of the CSP, pursuant to the
+      performance awards (retention awards in the case of the company secretary) allocated in
+      November 2022, valued at R51.92 per Share, based on the 20-day volume weighted average price
+      (“VWAP”) as at 20 November 2026 (“Share Price”); and
+
+•     the subsequent on-market sale of all or a portion of the vested Shares by the Officers on
+      25 November 2026, at a price equal to the Share Price, in accordance with the normal
+      administrative processes of the CSP, wholly or partially in settlement of their tax obligations.
+
+    Officer                    Number of     Value of vested      Number of sale        Value of sale
+                           vested Shares              Shares              Shares               Shares
+
+    Executive directors
+
+    M Moodley                     22 059          R1 145 303              22 059           R1 145 303
+    Prescribed officers
+    GW Eddey                      15 354            R797 180              15 354             R797 180
+    TC Raman                      14 395            R747 388              14 395             R747 388
+
+    Directors of major subsidiary (ATC Proprietary Limited)
+
+    L Corte                        8 873            R460 686               4 126             R214 222
+    A Pooe                         3 250            R168 740               3 250             R168 740
+
+    Group company secretary
+
+    K Louw                         1 995            R103 580                 928              R48 182
+
+
+The nature and extent of each Officer’s interest in the Shares is direct beneficial. The prescribed
+clearance to deal, in terms of paragraph 6.83 of the JSE Listings Requirements, was obtained.
+
+
+Sandton
+27 November 2026
+
+Sponsor
+One Capital
+Date: 27/11/2026 12:35:00
+Produced by the JSE SENS Department. The SENS service is an information dissemination service administered by the JSE Limited ('JSE'). 
+The JSE does not, whether expressly, tacitly or implicitly, represent, warrant or in any way guarantee the truth, accuracy or completeness of
+the information published on SENS. The JSE, their officers, employees and agents accept no liability for (or in respect of) any direct, 
+indirect, incidental or consequential loss or damage of any kind or nature, howsoever arising, from the use of SENS or the use of, or reliance on,
+information disseminated through SENS.</inlineData>
+    </contentSet>
+</newsItem>

@@ -1,0 +1,1394 @@
+[
+  {
+    "id": "ucpp-378f7367-8312-468a-a360-0c742642f87d",
+    "file_id": "RTGAM_20261127_composer_IQTRPMS2ONHAFEJCE6AASORNKA.xml",
+    "file_path": "globeandnmail_sftppull/20261127/RTGAM_20261127_composer_IQTRPMS2ONHAFEJCE6AASORNKA_1255039514504.xml",
+    "feed_type": "collector-sftp",
+    "date_created": "2026-11-27T12:55:03.954329Z",
+    "date_started_initial_processing": "2026-11-27T12:55:03.960351Z",
+    "date_started_most_recent_processing": "2026-11-27T12:55:03.960351Z",
+    "date_completed_processing": "2026-11-27T12:55:04.147044Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T12:55:04.147044Z",
+    "published_contents": [
+      {
+        "id": "globeandnmail_sftppull/20261127/rtns_RTGAM_20261127_composer_IQTRPMS2ONHAFEJCE6AASORNKA_125504098031.txt",
+        "headline": "Letko Brosseau urges Advantage shareholders to vote against proposed $2.5-billion takeover",
+        "codes": "",
+        "file_alpha": "GNM9963",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "globeandnmail_sftppull/20261127/rtns_RTGAM_20261127_composer_IQTRPMS2ONHAFEJCE6AASORNKA_125504030293.txt",
+        "headline": "Letko Brosseau urges Advantage shareholders to vote against proposed $2.5-billion takeover",
+        "codes": "",
+        "file_alpha": "GNM9964",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL5",
+        "publication_status": 1
+      },
+      {
+        "id": "globeandnmail_sftppull/20261127/rtns_RTGAM_20261127_composer_IQTRPMS2ONHAFEJCE6AASORNKA_125504101029.txt",
+        "headline": "G&M: Letko Brosseau urges Advantage shareholders to vote against proposed $2.5-billion takeover",
+        "codes": "",
+        "file_alpha": "GNM9965",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "globeandnmail_sftppull/20261127/rtns_RTGAM_20261127_composer_IQTRPMS2ONHAFEJCE6AASORNKA_125504134850.txt",
+        "headline": "Letko Brosseau urges Advantage shareholders to vote against proposed $2.5-billion takeover",
+        "codes": "",
+        "file_alpha": "GNM9966",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "globeandnmail_sftppull/20261127/RTGAM_20261127_composer_IQTRPMS2ONHAFEJCE6AASORNKA_125504041453.txt",
+        "headline": "G&M: Letko Brosseau urges Advantage shareholders to vote against proposed $2.5-billion takeover",
+        "codes": "F/PROVIDER=\"GNM\" F/GUID=\"RTGAM.20261127.composer_IQTRPMS2ONHAFEJCE6AASORNKA\" F/DELP=\"RTGAM.20261127.composer_IQTRPMS2ONHAFEJCE6AASORNKA\" F/GNM_PD=\"20261127T075129-0500\" F/GNM_CD=\"20261127\" F/GNM_POS=\"Business\" R/CN F/TICKER=\"AAV.T\" F/TICKER=\"CNQ.T\" F/TICKER=\"LGN.X\" F/TICKER=\"POW.T\" F/MOM=\"A(AAV.T,CNQ.T,LGN.X,POW.T)\" O/GNM N/TPCT N/GBM P/EXCL F/RT=\"2026-11-27T12:55:03.951463Z\" F/PT=\"2026-11-27T12:55:04.022012Z\" F/UN=UCPPGNM P/NONP P/UCPI F/UCPPID=\"378f7367-8312-468a-a360-0c742642f87d\"",
+        "file_alpha": "GNM9967",
+        "publisher": "pubs",
+        "routing": "PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "globeandnmail_sftppull/20261127/rtns_RTGAM_20261127_composer_IQTRPMS2ONHAFEJCE6AASORNKA_125504089594.txt",
+        "headline": "G&M: Letko Brosseau urges Advantage shareholders to vote against proposed $2.5-billion takeover",
+        "codes": "",
+        "file_alpha": "GNM9968",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "globeandnmail_sftppull",
+    "manifest_id": "gnm_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 70,
+    "saved_as": "RTGAM_20261127_composer_IQTRPMS2ONHAFEJCE6AASORNKA.xml"
+  },
+  {
+    "id": "ucpp-95855817-7ad1-41c6-b45b-b10e78644c4c",
+    "file_id": "RTGAM_20261127_composer_3SFU6U76LVHGZHM6ZANKFKJ23A.xml",
+    "file_path": "globeandnmail_sftppull/20261127/RTGAM_20261127_composer_3SFU6U76LVHGZHM6ZANKFKJ23A_1255039515810.xml",
+    "feed_type": "collector-sftp",
+    "date_created": "2026-11-27T12:55:03.954560Z",
+    "date_started_initial_processing": "2026-11-27T12:55:03.960089Z",
+    "date_started_most_recent_processing": "2026-11-27T12:55:03.960089Z",
+    "date_completed_processing": "2026-11-27T12:55:04.131150Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T12:55:04.131150Z",
+    "published_contents": [
+      {
+        "id": "globeandnmail_sftppull/20261127/rtns_RTGAM_20261127_composer_3SFU6U76LVHGZHM6ZANKFKJ23A_125504050888.txt",
+        "headline": "Telesat in advanced talks with Germany for interim satellite capabilities",
+        "codes": "",
+        "file_alpha": "GNM9896",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "globeandnmail_sftppull/20261127/rtns_RTGAM_20261127_composer_3SFU6U76LVHGZHM6ZANKFKJ23A_125504023962.txt",
+        "headline": "Telesat in advanced talks with Germany for interim satellite capabilities",
+        "codes": "",
+        "file_alpha": "GNM9897",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL1",
+        "publication_status": 1
+      },
+      {
+        "id": "globeandnmail_sftppull/20261127/rtns_RTGAM_20261127_composer_3SFU6U76LVHGZHM6ZANKFKJ23A_125504067583.txt",
+        "headline": "G&M: Telesat in advanced talks with Germany for interim satellite capabilities",
+        "codes": "",
+        "file_alpha": "GNM9898",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "globeandnmail_sftppull/20261127/rtns_RTGAM_20261127_composer_3SFU6U76LVHGZHM6ZANKFKJ23A_125504068632.txt",
+        "headline": "Telesat in advanced talks with Germany for interim satellite capabilities",
+        "codes": "",
+        "file_alpha": "GNM9899",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "globeandnmail_sftppull/20261127/RTGAM_20261127_composer_3SFU6U76LVHGZHM6ZANKFKJ23A_125504030589.txt",
+        "headline": "G&M: Telesat in advanced talks with Germany for interim satellite capabilities",
+        "codes": "F/PROVIDER=\"GNM\" F/GUID=\"RTGAM.20261127.composer_3SFU6U76LVHGZHM6ZANKFKJ23A\" F/DELP=\"RTGAM.20261127.composer_3SFU6U76LVHGZHM6ZANKFKJ23A\" F/GNM_PD=\"20261127T074948-0500\" F/GNM_CD=\"20261127\" F/GNM_POS=\"Business\" R/CN F/TICKER=\"TSAT.T\" F/MOM=\"A(TSAT.T)\" O/GNM N/TPCT N/GBM P/EXCL F/RT=\"2026-11-27T12:55:03.951584Z\" F/PT=\"2026-11-27T12:55:04.018379Z\" F/UN=UCPPGNM P/NONP P/UCPI F/UCPPID=\"95855817-7ad1-41c6-b45b-b10e78644c4c\"",
+        "file_alpha": "GNM9900",
+        "publisher": "pubs",
+        "routing": "PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "globeandnmail_sftppull/20261127/rtns_RTGAM_20261127_composer_3SFU6U76LVHGZHM6ZANKFKJ23A_125504047449.txt",
+        "headline": "G&M: Telesat in advanced talks with Germany for interim satellite capabilities",
+        "codes": "",
+        "file_alpha": "GNM9901",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "globeandnmail_sftppull",
+    "manifest_id": "gnm_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 66,
+    "saved_as": "RTGAM_20261127_composer_3SFU6U76LVHGZHM6ZANKFKJ23A.xml"
+  },
+  {
+    "id": "ucpp-bef78e8a-7855-4a0a-b629-adb573c2403b",
+    "file_id": "RTGAM_20261127_composer_OR6SAUH74ZFTVLLO7HSD7XSCBY.xml",
+    "file_path": "globeandnmail_sftppull/20261127/RTGAM_20261127_composer_OR6SAUH74ZFTVLLO7HSD7XSCBY_1255039515565.xml",
+    "feed_type": "collector-sftp",
+    "date_created": "2026-11-27T12:55:03.954208Z",
+    "date_started_initial_processing": "2026-11-27T12:55:03.959727Z",
+    "date_started_most_recent_processing": "2026-11-27T12:55:03.959727Z",
+    "date_completed_processing": "2026-11-27T12:55:04.524326Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T12:55:04.524326Z",
+    "published_contents": [
+      {
+        "id": "globeandnmail_sftppull/20261127/rtns_RTGAM_20261127_composer_OR6SAUH74ZFTVLLO7HSD7XSCBY_125504157268.txt",
+        "headline": "Barlow\u2019s Research Roundup: CIBC analyst cautious on bank stocks, only one ranked \u2018outperformer\u2019",
+        "codes": "",
+        "file_alpha": "GNM9766",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "globeandnmail_sftppull/20261127/rtns_RTGAM_20261127_composer_OR6SAUH74ZFTVLLO7HSD7XSCBY_125504056095.txt",
+        "headline": "Barlow\u2019s Research Roundup: CIBC analyst cautious on bank stocks, only one ranked \u2018outperformer\u2019",
+        "codes": "",
+        "file_alpha": "GNM9767",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL2",
+        "publication_status": 1
+      },
+      {
+        "id": "globeandnmail_sftppull/20261127/rtns_RTGAM_20261127_composer_OR6SAUH74ZFTVLLO7HSD7XSCBY_125504180428.txt",
+        "headline": "G&M: Barlow\u2019s Research Roundup: CIBC analyst cautious on bank stocks, only one ranked \u2018outperformer\u2019",
+        "codes": "",
+        "file_alpha": "GNM9768",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "globeandnmail_sftppull/20261127/rtns_RTGAM_20261127_composer_OR6SAUH74ZFTVLLO7HSD7XSCBY_125504153783.txt",
+        "headline": "Barlow\u2019s Research Roundup: CIBC analyst cautious on bank stocks, only one ranked \u2018outperformer\u2019",
+        "codes": "",
+        "file_alpha": "GNM9769",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "globeandnmail_sftppull/20261127/RTGAM_20261127_composer_OR6SAUH74ZFTVLLO7HSD7XSCBY_125504118127.txt",
+        "headline": "G&M: Barlow\u2019s Research Roundup: CIBC analyst cautious on bank stocks, only one ranked \u2018outperformer\u2019",
+        "codes": "F/PROVIDER=\"GNM\" F/GUID=\"RTGAM.20261127.composer_OR6SAUH74ZFTVLLO7HSD7XSCBY\" F/DELP=\"RTGAM.20261127.composer_OR6SAUH74ZFTVLLO7HSD7XSCBY\" F/GNM_PD=\"20261127T074917-0500\" F/GNM_CD=\"20261127\" F/GNM_POS=\"Business\" R/CN O/GNM N/TPCT N/GBM P/EXCL F/RT=\"2026-11-27T12:55:03.951560Z\" F/PT=\"2026-11-27T12:55:04.033406Z\" F/UN=UCPPGNM P/NONP P/UCPI F/UCPPID=\"bef78e8a-7855-4a0a-b629-adb573c2403b\"",
+        "file_alpha": "GNM9770",
+        "publisher": "pubs",
+        "routing": "PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "globeandnmail_sftppull/20261127/rtns_RTGAM_20261127_composer_OR6SAUH74ZFTVLLO7HSD7XSCBY_125504114454.txt",
+        "headline": "G&M: Barlow\u2019s Research Roundup: CIBC analyst cautious on bank stocks, only one ranked \u2018outperformer\u2019",
+        "codes": "",
+        "file_alpha": "GNM9771",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "globeandnmail_sftppull",
+    "manifest_id": "gnm_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 81,
+    "saved_as": "RTGAM_20261127_composer_OR6SAUH74ZFTVLLO7HSD7XSCBY.xml"
+  },
+  {
+    "id": "ucpp-110ed487-2f01-41d4-98b0-319dd5333ac5",
+    "file_id": "RTGAM_20261127_composer_VN7FWRS2JRD6NJRHFCHGY6FHZQ.xml",
+    "file_path": "globeandnmail_sftppull/20261127/RTGAM_20261127_composer_VN7FWRS2JRD6NJRHFCHGY6FHZQ_1245034236723.xml",
+    "feed_type": "collector-sftp",
+    "date_created": "2026-11-27T12:45:03.427008Z",
+    "date_started_initial_processing": "2026-11-27T12:45:03.432112Z",
+    "date_started_most_recent_processing": "2026-11-27T12:45:03.432112Z",
+    "date_completed_processing": "2026-11-27T12:45:03.500955Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T12:45:03.500955Z",
+    "published_contents": [
+      {
+        "headline": "Friday\u2019s analyst upgrades and downgrades",
+        "codes": "",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 2
+      },
+      {
+        "headline": "Friday\u2019s analyst upgrades and downgrades",
+        "codes": "",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL5",
+        "publication_status": 2
+      },
+      {
+        "headline": "G&M: Friday\u2019s analyst upgrades and downgrades",
+        "codes": "",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 2
+      },
+      {
+        "headline": "Friday\u2019s analyst upgrades and downgrades",
+        "codes": "",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 2
+      },
+      {
+        "headline": "G&M: Friday\u2019s analyst upgrades and downgrades",
+        "codes": "F/PROVIDER=\"GNM\" F/GUID=\"RTGAM.20261127.composer_VN7FWRS2JRD6NJRHFCHGY6FHZQ\" F/DELP=\"RTGAM.20261127.composer_VN7FWRS2JRD6NJRHFCHGY6FHZQ\" F/GNM_PD=\"20261127T073553-0500\" F/GNM_CD=\"20261127\" F/GNM_POS=\"Business\" R/CN F/TICKER=\"RSI.T\" F/TICKER=\"OVV.N\" F/TICKER=\"OVV.T\" F/TICKER=\"LGN.X\" F/TICKER=\"SICO.X\" F/TICKER=\"AGX.X\" F/TICKER=\"MDI.T\" F/TICKER=\"PINK.X\" F/MOM=\"A(RSI.T,OVV.N,OVV.T,LGN.X,SICO.X,AGX.X,MDI.T,PINK.X)\" O/GNM N/TPCT N/GBM P/EXCL F/RT=\"###RECEIVED_TIME###\" F/PT=\"###PUBLISH_TIME###\" F/UN=UCPP###PROVIDER_SYMBOL### P/NONP P/UCPI F/UCPPID=\"###OUTERTRANSACTION###\"",
+        "publisher": "pubs",
+        "routing": "PUBLISH UCPP NDF",
+        "publication_status": 2
+      },
+      {
+        "headline": "G&M: Friday\u2019s analyst upgrades and downgrades",
+        "codes": "",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 2
+      }
+    ],
+    "provider_id": "globeandnmail_sftppull",
+    "manifest_id": "gnm_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 77,
+    "saved_as": "RTGAM_20261127_composer_VN7FWRS2JRD6NJRHFCHGY6FHZQ.xml"
+  },
+  {
+    "id": "ucpp-45b753c6-c113-4c43-b815-d15662cde8da",
+    "file_id": "RTGAM_20261127_composer_VN7FWRS2JRD6NJRHFCHGY6FHZQ.xml",
+    "file_path": "globeandnmail_sftppull/20261127/RTGAM_20261127_composer_VN7FWRS2JRD6NJRHFCHGY6FHZQ_1240036160226.xml",
+    "feed_type": "collector-sftp",
+    "date_created": "2026-11-27T12:40:03.619463Z",
+    "date_started_initial_processing": "2026-11-27T12:40:03.625099Z",
+    "date_started_most_recent_processing": "2026-11-27T12:40:03.625099Z",
+    "date_completed_processing": "2026-11-27T12:40:04.183678Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T12:40:04.183678Z",
+    "published_contents": [
+      {
+        "id": "globeandnmail_sftppull/20261127/rtns_RTGAM_20261127_composer_VN7FWRS2JRD6NJRHFCHGY6FHZQ_124003731470.txt",
+        "headline": "Friday\u2019s analyst upgrades and downgrades",
+        "codes": "",
+        "file_alpha": "GNM9890",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "globeandnmail_sftppull/20261127/rtns_RTGAM_20261127_composer_VN7FWRS2JRD6NJRHFCHGY6FHZQ_124003716056.txt",
+        "headline": "Friday\u2019s analyst upgrades and downgrades",
+        "codes": "",
+        "file_alpha": "GNM9891",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL3",
+        "publication_status": 1
+      },
+      {
+        "id": "globeandnmail_sftppull/20261127/rtns_RTGAM_20261127_composer_VN7FWRS2JRD6NJRHFCHGY6FHZQ_124003743288.txt",
+        "headline": "G&M: Friday\u2019s analyst upgrades and downgrades",
+        "codes": "",
+        "file_alpha": "GNM9892",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "globeandnmail_sftppull/20261127/rtns_RTGAM_20261127_composer_VN7FWRS2JRD6NJRHFCHGY6FHZQ_124003732438.txt",
+        "headline": "Friday\u2019s analyst upgrades and downgrades",
+        "codes": "",
+        "file_alpha": "GNM9893",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "globeandnmail_sftppull/20261127/RTGAM_20261127_composer_VN7FWRS2JRD6NJRHFCHGY6FHZQ_124003763789.txt",
+        "headline": "G&M: Friday\u2019s analyst upgrades and downgrades",
+        "codes": "F/PROVIDER=\"GNM\" F/GUID=\"RTGAM.20261127.composer_VN7FWRS2JRD6NJRHFCHGY6FHZQ\" F/DELP=\"RTGAM.20261127.composer_VN7FWRS2JRD6NJRHFCHGY6FHZQ\" F/GNM_PD=\"20261127T073553-0500\" F/GNM_CD=\"20261127\" F/GNM_POS=\"Business\" R/CN F/TICKER=\"RSI.T\" F/TICKER=\"OVV.N\" F/TICKER=\"OVV.T\" F/TICKER=\"LGN.X\" F/TICKER=\"SICO.X\" F/TICKER=\"AGX.X\" F/TICKER=\"MDI.T\" F/TICKER=\"PINK.X\" F/MOM=\"A(RSI.T,OVV.N,OVV.T,LGN.X,SICO.X,AGX.X,MDI.T,PINK.X)\" O/GNM N/TPCT N/GBM P/EXCL F/RT=\"2026-11-27T12:40:03.616036Z\" F/PT=\"2026-11-27T12:40:03.704226Z\" F/UN=UCPPGNM P/NONP P/UCPI F/UCPPID=\"45b753c6-c113-4c43-b815-d15662cde8da\"",
+        "file_alpha": "GNM9894",
+        "publisher": "pubs",
+        "routing": "PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "globeandnmail_sftppull/20261127/rtns_RTGAM_20261127_composer_VN7FWRS2JRD6NJRHFCHGY6FHZQ_124003755312.txt",
+        "headline": "G&M: Friday\u2019s analyst upgrades and downgrades",
+        "codes": "",
+        "file_alpha": "GNM9895",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "globeandnmail_sftppull",
+    "manifest_id": "gnm_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 88,
+    "saved_as": "ucpp-45b753c6-c113-4c43-b815-d15662cde8da_RTGAM_20261127_composer_VN7FWRS2JRD6NJRHFCHGY6FHZQ.xml"
+  },
+  {
+    "id": "ucpp-ded4434d-55fa-4b1a-8e9f-da89d3059618",
+    "file_id": "RTGAM_20261126_composer_FJA52IZUZBDBZJSWFRVFD3HC6I.xml",
+    "file_path": "globeandnmail_sftppull/20261127/RTGAM_20261126_composer_FJA52IZUZBDBZJSWFRVFD3HC6I_1240036161170.xml",
+    "feed_type": "collector-sftp",
+    "date_created": "2026-11-27T12:40:03.619447Z",
+    "date_started_initial_processing": "2026-11-27T12:40:03.625172Z",
+    "date_started_most_recent_processing": "2026-11-27T12:40:03.625172Z",
+    "date_completed_processing": "2026-11-27T12:40:03.675580Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T12:40:03.675580Z",
+    "published_contents": [
+      {
+        "headline": "Pete Hegseth\u2019s broadside against Canada\u2019s military is nasty, but true",
+        "codes": "",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 2
+      },
+      {
+        "headline": "Pete Hegseth\u2019s broadside against Canada\u2019s military is nasty, but true",
+        "codes": "",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL6",
+        "publication_status": 2
+      },
+      {
+        "headline": "G&M: Pete Hegseth\u2019s broadside against Canada\u2019s military is nasty, but true",
+        "codes": "",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 2
+      },
+      {
+        "headline": "Pete Hegseth\u2019s broadside against Canada\u2019s military is nasty, but true",
+        "codes": "",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 2
+      },
+      {
+        "headline": "G&M: Pete Hegseth\u2019s broadside against Canada\u2019s military is nasty, but true",
+        "codes": "F/PROVIDER=\"GNM\" F/GUID=\"RTGAM.20261126.composer_FJA52IZUZBDBZJSWFRVFD3HC6I\" F/DELP=\"RTGAM.20261126.composer_FJA52IZUZBDBZJSWFRVFD3HC6I\" F/GNM_PD=\"20261127T073209-0500\" F/GNM_CD=\"20261126\" F/GNM_POS=\"Other\" R/CN O/GNM N/TPCT N/GBM P/EXCL F/RT=\"###RECEIVED_TIME###\" F/PT=\"###PUBLISH_TIME###\" F/UN=UCPP###PROVIDER_SYMBOL### P/NONP P/UCPI F/UCPPID=\"###OUTERTRANSACTION###\"",
+        "publisher": "pubs",
+        "routing": "PUBLISH UCPP NDF",
+        "publication_status": 2
+      },
+      {
+        "headline": "G&M: Pete Hegseth\u2019s broadside against Canada\u2019s military is nasty, but true",
+        "codes": "",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 2
+      }
+    ],
+    "provider_id": "globeandnmail_sftppull",
+    "manifest_id": "gnm_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 59,
+    "saved_as": "RTGAM_20261126_composer_FJA52IZUZBDBZJSWFRVFD3HC6I.xml"
+  },
+  {
+    "id": "ucpp-c3b17094-ca77-4ac2-9d1e-471335e76bb8",
+    "file_id": "RTGAM_20261126_composer_FJA52IZUZBDBZJSWFRVFD3HC6I.xml",
+    "file_path": "globeandnmail_sftppull/20261127/RTGAM_20261126_composer_FJA52IZUZBDBZJSWFRVFD3HC6I_1235038720112.xml",
+    "feed_type": "collector-sftp",
+    "date_created": "2026-11-27T12:35:03.897100Z",
+    "date_started_initial_processing": "2026-11-27T12:35:03.902693Z",
+    "date_started_most_recent_processing": "2026-11-27T12:35:03.902693Z",
+    "date_completed_processing": "2026-11-27T12:35:04.526597Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T12:35:04.526597Z",
+    "published_contents": [
+      {
+        "id": "globeandnmail_sftppull/20261127/rtns_RTGAM_20261126_composer_FJA52IZUZBDBZJSWFRVFD3HC6I_123504015867.txt",
+        "headline": "Pete Hegseth\u2019s broadside against Canada\u2019s military is nasty, but true",
+        "codes": "",
+        "file_alpha": "GNM0059",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "globeandnmail_sftppull/20261127/rtns_RTGAM_20261126_composer_FJA52IZUZBDBZJSWFRVFD3HC6I_123503979792.txt",
+        "headline": "Pete Hegseth\u2019s broadside against Canada\u2019s military is nasty, but true",
+        "codes": "",
+        "file_alpha": "GNM0060",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL1",
+        "publication_status": 1
+      },
+      {
+        "id": "globeandnmail_sftppull/20261127/rtns_RTGAM_20261126_composer_FJA52IZUZBDBZJSWFRVFD3HC6I_123504040060.txt",
+        "headline": "G&M: Pete Hegseth\u2019s broadside against Canada\u2019s military is nasty, but true",
+        "codes": "",
+        "file_alpha": "GNM0061",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "globeandnmail_sftppull/20261127/rtns_RTGAM_20261126_composer_FJA52IZUZBDBZJSWFRVFD3HC6I_123504032819.txt",
+        "headline": "Pete Hegseth\u2019s broadside against Canada\u2019s military is nasty, but true",
+        "codes": "",
+        "file_alpha": "GNM0062",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "globeandnmail_sftppull/20261127/RTGAM_20261126_composer_FJA52IZUZBDBZJSWFRVFD3HC6I_123503994504.txt",
+        "headline": "G&M: Pete Hegseth\u2019s broadside against Canada\u2019s military is nasty, but true",
+        "codes": "F/PROVIDER=\"GNM\" F/GUID=\"RTGAM.20261126.composer_FJA52IZUZBDBZJSWFRVFD3HC6I\" F/DELP=\"RTGAM.20261126.composer_FJA52IZUZBDBZJSWFRVFD3HC6I\" F/GNM_PD=\"20261127T073209-0500\" F/GNM_CD=\"20261126\" F/GNM_POS=\"Other\" R/CN O/GNM N/TPCT N/GBM P/EXCL F/RT=\"2026-11-27T12:35:03.872015Z\" F/PT=\"2026-11-27T12:35:03.966756Z\" F/UN=UCPPGNM P/NONP P/UCPI F/UCPPID=\"c3b17094-ca77-4ac2-9d1e-471335e76bb8\"",
+        "file_alpha": "GNM0063",
+        "publisher": "pubs",
+        "routing": "PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "globeandnmail_sftppull/20261127/rtns_RTGAM_20261126_composer_FJA52IZUZBDBZJSWFRVFD3HC6I_123504135271.txt",
+        "headline": "G&M: Pete Hegseth\u2019s broadside against Canada\u2019s military is nasty, but true",
+        "codes": "",
+        "file_alpha": "GNM0064",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "globeandnmail_sftppull",
+    "manifest_id": "gnm_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 94,
+    "saved_as": "ucpp-c3b17094-ca77-4ac2-9d1e-471335e76bb8_RTGAM_20261126_composer_FJA52IZUZBDBZJSWFRVFD3HC6I.xml"
+  },
+  {
+    "id": "ucpp-87c63688-d8a8-428e-91cb-d1a5aa7583b5",
+    "file_id": "RTGAM_20261127_composer_IQTRPMS2ONHAFEJCE6AASORNKA.xml",
+    "file_path": "globeandnmail_sftppull/20261127/RTGAM_20261127_composer_IQTRPMS2ONHAFEJCE6AASORNKA_1235038685529.xml",
+    "feed_type": "collector-sftp",
+    "date_created": "2026-11-27T12:35:03.897178Z",
+    "date_started_initial_processing": "2026-11-27T12:35:03.902740Z",
+    "date_started_most_recent_processing": "2026-11-27T12:35:03.902740Z",
+    "date_completed_processing": "2026-11-27T12:35:04.123165Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T12:35:04.123165Z",
+    "published_contents": [
+      {
+        "id": "globeandnmail_sftppull/20261127/rtns_RTGAM_20261127_composer_IQTRPMS2ONHAFEJCE6AASORNKA_123503995647.txt",
+        "headline": "Letko Brosseau urges Advantage shareholders to vote against proposed $2.5-billion takeover",
+        "codes": "",
+        "file_alpha": "GNM9760",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "globeandnmail_sftppull/20261127/rtns_RTGAM_20261127_composer_IQTRPMS2ONHAFEJCE6AASORNKA_123503976077.txt",
+        "headline": "Letko Brosseau urges Advantage shareholders to vote against proposed $2.5-billion takeover",
+        "codes": "",
+        "file_alpha": "GNM9761",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL6",
+        "publication_status": 1
+      },
+      {
+        "id": "globeandnmail_sftppull/20261127/rtns_RTGAM_20261127_composer_IQTRPMS2ONHAFEJCE6AASORNKA_123504111110.txt",
+        "headline": "G&M: Letko Brosseau urges Advantage shareholders to vote against proposed $2.5-billion takeover",
+        "codes": "",
+        "file_alpha": "GNM9762",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "globeandnmail_sftppull/20261127/rtns_RTGAM_20261127_composer_IQTRPMS2ONHAFEJCE6AASORNKA_123504016024.txt",
+        "headline": "Letko Brosseau urges Advantage shareholders to vote against proposed $2.5-billion takeover",
+        "codes": "",
+        "file_alpha": "GNM9763",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "globeandnmail_sftppull/20261127/RTGAM_20261127_composer_IQTRPMS2ONHAFEJCE6AASORNKA_123503977337.txt",
+        "headline": "G&M: Letko Brosseau urges Advantage shareholders to vote against proposed $2.5-billion takeover",
+        "codes": "F/PROVIDER=\"GNM\" F/GUID=\"RTGAM.20261127.composer_IQTRPMS2ONHAFEJCE6AASORNKA\" F/DELP=\"RTGAM.20261127.composer_IQTRPMS2ONHAFEJCE6AASORNKA\" F/GNM_PD=\"20261127T073047-0500\" F/GNM_CD=\"20261127\" F/GNM_POS=\"Business\" R/CN F/TICKER=\"AAV.T\" F/TICKER=\"CNQ.T\" F/TICKER=\"LGN.X\" F/TICKER=\"POW.T\" F/MOM=\"A(AAV.T,CNQ.T,LGN.X,POW.T)\" O/GNM N/TPCT N/GBM P/EXCL F/RT=\"2026-11-27T12:35:03.869544Z\" F/PT=\"2026-11-27T12:35:03.965300Z\" F/UN=UCPPGNM P/NONP P/UCPI F/UCPPID=\"87c63688-d8a8-428e-91cb-d1a5aa7583b5\"",
+        "file_alpha": "GNM9764",
+        "publisher": "pubs",
+        "routing": "PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "globeandnmail_sftppull/20261127/rtns_RTGAM_20261127_composer_IQTRPMS2ONHAFEJCE6AASORNKA_123503997858.txt",
+        "headline": "G&M: Letko Brosseau urges Advantage shareholders to vote against proposed $2.5-billion takeover",
+        "codes": "",
+        "file_alpha": "GNM9765",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "globeandnmail_sftppull",
+    "manifest_id": "gnm_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 95,
+    "saved_as": "ucpp-87c63688-d8a8-428e-91cb-d1a5aa7583b5_RTGAM_20261127_composer_IQTRPMS2ONHAFEJCE6AASORNKA.xml"
+  },
+  {
+    "id": "ucpp-d8689aeb-7fff-41dc-92e9-d20b1bff8446",
+    "file_id": "RTGAM_20261127_composer_VN7FWRS2JRD6NJRHFCHGY6FHZQ.xml",
+    "file_path": "globeandnmail_sftppull/20261127/RTGAM_20261127_composer_VN7FWRS2JRD6NJRHFCHGY6FHZQ_1235038719076.xml",
+    "feed_type": "collector-sftp",
+    "date_created": "2026-11-27T12:35:03.896700Z",
+    "date_started_initial_processing": "2026-11-27T12:35:03.902800Z",
+    "date_started_most_recent_processing": "2026-11-27T12:35:03.902800Z",
+    "date_completed_processing": "2026-11-27T12:35:03.969008Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T12:35:03.969008Z",
+    "published_contents": [
+      {
+        "headline": "Friday\u2019s analyst upgrades and downgrades",
+        "codes": "",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 2
+      },
+      {
+        "headline": "Friday\u2019s analyst upgrades and downgrades",
+        "codes": "",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL1",
+        "publication_status": 2
+      },
+      {
+        "headline": "G&M: Friday\u2019s analyst upgrades and downgrades",
+        "codes": "",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 2
+      },
+      {
+        "headline": "Friday\u2019s analyst upgrades and downgrades",
+        "codes": "",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 2
+      },
+      {
+        "headline": "G&M: Friday\u2019s analyst upgrades and downgrades",
+        "codes": "F/PROVIDER=\"GNM\" F/GUID=\"RTGAM.20261127.composer_VN7FWRS2JRD6NJRHFCHGY6FHZQ\" F/DELP=\"RTGAM.20261127.composer_VN7FWRS2JRD6NJRHFCHGY6FHZQ\" F/GNM_PD=\"20261127T072435-0500\" F/GNM_CD=\"20261127\" F/GNM_POS=\"Business\" R/CN F/TICKER=\"RSI.T\" F/TICKER=\"OVV.N\" F/TICKER=\"OVV.T\" F/TICKER=\"LGN.X\" F/TICKER=\"SICO.X\" F/TICKER=\"AGX.X\" F/TICKER=\"MDI.T\" F/MOM=\"A(RSI.T,OVV.N,OVV.T,LGN.X,SICO.X,AGX.X,MDI.T)\" O/GNM N/TPCT N/GBM P/EXCL F/RT=\"###RECEIVED_TIME###\" F/PT=\"###PUBLISH_TIME###\" F/UN=UCPP###PROVIDER_SYMBOL### P/NONP P/UCPI F/UCPPID=\"###OUTERTRANSACTION###\"",
+        "publisher": "pubs",
+        "routing": "PUBLISH UCPP NDF",
+        "publication_status": 2
+      },
+      {
+        "headline": "G&M: Friday\u2019s analyst upgrades and downgrades",
+        "codes": "",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 2
+      }
+    ],
+    "provider_id": "globeandnmail_sftppull",
+    "manifest_id": "gnm_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 97,
+    "saved_as": "ucpp-d8689aeb-7fff-41dc-92e9-d20b1bff8446_RTGAM_20261127_composer_VN7FWRS2JRD6NJRHFCHGY6FHZQ.xml"
+  },
+  {
+    "id": "ucpp-fe2751e0-2a94-4951-8027-ceea0ddc23ac",
+    "file_id": "RTGAM_20261127_composer_VN7FWRS2JRD6NJRHFCHGY6FHZQ.xml",
+    "file_path": "globeandnmail_sftppull/20261127/RTGAM_20261127_composer_VN7FWRS2JRD6NJRHFCHGY6FHZQ_1230040505626.xml",
+    "feed_type": "collector-sftp",
+    "date_created": "2026-11-27T12:30:04.053452Z",
+    "date_started_initial_processing": "2026-11-27T12:30:04.059340Z",
+    "date_started_most_recent_processing": "2026-11-27T12:30:04.059340Z",
+    "date_completed_processing": "2026-11-27T12:30:04.340137Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T12:30:04.340137Z",
+    "published_contents": [
+      {
+        "id": "globeandnmail_sftppull/20261127/rtns_RTGAM_20261127_composer_VN7FWRS2JRD6NJRHFCHGY6FHZQ_123004178325.txt",
+        "headline": "Friday\u2019s analyst upgrades and downgrades",
+        "codes": "",
+        "file_alpha": "GNM9884",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "globeandnmail_sftppull/20261127/rtns_RTGAM_20261127_composer_VN7FWRS2JRD6NJRHFCHGY6FHZQ_123004153784.txt",
+        "headline": "Friday\u2019s analyst upgrades and downgrades",
+        "codes": "",
+        "file_alpha": "GNM9885",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL6",
+        "publication_status": 1
+      },
+      {
+        "id": "globeandnmail_sftppull/20261127/rtns_RTGAM_20261127_composer_VN7FWRS2JRD6NJRHFCHGY6FHZQ_123004198868.txt",
+        "headline": "G&M: Friday\u2019s analyst upgrades and downgrades",
+        "codes": "",
+        "file_alpha": "GNM9886",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "globeandnmail_sftppull/20261127/rtns_RTGAM_20261127_composer_VN7FWRS2JRD6NJRHFCHGY6FHZQ_123004306254.txt",
+        "headline": "Friday\u2019s analyst upgrades and downgrades",
+        "codes": "",
+        "file_alpha": "GNM9887",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "globeandnmail_sftppull/20261127/RTGAM_20261127_composer_VN7FWRS2JRD6NJRHFCHGY6FHZQ_123004173014.txt",
+        "headline": "G&M: Friday\u2019s analyst upgrades and downgrades",
+        "codes": "F/PROVIDER=\"GNM\" F/GUID=\"RTGAM.20261127.composer_VN7FWRS2JRD6NJRHFCHGY6FHZQ\" F/DELP=\"RTGAM.20261127.composer_VN7FWRS2JRD6NJRHFCHGY6FHZQ\" F/GNM_PD=\"20261127T072435-0500\" F/GNM_CD=\"20261127\" F/GNM_POS=\"Business\" R/CN F/TICKER=\"RSI.T\" F/TICKER=\"OVV.N\" F/TICKER=\"OVV.T\" F/TICKER=\"LGN.X\" F/TICKER=\"SICO.X\" F/TICKER=\"AGX.X\" F/TICKER=\"MDI.T\" F/MOM=\"A(RSI.T,OVV.N,OVV.T,LGN.X,SICO.X,AGX.X,MDI.T)\" O/GNM N/TPCT N/GBM P/EXCL F/RT=\"2026-11-27T12:30:04.050575Z\" F/PT=\"2026-11-27T12:30:04.146276Z\" F/UN=UCPPGNM P/NONP P/UCPI F/UCPPID=\"fe2751e0-2a94-4951-8027-ceea0ddc23ac\"",
+        "file_alpha": "GNM9888",
+        "publisher": "pubs",
+        "routing": "PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "globeandnmail_sftppull/20261127/rtns_RTGAM_20261127_composer_VN7FWRS2JRD6NJRHFCHGY6FHZQ_123004327995.txt",
+        "headline": "G&M: Friday\u2019s analyst upgrades and downgrades",
+        "codes": "",
+        "file_alpha": "GNM9889",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "globeandnmail_sftppull",
+    "manifest_id": "gnm_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 155,
+    "saved_as": "ucpp-fe2751e0-2a94-4951-8027-ceea0ddc23ac_RTGAM_20261127_composer_VN7FWRS2JRD6NJRHFCHGY6FHZQ.xml"
+  },
+  {
+    "id": "ucpp-e3849b46-7cc5-4929-a315-7503c5294ddc",
+    "file_id": "RTGAM_20261127_composer_GKALFJBQM5EL7A55WNXLNDGDWM.xml",
+    "file_path": "globeandnmail_sftppull/20261127/RTGAM_20261127_composer_GKALFJBQM5EL7A55WNXLNDGDWM_1225037311422.xml",
+    "feed_type": "collector-sftp",
+    "date_created": "2026-11-27T12:25:03.734501Z",
+    "date_started_initial_processing": "2026-11-27T12:25:03.740225Z",
+    "date_started_most_recent_processing": "2026-11-27T12:25:03.740225Z",
+    "date_completed_processing": "2026-11-27T12:25:03.954761Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T12:25:03.954761Z",
+    "published_contents": [
+      {
+        "id": "globeandnmail_sftppull/20261127/rtns_RTGAM_20261127_composer_GKALFJBQM5EL7A55WNXLNDGDWM_122503897301.txt",
+        "headline": "What we sow before birth",
+        "codes": "",
+        "file_alpha": "GNM0131",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "globeandnmail_sftppull/20261127/rtns_RTGAM_20261127_composer_GKALFJBQM5EL7A55WNXLNDGDWM_122503848036.txt",
+        "headline": "What we sow before birth",
+        "codes": "",
+        "file_alpha": "GNM0132",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL7",
+        "publication_status": 1
+      },
+      {
+        "id": "globeandnmail_sftppull/20261127/rtns_RTGAM_20261127_composer_GKALFJBQM5EL7A55WNXLNDGDWM_122503863893.txt",
+        "headline": "G&M: What we sow before birth",
+        "codes": "",
+        "file_alpha": "GNM0133",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "globeandnmail_sftppull/20261127/rtns_RTGAM_20261127_composer_GKALFJBQM5EL7A55WNXLNDGDWM_122503866493.txt",
+        "headline": "What we sow before birth",
+        "codes": "",
+        "file_alpha": "GNM0134",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "globeandnmail_sftppull/20261127/RTGAM_20261127_composer_GKALFJBQM5EL7A55WNXLNDGDWM_122503865027.txt",
+        "headline": "G&M: What we sow before birth",
+        "codes": "F/PROVIDER=\"GNM\" F/GUID=\"RTGAM.20261127.composer_GKALFJBQM5EL7A55WNXLNDGDWM\" F/DELP=\"RTGAM.20261127.composer_GKALFJBQM5EL7A55WNXLNDGDWM\" F/GNM_PD=\"20261127T071917-0500\" F/GNM_CD=\"20261127\" F/GNM_POS=\"National\" R/CN O/GNM N/TPCT N/GBM P/EXCL F/RT=\"2026-11-27T12:25:03.731153Z\" F/PT=\"2026-11-27T12:25:03.838457Z\" F/UN=UCPPGNM P/NONP P/UCPI F/UCPPID=\"e3849b46-7cc5-4929-a315-7503c5294ddc\"",
+        "file_alpha": "GNM0135",
+        "publisher": "pubs",
+        "routing": "PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "globeandnmail_sftppull/20261127/rtns_RTGAM_20261127_composer_GKALFJBQM5EL7A55WNXLNDGDWM_122503922011.txt",
+        "headline": "G&M: What we sow before birth",
+        "codes": "",
+        "file_alpha": "GNM0136",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "globeandnmail_sftppull",
+    "manifest_id": "gnm_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 107,
+    "saved_as": "RTGAM_20261127_composer_GKALFJBQM5EL7A55WNXLNDGDWM.xml"
+  },
+  {
+    "id": "ucpp-70a88173-bbe5-45a2-bd9d-efdafdf3aa14",
+    "file_id": "RTGAM_20261127_composer_SJLFICXTEJCU5KA7RB6PPMIFVI.xml",
+    "file_path": "globeandnmail_sftppull/20261127/RTGAM_20261127_composer_SJLFICXTEJCU5KA7RB6PPMIFVI_1225037312374.xml",
+    "feed_type": "collector-sftp",
+    "date_created": "2026-11-27T12:25:03.734173Z",
+    "date_started_initial_processing": "2026-11-27T12:25:03.739531Z",
+    "date_started_most_recent_processing": "2026-11-27T12:25:03.739531Z",
+    "date_completed_processing": "2026-11-27T12:25:03.819343Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T12:25:03.819343Z",
+    "published_contents": [
+      {
+        "headline": "Before the Bell: What every Canadian investor needs to know today",
+        "codes": "",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 2
+      },
+      {
+        "headline": "Before the Bell: What every Canadian investor needs to know today",
+        "codes": "",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL3",
+        "publication_status": 2
+      },
+      {
+        "headline": "G&M: Before the Bell: What every Canadian investor needs to know today",
+        "codes": "",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 2
+      },
+      {
+        "headline": "Before the Bell: What every Canadian investor needs to know today",
+        "codes": "",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 2
+      },
+      {
+        "headline": "G&M: Before the Bell: What every Canadian investor needs to know today",
+        "codes": "F/PROVIDER=\"GNM\" F/GUID=\"RTGAM.20261127.composer_SJLFICXTEJCU5KA7RB6PPMIFVI\" F/DELP=\"RTGAM.20261127.composer_SJLFICXTEJCU5KA7RB6PPMIFVI\" F/GNM_PD=\"20261127T071153-0500\" F/GNM_CD=\"20261127\" F/GNM_POS=\"Business\" R/CN O/GNM N/TPCT N/GBM P/EXCL F/RT=\"###RECEIVED_TIME###\" F/PT=\"###PUBLISH_TIME###\" F/UN=UCPP###PROVIDER_SYMBOL### P/NONP P/UCPI F/UCPPID=\"###OUTERTRANSACTION###\"",
+        "publisher": "pubs",
+        "routing": "PUBLISH UCPP NDF",
+        "publication_status": 2
+      },
+      {
+        "headline": "G&M: Before the Bell: What every Canadian investor needs to know today",
+        "codes": "",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 2
+      }
+    ],
+    "provider_id": "globeandnmail_sftppull",
+    "manifest_id": "gnm_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 88,
+    "saved_as": "RTGAM_20261127_composer_SJLFICXTEJCU5KA7RB6PPMIFVI.xml"
+  },
+  {
+    "id": "ucpp-bb1bffcf-8ce3-4e5e-beca-db42ceb810b7",
+    "file_id": "RTGAM_20261127_composer_BTLG5RI5RBGOHAHVSRY2GDWCOM.xml",
+    "file_path": "globeandnmail_sftppull/20261127/RTGAM_20261127_composer_BTLG5RI5RBGOHAHVSRY2GDWCOM_1220037624452.xml",
+    "feed_type": "collector-sftp",
+    "date_created": "2026-11-27T12:20:03.765736Z",
+    "date_started_initial_processing": "2026-11-27T12:20:03.771839Z",
+    "date_started_most_recent_processing": "2026-11-27T12:20:03.771839Z",
+    "date_completed_processing": "2026-11-27T12:20:03.820177Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T12:20:03.820177Z",
+    "published_contents": [
+      {
+        "headline": "Premarket: Nasdaq futures surge as investors pile back into battered AI stocks",
+        "codes": "",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 2
+      },
+      {
+        "headline": "Premarket: Nasdaq futures surge as investors pile back into battered AI stocks",
+        "codes": "",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL1",
+        "publication_status": 2
+      },
+      {
+        "headline": "G&M: Premarket: Nasdaq futures surge as investors pile back into battered AI stocks",
+        "codes": "",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 2
+      },
+      {
+        "headline": "Premarket: Nasdaq futures surge as investors pile back into battered AI stocks",
+        "codes": "",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 2
+      },
+      {
+        "headline": "G&M: Premarket: Nasdaq futures surge as investors pile back into battered AI stocks",
+        "codes": "F/PROVIDER=\"GNM\" F/GUID=\"RTGAM.20261127.composer_BTLG5RI5RBGOHAHVSRY2GDWCOM\" F/DELP=\"RTGAM.20261127.composer_BTLG5RI5RBGOHAHVSRY2GDWCOM\" F/GNM_PD=\"20261127T070944-0500\" F/GNM_CD=\"20261127\" F/GNM_POS=\"Business\" R/CN O/GNM N/TPCT N/GBM P/EXCL F/RT=\"###RECEIVED_TIME###\" F/PT=\"###PUBLISH_TIME###\" F/UN=UCPP###PROVIDER_SYMBOL### P/NONP P/UCPI F/UCPPID=\"###OUTERTRANSACTION###\"",
+        "publisher": "pubs",
+        "routing": "PUBLISH UCPP NDF",
+        "publication_status": 2
+      },
+      {
+        "headline": "G&M: Premarket: Nasdaq futures surge as investors pile back into battered AI stocks",
+        "codes": "",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 2
+      }
+    ],
+    "provider_id": "globeandnmail_sftppull",
+    "manifest_id": "gnm_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 57,
+    "saved_as": "RTGAM_20261127_composer_BTLG5RI5RBGOHAHVSRY2GDWCOM.xml"
+  },
+  {
+    "id": "ucpp-283bfcd8-6109-4595-9694-652a361d8530",
+    "file_id": "RTGAM_20261127_composer_SJLFICXTEJCU5KA7RB6PPMIFVI.xml",
+    "file_path": "globeandnmail_sftppull/20261127/RTGAM_20261127_composer_SJLFICXTEJCU5KA7RB6PPMIFVI_1220037624803.xml",
+    "feed_type": "collector-sftp",
+    "date_created": "2026-11-27T12:20:03.765395Z",
+    "date_started_initial_processing": "2026-11-27T12:20:03.771583Z",
+    "date_started_most_recent_processing": "2026-11-27T12:20:03.771583Z",
+    "date_completed_processing": "2026-11-27T12:20:03.822925Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T12:20:03.822925Z",
+    "published_contents": [
+      {
+        "headline": "Before the Bell: What every Canadian investor needs to know today",
+        "codes": "",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 2
+      },
+      {
+        "headline": "Before the Bell: What every Canadian investor needs to know today",
+        "codes": "",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL1",
+        "publication_status": 2
+      },
+      {
+        "headline": "G&M: Before the Bell: What every Canadian investor needs to know today",
+        "codes": "",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 2
+      },
+      {
+        "headline": "Before the Bell: What every Canadian investor needs to know today",
+        "codes": "",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 2
+      },
+      {
+        "headline": "G&M: Before the Bell: What every Canadian investor needs to know today",
+        "codes": "F/PROVIDER=\"GNM\" F/GUID=\"RTGAM.20261127.composer_SJLFICXTEJCU5KA7RB6PPMIFVI\" F/DELP=\"RTGAM.20261127.composer_SJLFICXTEJCU5KA7RB6PPMIFVI\" F/GNM_PD=\"20261127T071153-0500\" F/GNM_CD=\"20261127\" F/GNM_POS=\"Business\" R/CN O/GNM N/TPCT N/GBM P/EXCL F/RT=\"###RECEIVED_TIME###\" F/PT=\"###PUBLISH_TIME###\" F/UN=UCPP###PROVIDER_SYMBOL### P/NONP P/UCPI F/UCPPID=\"###OUTERTRANSACTION###\"",
+        "publisher": "pubs",
+        "routing": "PUBLISH UCPP NDF",
+        "publication_status": 2
+      },
+      {
+        "headline": "G&M: Before the Bell: What every Canadian investor needs to know today",
+        "codes": "",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 2
+      }
+    ],
+    "provider_id": "globeandnmail_sftppull",
+    "manifest_id": "gnm_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 60,
+    "saved_as": "ucpp-283bfcd8-6109-4595-9694-652a361d8530_RTGAM_20261127_composer_SJLFICXTEJCU5KA7RB6PPMIFVI.xml"
+  },
+  {
+    "id": "ucpp-c05e08a6-3131-484f-bb8b-287c876483c4",
+    "file_id": "RTGAM_20261127_composer_ICENQTSOANBSHOGQ67JIYDT6SI.xml",
+    "file_path": "globeandnmail_sftppull/20261127/RTGAM_20261127_composer_ICENQTSOANBSHOGQ67JIYDT6SI_1220037623422.xml",
+    "feed_type": "collector-sftp",
+    "date_created": "2026-11-27T12:20:03.765731Z",
+    "date_started_initial_processing": "2026-11-27T12:20:03.771843Z",
+    "date_started_most_recent_processing": "2026-11-27T12:20:03.771843Z",
+    "date_completed_processing": "2026-11-27T12:20:03.833120Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T12:20:03.833120Z",
+    "published_contents": [
+      {
+        "headline": "Business Brief: Will Canada seize the Montney opportunity?",
+        "codes": "",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 2
+      },
+      {
+        "headline": "Business Brief: Will Canada seize the Montney opportunity?",
+        "codes": "",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL7",
+        "publication_status": 2
+      },
+      {
+        "headline": "G&M: Business Brief: Will Canada seize the Montney opportunity?",
+        "codes": "",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 2
+      },
+      {
+        "headline": "Business Brief: Will Canada seize the Montney opportunity?",
+        "codes": "",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 2
+      },
+      {
+        "headline": "G&M: Business Brief: Will Canada seize the Montney opportunity?",
+        "codes": "F/PROVIDER=\"GNM\" F/GUID=\"RTGAM.20261127.composer_ICENQTSOANBSHOGQ67JIYDT6SI\" F/DELP=\"RTGAM.20261127.composer_ICENQTSOANBSHOGQ67JIYDT6SI\" F/GNM_PD=\"20261127T070837-0500\" F/GNM_CD=\"20261127\" F/GNM_POS=\"Business\" R/CN O/GNM N/TPCT N/GBM P/EXCL F/RT=\"###RECEIVED_TIME###\" F/PT=\"###PUBLISH_TIME###\" F/UN=UCPP###PROVIDER_SYMBOL### P/NONP P/UCPI F/UCPPID=\"###OUTERTRANSACTION###\"",
+        "publisher": "pubs",
+        "routing": "PUBLISH UCPP NDF",
+        "publication_status": 2
+      },
+      {
+        "headline": "G&M: Business Brief: Will Canada seize the Montney opportunity?",
+        "codes": "",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 2
+      }
+    ],
+    "provider_id": "globeandnmail_sftppull",
+    "manifest_id": "gnm_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 70,
+    "saved_as": "RTGAM_20261127_composer_ICENQTSOANBSHOGQ67JIYDT6SI.xml"
+  },
+  {
+    "id": "ucpp-b8517d96-634a-4de4-8263-a13211f155ef",
+    "file_id": "RTGAM_20261127_composer_2L2EQXZHV5ARPHKJPGCKUU2TBE.xml",
+    "file_path": "globeandnmail_sftppull/20261127/RTGAM_20261127_composer_2L2EQXZHV5ARPHKJPGCKUU2TBE_1215042795186.xml",
+    "feed_type": "collector-sftp",
+    "date_created": "2026-11-27T12:15:04.293814Z",
+    "date_started_initial_processing": "2026-11-27T12:15:04.298604Z",
+    "date_started_most_recent_processing": "2026-11-27T12:15:04.298604Z",
+    "date_completed_processing": "2026-11-27T12:15:04.399353Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T12:15:04.399353Z",
+    "published_contents": [
+      {
+        "headline": "As B.C. prepares to end education savings grant, residents seek extension",
+        "codes": "",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 2
+      },
+      {
+        "headline": "As B.C. prepares to end education savings grant, residents seek extension",
+        "codes": "",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL6",
+        "publication_status": 2
+      },
+      {
+        "headline": "G&M: As B.C. prepares to end education savings grant, residents seek extension",
+        "codes": "",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 2
+      },
+      {
+        "headline": "As B.C. prepares to end education savings grant, residents seek extension",
+        "codes": "",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 2
+      },
+      {
+        "headline": "G&M: As B.C. prepares to end education savings grant, residents seek extension",
+        "codes": "F/PROVIDER=\"GNM\" F/GUID=\"RTGAM.20261127.composer_2L2EQXZHV5ARPHKJPGCKUU2TBE\" F/DELP=\"RTGAM.20261127.composer_2L2EQXZHV5ARPHKJPGCKUU2TBE\" F/GNM_PD=\"20261127T070000-0500\" F/GNM_CD=\"20261127\" F/GNM_POS=\"Business\" R/CN O/GNM N/TPCT N/GBM P/EXCL F/RT=\"###RECEIVED_TIME###\" F/PT=\"###PUBLISH_TIME###\" F/UN=UCPP###PROVIDER_SYMBOL### P/NONP P/UCPI F/UCPPID=\"###OUTERTRANSACTION###\"",
+        "publisher": "pubs",
+        "routing": "PUBLISH UCPP NDF",
+        "publication_status": 2
+      },
+      {
+        "headline": "G&M: As B.C. prepares to end education savings grant, residents seek extension",
+        "codes": "",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 2
+      }
+    ],
+    "provider_id": "globeandnmail_sftppull",
+    "manifest_id": "gnm_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 119,
+    "saved_as": "RTGAM_20261127_composer_2L2EQXZHV5ARPHKJPGCKUU2TBE.xml"
+  },
+  {
+    "id": "ucpp-4d6ede0c-cb04-413c-b88e-4fa8f2d7f3c2",
+    "file_id": "RTGAM_20261127_composer_GKALFJBQM5EL7A55WNXLNDGDWM.xml",
+    "file_path": "globeandnmail_sftppull/20261127/RTGAM_20261127_composer_GKALFJBQM5EL7A55WNXLNDGDWM_1215042794911.xml",
+    "feed_type": "collector-sftp",
+    "date_created": "2026-11-27T12:15:04.284121Z",
+    "date_started_initial_processing": "2026-11-27T12:15:04.291007Z",
+    "date_started_most_recent_processing": "2026-11-27T12:15:04.291007Z",
+    "date_completed_processing": "2026-11-27T12:15:04.399277Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T12:15:04.399277Z",
+    "published_contents": [
+      {
+        "headline": "What we sow before birth",
+        "codes": "",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 2
+      },
+      {
+        "headline": "What we sow before birth",
+        "codes": "",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL2",
+        "publication_status": 2
+      },
+      {
+        "headline": "G&M: What we sow before birth",
+        "codes": "",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 2
+      },
+      {
+        "headline": "What we sow before birth",
+        "codes": "",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 2
+      },
+      {
+        "headline": "G&M: What we sow before birth",
+        "codes": "F/PROVIDER=\"GNM\" F/GUID=\"RTGAM.20261127.composer_GKALFJBQM5EL7A55WNXLNDGDWM\" F/DELP=\"RTGAM.20261127.composer_GKALFJBQM5EL7A55WNXLNDGDWM\" F/GNM_PD=\"20261127T070000-0500\" F/GNM_CD=\"20261127\" F/GNM_POS=\"National\" R/CN O/GNM N/TPCT N/GBM P/EXCL F/RT=\"###RECEIVED_TIME###\" F/PT=\"###PUBLISH_TIME###\" F/UN=UCPP###PROVIDER_SYMBOL### P/NONP P/UCPI F/UCPPID=\"###OUTERTRANSACTION###\"",
+        "publisher": "pubs",
+        "routing": "PUBLISH UCPP NDF",
+        "publication_status": 2
+      },
+      {
+        "headline": "G&M: What we sow before birth",
+        "codes": "",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 2
+      }
+    ],
+    "provider_id": "globeandnmail_sftppull",
+    "manifest_id": "gnm_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 119,
+    "saved_as": "ucpp-4d6ede0c-cb04-413c-b88e-4fa8f2d7f3c2_RTGAM_20261127_composer_GKALFJBQM5EL7A55WNXLNDGDWM.xml"
+  },
+  {
+    "id": "ucpp-9601a612-124a-43a8-a354-a633f9c46335",
+    "file_id": "RTGAM_20261127_composer_JMA7CRCAHJFHPOTPJ32BM2XLQ4.xml",
+    "file_path": "globeandnmail_sftppull/20261127/RTGAM_20261127_composer_JMA7CRCAHJFHPOTPJ32BM2XLQ4_1215042794391.xml",
+    "feed_type": "collector-sftp",
+    "date_created": "2026-11-27T12:15:04.284137Z",
+    "date_started_initial_processing": "2026-11-27T12:15:04.291425Z",
+    "date_started_most_recent_processing": "2026-11-27T12:15:04.291425Z",
+    "date_completed_processing": "2026-11-27T12:15:04.673042Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T12:15:04.673042Z",
+    "published_contents": [
+      {
+        "id": "globeandnmail_sftppull/20261127/rtns_RTGAM_20261127_composer_JMA7CRCAHJFHPOTPJ32BM2XLQ4_121504609069.txt",
+        "headline": "Marlon James and Nalo Hopkinson on the freedom of writing in your own tongue",
+        "codes": "",
+        "file_alpha": "GNM9672",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "globeandnmail_sftppull/20261127/rtns_RTGAM_20261127_composer_JMA7CRCAHJFHPOTPJ32BM2XLQ4_121504462733.txt",
+        "headline": "Marlon James and Nalo Hopkinson on the freedom of writing in your own tongue",
+        "codes": "",
+        "file_alpha": "GNM9673",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL2",
+        "publication_status": 1
+      },
+      {
+        "id": "globeandnmail_sftppull/20261127/rtns_RTGAM_20261127_composer_JMA7CRCAHJFHPOTPJ32BM2XLQ4_121504558912.txt",
+        "headline": "G&M: Marlon James and Nalo Hopkinson on the freedom of writing in your own tongue",
+        "codes": "",
+        "file_alpha": "GNM9674",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "globeandnmail_sftppull/20261127/rtns_RTGAM_20261127_composer_JMA7CRCAHJFHPOTPJ32BM2XLQ4_121504568464.txt",
+        "headline": "Marlon James and Nalo Hopkinson on the freedom of writing in your own tongue",
+        "codes": "",
+        "file_alpha": "GNM9675",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "globeandnmail_sftppull/20261127/RTGAM_20261127_composer_JMA7CRCAHJFHPOTPJ32BM2XLQ4_121504435584.txt",
+        "headline": "G&M: Marlon James and Nalo Hopkinson on the freedom of writing in your own tongue",
+        "codes": "F/PROVIDER=\"GNM\" F/GUID=\"RTGAM.20261127.composer_JMA7CRCAHJFHPOTPJ32BM2XLQ4\" F/DELP=\"RTGAM.20261127.composer_JMA7CRCAHJFHPOTPJ32BM2XLQ4\" F/GNM_PD=\"20261127T070803-0500\" F/GNM_CD=\"20261127\" F/GNM_POS=\"Other\" R/CN O/GNM N/TPCT N/GBM P/EXCL F/RT=\"2026-11-27T12:15:04.279442Z\" F/PT=\"2026-11-27T12:15:04.396769Z\" F/UN=UCPPGNM P/NONP P/UCPI F/UCPPID=\"9601a612-124a-43a8-a354-a633f9c46335\"",
+        "file_alpha": "GNM9676",
+        "publisher": "pubs",
+        "routing": "PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "globeandnmail_sftppull/20261127/rtns_RTGAM_20261127_composer_JMA7CRCAHJFHPOTPJ32BM2XLQ4_121504660599.txt",
+        "headline": "G&M: Marlon James and Nalo Hopkinson on the freedom of writing in your own tongue",
+        "codes": "",
+        "file_alpha": "GNM9677",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "globeandnmail_sftppull",
+    "manifest_id": "gnm_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 117,
+    "saved_as": "RTGAM_20261127_composer_JMA7CRCAHJFHPOTPJ32BM2XLQ4.xml"
+  },
+  {
+    "id": "ucpp-ff29ef1f-4dcc-4b40-b05f-83fb1d01d794",
+    "file_id": "RTGAM_20261127_composer_BTLG5RI5RBGOHAHVSRY2GDWCOM.xml",
+    "file_path": "globeandnmail_sftppull/20261127/RTGAM_20261127_composer_BTLG5RI5RBGOHAHVSRY2GDWCOM_1215042795455.xml",
+    "feed_type": "collector-sftp",
+    "date_created": "2026-11-27T12:15:04.283807Z",
+    "date_started_initial_processing": "2026-11-27T12:15:04.290191Z",
+    "date_started_most_recent_processing": "2026-11-27T12:15:04.290191Z",
+    "date_completed_processing": "2026-11-27T12:15:04.536009Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T12:15:04.536009Z",
+    "published_contents": [
+      {
+        "id": "globeandnmail_sftppull/20261127/rtns_RTGAM_20261127_composer_BTLG5RI5RBGOHAHVSRY2GDWCOM_121504466464.txt",
+        "headline": "Premarket: Nasdaq futures surge as investors pile back into battered AI stocks",
+        "codes": "",
+        "file_alpha": "GNM0047",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "globeandnmail_sftppull/20261127/rtns_RTGAM_20261127_composer_BTLG5RI5RBGOHAHVSRY2GDWCOM_121504370134.txt",
+        "headline": "Premarket: Nasdaq futures surge as investors pile back into battered AI stocks",
+        "codes": "",
+        "file_alpha": "GNM0048",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL8",
+        "publication_status": 1
+      },
+      {
+        "id": "globeandnmail_sftppull/20261127/rtns_RTGAM_20261127_composer_BTLG5RI5RBGOHAHVSRY2GDWCOM_121504502351.txt",
+        "headline": "G&M: Premarket: Nasdaq futures surge as investors pile back into battered AI stocks",
+        "codes": "",
+        "file_alpha": "GNM0049",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "globeandnmail_sftppull/20261127/rtns_RTGAM_20261127_composer_BTLG5RI5RBGOHAHVSRY2GDWCOM_121504440935.txt",
+        "headline": "Premarket: Nasdaq futures surge as investors pile back into battered AI stocks",
+        "codes": "",
+        "file_alpha": "GNM0050",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "globeandnmail_sftppull/20261127/RTGAM_20261127_composer_BTLG5RI5RBGOHAHVSRY2GDWCOM_121504376194.txt",
+        "headline": "G&M: Premarket: Nasdaq futures surge as investors pile back into battered AI stocks",
+        "codes": "F/PROVIDER=\"GNM\" F/GUID=\"RTGAM.20261127.composer_BTLG5RI5RBGOHAHVSRY2GDWCOM\" F/DELP=\"RTGAM.20261127.composer_BTLG5RI5RBGOHAHVSRY2GDWCOM\" F/GNM_PD=\"20261127T070944-0500\" F/GNM_CD=\"20261127\" F/GNM_POS=\"Business\" R/CN O/GNM N/TPCT N/GBM P/EXCL F/RT=\"2026-11-27T12:15:04.279549Z\" F/PT=\"2026-11-27T12:15:04.360188Z\" F/UN=UCPPGNM P/NONP P/UCPI F/UCPPID=\"ff29ef1f-4dcc-4b40-b05f-83fb1d01d794\"",
+        "file_alpha": "GNM0051",
+        "publisher": "pubs",
+        "routing": "PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "globeandnmail_sftppull/20261127/rtns_RTGAM_20261127_composer_BTLG5RI5RBGOHAHVSRY2GDWCOM_121504425283.txt",
+        "headline": "G&M: Premarket: Nasdaq futures surge as investors pile back into battered AI stocks",
+        "codes": "",
+        "file_alpha": "GNM0052",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "globeandnmail_sftppull",
+    "manifest_id": "gnm_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 80,
+    "saved_as": "ucpp-ff29ef1f-4dcc-4b40-b05f-83fb1d01d794_RTGAM_20261127_composer_BTLG5RI5RBGOHAHVSRY2GDWCOM.xml"
+  },
+  {
+    "id": "ucpp-5bedc818-fd76-4f30-bcfc-a5c0ed135cb6",
+    "file_id": "RTGAM_20261127_composer_SJLFICXTEJCU5KA7RB6PPMIFVI.xml",
+    "file_path": "globeandnmail_sftppull/20261127/RTGAM_20261127_composer_SJLFICXTEJCU5KA7RB6PPMIFVI_1215042795947.xml",
+    "feed_type": "collector-sftp",
+    "date_created": "2026-11-27T12:15:04.283019Z",
+    "date_started_initial_processing": "2026-11-27T12:15:04.289666Z",
+    "date_started_most_recent_processing": "2026-11-27T12:15:04.289666Z",
+    "date_completed_processing": "2026-11-27T12:15:04.847344Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T12:15:04.847344Z",
+    "published_contents": [
+      {
+        "id": "globeandnmail_sftppull/20261127/rtns_RTGAM_20261127_composer_SJLFICXTEJCU5KA7RB6PPMIFVI_121504375655.txt",
+        "headline": "Before the Bell: What every Canadian investor needs to know today",
+        "codes": "",
+        "file_alpha": "GNM9957",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "globeandnmail_sftppull/20261127/rtns_RTGAM_20261127_composer_SJLFICXTEJCU5KA7RB6PPMIFVI_121504362411.txt",
+        "headline": "Before the Bell: What every Canadian investor needs to know today",
+        "codes": "",
+        "file_alpha": "GNM9958",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL6",
+        "publication_status": 1
+      },
+      {
+        "id": "globeandnmail_sftppull/20261127/rtns_RTGAM_20261127_composer_SJLFICXTEJCU5KA7RB6PPMIFVI_121504385875.txt",
+        "headline": "G&M: Before the Bell: What every Canadian investor needs to know today",
+        "codes": "",
+        "file_alpha": "GNM9959",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "globeandnmail_sftppull/20261127/rtns_RTGAM_20261127_composer_SJLFICXTEJCU5KA7RB6PPMIFVI_121504384258.txt",
+        "headline": "Before the Bell: What every Canadian investor needs to know today",
+        "codes": "",
+        "file_alpha": "GNM9960",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "globeandnmail_sftppull/20261127/RTGAM_20261127_composer_SJLFICXTEJCU5KA7RB6PPMIFVI_121504366600.txt",
+        "headline": "G&M: Before the Bell: What every Canadian investor needs to know today",
+        "codes": "F/PROVIDER=\"GNM\" F/GUID=\"RTGAM.20261127.composer_SJLFICXTEJCU5KA7RB6PPMIFVI\" F/DELP=\"RTGAM.20261127.composer_SJLFICXTEJCU5KA7RB6PPMIFVI\" F/GNM_PD=\"20261127T071153-0500\" F/GNM_CD=\"20261127\" F/GNM_POS=\"Business\" R/CN O/GNM N/TPCT N/GBM P/EXCL F/RT=\"2026-11-27T12:15:04.279598Z\" F/PT=\"2026-11-27T12:15:04.354446Z\" F/UN=UCPPGNM P/NONP P/UCPI F/UCPPID=\"5bedc818-fd76-4f30-bcfc-a5c0ed135cb6\"",
+        "file_alpha": "GNM9961",
+        "publisher": "pubs",
+        "routing": "PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "globeandnmail_sftppull/20261127/rtns_RTGAM_20261127_composer_SJLFICXTEJCU5KA7RB6PPMIFVI_121504406076.txt",
+        "headline": "G&M: Before the Bell: What every Canadian investor needs to know today",
+        "codes": "",
+        "file_alpha": "GNM9962",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "globeandnmail_sftppull",
+    "manifest_id": "gnm_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 74,
+    "saved_as": "ucpp-5bedc818-fd76-4f30-bcfc-a5c0ed135cb6_RTGAM_20261127_composer_SJLFICXTEJCU5KA7RB6PPMIFVI.xml"
+  }
+]

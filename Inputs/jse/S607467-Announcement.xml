@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="utf-8"?>
+<newsItem xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:sens="http://JSE/Schemas/SENS/NewsML/Extensions/" xmlns="http://iptc.org/std/nar/2006-10-01/" guid="urn:newsml:jse.co.za:2026-11-27:SENS:S607467:ITNI" version="1" standard="NewsML-G2" standardversion="2.9" conformance="power" xml:lang="en">
+    <catalogRef href="http://www.jse.co.za/is/sens/newsml/catalog/JSE_NewsML_Catalog_1.xml" />
+    <catalogRef href="http://www.iptc.org/std/catalog/catalog.IPTC-G2-Standards_17.xml" />
+    <rightsInfo>
+        <usageTerms>Produced by the JSE SENS Department. The SENS service is an information dissemination service administered by the JSE Limited ('JSE'). 
+The JSE does not, whether expressly, tacitly or implicitly, represent, warrant or in any way guarantee the truth, accuracy or completeness of
+the information published on SENS. The JSE, their officers, employees and agents accept no liability for (or in respect of) any direct, 
+indirect, incidental or consequential loss or damage of any kind or nature, howsoever arising, from the use of SENS or the use of, or reliance on,
+information disseminated through SENS.</usageTerms>
+    </rightsInfo>
+    <itemMeta>
+        <itemClass qcode="ninat:composite" />
+        <provider literal="JSE Ltd" />
+        <versionCreated>2026-11-27T12:09:00.323Z</versionCreated>
+        <firstCreated>2026-11-27T12:09:00.323Z</firstCreated>
+        <embargoed>2026-11-27T12:09:00.000Z</embargoed>
+        <pubStatus qcode="stat:usable" />
+        <fileName>SENS_20261127_S607467_ITNI.XML</fileName>
+        <generator versioninfo="1.0.0.0">JSE.IS.Sens.NewsML</generator>
+        <service qcode="SrvTyp:SENS" />
+    </itemMeta>
+    <contentMeta>
+        <urgency>4</urgency>
+        <contentCreated>2026-11-27T11:59:02.535Z</contentCreated>
+        <located literal="Johannesburg" />
+        <infoSource qcode="OrgId:5443" />
+        <creator qcode="OrgId:5443" />
+        <audience qcode="PrdCde:ITNI" />
+        <altId type="AltIdTyp:AnnNo">202611270058A</altId>
+        <altId type="AltIdTyp:AnnRefNo">S607467</altId>
+        <language tag="en" />
+        <genre qcode="RelTyp:101" />
+        <headline>Notification of an acquisition of beneficial interest in securities by JPMorgan Chase &amp; Co.</headline>
+        <subject qcode="AnnTyp:186">
+            <name>Statements</name>
+            <narrower qcode="AnnSubTyp:365">
+                <name>Interest in Shares</name>
+            </narrower>
+        </subject>
+        <subject qcode="OrgId:5443" />
+        <subject qcode="InsNumCde:88812" />
+        <sens:AnnouncementRegulatoryCode qcode="AnnRegCde:N" />
+        <sens:PriceSensitivityIndicator qcode="PrcSenInd:N" />
+    </contentMeta>
+    <assert qcode="OrgId:5443">
+        <related rel="RelNat:hasRelSeq" literal="1" />
+        <related rel="RelNat:hasRole" qcode="AnnRol:ISSE" />
+        <related rel="RelNat:hasRoleOn" qcode="MIC:XJSE" />
+        <related rel="RelNat:isRegisteredIn" qcode="iso3166-1a2:ZA" />
+        <sameAs qcode="OrgAlphaCde:SSWE" />
+        <name role="nrol:short">SIBANYE-STILLWATER</name>
+        <name role="nrol:full">SIBANYE STILLWATER LIMITED</name>
+    </assert>
+    <assert qcode="InsNumCde:88812">
+        <related rel="RelNat:hasRelSeq" literal="1" />
+        <related rel="RelNat:isIssuedBy" qcode="OrgId:5443" />
+        <related rel="RelNat:isIssuedIn" qcode="iso3166-1a2:ZA" />
+        <related rel="RelNat:hasListingType" qcode="LstTyp:Primary" />
+        <related rel="RelNat:isListedOn" qcode="MIC:XJSE" />
+        <related rel="RelNat:isListedOn" qcode="MktTyp:EM" />
+        <related rel="RelNat:isListedOn" qcode="BrdTyp:Main" />
+        <related rel="RelNat:hasSubSector" qcode="ICBSubSec:55103030" />
+        <sameAs qcode="isin:ZAE000259701" />
+        <sameAs qcode="TIDM:null" />
+        <sameAs qcode="InsAlphaCde:SSW" />
+        <name role="nrol:short">SIBANYE-S</name>
+        <name role="nrol:full">Sibanye Stillwater Ltd</name>
+    </assert>
+    <contentSet>
+        <remoteContent contenttype="application/pdf" size="137815" href="file/jse/regulatory/news/standard/pdf/2026/202611/20261127/v1/S607467/S607467-Announcement.pdf" />
+        <inlineData contenttype="text/plain" xml:space="preserve">Notification of an acquisition of beneficial interest in securities by JPMorgan Chase &amp; Co.
+
+Sibanye Stillwater Limited
+Incorporated in the Republic of South Africa
+Registration number 2014/243852/06
+Share codes: SSW (JSE and A2X) and SBSW (NYSE)
+ISIN – ZAE000259701
+Issuer code: SSW
+(“Sibanye-Stillwater”, “the Company” and/or “the Group”)
+Website: www.sibanyestillwater.com
+
+Notification of an acquisition of beneficial interest in securities by JPMorgan
+Chase &amp; Co.
+
+Johannesburg, 27 November 2026: In accordance with section 122(3)(b) of the
+Companies Act 71 of 2008 (the Act), Regulation 121(2)(b) of the Companies Act
+Regulations, 2011 and paragraph 6.54 of the JSE Limited Listings Requirements,
+shareholders are hereby advised that Sibanye-Stillwater (Tickers JSE and A2X: SSW
+and NYSE: SBSW) has received formal notification that JPMorgan Chase &amp; Co. has,
+in aggregate, acquired an interest in the ordinary shares of the Company such
+that the total interest held by JPMorgan Chase &amp; Co. now amounts to 6.34% of the
+total issued ordinary shares of Sibanye-Stillwater.
+
+Pursuant to section 122(3)(a) of the Act, which requires any company that
+receives notification of a change in beneficial interest in its securities,
+whether through acquisition or disposal, Sibanye-Stillwater has filed the
+required notice with the Takeover Regulation Panel.
+
+The board of directors of Sibanye-Stillwater accepts responsibility for the
+information contained in the announcement, having received the forms TRP121.1
+from JPMorgan Chase &amp; Co. and, to the best of their respective knowledge,
+believes the information contained in the announcement is accordingly true and
+does not omit anything likely to affect the importance of the information
+contained in this announcement.
+
+About Sibanye-Stillwater
+Sibanye-Stillwater is a global mining and metals processing group with a diverse
+portfolio of operations, projects and investments across five continents. The Group is
+also one of the foremost global recyclers of a suite of metals and has interests in
+leading secondary mining operations.
+
+Sibanye-Stillwater is one of the largest producers and refiners of platinum group metals
+(PGMs: platinum, palladium, rhodium, iridium and ruthenium) and is a top-tier gold
+producer. It also produces nickel, chrome, copper, silver, cobalt and zinc. The Group has
+also diversified into mining and processing battery metals and has increased its presence
+in the circular economy by expanding its recycling and secondary-mining exposure
+globally. For more information, see www.sibanyestillwater.com.
+
+
+Investor relations contact:
+Email: ir@sibanyestillwater.com
+
+Website: www.sibanyestillwater.com
+LinkedIn: https://www.linkedin.com/company/sibanye-stillwater
+Facebook: https://www.facebook.com/SibanyeStillwater
+YouTube: https://www.youtube.com/@sibanyestillwater/videos
+X: https://twitter.com/SIBSTILL
+
+Sponsor: J.P. Morgan Equities South Africa Proprietary Limited
+DISCLAIMER
+
+FORWARD LOOKING STATEMENTS
+This announcement contains forward-looking statements within the meaning of the “safe
+harbour” provisions of the United States Private Securities Litigation Reform Act of
+1995. All statements other than statements of historical fact included in this
+presentation may be forward-looking statements. Forward-looking statements may be
+identified by the use of words such as “will”, “would”, “expect”, “forecast”,
+“potential”, “may”, “could”, “believe”, “aim”, “anticipate”, “intend”, “target”,
+“estimate” and words of similar meaning.
+
+These forward-looking statements, including among others, those relating to Sibanye
+Stillwater Limited’s (Sibanye-Stillwater or the Group) future financial position,
+business strategies and other strategic initiatives, business prospects, industry
+forecasts, production and operational guidance, climate and ESG-related targets and
+metrics, and plans and objectives for future operations, project finance and the
+completion or successful integration of acquisitions, are necessarily estimates
+reflecting the best judgement of Sibanye-Stillwater’s senior management. Readers are
+cautioned not to place undue reliance on such statements. Forward-looking statements
+involve a number of known and unknown risks, uncertainties and other factors, many of
+which are difficult to predict and generally beyond the control of Sibanye-Stillwater
+that could cause its actual results and outcomes to be materially different from
+historical results or from any future results expressed or implied by such forward-
+looking statements. As a consequence, these forward-looking statements should be
+considered in light of various important factors, including those set forth in Sibanye-
+Stillwater’s 2025 Integrated Report and annual report on Form 20-F filed with the
+Securities and Exchange Commission (SEC) on 24 April 2026 (SEC File no. 333-234096).
+These forward-looking statements speak only as of the date of this presentation. Sibanye-
+Stillwater expressly disclaims any obligation or undertaking to update or revise any
+forward-looking statement (except to the extent legally required).
+
+Websites
+References in this announcement to information on websites (and/or social media sites)
+are included as an aid to their location and such information is not incorporated in, and
+does not form part of, this announcement.
+
+Date: 27/11/2026 02:09:00
+Produced by the JSE SENS Department. The SENS service is an information dissemination service administered by the JSE Limited ('JSE'). 
+The JSE does not, whether expressly, tacitly or implicitly, represent, warrant or in any way guarantee the truth, accuracy or completeness of
+the information published on SENS. The JSE, their officers, employees and agents accept no liability for (or in respect of) any direct, 
+indirect, incidental or consequential loss or damage of any kind or nature, howsoever arising, from the use of SENS or the use of, or reliance on,
+information disseminated through SENS.</inlineData>
+    </contentSet>
+</newsItem>

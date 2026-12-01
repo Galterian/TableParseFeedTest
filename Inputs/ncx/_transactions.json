@@ -1,0 +1,2222 @@
+[
+  {
+    "id": "ucpp-dd239cb2-ff35-46ec-8bd0-93781f6fed5f",
+    "file_id": "1LymFKlWR.xml",
+    "file_path": "ncx_sftppush/20261127/1LymFKlWR_1200108859371.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T12:00:10.890174Z",
+    "date_started_initial_processing": "2026-11-27T12:00:10.897447Z",
+    "date_started_most_recent_processing": "2026-11-27T12:00:10.897447Z",
+    "date_completed_processing": "2026-11-27T12:00:11.316117Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T12:00:11.316117Z",
+    "published_contents": [
+      {
+        "id": "ncx_sftppush/20261127/rtns_1LymFKlWR_120011172511.txt",
+        "headline": "Decimus Oil Announces Third Quarter 2026 Financial & Operating Results",
+        "codes": "",
+        "file_alpha": "NCX1202",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261127/rtns_1LymFKlWR_120011167949.txt",
+        "headline": "Decimus Oil Announces Third Quarter 2026 Financial & Operating Results",
+        "codes": "",
+        "file_alpha": "NCX1203",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL6",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261127/1LymFKlWR_120011290369.txt",
+        "headline": "Decimus Oil Announces Third Quarter 2026 Financial & Operating Results",
+        "codes": "CA24344U1084 N/TWI N/TPCT N/PREL F/RT=\"2026-11-27T12:00:10.885941Z\" F/PT=\"2026-11-27T12:00:11.139490Z\" F/UN=UCPPNCX P/NONP P/UCPI F/UCPPID=\"dd239cb2-ff35-46ec-8bd0-93781f6fed5f\"",
+        "file_alpha": "NCX1204",
+        "publisher": "noop",
+        "routing": "WEBM_MTD_SBKPRD NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261127/1LymFKlWR_120011226041.txt",
+        "headline": "Decimus Oil Announces Third Quarter 2026 Financial & Operating Results",
+        "codes": "CA24344U1084 N/TWI N/TPCT N/PREL F/RT=\"2026-11-27T12:00:10.885941Z\" F/PT=\"2026-11-27T12:00:11.139823Z\" F/UN=UCPPNCX P/NONP P/UCPI F/UCPPID=\"dd239cb2-ff35-46ec-8bd0-93781f6fed5f\"",
+        "file_alpha": "NCX1205",
+        "publisher": "noop",
+        "routing": "WEBM_PTM_SBKQA NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261127/1LymFKlWR_120011218940.txt",
+        "headline": "Decimus Oil Announces Third Quarter 2026 Financial & Operating Results",
+        "codes": "CA24344U1084 N/TWI N/TPCT N/PREL F/RT=\"2026-11-27T12:00:10.885941Z\" F/PT=\"2026-11-27T12:00:11.139884Z\" F/UN=UCPPNCX P/NONP P/UCPI F/UCPPID=\"dd239cb2-ff35-46ec-8bd0-93781f6fed5f\"",
+        "file_alpha": "NCX1206",
+        "publisher": "noop",
+        "routing": "WEBM_MTD_SECPRD NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261127/1LymFKlWR_120011307247.txt",
+        "headline": "Decimus Oil Announces Third Quarter 2026 Financial & Operating Results",
+        "codes": "CA24344U1084 N/TWI N/TPCT N/PREL F/RT=\"2026-11-27T12:00:10.885941Z\" F/PT=\"2026-11-27T12:00:11.141074Z\" F/UN=UCPPNCX P/NONP P/UCPI F/UCPPID=\"dd239cb2-ff35-46ec-8bd0-93781f6fed5f\"",
+        "file_alpha": "NCX1207",
+        "publisher": "noop",
+        "routing": "WEBM_PTM_SECQA NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261127/rtns_1LymFKlWR_120011239105.txt",
+        "headline": "Decimus Oil Announces Third Quarter 2026 Financial & Operating Results",
+        "codes": "",
+        "file_alpha": "NCX1208",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261127/rtns_1LymFKlWR_120011247167.txt",
+        "headline": "Decimus Oil Announces Third Quarter 2026 Financial & Operating Results",
+        "codes": "",
+        "file_alpha": "NCX1209",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261127/1LymFKlWR_120011189987.txt",
+        "headline": "Decimus Oil Announces Third Quarter 2026 Financial & Operating Results",
+        "codes": "CA24344U1084 N/TWI N/TPCT N/PREL F/RT=\"2026-11-27T12:00:10.885941Z\" F/PT=\"2026-11-27T12:00:11.141982Z\" F/UN=UCPPNCX P/NONP P/UCPI F/UCPPID=\"dd239cb2-ff35-46ec-8bd0-93781f6fed5f\"",
+        "file_alpha": "NCX1210",
+        "publisher": "pubs",
+        "routing": " PUBLISH NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261127/rtns_1LymFKlWR_120011212296.txt",
+        "headline": "Decimus Oil Announces Third Quarter 2026 Financial & Operating Results",
+        "codes": "",
+        "file_alpha": "NCX1211",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "ncx_sftppush",
+    "manifest_id": "ncx_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 255,
+    "saved_as": "1LymFKlWR.xml"
+  },
+  {
+    "id": "ucpp-aaf7a765-cc41-4a9f-baa7-c1a1b33f9762",
+    "file_id": "1A8vFYwM3.xml",
+    "file_path": "ncx_sftppush/20261127/1A8vFYwM3_0040094409307.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T00:40:09.443956Z",
+    "date_started_initial_processing": "2026-11-27T00:40:09.460977Z",
+    "date_started_most_recent_processing": "2026-11-27T00:40:09.460977Z",
+    "date_completed_processing": "2026-11-27T00:40:10.470478Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T00:40:10.470478Z",
+    "published_contents": [
+      {
+        "id": "ncx_sftppush/20261127/rtns_1A8vFYwM3_004009580589.txt",
+        "headline": "Results of Annual General Meeting",
+        "codes": "",
+        "file_alpha": "NCX1102",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261127/rtns_1A8vFYwM3_004009562180.txt",
+        "headline": "Results of Annual General Meeting",
+        "codes": "",
+        "file_alpha": "NCX1103",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL6",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261127/1A8vFYwM3_004009626055.txt",
+        "headline": "Results of Annual General Meeting",
+        "codes": "AU000000MTH3 N/TWI N/TPCT N/PREL F/RT=\"2026-11-27T00:40:09.440937Z\" F/PT=\"2026-11-27T00:40:09.552748Z\" F/UN=UCPPNCX P/NONP P/UCPI F/UCPPID=\"aaf7a765-cc41-4a9f-baa7-c1a1b33f9762\"",
+        "file_alpha": "NCX1104",
+        "publisher": "noop",
+        "routing": "WEBM_MTD_SBKPRD NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261127/1A8vFYwM3_004009636973.txt",
+        "headline": "Results of Annual General Meeting",
+        "codes": "AU000000MTH3 N/TWI N/TPCT N/PREL F/RT=\"2026-11-27T00:40:09.440937Z\" F/PT=\"2026-11-27T00:40:09.552392Z\" F/UN=UCPPNCX P/NONP P/UCPI F/UCPPID=\"aaf7a765-cc41-4a9f-baa7-c1a1b33f9762\"",
+        "file_alpha": "NCX1105",
+        "publisher": "noop",
+        "routing": "WEBM_PTM_SBKQA NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261127/1A8vFYwM3_004009630696.txt",
+        "headline": "Results of Annual General Meeting",
+        "codes": "AU000000MTH3 N/TWI N/TPCT N/PREL F/RT=\"2026-11-27T00:40:09.440937Z\" F/PT=\"2026-11-27T00:40:09.553026Z\" F/UN=UCPPNCX P/NONP P/UCPI F/UCPPID=\"aaf7a765-cc41-4a9f-baa7-c1a1b33f9762\"",
+        "file_alpha": "NCX1106",
+        "publisher": "noop",
+        "routing": "WEBM_MTD_SECPRD NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261127/1A8vFYwM3_004009633411.txt",
+        "headline": "Results of Annual General Meeting",
+        "codes": "AU000000MTH3 N/TWI N/TPCT N/PREL F/RT=\"2026-11-27T00:40:09.440937Z\" F/PT=\"2026-11-27T00:40:09.553013Z\" F/UN=UCPPNCX P/NONP P/UCPI F/UCPPID=\"aaf7a765-cc41-4a9f-baa7-c1a1b33f9762\"",
+        "file_alpha": "NCX1107",
+        "publisher": "noop",
+        "routing": "WEBM_PTM_SECQA NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261127/rtns_1A8vFYwM3_004009595803.txt",
+        "headline": "Results of Annual General Meeting",
+        "codes": "",
+        "file_alpha": "NCX1108",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261127/rtns_1A8vFYwM3_004009773677.txt",
+        "headline": "Results of Annual General Meeting",
+        "codes": "",
+        "file_alpha": "NCX1109",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261127/1A8vFYwM3_004009565327.txt",
+        "headline": "Results of Annual General Meeting",
+        "codes": "AU000000MTH3 N/TWI N/TPCT N/PREL F/RT=\"2026-11-27T00:40:09.440937Z\" F/PT=\"2026-11-27T00:40:09.553439Z\" F/UN=UCPPNCX P/NONP P/UCPI F/UCPPID=\"aaf7a765-cc41-4a9f-baa7-c1a1b33f9762\"",
+        "file_alpha": "NCX1110",
+        "publisher": "pubs",
+        "routing": " PUBLISH NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261127/rtns_1A8vFYwM3_004010456541.txt",
+        "headline": "Results of Annual General Meeting",
+        "codes": "",
+        "file_alpha": "NCX1111",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "ncx_sftppush",
+    "manifest_id": "ncx_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 111,
+    "saved_as": "1A8vFYwM3.xml"
+  },
+  {
+    "id": "ucpp-e718d89d-7e83-47e6-95a6-ec543c21cfb9",
+    "file_id": "1AG9Fx6zX.xml",
+    "file_path": "ncx_sftppush/20261127/1AG9Fx6zX_0020077668378.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T00:20:07.771082Z",
+    "date_started_initial_processing": "2026-11-27T00:20:07.778292Z",
+    "date_started_most_recent_processing": "2026-11-27T00:20:07.778292Z",
+    "date_completed_processing": "2026-11-27T00:20:08.680626Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T00:20:08.680626Z",
+    "published_contents": [
+      {
+        "id": "ncx_sftppush/20261127/rtns_1AG9Fx6zX_002007917699.txt",
+        "headline": "Update on Reverse Takeover Transaction",
+        "codes": "",
+        "file_alpha": "NCX0812",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261127/rtns_1AG9Fx6zX_002007888342.txt",
+        "headline": "Update on Reverse Takeover Transaction",
+        "codes": "",
+        "file_alpha": "NCX0813",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL5",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261127/1AG9Fx6zX_002007937135.txt",
+        "headline": "Update on Reverse Takeover Transaction",
+        "codes": "CA55877M1059 N/TWI N/TPCT N/PREL F/RT=\"2026-11-27T00:20:07.766842Z\" F/PT=\"2026-11-27T00:20:07.867598Z\" F/UN=UCPPNCX P/NONP P/UCPI F/UCPPID=\"e718d89d-7e83-47e6-95a6-ec543c21cfb9\"",
+        "file_alpha": "NCX0814",
+        "publisher": "noop",
+        "routing": "WEBM_MTD_SBKPRD NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261127/1AG9Fx6zX_002007940937.txt",
+        "headline": "Update on Reverse Takeover Transaction",
+        "codes": "CA55877M1059 N/TWI N/TPCT N/PREL F/RT=\"2026-11-27T00:20:07.766842Z\" F/PT=\"2026-11-27T00:20:07.866866Z\" F/UN=UCPPNCX P/NONP P/UCPI F/UCPPID=\"e718d89d-7e83-47e6-95a6-ec543c21cfb9\"",
+        "file_alpha": "NCX0815",
+        "publisher": "noop",
+        "routing": "WEBM_PTM_SBKQA NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261127/1AG9Fx6zX_002007949065.txt",
+        "headline": "Update on Reverse Takeover Transaction",
+        "codes": "CA55877M1059 N/TWI N/TPCT N/PREL F/RT=\"2026-11-27T00:20:07.766842Z\" F/PT=\"2026-11-27T00:20:07.867578Z\" F/UN=UCPPNCX P/NONP P/UCPI F/UCPPID=\"e718d89d-7e83-47e6-95a6-ec543c21cfb9\"",
+        "file_alpha": "NCX0816",
+        "publisher": "noop",
+        "routing": "WEBM_MTD_SECPRD NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261127/1AG9Fx6zX_002008003401.txt",
+        "headline": "Update on Reverse Takeover Transaction",
+        "codes": "CA55877M1059 N/TWI N/TPCT N/PREL F/RT=\"2026-11-27T00:20:07.766842Z\" F/PT=\"2026-11-27T00:20:07.867598Z\" F/UN=UCPPNCX P/NONP P/UCPI F/UCPPID=\"e718d89d-7e83-47e6-95a6-ec543c21cfb9\"",
+        "file_alpha": "NCX0817",
+        "publisher": "noop",
+        "routing": "WEBM_PTM_SECQA NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261127/rtns_1AG9Fx6zX_002007901610.txt",
+        "headline": "Update on Reverse Takeover Transaction",
+        "codes": "",
+        "file_alpha": "NCX0818",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261127/rtns_1AG9Fx6zX_002007917567.txt",
+        "headline": "Update on Reverse Takeover Transaction",
+        "codes": "",
+        "file_alpha": "NCX0819",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261127/1AG9Fx6zX_002007919692.txt",
+        "headline": "Update on Reverse Takeover Transaction",
+        "codes": "CA55877M1059 N/TWI N/TPCT N/PREL F/RT=\"2026-11-27T00:20:07.766842Z\" F/PT=\"2026-11-27T00:20:07.867828Z\" F/UN=UCPPNCX P/NONP P/UCPI F/UCPPID=\"e718d89d-7e83-47e6-95a6-ec543c21cfb9\"",
+        "file_alpha": "NCX0820",
+        "publisher": "pubs",
+        "routing": " PUBLISH NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261127/rtns_1AG9Fx6zX_002007972457.txt",
+        "headline": "Update on Reverse Takeover Transaction",
+        "codes": "",
+        "file_alpha": "NCX0821",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "ncx_sftppush",
+    "manifest_id": "ncx_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 100,
+    "saved_as": "1AG9Fx6zX.xml"
+  },
+  {
+    "id": "ucpp-d47f841b-6dfc-4143-ad93-17016bc73f2a",
+    "file_id": "1AJ6FD5ao.xml",
+    "file_path": "ncx_sftppush/20261126/1AJ6FD5ao_2300066806471.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-26T23:00:06.690153Z",
+    "date_started_initial_processing": "2026-11-26T23:00:06.695926Z",
+    "date_started_most_recent_processing": "2026-11-26T23:00:06.695926Z",
+    "date_completed_processing": "2026-11-26T23:00:06.991715Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-26T23:00:06.991715Z",
+    "published_contents": [
+      {
+        "id": "ncx_sftppush/20261126/rtns_1AJ6FD5ao_230006801120.txt",
+        "headline": "Femto Increases Equity Interest in Israeli Based AI Software Company",
+        "codes": "",
+        "file_alpha": "NCX0552",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261126/rtns_1AJ6FD5ao_230006777206.txt",
+        "headline": "Femto Increases Equity Interest in Israeli Based AI Software Company",
+        "codes": "",
+        "file_alpha": "NCX0553",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL8",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261126/1AJ6FD5ao_230006839221.txt",
+        "headline": "Femto Increases Equity Interest in Israeli Based AI Software Company",
+        "codes": "CA31447N3031 N/TWI N/TPCT N/PREL F/RT=\"2026-11-26T23:00:06.680652Z\" F/PT=\"2026-11-26T23:00:06.770300Z\" F/UN=UCPPNCX P/NONP P/UCPI F/UCPPID=\"d47f841b-6dfc-4143-ad93-17016bc73f2a\"",
+        "file_alpha": "NCX0554",
+        "publisher": "noop",
+        "routing": "WEBM_MTD_SBKPRD NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261126/1AJ6FD5ao_230006844450.txt",
+        "headline": "Femto Increases Equity Interest in Israeli Based AI Software Company",
+        "codes": "CA31447N3031 N/TWI N/TPCT N/PREL F/RT=\"2026-11-26T23:00:06.680652Z\" F/PT=\"2026-11-26T23:00:06.770587Z\" F/UN=UCPPNCX P/NONP P/UCPI F/UCPPID=\"d47f841b-6dfc-4143-ad93-17016bc73f2a\"",
+        "file_alpha": "NCX0555",
+        "publisher": "noop",
+        "routing": "WEBM_PTM_SBKQA NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261126/1AJ6FD5ao_230006917313.txt",
+        "headline": "Femto Increases Equity Interest in Israeli Based AI Software Company",
+        "codes": "CA31447N3031 N/TWI N/TPCT N/PREL F/RT=\"2026-11-26T23:00:06.680652Z\" F/PT=\"2026-11-26T23:00:06.770587Z\" F/UN=UCPPNCX P/NONP P/UCPI F/UCPPID=\"d47f841b-6dfc-4143-ad93-17016bc73f2a\"",
+        "file_alpha": "NCX0556",
+        "publisher": "noop",
+        "routing": "WEBM_MTD_SECPRD NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261126/1AJ6FD5ao_230006849970.txt",
+        "headline": "Femto Increases Equity Interest in Israeli Based AI Software Company",
+        "codes": "CA31447N3031 N/TWI N/TPCT N/PREL F/RT=\"2026-11-26T23:00:06.680652Z\" F/PT=\"2026-11-26T23:00:06.770899Z\" F/UN=UCPPNCX P/NONP P/UCPI F/UCPPID=\"d47f841b-6dfc-4143-ad93-17016bc73f2a\"",
+        "file_alpha": "NCX0557",
+        "publisher": "noop",
+        "routing": "WEBM_PTM_SECQA NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261126/rtns_1AJ6FD5ao_230006818448.txt",
+        "headline": "Femto Increases Equity Interest in Israeli Based AI Software Company",
+        "codes": "",
+        "file_alpha": "NCX0558",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261126/rtns_1AJ6FD5ao_230006862823.txt",
+        "headline": "Femto Increases Equity Interest in Israeli Based AI Software Company",
+        "codes": "",
+        "file_alpha": "NCX0559",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261126/1AJ6FD5ao_230006793598.txt",
+        "headline": "Femto Increases Equity Interest in Israeli Based AI Software Company",
+        "codes": "CA31447N3031 N/TWI N/TPCT N/PREL F/RT=\"2026-11-26T23:00:06.680652Z\" F/PT=\"2026-11-26T23:00:06.771294Z\" F/UN=UCPPNCX P/NONP P/UCPI F/UCPPID=\"d47f841b-6dfc-4143-ad93-17016bc73f2a\"",
+        "file_alpha": "NCX0560",
+        "publisher": "pubs",
+        "routing": " PUBLISH NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261126/rtns_1AJ6FD5ao_230006933228.txt",
+        "headline": "Femto Increases Equity Interest in Israeli Based AI Software Company",
+        "codes": "",
+        "file_alpha": "NCX0561",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "ncx_sftppush",
+    "manifest_id": "ncx_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 89,
+    "saved_as": "1AJ6FD5ao.xml"
+  },
+  {
+    "id": "ucpp-af86742e-04de-4e87-896f-c829b10b8d45",
+    "file_id": "1AJ6FD5K4.xml",
+    "file_path": "ncx_sftppush/20261126/1AJ6FD5K4_2250066602127.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-26T22:50:06.668369Z",
+    "date_started_initial_processing": "2026-11-26T22:50:06.674059Z",
+    "date_started_most_recent_processing": "2026-11-26T22:50:06.674059Z",
+    "date_completed_processing": "2026-11-26T22:50:06.884309Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-26T22:50:06.884309Z",
+    "published_contents": [
+      {
+        "id": "ncx_sftppush/20261126/rtns_1AJ6FD5K4_225006798095.txt",
+        "headline": "Canadian Uranium Corp. Announces $3,000,000 Flow-Through Private Placement",
+        "codes": "",
+        "file_alpha": "NCX9985",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261126/rtns_1AJ6FD5K4_225006781767.txt",
+        "headline": "Canadian Uranium Corp. Announces $3,000,000 Flow-Through Private Placement",
+        "codes": "",
+        "file_alpha": "NCX9986",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL8",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261126/1AJ6FD5K4_225006831358.txt",
+        "headline": "Canadian Uranium Corp. Announces $3,000,000 Flow-Through Private Placement",
+        "codes": "CA1369511003 N/TWI N/TPCT N/PREL F/RT=\"2026-11-26T22:50:06.660217Z\" F/PT=\"2026-11-26T22:50:06.752087Z\" F/UN=UCPPNCX P/NONP P/UCPI F/UCPPID=\"af86742e-04de-4e87-896f-c829b10b8d45\"",
+        "file_alpha": "NCX9987",
+        "publisher": "noop",
+        "routing": "WEBM_MTD_SBKPRD NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261126/1AJ6FD5K4_225006820182.txt",
+        "headline": "Canadian Uranium Corp. Announces $3,000,000 Flow-Through Private Placement",
+        "codes": "CA1369511003 N/TWI N/TPCT N/PREL F/RT=\"2026-11-26T22:50:06.660217Z\" F/PT=\"2026-11-26T22:50:06.752369Z\" F/UN=UCPPNCX P/NONP P/UCPI F/UCPPID=\"af86742e-04de-4e87-896f-c829b10b8d45\"",
+        "file_alpha": "NCX9988",
+        "publisher": "noop",
+        "routing": "WEBM_PTM_SBKQA NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261126/1AJ6FD5K4_225006830446.txt",
+        "headline": "Canadian Uranium Corp. Announces $3,000,000 Flow-Through Private Placement",
+        "codes": "CA1369511003 N/TWI N/TPCT N/PREL F/RT=\"2026-11-26T22:50:06.660217Z\" F/PT=\"2026-11-26T22:50:06.752629Z\" F/UN=UCPPNCX P/NONP P/UCPI F/UCPPID=\"af86742e-04de-4e87-896f-c829b10b8d45\"",
+        "file_alpha": "NCX9989",
+        "publisher": "noop",
+        "routing": "WEBM_MTD_SECPRD NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261126/1AJ6FD5K4_225006826823.txt",
+        "headline": "Canadian Uranium Corp. Announces $3,000,000 Flow-Through Private Placement",
+        "codes": "CA1369511003 N/TWI N/TPCT N/PREL F/RT=\"2026-11-26T22:50:06.660217Z\" F/PT=\"2026-11-26T22:50:06.752650Z\" F/UN=UCPPNCX P/NONP P/UCPI F/UCPPID=\"af86742e-04de-4e87-896f-c829b10b8d45\"",
+        "file_alpha": "NCX9990",
+        "publisher": "noop",
+        "routing": "WEBM_PTM_SECQA NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261126/rtns_1AJ6FD5K4_225006781645.txt",
+        "headline": "Canadian Uranium Corp. Announces $3,000,000 Flow-Through Private Placement",
+        "codes": "",
+        "file_alpha": "NCX9991",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261126/rtns_1AJ6FD5K4_225006838788.txt",
+        "headline": "Canadian Uranium Corp. Announces $3,000,000 Flow-Through Private Placement",
+        "codes": "",
+        "file_alpha": "NCX9992",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261126/1AJ6FD5K4_225006775643.txt",
+        "headline": "Canadian Uranium Corp. Announces $3,000,000 Flow-Through Private Placement",
+        "codes": "CA1369511003 N/TWI N/TPCT N/PREL F/RT=\"2026-11-26T22:50:06.660217Z\" F/PT=\"2026-11-26T22:50:06.752633Z\" F/UN=UCPPNCX P/NONP P/UCPI F/UCPPID=\"af86742e-04de-4e87-896f-c829b10b8d45\"",
+        "file_alpha": "NCX9993",
+        "publisher": "pubs",
+        "routing": " PUBLISH NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261126/rtns_1AJ6FD5K4_225006873594.txt",
+        "headline": "Canadian Uranium Corp. Announces $3,000,000 Flow-Through Private Placement",
+        "codes": "",
+        "file_alpha": "NCX9994",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "ncx_sftppush",
+    "manifest_id": "ncx_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 92,
+    "saved_as": "1AJ6FD5K4.xml"
+  },
+  {
+    "id": "ucpp-a8a72d88-05d1-43d6-9b0a-03aa5d6a6a29",
+    "file_id": "1LaPF937e.xml",
+    "file_path": "ncx_sftppush/20261126/1LaPF937e_2231034057784.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-26T22:31:03.408808Z",
+    "date_started_initial_processing": "2026-11-26T22:31:03.414562Z",
+    "date_started_most_recent_processing": "2026-11-26T22:31:03.414562Z",
+    "date_completed_processing": "2026-11-26T22:31:03.643914Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-26T22:31:03.643914Z",
+    "published_contents": [
+      {
+        "id": "ncx_sftppush/20261126/rtns_1LaPF937e_223103539390.txt",
+        "headline": "Kaplan Fox Encourages Investors of MNTN, Inc. (NYSE: MNTN) to Contact the Firm Before Lead Plaintiff Deadline on January 19, 2027",
+        "codes": "",
+        "file_alpha": "NCX1012",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261126/rtns_1LaPF937e_223103519385.txt",
+        "headline": "Kaplan Fox Encourages Investors of MNTN, Inc. (NYSE: MNTN) to Contact the Firm Before Lead Plaintiff Deadline on January 19, 2027",
+        "codes": "",
+        "file_alpha": "NCX1013",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL1",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261126/1LaPF937e_223103582261.txt",
+        "headline": "Kaplan Fox Encourages Investors of MNTN, Inc. (NYSE: MNTN) to Contact the Firm Before Lead Plaintiff Deadline on January 19, 2027",
+        "codes": "US55318A1088 N/TWI N/TPCT N/PREL F/RT=\"2026-11-26T22:31:03.405783Z\" F/PT=\"2026-11-26T22:31:03.512533Z\" F/UN=UCPPNCX P/NONP P/UCPI F/UCPPID=\"a8a72d88-05d1-43d6-9b0a-03aa5d6a6a29\"",
+        "file_alpha": "NCX1014",
+        "publisher": "noop",
+        "routing": "WEBM_MTD_SBKPRD NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261126/1LaPF937e_223103591079.txt",
+        "headline": "Kaplan Fox Encourages Investors of MNTN, Inc. (NYSE: MNTN) to Contact the Firm Before Lead Plaintiff Deadline on January 19, 2027",
+        "codes": "US55318A1088 N/TWI N/TPCT N/PREL F/RT=\"2026-11-26T22:31:03.405783Z\" F/PT=\"2026-11-26T22:31:03.511541Z\" F/UN=UCPPNCX P/NONP P/UCPI F/UCPPID=\"a8a72d88-05d1-43d6-9b0a-03aa5d6a6a29\"",
+        "file_alpha": "NCX1015",
+        "publisher": "noop",
+        "routing": "WEBM_PTM_SBKQA NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261126/1LaPF937e_223103598009.txt",
+        "headline": "Kaplan Fox Encourages Investors of MNTN, Inc. (NYSE: MNTN) to Contact the Firm Before Lead Plaintiff Deadline on January 19, 2027",
+        "codes": "US55318A1088 N/TWI N/TPCT N/PREL F/RT=\"2026-11-26T22:31:03.405783Z\" F/PT=\"2026-11-26T22:31:03.512329Z\" F/UN=UCPPNCX P/NONP P/UCPI F/UCPPID=\"a8a72d88-05d1-43d6-9b0a-03aa5d6a6a29\"",
+        "file_alpha": "NCX1016",
+        "publisher": "noop",
+        "routing": "WEBM_MTD_SECPRD NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261126/1LaPF937e_223103580964.txt",
+        "headline": "Kaplan Fox Encourages Investors of MNTN, Inc. (NYSE: MNTN) to Contact the Firm Before Lead Plaintiff Deadline on January 19, 2027",
+        "codes": "US55318A1088 N/TWI N/TPCT N/PREL F/RT=\"2026-11-26T22:31:03.405783Z\" F/PT=\"2026-11-26T22:31:03.512570Z\" F/UN=UCPPNCX P/NONP P/UCPI F/UCPPID=\"a8a72d88-05d1-43d6-9b0a-03aa5d6a6a29\"",
+        "file_alpha": "NCX1017",
+        "publisher": "noop",
+        "routing": "WEBM_PTM_SECQA NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261126/rtns_1LaPF937e_223103555546.txt",
+        "headline": "Kaplan Fox Encourages Investors of MNTN, Inc. (NYSE: MNTN) to Contact the Firm Before Lead Plaintiff Deadline on January 19, 2027",
+        "codes": "",
+        "file_alpha": "NCX1018",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261126/rtns_1LaPF937e_223103560533.txt",
+        "headline": "Kaplan Fox Encourages Investors of MNTN, Inc. (NYSE: MNTN) to Contact the Firm Before Lead Plaintiff Deadline on January 19, 2027",
+        "codes": "",
+        "file_alpha": "NCX1019",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261126/1LaPF937e_223103540932.txt",
+        "headline": "Kaplan Fox Encourages Investors of MNTN, Inc. (NYSE: MNTN) to Contact the Firm Before Lead Plaintiff Deadline on January 19, 2027",
+        "codes": "US55318A1088 N/TWI N/TPCT N/PREL F/RT=\"2026-11-26T22:31:03.405783Z\" F/PT=\"2026-11-26T22:31:03.512111Z\" F/UN=UCPPNCX P/NONP P/UCPI F/UCPPID=\"a8a72d88-05d1-43d6-9b0a-03aa5d6a6a29\"",
+        "file_alpha": "NCX1020",
+        "publisher": "pubs",
+        "routing": " PUBLISH NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261126/rtns_1LaPF937e_223103596391.txt",
+        "headline": "Kaplan Fox Encourages Investors of MNTN, Inc. (NYSE: MNTN) to Contact the Firm Before Lead Plaintiff Deadline on January 19, 2027",
+        "codes": "",
+        "file_alpha": "NCX1021",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "ncx_sftppush",
+    "manifest_id": "ncx_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 106,
+    "saved_as": "1LaPF937e.xml"
+  },
+  {
+    "id": "ucpp-2a8b1cae-1012-488f-a98a-65503c655c69",
+    "file_id": "1A8vFYXmq.xml",
+    "file_path": "ncx_sftppush/20261126/1A8vFYXmq_2225027956703.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-26T22:25:02.798690Z",
+    "date_started_initial_processing": "2026-11-26T22:25:02.804423Z",
+    "date_started_most_recent_processing": "2026-11-26T22:25:02.804423Z",
+    "date_completed_processing": "2026-11-26T22:25:03.185264Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-26T22:25:03.185264Z",
+    "published_contents": [
+      {
+        "id": "ncx_sftppush/20261126/rtns_1A8vFYXmq_222502974919.txt",
+        "headline": "Peter Marrone Announces Acquisition Of Securities Of Sendero Resources Corp.",
+        "codes": "",
+        "file_alpha": "NCX1002",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261126/rtns_1A8vFYXmq_222502954586.txt",
+        "headline": "Peter Marrone Announces Acquisition Of Securities Of Sendero Resources Corp.",
+        "codes": "",
+        "file_alpha": "NCX1003",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL8",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261126/1A8vFYXmq_222503018754.txt",
+        "headline": "Peter Marrone Announces Acquisition Of Securities Of Sendero Resources Corp.",
+        "codes": "CA81688C3003 N/TWI N/TPCT N/PREL F/RT=\"2026-11-26T22:25:02.795674Z\" F/PT=\"2026-11-26T22:25:02.946617Z\" F/UN=UCPPNCX P/NONP P/UCPI F/UCPPID=\"2a8b1cae-1012-488f-a98a-65503c655c69\"",
+        "file_alpha": "NCX1004",
+        "publisher": "noop",
+        "routing": "WEBM_MTD_SBKPRD NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261126/1A8vFYXmq_222503102045.txt",
+        "headline": "Peter Marrone Announces Acquisition Of Securities Of Sendero Resources Corp.",
+        "codes": "CA81688C3003 N/TWI N/TPCT N/PREL F/RT=\"2026-11-26T22:25:02.795674Z\" F/PT=\"2026-11-26T22:25:02.947358Z\" F/UN=UCPPNCX P/NONP P/UCPI F/UCPPID=\"2a8b1cae-1012-488f-a98a-65503c655c69\"",
+        "file_alpha": "NCX1005",
+        "publisher": "noop",
+        "routing": "WEBM_PTM_SBKQA NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261126/1A8vFYXmq_222503089337.txt",
+        "headline": "Peter Marrone Announces Acquisition Of Securities Of Sendero Resources Corp.",
+        "codes": "CA81688C3003 N/TWI N/TPCT N/PREL F/RT=\"2026-11-26T22:25:02.795674Z\" F/PT=\"2026-11-26T22:25:02.947052Z\" F/UN=UCPPNCX P/NONP P/UCPI F/UCPPID=\"2a8b1cae-1012-488f-a98a-65503c655c69\"",
+        "file_alpha": "NCX1006",
+        "publisher": "noop",
+        "routing": "WEBM_MTD_SECPRD NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261126/1A8vFYXmq_222503026969.txt",
+        "headline": "Peter Marrone Announces Acquisition Of Securities Of Sendero Resources Corp.",
+        "codes": "CA81688C3003 N/TWI N/TPCT N/PREL F/RT=\"2026-11-26T22:25:02.795674Z\" F/PT=\"2026-11-26T22:25:02.947358Z\" F/UN=UCPPNCX P/NONP P/UCPI F/UCPPID=\"2a8b1cae-1012-488f-a98a-65503c655c69\"",
+        "file_alpha": "NCX1007",
+        "publisher": "noop",
+        "routing": "WEBM_PTM_SECQA NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261126/rtns_1A8vFYXmq_222502990363.txt",
+        "headline": "Peter Marrone Announces Acquisition Of Securities Of Sendero Resources Corp.",
+        "codes": "",
+        "file_alpha": "NCX1008",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261126/rtns_1A8vFYXmq_222503136138.txt",
+        "headline": "Peter Marrone Announces Acquisition Of Securities Of Sendero Resources Corp.",
+        "codes": "",
+        "file_alpha": "NCX1009",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261126/1A8vFYXmq_222502963860.txt",
+        "headline": "Peter Marrone Announces Acquisition Of Securities Of Sendero Resources Corp.",
+        "codes": "CA81688C3003 N/TWI N/TPCT N/PREL F/RT=\"2026-11-26T22:25:02.795674Z\" F/PT=\"2026-11-26T22:25:02.947200Z\" F/UN=UCPPNCX P/NONP P/UCPI F/UCPPID=\"2a8b1cae-1012-488f-a98a-65503c655c69\"",
+        "file_alpha": "NCX1010",
+        "publisher": "pubs",
+        "routing": " PUBLISH NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261126/rtns_1A8vFYXmq_222503172741.txt",
+        "headline": "Peter Marrone Announces Acquisition Of Securities Of Sendero Resources Corp.",
+        "codes": "",
+        "file_alpha": "NCX1011",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "ncx_sftppush",
+    "manifest_id": "ncx_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 151,
+    "saved_as": "1A8vFYXmq.xml"
+  },
+  {
+    "id": "ucpp-cd9f38cf-c34a-48ca-bb82-d9a32c40c12d",
+    "file_id": "1B2aF3Og8.xml",
+    "file_path": "ncx_sftppush/20261126/1B2aF3Og8_2221028780462.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-26T22:21:02.883423Z",
+    "date_started_initial_processing": "2026-11-26T22:21:02.888843Z",
+    "date_started_most_recent_processing": "2026-11-26T22:21:02.888843Z",
+    "date_completed_processing": "2026-11-26T22:21:03.136825Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-26T22:21:03.136825Z",
+    "published_contents": [
+      {
+        "id": "ncx_sftppush/20261126/rtns_1B2aF3Og8_222103021823.txt",
+        "headline": "Kaplan Fox Encourages Investors of Fervo Energy Company (NASDAQ: FRVO) to Contact the Firm Before Lead Plaintiff Deadline on January 19, 2027",
+        "codes": "",
+        "file_alpha": "NCX9975",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261126/rtns_1B2aF3Og8_222102988681.txt",
+        "headline": "Kaplan Fox Encourages Investors of Fervo Energy Company (NASDAQ: FRVO) to Contact the Firm Before Lead Plaintiff Deadline on January 19, 2027",
+        "codes": "",
+        "file_alpha": "NCX9976",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL2",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261126/1B2aF3Og8_222103056357.txt",
+        "headline": "Kaplan Fox Encourages Investors of Fervo Energy Company (NASDAQ: FRVO) to Contact the Firm Before Lead Plaintiff Deadline on January 19, 2027",
+        "codes": "US31556C1062 N/TWI N/TPCT N/PREL F/RT=\"2026-11-26T22:21:02.878053Z\" F/PT=\"2026-11-26T22:21:02.976268Z\" F/UN=UCPPNCX P/NONP P/UCPI F/UCPPID=\"cd9f38cf-c34a-48ca-bb82-d9a32c40c12d\"",
+        "file_alpha": "NCX9977",
+        "publisher": "noop",
+        "routing": "WEBM_MTD_SBKPRD NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261126/1B2aF3Og8_222103053843.txt",
+        "headline": "Kaplan Fox Encourages Investors of Fervo Energy Company (NASDAQ: FRVO) to Contact the Firm Before Lead Plaintiff Deadline on January 19, 2027",
+        "codes": "US31556C1062 N/TWI N/TPCT N/PREL F/RT=\"2026-11-26T22:21:02.878053Z\" F/PT=\"2026-11-26T22:21:02.976166Z\" F/UN=UCPPNCX P/NONP P/UCPI F/UCPPID=\"cd9f38cf-c34a-48ca-bb82-d9a32c40c12d\"",
+        "file_alpha": "NCX9978",
+        "publisher": "noop",
+        "routing": "WEBM_PTM_SBKQA NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261126/1B2aF3Og8_222103043777.txt",
+        "headline": "Kaplan Fox Encourages Investors of Fervo Energy Company (NASDAQ: FRVO) to Contact the Firm Before Lead Plaintiff Deadline on January 19, 2027",
+        "codes": "US31556C1062 N/TWI N/TPCT N/PREL F/RT=\"2026-11-26T22:21:02.878053Z\" F/PT=\"2026-11-26T22:21:02.976157Z\" F/UN=UCPPNCX P/NONP P/UCPI F/UCPPID=\"cd9f38cf-c34a-48ca-bb82-d9a32c40c12d\"",
+        "file_alpha": "NCX9979",
+        "publisher": "noop",
+        "routing": "WEBM_MTD_SECPRD NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261126/1B2aF3Og8_222103049856.txt",
+        "headline": "Kaplan Fox Encourages Investors of Fervo Energy Company (NASDAQ: FRVO) to Contact the Firm Before Lead Plaintiff Deadline on January 19, 2027",
+        "codes": "US31556C1062 N/TWI N/TPCT N/PREL F/RT=\"2026-11-26T22:21:02.878053Z\" F/PT=\"2026-11-26T22:21:02.976364Z\" F/UN=UCPPNCX P/NONP P/UCPI F/UCPPID=\"cd9f38cf-c34a-48ca-bb82-d9a32c40c12d\"",
+        "file_alpha": "NCX9980",
+        "publisher": "noop",
+        "routing": "WEBM_PTM_SECQA NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261126/rtns_1B2aF3Og8_222103005481.txt",
+        "headline": "Kaplan Fox Encourages Investors of Fervo Energy Company (NASDAQ: FRVO) to Contact the Firm Before Lead Plaintiff Deadline on January 19, 2027",
+        "codes": "",
+        "file_alpha": "NCX9981",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261126/rtns_1B2aF3Og8_222103065049.txt",
+        "headline": "Kaplan Fox Encourages Investors of Fervo Energy Company (NASDAQ: FRVO) to Contact the Firm Before Lead Plaintiff Deadline on January 19, 2027",
+        "codes": "",
+        "file_alpha": "NCX9982",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261126/1B2aF3Og8_222102990068.txt",
+        "headline": "Kaplan Fox Encourages Investors of Fervo Energy Company (NASDAQ: FRVO) to Contact the Firm Before Lead Plaintiff Deadline on January 19, 2027",
+        "codes": "US31556C1062 N/TWI N/TPCT N/PREL F/RT=\"2026-11-26T22:21:02.878053Z\" F/PT=\"2026-11-26T22:21:02.976790Z\" F/UN=UCPPNCX P/NONP P/UCPI F/UCPPID=\"cd9f38cf-c34a-48ca-bb82-d9a32c40c12d\"",
+        "file_alpha": "NCX9983",
+        "publisher": "pubs",
+        "routing": " PUBLISH NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261126/rtns_1B2aF3Og8_222103028337.txt",
+        "headline": "Kaplan Fox Encourages Investors of Fervo Energy Company (NASDAQ: FRVO) to Contact the Firm Before Lead Plaintiff Deadline on January 19, 2027",
+        "codes": "",
+        "file_alpha": "NCX9984",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "ncx_sftppush",
+    "manifest_id": "ncx_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 98,
+    "saved_as": "1B2aF3Og8.xml"
+  },
+  {
+    "id": "ucpp-2fe169e4-f041-4603-be18-0259bdbd9160",
+    "file_id": "1ArbFDMKz.xml",
+    "file_path": "ncx_sftppush/20261126/1ArbFDMKz_2211029527264.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-26T22:11:02.956362Z",
+    "date_started_initial_processing": "2026-11-26T22:11:02.961904Z",
+    "date_started_most_recent_processing": "2026-11-26T22:11:02.961904Z",
+    "date_completed_processing": "2026-11-26T22:11:03.188448Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-26T22:11:03.188448Z",
+    "published_contents": [
+      {
+        "id": "ncx_sftppush/20261126/rtns_1ArbFDMKz_221103103481.txt",
+        "headline": "Kaplan Fox Alerts NVIDIA Corporation (NASDAQ: NVDA) Investors to Seek Leadership in a Securities Fraud Lawsuit by January 8, 2027",
+        "codes": "",
+        "file_alpha": "NCX9965",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261126/rtns_1ArbFDMKz_221103062317.txt",
+        "headline": "Kaplan Fox Alerts NVIDIA Corporation (NASDAQ: NVDA) Investors to Seek Leadership in a Securities Fraud Lawsuit by January 8, 2027",
+        "codes": "",
+        "file_alpha": "NCX9966",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL4",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261126/1ArbFDMKz_221103128189.txt",
+        "headline": "Kaplan Fox Alerts NVIDIA Corporation (NASDAQ: NVDA) Investors to Seek Leadership in a Securities Fraud Lawsuit by January 8, 2027",
+        "codes": "US67066G1040 N/TWI N/TPCT N/PREL F/RT=\"2026-11-26T22:11:02.952731Z\" F/PT=\"2026-11-26T22:11:03.052426Z\" F/UN=UCPPNCX P/NONP P/UCPI F/UCPPID=\"2fe169e4-f041-4603-be18-0259bdbd9160\"",
+        "file_alpha": "NCX9967",
+        "publisher": "noop",
+        "routing": "WEBM_MTD_SBKPRD NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261126/1ArbFDMKz_221103126894.txt",
+        "headline": "Kaplan Fox Alerts NVIDIA Corporation (NASDAQ: NVDA) Investors to Seek Leadership in a Securities Fraud Lawsuit by January 8, 2027",
+        "codes": "US67066G1040 N/TWI N/TPCT N/PREL F/RT=\"2026-11-26T22:11:02.952731Z\" F/PT=\"2026-11-26T22:11:03.052253Z\" F/UN=UCPPNCX P/NONP P/UCPI F/UCPPID=\"2fe169e4-f041-4603-be18-0259bdbd9160\"",
+        "file_alpha": "NCX9968",
+        "publisher": "noop",
+        "routing": "WEBM_PTM_SBKQA NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261126/1ArbFDMKz_221103130876.txt",
+        "headline": "Kaplan Fox Alerts NVIDIA Corporation (NASDAQ: NVDA) Investors to Seek Leadership in a Securities Fraud Lawsuit by January 8, 2027",
+        "codes": "US67066G1040 N/TWI N/TPCT N/PREL F/RT=\"2026-11-26T22:11:02.952731Z\" F/PT=\"2026-11-26T22:11:03.052292Z\" F/UN=UCPPNCX P/NONP P/UCPI F/UCPPID=\"2fe169e4-f041-4603-be18-0259bdbd9160\"",
+        "file_alpha": "NCX9969",
+        "publisher": "noop",
+        "routing": "WEBM_MTD_SECPRD NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261126/1ArbFDMKz_221103134163.txt",
+        "headline": "Kaplan Fox Alerts NVIDIA Corporation (NASDAQ: NVDA) Investors to Seek Leadership in a Securities Fraud Lawsuit by January 8, 2027",
+        "codes": "US67066G1040 N/TWI N/TPCT N/PREL F/RT=\"2026-11-26T22:11:02.952731Z\" F/PT=\"2026-11-26T22:11:03.052478Z\" F/UN=UCPPNCX P/NONP P/UCPI F/UCPPID=\"2fe169e4-f041-4603-be18-0259bdbd9160\"",
+        "file_alpha": "NCX9970",
+        "publisher": "noop",
+        "routing": "WEBM_PTM_SECQA NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261126/rtns_1ArbFDMKz_221103086617.txt",
+        "headline": "Kaplan Fox Alerts NVIDIA Corporation (NASDAQ: NVDA) Investors to Seek Leadership in a Securities Fraud Lawsuit by January 8, 2027",
+        "codes": "",
+        "file_alpha": "NCX9971",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261126/rtns_1ArbFDMKz_221103131891.txt",
+        "headline": "Kaplan Fox Alerts NVIDIA Corporation (NASDAQ: NVDA) Investors to Seek Leadership in a Securities Fraud Lawsuit by January 8, 2027",
+        "codes": "",
+        "file_alpha": "NCX9972",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261126/1ArbFDMKz_221103080083.txt",
+        "headline": "Kaplan Fox Alerts NVIDIA Corporation (NASDAQ: NVDA) Investors to Seek Leadership in a Securities Fraud Lawsuit by January 8, 2027",
+        "codes": "US67066G1040 N/TWI N/TPCT N/PREL F/RT=\"2026-11-26T22:11:02.952731Z\" F/PT=\"2026-11-26T22:11:03.053774Z\" F/UN=UCPPNCX P/NONP P/UCPI F/UCPPID=\"2fe169e4-f041-4603-be18-0259bdbd9160\"",
+        "file_alpha": "NCX9973",
+        "publisher": "pubs",
+        "routing": " PUBLISH NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261126/rtns_1ArbFDMKz_221103167046.txt",
+        "headline": "Kaplan Fox Alerts NVIDIA Corporation (NASDAQ: NVDA) Investors to Seek Leadership in a Securities Fraud Lawsuit by January 8, 2027",
+        "codes": "",
+        "file_alpha": "NCX9974",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "ncx_sftppush",
+    "manifest_id": "ncx_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 101,
+    "saved_as": "1ArbFDMKz.xml"
+  },
+  {
+    "id": "ucpp-6d8dd6b4-5e2e-479a-832d-b432027ee4b3",
+    "file_id": "1LmPFb4XV.xml",
+    "file_path": "ncx_sftppush/20261126/1LmPFb4XV_2201038284722.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-26T22:01:03.831307Z",
+    "date_started_initial_processing": "2026-11-26T22:01:03.836448Z",
+    "date_started_most_recent_processing": "2026-11-26T22:01:03.836448Z",
+    "date_completed_processing": "2026-11-26T22:01:04.102874Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-26T22:01:04.102874Z",
+    "published_contents": [
+      {
+        "id": "ncx_sftppush/20261126/rtns_1LmPFb4XV_220103971819.txt",
+        "headline": "Kaplan Fox Advises Yiren Digital Ltd. (NYSE: YRD) Investors to Act Before the Lead Plaintiff Deadline on December 28, 2026",
+        "codes": "",
+        "file_alpha": "NCX0912",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261126/rtns_1LmPFb4XV_220103953338.txt",
+        "headline": "Kaplan Fox Advises Yiren Digital Ltd. (NYSE: YRD) Investors to Act Before the Lead Plaintiff Deadline on December 28, 2026",
+        "codes": "",
+        "file_alpha": "NCX0913",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL3",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261126/1LmPFb4XV_220104084137.txt",
+        "headline": "Kaplan Fox Advises Yiren Digital Ltd. (NYSE: YRD) Investors to Act Before the Lead Plaintiff Deadline on December 28, 2026",
+        "codes": "US98585L1008 N/TWI N/TPCT N/PREL F/RT=\"2026-11-26T22:01:03.828478Z\" F/PT=\"2026-11-26T22:01:03.923211Z\" F/UN=UCPPNCX P/NONP P/UCPI F/UCPPID=\"6d8dd6b4-5e2e-479a-832d-b432027ee4b3\"",
+        "file_alpha": "NCX0914",
+        "publisher": "noop",
+        "routing": "WEBM_MTD_SBKPRD NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261126/1LmPFb4XV_220104008799.txt",
+        "headline": "Kaplan Fox Advises Yiren Digital Ltd. (NYSE: YRD) Investors to Act Before the Lead Plaintiff Deadline on December 28, 2026",
+        "codes": "US98585L1008 N/TWI N/TPCT N/PREL F/RT=\"2026-11-26T22:01:03.828478Z\" F/PT=\"2026-11-26T22:01:03.922191Z\" F/UN=UCPPNCX P/NONP P/UCPI F/UCPPID=\"6d8dd6b4-5e2e-479a-832d-b432027ee4b3\"",
+        "file_alpha": "NCX0915",
+        "publisher": "noop",
+        "routing": "WEBM_PTM_SBKQA NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261126/1LmPFb4XV_220104074186.txt",
+        "headline": "Kaplan Fox Advises Yiren Digital Ltd. (NYSE: YRD) Investors to Act Before the Lead Plaintiff Deadline on December 28, 2026",
+        "codes": "US98585L1008 N/TWI N/TPCT N/PREL F/RT=\"2026-11-26T22:01:03.828478Z\" F/PT=\"2026-11-26T22:01:03.922310Z\" F/UN=UCPPNCX P/NONP P/UCPI F/UCPPID=\"6d8dd6b4-5e2e-479a-832d-b432027ee4b3\"",
+        "file_alpha": "NCX0916",
+        "publisher": "noop",
+        "routing": "WEBM_MTD_SECPRD NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261126/1LmPFb4XV_220104002027.txt",
+        "headline": "Kaplan Fox Advises Yiren Digital Ltd. (NYSE: YRD) Investors to Act Before the Lead Plaintiff Deadline on December 28, 2026",
+        "codes": "US98585L1008 N/TWI N/TPCT N/PREL F/RT=\"2026-11-26T22:01:03.828478Z\" F/PT=\"2026-11-26T22:01:03.922178Z\" F/UN=UCPPNCX P/NONP P/UCPI F/UCPPID=\"6d8dd6b4-5e2e-479a-832d-b432027ee4b3\"",
+        "file_alpha": "NCX0917",
+        "publisher": "noop",
+        "routing": "WEBM_PTM_SECQA NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261126/rtns_1LmPFb4XV_220103949161.txt",
+        "headline": "Kaplan Fox Advises Yiren Digital Ltd. (NYSE: YRD) Investors to Act Before the Lead Plaintiff Deadline on December 28, 2026",
+        "codes": "",
+        "file_alpha": "NCX0918",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261126/rtns_1LmPFb4XV_220103988191.txt",
+        "headline": "Kaplan Fox Advises Yiren Digital Ltd. (NYSE: YRD) Investors to Act Before the Lead Plaintiff Deadline on December 28, 2026",
+        "codes": "",
+        "file_alpha": "NCX0919",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261126/1LmPFb4XV_220103946120.txt",
+        "headline": "Kaplan Fox Advises Yiren Digital Ltd. (NYSE: YRD) Investors to Act Before the Lead Plaintiff Deadline on December 28, 2026",
+        "codes": "US98585L1008 N/TWI N/TPCT N/PREL F/RT=\"2026-11-26T22:01:03.828478Z\" F/PT=\"2026-11-26T22:01:03.923370Z\" F/UN=UCPPNCX P/NONP P/UCPI F/UCPPID=\"6d8dd6b4-5e2e-479a-832d-b432027ee4b3\"",
+        "file_alpha": "NCX0920",
+        "publisher": "pubs",
+        "routing": " PUBLISH NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261126/rtns_1LmPFb4XV_220104023089.txt",
+        "headline": "Kaplan Fox Advises Yiren Digital Ltd. (NYSE: YRD) Investors to Act Before the Lead Plaintiff Deadline on December 28, 2026",
+        "codes": "",
+        "file_alpha": "NCX0921",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "ncx_sftppush",
+    "manifest_id": "ncx_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 94,
+    "saved_as": "1LmPFb4XV.xml"
+  },
+  {
+    "id": "ucpp-02649665-a0ac-4040-9063-dd5f3976db88",
+    "file_id": "1AlpFZmr4.xml",
+    "file_path": "ncx_sftppush/20261126/1AlpFZmr4_2151037534365.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-26T21:51:03.757515Z",
+    "date_started_initial_processing": "2026-11-26T21:51:03.763035Z",
+    "date_started_most_recent_processing": "2026-11-26T21:51:03.763035Z",
+    "date_completed_processing": "2026-11-26T21:51:04.258652Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-26T21:51:04.258652Z",
+    "published_contents": [
+      {
+        "id": "ncx_sftppush/20261126/rtns_1AlpFZmr4_215103878967.txt",
+        "headline": "Kaplan Fox Alerts Gildan Activewear Inc. (NYSE: GIL) Investors to a Securities Fraud Lawsuit Lead Plaintiff Deadline is December 14, 2026",
+        "codes": "",
+        "file_alpha": "NCX0542",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261126/rtns_1AlpFZmr4_215103944943.txt",
+        "headline": "Kaplan Fox Alerts Gildan Activewear Inc. (NYSE: GIL) Investors to a Securities Fraud Lawsuit Lead Plaintiff Deadline is December 14, 2026",
+        "codes": "",
+        "file_alpha": "NCX0543",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL7",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261126/1AlpFZmr4_215103920495.txt",
+        "headline": "Kaplan Fox Alerts Gildan Activewear Inc. (NYSE: GIL) Investors to a Securities Fraud Lawsuit Lead Plaintiff Deadline is December 14, 2026",
+        "codes": "CA3759161035 N/TWI N/TPCT N/PREL F/RT=\"2026-11-26T21:51:03.753441Z\" F/PT=\"2026-11-26T21:51:03.844127Z\" F/UN=UCPPNCX P/NONP P/UCPI F/UCPPID=\"02649665-a0ac-4040-9063-dd5f3976db88\"",
+        "file_alpha": "NCX0544",
+        "publisher": "noop",
+        "routing": "WEBM_MTD_SBKPRD NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261126/1AlpFZmr4_215103932145.txt",
+        "headline": "Kaplan Fox Alerts Gildan Activewear Inc. (NYSE: GIL) Investors to a Securities Fraud Lawsuit Lead Plaintiff Deadline is December 14, 2026",
+        "codes": "CA3759161035 N/TWI N/TPCT N/PREL F/RT=\"2026-11-26T21:51:03.753441Z\" F/PT=\"2026-11-26T21:51:03.843840Z\" F/UN=UCPPNCX P/NONP P/UCPI F/UCPPID=\"02649665-a0ac-4040-9063-dd5f3976db88\"",
+        "file_alpha": "NCX0545",
+        "publisher": "noop",
+        "routing": "WEBM_PTM_SBKQA NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261126/1AlpFZmr4_215104104348.txt",
+        "headline": "Kaplan Fox Alerts Gildan Activewear Inc. (NYSE: GIL) Investors to a Securities Fraud Lawsuit Lead Plaintiff Deadline is December 14, 2026",
+        "codes": "CA3759161035 N/TWI N/TPCT N/PREL F/RT=\"2026-11-26T21:51:03.753441Z\" F/PT=\"2026-11-26T21:51:03.844483Z\" F/UN=UCPPNCX P/NONP P/UCPI F/UCPPID=\"02649665-a0ac-4040-9063-dd5f3976db88\"",
+        "file_alpha": "NCX0546",
+        "publisher": "noop",
+        "routing": "WEBM_MTD_SECPRD NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261126/1AlpFZmr4_215104016680.txt",
+        "headline": "Kaplan Fox Alerts Gildan Activewear Inc. (NYSE: GIL) Investors to a Securities Fraud Lawsuit Lead Plaintiff Deadline is December 14, 2026",
+        "codes": "CA3759161035 N/TWI N/TPCT N/PREL F/RT=\"2026-11-26T21:51:03.753441Z\" F/PT=\"2026-11-26T21:51:03.843831Z\" F/UN=UCPPNCX P/NONP P/UCPI F/UCPPID=\"02649665-a0ac-4040-9063-dd5f3976db88\"",
+        "file_alpha": "NCX0547",
+        "publisher": "noop",
+        "routing": "WEBM_PTM_SECQA NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261126/rtns_1AlpFZmr4_215103889769.txt",
+        "headline": "Kaplan Fox Alerts Gildan Activewear Inc. (NYSE: GIL) Investors to a Securities Fraud Lawsuit Lead Plaintiff Deadline is December 14, 2026",
+        "codes": "",
+        "file_alpha": "NCX0548",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261126/rtns_1AlpFZmr4_215103934700.txt",
+        "headline": "Kaplan Fox Alerts Gildan Activewear Inc. (NYSE: GIL) Investors to a Securities Fraud Lawsuit Lead Plaintiff Deadline is December 14, 2026",
+        "codes": "",
+        "file_alpha": "NCX0549",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261126/1AlpFZmr4_215103861856.txt",
+        "headline": "Kaplan Fox Alerts Gildan Activewear Inc. (NYSE: GIL) Investors to a Securities Fraud Lawsuit Lead Plaintiff Deadline is December 14, 2026",
+        "codes": "CA3759161035 N/TWI N/TPCT N/PREL F/RT=\"2026-11-26T21:51:03.753441Z\" F/PT=\"2026-11-26T21:51:03.844698Z\" F/UN=UCPPNCX P/NONP P/UCPI F/UCPPID=\"02649665-a0ac-4040-9063-dd5f3976db88\"",
+        "file_alpha": "NCX0550",
+        "publisher": "pubs",
+        "routing": " PUBLISH NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261126/rtns_1AlpFZmr4_215103894165.txt",
+        "headline": "Kaplan Fox Alerts Gildan Activewear Inc. (NYSE: GIL) Investors to a Securities Fraud Lawsuit Lead Plaintiff Deadline is December 14, 2026",
+        "codes": "",
+        "file_alpha": "NCX0551",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "ncx_sftppush",
+    "manifest_id": "ncx_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 115,
+    "saved_as": "1AlpFZmr4.xml"
+  },
+  {
+    "id": "ucpp-c50ec34c-5655-4d84-b52c-b85971ebe66c",
+    "file_id": "1AdyFJ5O8.xml",
+    "file_path": "ncx_sftppush/20261126/1AdyFJ5O8_2141038829777.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-26T21:41:03.886297Z",
+    "date_started_initial_processing": "2026-11-26T21:41:03.892062Z",
+    "date_started_most_recent_processing": "2026-11-26T21:41:03.892062Z",
+    "date_completed_processing": "2026-11-26T21:41:04.479001Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-26T21:41:04.479001Z",
+    "published_contents": [
+      {
+        "id": "ncx_sftppush/20261126/rtns_1AdyFJ5O8_214104002226.txt",
+        "headline": "Kaplan Fox & Kilsheimer LLP Encourages Millrose Properties, Inc. (NYSE: MRP) Investors With Losses to Seek Appointment as Lead Plaintiff Before December 8, 2026",
+        "codes": "",
+        "file_alpha": "NCX0902",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261126/rtns_1AdyFJ5O8_214103983204.txt",
+        "headline": "Kaplan Fox & Kilsheimer LLP Encourages Millrose Properties, Inc. (NYSE: MRP) Investors With Losses to Seek Appointment as Lead Plaintiff Before December 8, 2026",
+        "codes": "",
+        "file_alpha": "NCX0903",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL2",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261126/1AdyFJ5O8_214104053973.txt",
+        "headline": "Kaplan Fox & Kilsheimer LLP Encourages Millrose Properties, Inc. (NYSE: MRP) Investors With Losses to Seek Appointment as Lead Plaintiff Before December 8, 2026",
+        "codes": "US6011371027 N/TWI N/TPCT N/PREL F/RT=\"2026-11-26T21:41:03.882981Z\" F/PT=\"2026-11-26T21:41:03.974319Z\" F/UN=UCPPNCX P/NONP P/UCPI F/UCPPID=\"c50ec34c-5655-4d84-b52c-b85971ebe66c\"",
+        "file_alpha": "NCX0904",
+        "publisher": "noop",
+        "routing": "WEBM_MTD_SBKPRD NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261126/1AdyFJ5O8_214104048004.txt",
+        "headline": "Kaplan Fox & Kilsheimer LLP Encourages Millrose Properties, Inc. (NYSE: MRP) Investors With Losses to Seek Appointment as Lead Plaintiff Before December 8, 2026",
+        "codes": "US6011371027 N/TWI N/TPCT N/PREL F/RT=\"2026-11-26T21:41:03.882981Z\" F/PT=\"2026-11-26T21:41:03.974986Z\" F/UN=UCPPNCX P/NONP P/UCPI F/UCPPID=\"c50ec34c-5655-4d84-b52c-b85971ebe66c\"",
+        "file_alpha": "NCX0905",
+        "publisher": "noop",
+        "routing": "WEBM_PTM_SBKQA NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261126/1AdyFJ5O8_214104051194.txt",
+        "headline": "Kaplan Fox & Kilsheimer LLP Encourages Millrose Properties, Inc. (NYSE: MRP) Investors With Losses to Seek Appointment as Lead Plaintiff Before December 8, 2026",
+        "codes": "US6011371027 N/TWI N/TPCT N/PREL F/RT=\"2026-11-26T21:41:03.882981Z\" F/PT=\"2026-11-26T21:41:03.974988Z\" F/UN=UCPPNCX P/NONP P/UCPI F/UCPPID=\"c50ec34c-5655-4d84-b52c-b85971ebe66c\"",
+        "file_alpha": "NCX0906",
+        "publisher": "noop",
+        "routing": "WEBM_MTD_SECPRD NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261126/1AdyFJ5O8_214104130813.txt",
+        "headline": "Kaplan Fox & Kilsheimer LLP Encourages Millrose Properties, Inc. (NYSE: MRP) Investors With Losses to Seek Appointment as Lead Plaintiff Before December 8, 2026",
+        "codes": "US6011371027 N/TWI N/TPCT N/PREL F/RT=\"2026-11-26T21:41:03.882981Z\" F/PT=\"2026-11-26T21:41:03.974686Z\" F/UN=UCPPNCX P/NONP P/UCPI F/UCPPID=\"c50ec34c-5655-4d84-b52c-b85971ebe66c\"",
+        "file_alpha": "NCX0907",
+        "publisher": "noop",
+        "routing": "WEBM_PTM_SECQA NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261126/rtns_1AdyFJ5O8_214104017372.txt",
+        "headline": "Kaplan Fox & Kilsheimer LLP Encourages Millrose Properties, Inc. (NYSE: MRP) Investors With Losses to Seek Appointment as Lead Plaintiff Before December 8, 2026",
+        "codes": "",
+        "file_alpha": "NCX0908",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261126/rtns_1AdyFJ5O8_214104023993.txt",
+        "headline": "Kaplan Fox & Kilsheimer LLP Encourages Millrose Properties, Inc. (NYSE: MRP) Investors With Losses to Seek Appointment as Lead Plaintiff Before December 8, 2026",
+        "codes": "",
+        "file_alpha": "NCX0909",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261126/1AdyFJ5O8_214103999776.txt",
+        "headline": "Kaplan Fox & Kilsheimer LLP Encourages Millrose Properties, Inc. (NYSE: MRP) Investors With Losses to Seek Appointment as Lead Plaintiff Before December 8, 2026",
+        "codes": "US6011371027 N/TWI N/TPCT N/PREL F/RT=\"2026-11-26T21:41:03.882981Z\" F/PT=\"2026-11-26T21:41:03.975121Z\" F/UN=UCPPNCX P/NONP P/UCPI F/UCPPID=\"c50ec34c-5655-4d84-b52c-b85971ebe66c\"",
+        "file_alpha": "NCX0910",
+        "publisher": "pubs",
+        "routing": " PUBLISH NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261126/rtns_1AdyFJ5O8_214104078789.txt",
+        "headline": "Kaplan Fox & Kilsheimer LLP Encourages Millrose Properties, Inc. (NYSE: MRP) Investors With Losses to Seek Appointment as Lead Plaintiff Before December 8, 2026",
+        "codes": "",
+        "file_alpha": "NCX0911",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "ncx_sftppush",
+    "manifest_id": "ncx_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 92,
+    "saved_as": "1AdyFJ5O8.xml"
+  },
+  {
+    "id": "ucpp-3daf4bfd-e8cd-4c4e-8175-f954f2a81fe4",
+    "file_id": "1k49F0XM5.xml",
+    "file_path": "ncx_sftppush/20261126/1k49F0XM5_2131039365126.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-26T21:31:03.939575Z",
+    "date_started_initial_processing": "2026-11-26T21:31:03.945528Z",
+    "date_started_most_recent_processing": "2026-11-26T21:31:03.945528Z",
+    "date_completed_processing": "2026-11-26T21:31:04.196058Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-26T21:31:04.196058Z",
+    "published_contents": [
+      {
+        "id": "ncx_sftppush/20261126/rtns_1k49F0XM5_213104057080.txt",
+        "headline": "Kaplan Fox Alerts Investors to a Deadline for a Securities Fraud Class Action Lawsuit Against The Ensign Group, Inc. (NASDAQ: ENSG) on December 7, 2026",
+        "codes": "",
+        "file_alpha": "NCX0802",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261126/rtns_1k49F0XM5_213104035011.txt",
+        "headline": "Kaplan Fox Alerts Investors to a Deadline for a Securities Fraud Class Action Lawsuit Against The Ensign Group, Inc. (NASDAQ: ENSG) on December 7, 2026",
+        "codes": "",
+        "file_alpha": "NCX0803",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL6",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261126/1k49F0XM5_213104109558.txt",
+        "headline": "Kaplan Fox Alerts Investors to a Deadline for a Securities Fraud Class Action Lawsuit Against The Ensign Group, Inc. (NASDAQ: ENSG) on December 7, 2026",
+        "codes": "US29358P1012 N/TWI N/TPCT N/PREL F/RT=\"2026-11-26T21:31:03.936517Z\" F/PT=\"2026-11-26T21:31:04.027800Z\" F/UN=UCPPNCX P/NONP P/UCPI F/UCPPID=\"3daf4bfd-e8cd-4c4e-8175-f954f2a81fe4\"",
+        "file_alpha": "NCX0804",
+        "publisher": "noop",
+        "routing": "WEBM_MTD_SBKPRD NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261126/1k49F0XM5_213104108844.txt",
+        "headline": "Kaplan Fox Alerts Investors to a Deadline for a Securities Fraud Class Action Lawsuit Against The Ensign Group, Inc. (NASDAQ: ENSG) on December 7, 2026",
+        "codes": "US29358P1012 N/TWI N/TPCT N/PREL F/RT=\"2026-11-26T21:31:03.936517Z\" F/PT=\"2026-11-26T21:31:04.028629Z\" F/UN=UCPPNCX P/NONP P/UCPI F/UCPPID=\"3daf4bfd-e8cd-4c4e-8175-f954f2a81fe4\"",
+        "file_alpha": "NCX0805",
+        "publisher": "noop",
+        "routing": "WEBM_PTM_SBKQA NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261126/1k49F0XM5_213104115177.txt",
+        "headline": "Kaplan Fox Alerts Investors to a Deadline for a Securities Fraud Class Action Lawsuit Against The Ensign Group, Inc. (NASDAQ: ENSG) on December 7, 2026",
+        "codes": "US29358P1012 N/TWI N/TPCT N/PREL F/RT=\"2026-11-26T21:31:03.936517Z\" F/PT=\"2026-11-26T21:31:04.028647Z\" F/UN=UCPPNCX P/NONP P/UCPI F/UCPPID=\"3daf4bfd-e8cd-4c4e-8175-f954f2a81fe4\"",
+        "file_alpha": "NCX0806",
+        "publisher": "noop",
+        "routing": "WEBM_MTD_SECPRD NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261126/1k49F0XM5_213104187085.txt",
+        "headline": "Kaplan Fox Alerts Investors to a Deadline for a Securities Fraud Class Action Lawsuit Against The Ensign Group, Inc. (NASDAQ: ENSG) on December 7, 2026",
+        "codes": "US29358P1012 N/TWI N/TPCT N/PREL F/RT=\"2026-11-26T21:31:03.936517Z\" F/PT=\"2026-11-26T21:31:04.028533Z\" F/UN=UCPPNCX P/NONP P/UCPI F/UCPPID=\"3daf4bfd-e8cd-4c4e-8175-f954f2a81fe4\"",
+        "file_alpha": "NCX0807",
+        "publisher": "noop",
+        "routing": "WEBM_PTM_SECQA NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261126/rtns_1k49F0XM5_213104074993.txt",
+        "headline": "Kaplan Fox Alerts Investors to a Deadline for a Securities Fraud Class Action Lawsuit Against The Ensign Group, Inc. (NASDAQ: ENSG) on December 7, 2026",
+        "codes": "",
+        "file_alpha": "NCX0808",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261126/rtns_1k49F0XM5_213104072898.txt",
+        "headline": "Kaplan Fox Alerts Investors to a Deadline for a Securities Fraud Class Action Lawsuit Against The Ensign Group, Inc. (NASDAQ: ENSG) on December 7, 2026",
+        "codes": "",
+        "file_alpha": "NCX0809",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261126/1k49F0XM5_213104049958.txt",
+        "headline": "Kaplan Fox Alerts Investors to a Deadline for a Securities Fraud Class Action Lawsuit Against The Ensign Group, Inc. (NASDAQ: ENSG) on December 7, 2026",
+        "codes": "US29358P1012 N/TWI N/TPCT N/PREL F/RT=\"2026-11-26T21:31:03.936517Z\" F/PT=\"2026-11-26T21:31:04.038121Z\" F/UN=UCPPNCX P/NONP P/UCPI F/UCPPID=\"3daf4bfd-e8cd-4c4e-8175-f954f2a81fe4\"",
+        "file_alpha": "NCX0810",
+        "publisher": "pubs",
+        "routing": " PUBLISH NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261126/rtns_1k49F0XM5_213104109482.txt",
+        "headline": "Kaplan Fox Alerts Investors to a Deadline for a Securities Fraud Class Action Lawsuit Against The Ensign Group, Inc. (NASDAQ: ENSG) on December 7, 2026",
+        "codes": "",
+        "file_alpha": "NCX0811",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "ncx_sftppush",
+    "manifest_id": "ncx_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 92,
+    "saved_as": "1k49F0XM5.xml"
+  },
+  {
+    "id": "ucpp-c8626d64-38b0-4a98-a48d-271bf48d1361",
+    "file_id": "1L5PF4QEn.xml",
+    "file_path": "ncx_sftppush/20261126/1L5PF4QEn_2121034654429.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-26T21:21:03.473420Z",
+    "date_started_initial_processing": "2026-11-26T21:21:03.478310Z",
+    "date_started_most_recent_processing": "2026-11-26T21:21:03.478310Z",
+    "date_completed_processing": "2026-11-26T21:21:03.722002Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-26T21:21:03.722002Z",
+    "published_contents": [
+      {
+        "id": "ncx_sftppush/20261126/rtns_1L5PF4QEn_212103582943.txt",
+        "headline": "Kaplan Fox Encourages Duolingo, Inc. (NASDAQ: DUOL) Investors to Learn About the Securities Class Action Ahead of the December 7, 2026 Deadline",
+        "codes": "",
+        "file_alpha": "NCX9955",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261126/rtns_1L5PF4QEn_212103566845.txt",
+        "headline": "Kaplan Fox Encourages Duolingo, Inc. (NASDAQ: DUOL) Investors to Learn About the Securities Class Action Ahead of the December 7, 2026 Deadline",
+        "codes": "",
+        "file_alpha": "NCX9956",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL8",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261126/1L5PF4QEn_212103658340.txt",
+        "headline": "Kaplan Fox Encourages Duolingo, Inc. (NASDAQ: DUOL) Investors to Learn About the Securities Class Action Ahead of the December 7, 2026 Deadline",
+        "codes": "US26603R1068 N/TWI N/TPCT N/PREL F/RT=\"2026-11-26T21:21:03.465447Z\" F/PT=\"2026-11-26T21:21:03.557414Z\" F/UN=UCPPNCX P/NONP P/UCPI F/UCPPID=\"c8626d64-38b0-4a98-a48d-271bf48d1361\"",
+        "file_alpha": "NCX9957",
+        "publisher": "noop",
+        "routing": "WEBM_MTD_SBKPRD NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261126/1L5PF4QEn_212103636109.txt",
+        "headline": "Kaplan Fox Encourages Duolingo, Inc. (NASDAQ: DUOL) Investors to Learn About the Securities Class Action Ahead of the December 7, 2026 Deadline",
+        "codes": "US26603R1068 N/TWI N/TPCT N/PREL F/RT=\"2026-11-26T21:21:03.465447Z\" F/PT=\"2026-11-26T21:21:03.557102Z\" F/UN=UCPPNCX P/NONP P/UCPI F/UCPPID=\"c8626d64-38b0-4a98-a48d-271bf48d1361\"",
+        "file_alpha": "NCX9958",
+        "publisher": "noop",
+        "routing": "WEBM_PTM_SBKQA NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261126/1L5PF4QEn_212103632334.txt",
+        "headline": "Kaplan Fox Encourages Duolingo, Inc. (NASDAQ: DUOL) Investors to Learn About the Securities Class Action Ahead of the December 7, 2026 Deadline",
+        "codes": "US26603R1068 N/TWI N/TPCT N/PREL F/RT=\"2026-11-26T21:21:03.465447Z\" F/PT=\"2026-11-26T21:21:03.557134Z\" F/UN=UCPPNCX P/NONP P/UCPI F/UCPPID=\"c8626d64-38b0-4a98-a48d-271bf48d1361\"",
+        "file_alpha": "NCX9959",
+        "publisher": "noop",
+        "routing": "WEBM_MTD_SECPRD NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261126/1L5PF4QEn_212103712920.txt",
+        "headline": "Kaplan Fox Encourages Duolingo, Inc. (NASDAQ: DUOL) Investors to Learn About the Securities Class Action Ahead of the December 7, 2026 Deadline",
+        "codes": "US26603R1068 N/TWI N/TPCT N/PREL F/RT=\"2026-11-26T21:21:03.465447Z\" F/PT=\"2026-11-26T21:21:03.557837Z\" F/UN=UCPPNCX P/NONP P/UCPI F/UCPPID=\"c8626d64-38b0-4a98-a48d-271bf48d1361\"",
+        "file_alpha": "NCX9960",
+        "publisher": "noop",
+        "routing": "WEBM_PTM_SECQA NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261126/rtns_1L5PF4QEn_212103599558.txt",
+        "headline": "Kaplan Fox Encourages Duolingo, Inc. (NASDAQ: DUOL) Investors to Learn About the Securities Class Action Ahead of the December 7, 2026 Deadline",
+        "codes": "",
+        "file_alpha": "NCX9961",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261126/rtns_1L5PF4QEn_212103663982.txt",
+        "headline": "Kaplan Fox Encourages Duolingo, Inc. (NASDAQ: DUOL) Investors to Learn About the Securities Class Action Ahead of the December 7, 2026 Deadline",
+        "codes": "",
+        "file_alpha": "NCX9962",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261126/1L5PF4QEn_212103574101.txt",
+        "headline": "Kaplan Fox Encourages Duolingo, Inc. (NASDAQ: DUOL) Investors to Learn About the Securities Class Action Ahead of the December 7, 2026 Deadline",
+        "codes": "US26603R1068 N/TWI N/TPCT N/PREL F/RT=\"2026-11-26T21:21:03.465447Z\" F/PT=\"2026-11-26T21:21:03.558065Z\" F/UN=UCPPNCX P/NONP P/UCPI F/UCPPID=\"c8626d64-38b0-4a98-a48d-271bf48d1361\"",
+        "file_alpha": "NCX9963",
+        "publisher": "pubs",
+        "routing": " PUBLISH NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261126/rtns_1L5PF4QEn_212103618239.txt",
+        "headline": "Kaplan Fox Encourages Duolingo, Inc. (NASDAQ: DUOL) Investors to Learn About the Securities Class Action Ahead of the December 7, 2026 Deadline",
+        "codes": "",
+        "file_alpha": "NCX9964",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "ncx_sftppush",
+    "manifest_id": "ncx_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 92,
+    "saved_as": "1L5PF4QEn.xml"
+  },
+  {
+    "id": "ucpp-a1619cb9-f703-4a24-b5d5-07e137d1f59a",
+    "file_id": "1Be9FwloK.xml",
+    "file_path": "ncx_sftppush/20261126/1Be9FwloK_2111036934643.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-26T21:11:03.696485Z",
+    "date_started_initial_processing": "2026-11-26T21:11:03.702480Z",
+    "date_started_most_recent_processing": "2026-11-26T21:11:03.702480Z",
+    "date_completed_processing": "2026-11-26T21:11:04.281173Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-26T21:11:04.281173Z",
+    "published_contents": [
+      {
+        "id": "ncx_sftppush/20261126/rtns_1Be9FwloK_211103804023.txt",
+        "headline": "Kaplan Fox Alerts Coastal Financial Corporation (NASDAQ: CCB) Investors of a Securities Class Action Filed in Federal Court Deadline is December 1, 2026",
+        "codes": "",
+        "file_alpha": "NCX0532",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261126/rtns_1Be9FwloK_211103782575.txt",
+        "headline": "Kaplan Fox Alerts Coastal Financial Corporation (NASDAQ: CCB) Investors of a Securities Class Action Filed in Federal Court Deadline is December 1, 2026",
+        "codes": "",
+        "file_alpha": "NCX0533",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL8",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261126/1Be9FwloK_211103854138.txt",
+        "headline": "Kaplan Fox Alerts Coastal Financial Corporation (NASDAQ: CCB) Investors of a Securities Class Action Filed in Federal Court Deadline is December 1, 2026",
+        "codes": "US19046P2092 N/TWI N/TPCT N/PREL F/RT=\"2026-11-26T21:11:03.693468Z\" F/PT=\"2026-11-26T21:11:03.776083Z\" F/UN=UCPPNCX P/NONP P/UCPI F/UCPPID=\"a1619cb9-f703-4a24-b5d5-07e137d1f59a\"",
+        "file_alpha": "NCX0534",
+        "publisher": "noop",
+        "routing": "WEBM_MTD_SBKPRD NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261126/1Be9FwloK_211103865320.txt",
+        "headline": "Kaplan Fox Alerts Coastal Financial Corporation (NASDAQ: CCB) Investors of a Securities Class Action Filed in Federal Court Deadline is December 1, 2026",
+        "codes": "US19046P2092 N/TWI N/TPCT N/PREL F/RT=\"2026-11-26T21:11:03.693468Z\" F/PT=\"2026-11-26T21:11:03.776196Z\" F/UN=UCPPNCX P/NONP P/UCPI F/UCPPID=\"a1619cb9-f703-4a24-b5d5-07e137d1f59a\"",
+        "file_alpha": "NCX0535",
+        "publisher": "noop",
+        "routing": "WEBM_PTM_SBKQA NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261126/1Be9FwloK_211103934258.txt",
+        "headline": "Kaplan Fox Alerts Coastal Financial Corporation (NASDAQ: CCB) Investors of a Securities Class Action Filed in Federal Court Deadline is December 1, 2026",
+        "codes": "US19046P2092 N/TWI N/TPCT N/PREL F/RT=\"2026-11-26T21:11:03.693468Z\" F/PT=\"2026-11-26T21:11:03.776496Z\" F/UN=UCPPNCX P/NONP P/UCPI F/UCPPID=\"a1619cb9-f703-4a24-b5d5-07e137d1f59a\"",
+        "file_alpha": "NCX0536",
+        "publisher": "noop",
+        "routing": "WEBM_MTD_SECPRD NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261126/1Be9FwloK_211103856770.txt",
+        "headline": "Kaplan Fox Alerts Coastal Financial Corporation (NASDAQ: CCB) Investors of a Securities Class Action Filed in Federal Court Deadline is December 1, 2026",
+        "codes": "US19046P2092 N/TWI N/TPCT N/PREL F/RT=\"2026-11-26T21:11:03.693468Z\" F/PT=\"2026-11-26T21:11:03.776478Z\" F/UN=UCPPNCX P/NONP P/UCPI F/UCPPID=\"a1619cb9-f703-4a24-b5d5-07e137d1f59a\"",
+        "file_alpha": "NCX0537",
+        "publisher": "noop",
+        "routing": "WEBM_PTM_SECQA NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261126/rtns_1Be9FwloK_211103926747.txt",
+        "headline": "Kaplan Fox Alerts Coastal Financial Corporation (NASDAQ: CCB) Investors of a Securities Class Action Filed in Federal Court Deadline is December 1, 2026",
+        "codes": "",
+        "file_alpha": "NCX0538",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261126/rtns_1Be9FwloK_211103903940.txt",
+        "headline": "Kaplan Fox Alerts Coastal Financial Corporation (NASDAQ: CCB) Investors of a Securities Class Action Filed in Federal Court Deadline is December 1, 2026",
+        "codes": "",
+        "file_alpha": "NCX0539",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261126/1Be9FwloK_211103796671.txt",
+        "headline": "Kaplan Fox Alerts Coastal Financial Corporation (NASDAQ: CCB) Investors of a Securities Class Action Filed in Federal Court Deadline is December 1, 2026",
+        "codes": "US19046P2092 N/TWI N/TPCT N/PREL F/RT=\"2026-11-26T21:11:03.693468Z\" F/PT=\"2026-11-26T21:11:03.776666Z\" F/UN=UCPPNCX P/NONP P/UCPI F/UCPPID=\"a1619cb9-f703-4a24-b5d5-07e137d1f59a\"",
+        "file_alpha": "NCX0540",
+        "publisher": "pubs",
+        "routing": " PUBLISH NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261126/rtns_1Be9FwloK_211103831132.txt",
+        "headline": "Kaplan Fox Alerts Coastal Financial Corporation (NASDAQ: CCB) Investors of a Securities Class Action Filed in Federal Court Deadline is December 1, 2026",
+        "codes": "",
+        "file_alpha": "NCX0541",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "ncx_sftppush",
+    "manifest_id": "ncx_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 83,
+    "saved_as": "1Be9FwloK.xml"
+  },
+  {
+    "id": "ucpp-e71794b7-567c-4180-98f8-9327e320c691",
+    "file_id": "1AMqF26dq.xml",
+    "file_path": "ncx_sftppush/20261126/1AMqF26dq_2101036582082.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-26T21:01:03.663454Z",
+    "date_started_initial_processing": "2026-11-26T21:01:03.668511Z",
+    "date_started_most_recent_processing": "2026-11-26T21:01:03.668511Z",
+    "date_completed_processing": "2026-11-26T21:01:03.899363Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-26T21:01:03.899363Z",
+    "published_contents": [
+      {
+        "id": "ncx_sftppush/20261126/rtns_1AMqF26dq_210103759350.txt",
+        "headline": "Kaplan Fox Announces the Lead Plaintiff Deadline of December 1, 2026 in the Securities Class Action Against Alphabet Inc. (NASDAQ: GOOGL, GOOG)",
+        "codes": "",
+        "file_alpha": "NCX9945",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261126/rtns_1AMqF26dq_210103745309.txt",
+        "headline": "Kaplan Fox Announces the Lead Plaintiff Deadline of December 1, 2026 in the Securities Class Action Against Alphabet Inc. (NASDAQ: GOOGL, GOOG)",
+        "codes": "",
+        "file_alpha": "NCX9946",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL4",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261126/1AMqF26dq_210103818368.txt",
+        "headline": "Kaplan Fox Announces the Lead Plaintiff Deadline of December 1, 2026 in the Securities Class Action Against Alphabet Inc. (NASDAQ: GOOGL, GOOG)",
+        "codes": "US02079K3059 N/TWI N/TPCT N/PREL F/RT=\"2026-11-26T21:01:03.658213Z\" F/PT=\"2026-11-26T21:01:03.734731Z\" F/UN=UCPPNCX P/NONP P/UCPI F/UCPPID=\"e71794b7-567c-4180-98f8-9327e320c691\"",
+        "file_alpha": "NCX9947",
+        "publisher": "noop",
+        "routing": "WEBM_MTD_SBKPRD NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261126/1AMqF26dq_210103812549.txt",
+        "headline": "Kaplan Fox Announces the Lead Plaintiff Deadline of December 1, 2026 in the Securities Class Action Against Alphabet Inc. (NASDAQ: GOOGL, GOOG)",
+        "codes": "US02079K3059 N/TWI N/TPCT N/PREL F/RT=\"2026-11-26T21:01:03.658213Z\" F/PT=\"2026-11-26T21:01:03.734784Z\" F/UN=UCPPNCX P/NONP P/UCPI F/UCPPID=\"e71794b7-567c-4180-98f8-9327e320c691\"",
+        "file_alpha": "NCX9948",
+        "publisher": "noop",
+        "routing": "WEBM_PTM_SBKQA NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261126/1AMqF26dq_210103888395.txt",
+        "headline": "Kaplan Fox Announces the Lead Plaintiff Deadline of December 1, 2026 in the Securities Class Action Against Alphabet Inc. (NASDAQ: GOOGL, GOOG)",
+        "codes": "US02079K3059 N/TWI N/TPCT N/PREL F/RT=\"2026-11-26T21:01:03.658213Z\" F/PT=\"2026-11-26T21:01:03.735025Z\" F/UN=UCPPNCX P/NONP P/UCPI F/UCPPID=\"e71794b7-567c-4180-98f8-9327e320c691\"",
+        "file_alpha": "NCX9949",
+        "publisher": "noop",
+        "routing": "WEBM_MTD_SECPRD NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261126/1AMqF26dq_210103809502.txt",
+        "headline": "Kaplan Fox Announces the Lead Plaintiff Deadline of December 1, 2026 in the Securities Class Action Against Alphabet Inc. (NASDAQ: GOOGL, GOOG)",
+        "codes": "US02079K3059 N/TWI N/TPCT N/PREL F/RT=\"2026-11-26T21:01:03.658213Z\" F/PT=\"2026-11-26T21:01:03.735092Z\" F/UN=UCPPNCX P/NONP P/UCPI F/UCPPID=\"e71794b7-567c-4180-98f8-9327e320c691\"",
+        "file_alpha": "NCX9950",
+        "publisher": "noop",
+        "routing": "WEBM_PTM_SECQA NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261126/rtns_1AMqF26dq_210103781865.txt",
+        "headline": "Kaplan Fox Announces the Lead Plaintiff Deadline of December 1, 2026 in the Securities Class Action Against Alphabet Inc. (NASDAQ: GOOGL, GOOG)",
+        "codes": "",
+        "file_alpha": "NCX9951",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261126/rtns_1AMqF26dq_210103806407.txt",
+        "headline": "Kaplan Fox Announces the Lead Plaintiff Deadline of December 1, 2026 in the Securities Class Action Against Alphabet Inc. (NASDAQ: GOOGL, GOOG)",
+        "codes": "",
+        "file_alpha": "NCX9952",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261126/1AMqF26dq_210103759988.txt",
+        "headline": "Kaplan Fox Announces the Lead Plaintiff Deadline of December 1, 2026 in the Securities Class Action Against Alphabet Inc. (NASDAQ: GOOGL, GOOG)",
+        "codes": "US02079K3059 N/TWI N/TPCT N/PREL F/RT=\"2026-11-26T21:01:03.658213Z\" F/PT=\"2026-11-26T21:01:03.736122Z\" F/UN=UCPPNCX P/NONP P/UCPI F/UCPPID=\"e71794b7-567c-4180-98f8-9327e320c691\"",
+        "file_alpha": "NCX9953",
+        "publisher": "pubs",
+        "routing": " PUBLISH NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261126/rtns_1AMqF26dq_210103841062.txt",
+        "headline": "Kaplan Fox Announces the Lead Plaintiff Deadline of December 1, 2026 in the Securities Class Action Against Alphabet Inc. (NASDAQ: GOOGL, GOOG)",
+        "codes": "",
+        "file_alpha": "NCX9954",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "ncx_sftppush",
+    "manifest_id": "ncx_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 76,
+    "saved_as": "1AMqF26dq.xml"
+  },
+  {
+    "id": "ucpp-bf7ed384-5331-4495-b4e4-8f362779e1f2",
+    "file_id": "1LPRFEGng.xml",
+    "file_path": "ncx_sftppush/20261126/1LPRFEGng_2015051879068.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-26T20:15:05.190925Z",
+    "date_started_initial_processing": "2026-11-26T20:15:05.197073Z",
+    "date_started_most_recent_processing": "2026-11-26T20:15:05.197073Z",
+    "date_completed_processing": "2026-11-26T20:15:05.419246Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-26T20:15:05.419246Z",
+    "published_contents": [
+      {
+        "id": "ncx_sftppush/20261126/rtns_1LPRFEGng_201505311994.txt",
+        "headline": "Jeremy Gillis Announces Acquisition Of Securities Of Sendero Resources Corp.",
+        "codes": "",
+        "file_alpha": "NCX0522",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261126/rtns_1LPRFEGng_201505271111.txt",
+        "headline": "Jeremy Gillis Announces Acquisition Of Securities Of Sendero Resources Corp.",
+        "codes": "",
+        "file_alpha": "NCX0523",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL5",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261126/1LPRFEGng_201505345477.txt",
+        "headline": "Jeremy Gillis Announces Acquisition Of Securities Of Sendero Resources Corp.",
+        "codes": "CA81688C3003 N/TWI N/TPCT N/PREL F/RT=\"2026-11-26T20:15:05.187911Z\" F/PT=\"2026-11-26T20:15:05.262798Z\" F/UN=UCPPNCX P/NONP P/UCPI F/UCPPID=\"bf7ed384-5331-4495-b4e4-8f362779e1f2\"",
+        "file_alpha": "NCX0524",
+        "publisher": "noop",
+        "routing": "WEBM_MTD_SBKPRD NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261126/1LPRFEGng_201505339049.txt",
+        "headline": "Jeremy Gillis Announces Acquisition Of Securities Of Sendero Resources Corp.",
+        "codes": "CA81688C3003 N/TWI N/TPCT N/PREL F/RT=\"2026-11-26T20:15:05.187911Z\" F/PT=\"2026-11-26T20:15:05.262869Z\" F/UN=UCPPNCX P/NONP P/UCPI F/UCPPID=\"bf7ed384-5331-4495-b4e4-8f362779e1f2\"",
+        "file_alpha": "NCX0525",
+        "publisher": "noop",
+        "routing": "WEBM_PTM_SBKQA NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261126/1LPRFEGng_201505410861.txt",
+        "headline": "Jeremy Gillis Announces Acquisition Of Securities Of Sendero Resources Corp.",
+        "codes": "CA81688C3003 N/TWI N/TPCT N/PREL F/RT=\"2026-11-26T20:15:05.187911Z\" F/PT=\"2026-11-26T20:15:05.262872Z\" F/UN=UCPPNCX P/NONP P/UCPI F/UCPPID=\"bf7ed384-5331-4495-b4e4-8f362779e1f2\"",
+        "file_alpha": "NCX0526",
+        "publisher": "noop",
+        "routing": "WEBM_MTD_SECPRD NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261126/1LPRFEGng_201505344318.txt",
+        "headline": "Jeremy Gillis Announces Acquisition Of Securities Of Sendero Resources Corp.",
+        "codes": "CA81688C3003 N/TWI N/TPCT N/PREL F/RT=\"2026-11-26T20:15:05.187911Z\" F/PT=\"2026-11-26T20:15:05.263294Z\" F/UN=UCPPNCX P/NONP P/UCPI F/UCPPID=\"bf7ed384-5331-4495-b4e4-8f362779e1f2\"",
+        "file_alpha": "NCX0527",
+        "publisher": "noop",
+        "routing": "WEBM_PTM_SECQA NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261126/rtns_1LPRFEGng_201505292574.txt",
+        "headline": "Jeremy Gillis Announces Acquisition Of Securities Of Sendero Resources Corp.",
+        "codes": "",
+        "file_alpha": "NCX0528",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261126/rtns_1LPRFEGng_201505328910.txt",
+        "headline": "Jeremy Gillis Announces Acquisition Of Securities Of Sendero Resources Corp.",
+        "codes": "",
+        "file_alpha": "NCX0529",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261126/1LPRFEGng_201505275822.txt",
+        "headline": "Jeremy Gillis Announces Acquisition Of Securities Of Sendero Resources Corp.",
+        "codes": "CA81688C3003 N/TWI N/TPCT N/PREL F/RT=\"2026-11-26T20:15:05.187911Z\" F/PT=\"2026-11-26T20:15:05.263661Z\" F/UN=UCPPNCX P/NONP P/UCPI F/UCPPID=\"bf7ed384-5331-4495-b4e4-8f362779e1f2\"",
+        "file_alpha": "NCX0530",
+        "publisher": "pubs",
+        "routing": " PUBLISH NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261126/rtns_1LPRFEGng_201505364057.txt",
+        "headline": "Jeremy Gillis Announces Acquisition Of Securities Of Sendero Resources Corp.",
+        "codes": "",
+        "file_alpha": "NCX0531",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "ncx_sftppush",
+    "manifest_id": "ncx_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 74,
+    "saved_as": "1LPRFEGng.xml"
+  },
+  {
+    "id": "ucpp-93f61ff4-f0e5-43aa-8199-3619a3282350",
+    "file_id": "1kEjFRbm3.xml",
+    "file_path": "ncx_sftppush/20261126/1kEjFRbm3_1955031805227.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-26T19:55:03.187376Z",
+    "date_started_initial_processing": "2026-11-26T19:55:03.192623Z",
+    "date_started_most_recent_processing": "2026-11-26T19:55:03.192623Z",
+    "date_completed_processing": "2026-11-26T19:55:03.799720Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-26T19:55:03.799720Z",
+    "published_contents": [
+      {
+        "id": "ncx_sftppush/20261126/rtns_1kEjFRbm3_195503298215.txt",
+        "headline": "Ironman Announces Amendments to Working Capital Adjustment and Shareholder Loan",
+        "codes": "",
+        "file_alpha": "NCX9935",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261126/rtns_1kEjFRbm3_195503275417.txt",
+        "headline": "Ironman Announces Amendments to Working Capital Adjustment and Shareholder Loan",
+        "codes": "",
+        "file_alpha": "NCX9936",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL1",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261126/1kEjFRbm3_195503349247.txt",
+        "headline": "Ironman Announces Amendments to Working Capital Adjustment and Shareholder Loan",
+        "codes": "CA4629231032 N/TWI N/TPCT N/PREL F/RT=\"2026-11-26T19:55:03.180528Z\" F/PT=\"2026-11-26T19:55:03.268572Z\" F/UN=UCPPNCX P/NONP P/UCPI F/UCPPID=\"93f61ff4-f0e5-43aa-8199-3619a3282350\"",
+        "file_alpha": "NCX9937",
+        "publisher": "noop",
+        "routing": "WEBM_MTD_SBKPRD NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261126/1kEjFRbm3_195503425775.txt",
+        "headline": "Ironman Announces Amendments to Working Capital Adjustment and Shareholder Loan",
+        "codes": "CA4629231032 N/TWI N/TPCT N/PREL F/RT=\"2026-11-26T19:55:03.180528Z\" F/PT=\"2026-11-26T19:55:03.268564Z\" F/UN=UCPPNCX P/NONP P/UCPI F/UCPPID=\"93f61ff4-f0e5-43aa-8199-3619a3282350\"",
+        "file_alpha": "NCX9938",
+        "publisher": "noop",
+        "routing": "WEBM_PTM_SBKQA NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261126/1kEjFRbm3_195503350772.txt",
+        "headline": "Ironman Announces Amendments to Working Capital Adjustment and Shareholder Loan",
+        "codes": "CA4629231032 N/TWI N/TPCT N/PREL F/RT=\"2026-11-26T19:55:03.180528Z\" F/PT=\"2026-11-26T19:55:03.268963Z\" F/UN=UCPPNCX P/NONP P/UCPI F/UCPPID=\"93f61ff4-f0e5-43aa-8199-3619a3282350\"",
+        "file_alpha": "NCX9939",
+        "publisher": "noop",
+        "routing": "WEBM_MTD_SECPRD NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261126/1kEjFRbm3_195503353443.txt",
+        "headline": "Ironman Announces Amendments to Working Capital Adjustment and Shareholder Loan",
+        "codes": "CA4629231032 N/TWI N/TPCT N/PREL F/RT=\"2026-11-26T19:55:03.180528Z\" F/PT=\"2026-11-26T19:55:03.268925Z\" F/UN=UCPPNCX P/NONP P/UCPI F/UCPPID=\"93f61ff4-f0e5-43aa-8199-3619a3282350\"",
+        "file_alpha": "NCX9940",
+        "publisher": "noop",
+        "routing": "WEBM_PTM_SECQA NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261126/rtns_1kEjFRbm3_195503314408.txt",
+        "headline": "Ironman Announces Amendments to Working Capital Adjustment and Shareholder Loan",
+        "codes": "",
+        "file_alpha": "NCX9941",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261126/rtns_1kEjFRbm3_195503343203.txt",
+        "headline": "Ironman Announces Amendments to Working Capital Adjustment and Shareholder Loan",
+        "codes": "",
+        "file_alpha": "NCX9942",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261126/1kEjFRbm3_195503282113.txt",
+        "headline": "Ironman Announces Amendments to Working Capital Adjustment and Shareholder Loan",
+        "codes": "CA4629231032 N/TWI N/TPCT N/PREL F/RT=\"2026-11-26T19:55:03.180528Z\" F/PT=\"2026-11-26T19:55:03.269431Z\" F/UN=UCPPNCX P/NONP P/UCPI F/UCPPID=\"93f61ff4-f0e5-43aa-8199-3619a3282350\"",
+        "file_alpha": "NCX9943",
+        "publisher": "pubs",
+        "routing": " PUBLISH NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261126/rtns_1kEjFRbm3_195503413590.txt",
+        "headline": "Ironman Announces Amendments to Working Capital Adjustment and Shareholder Loan",
+        "codes": "",
+        "file_alpha": "NCX9944",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "ncx_sftppush",
+    "manifest_id": "ncx_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 88,
+    "saved_as": "1kEjFRbm3.xml"
+  },
+  {
+    "id": "ucpp-edc6ee86-70aa-43e0-b465-18c3a2c33108",
+    "file_id": "1k6WF5p28.xml",
+    "file_path": "ncx_sftppush/20261126/1k6WF5p28_1831034371716.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-26T18:31:03.440416Z",
+    "date_started_initial_processing": "2026-11-26T18:31:03.446137Z",
+    "date_started_most_recent_processing": "2026-11-26T18:31:03.446137Z",
+    "date_completed_processing": "2026-11-26T18:31:03.700567Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-26T18:31:03.700567Z",
+    "published_contents": [
+      {
+        "id": "ncx_sftppush/20261126/rtns_1k6WF5p28_183103556761.txt",
+        "headline": "Kaplan Fox Reminds Investors of MNTN, Inc. (NYSE: MNTN) to a Securities Class Action Deadline - Contact the Firm Before January 19, 2027",
+        "codes": "",
+        "file_alpha": "NCX0702",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261126/rtns_1k6WF5p28_183103533732.txt",
+        "headline": "Kaplan Fox Reminds Investors of MNTN, Inc. (NYSE: MNTN) to a Securities Class Action Deadline - Contact the Firm Before January 19, 2027",
+        "codes": "",
+        "file_alpha": "NCX0703",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL1",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261126/1k6WF5p28_183103595476.txt",
+        "headline": "Kaplan Fox Reminds Investors of MNTN, Inc. (NYSE: MNTN) to a Securities Class Action Deadline - Contact the Firm Before January 19, 2027",
+        "codes": "US55318A1088 N/TWI N/TPCT N/PREL F/RT=\"2026-11-26T18:31:03.437175Z\" F/PT=\"2026-11-26T18:31:03.524396Z\" F/UN=UCPPNCX P/NONP P/UCPI F/UCPPID=\"edc6ee86-70aa-43e0-b465-18c3a2c33108\"",
+        "file_alpha": "NCX0704",
+        "publisher": "noop",
+        "routing": "WEBM_MTD_SBKPRD NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261126/1k6WF5p28_183103691541.txt",
+        "headline": "Kaplan Fox Reminds Investors of MNTN, Inc. (NYSE: MNTN) to a Securities Class Action Deadline - Contact the Firm Before January 19, 2027",
+        "codes": "US55318A1088 N/TWI N/TPCT N/PREL F/RT=\"2026-11-26T18:31:03.437175Z\" F/PT=\"2026-11-26T18:31:03.524756Z\" F/UN=UCPPNCX P/NONP P/UCPI F/UCPPID=\"edc6ee86-70aa-43e0-b465-18c3a2c33108\"",
+        "file_alpha": "NCX0705",
+        "publisher": "noop",
+        "routing": "WEBM_PTM_SBKQA NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261126/1k6WF5p28_183103609620.txt",
+        "headline": "Kaplan Fox Reminds Investors of MNTN, Inc. (NYSE: MNTN) to a Securities Class Action Deadline - Contact the Firm Before January 19, 2027",
+        "codes": "US55318A1088 N/TWI N/TPCT N/PREL F/RT=\"2026-11-26T18:31:03.437175Z\" F/PT=\"2026-11-26T18:31:03.524757Z\" F/UN=UCPPNCX P/NONP P/UCPI F/UCPPID=\"edc6ee86-70aa-43e0-b465-18c3a2c33108\"",
+        "file_alpha": "NCX0706",
+        "publisher": "noop",
+        "routing": "WEBM_MTD_SECPRD NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261126/1k6WF5p28_183103599936.txt",
+        "headline": "Kaplan Fox Reminds Investors of MNTN, Inc. (NYSE: MNTN) to a Securities Class Action Deadline - Contact the Firm Before January 19, 2027",
+        "codes": "US55318A1088 N/TWI N/TPCT N/PREL F/RT=\"2026-11-26T18:31:03.437175Z\" F/PT=\"2026-11-26T18:31:03.524470Z\" F/UN=UCPPNCX P/NONP P/UCPI F/UCPPID=\"edc6ee86-70aa-43e0-b465-18c3a2c33108\"",
+        "file_alpha": "NCX0707",
+        "publisher": "noop",
+        "routing": "WEBM_PTM_SECQA NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261126/rtns_1k6WF5p28_183103573402.txt",
+        "headline": "Kaplan Fox Reminds Investors of MNTN, Inc. (NYSE: MNTN) to a Securities Class Action Deadline - Contact the Firm Before January 19, 2027",
+        "codes": "",
+        "file_alpha": "NCX0708",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261126/rtns_1k6WF5p28_183103573640.txt",
+        "headline": "Kaplan Fox Reminds Investors of MNTN, Inc. (NYSE: MNTN) to a Securities Class Action Deadline - Contact the Firm Before January 19, 2027",
+        "codes": "",
+        "file_alpha": "NCX0709",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261126/1k6WF5p28_183103544861.txt",
+        "headline": "Kaplan Fox Reminds Investors of MNTN, Inc. (NYSE: MNTN) to a Securities Class Action Deadline - Contact the Firm Before January 19, 2027",
+        "codes": "US55318A1088 N/TWI N/TPCT N/PREL F/RT=\"2026-11-26T18:31:03.437175Z\" F/PT=\"2026-11-26T18:31:03.524728Z\" F/UN=UCPPNCX P/NONP P/UCPI F/UCPPID=\"edc6ee86-70aa-43e0-b465-18c3a2c33108\"",
+        "file_alpha": "NCX0710",
+        "publisher": "pubs",
+        "routing": " PUBLISH NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261126/rtns_1k6WF5p28_183103630257.txt",
+        "headline": "Kaplan Fox Reminds Investors of MNTN, Inc. (NYSE: MNTN) to a Securities Class Action Deadline - Contact the Firm Before January 19, 2027",
+        "codes": "",
+        "file_alpha": "NCX0711",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "ncx_sftppush",
+    "manifest_id": "ncx_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 87,
+    "saved_as": "1k6WF5p28.xml"
+  },
+  {
+    "id": "ucpp-fd490db9-08bb-4cc3-8919-e3174fe1b817",
+    "file_id": "1A0vFWDpj.xml",
+    "file_path": "ncx_sftppush/20261126/1A0vFWDpj_1821042663737.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-26T18:21:04.269450Z",
+    "date_started_initial_processing": "2026-11-26T18:21:04.274748Z",
+    "date_started_most_recent_processing": "2026-11-26T18:21:04.274748Z",
+    "date_completed_processing": "2026-11-26T18:21:04.894861Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-26T18:21:04.894861Z",
+    "published_contents": [
+      {
+        "id": "ncx_sftppush/20261126/rtns_1A0vFWDpj_182104441201.txt",
+        "headline": "Kaplan Fox Reminds Investors of Fervo Energy Company (NASDAQ: FRVO) to a Securities Class Action Deadline - Contact the Firm Before January 19, 2027",
+        "codes": "",
+        "file_alpha": "NCX0602",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261126/rtns_1A0vFWDpj_182104420432.txt",
+        "headline": "Kaplan Fox Reminds Investors of Fervo Energy Company (NASDAQ: FRVO) to a Securities Class Action Deadline - Contact the Firm Before January 19, 2027",
+        "codes": "",
+        "file_alpha": "NCX0603",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL3",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261126/1A0vFWDpj_182104555036.txt",
+        "headline": "Kaplan Fox Reminds Investors of Fervo Energy Company (NASDAQ: FRVO) to a Securities Class Action Deadline - Contact the Firm Before January 19, 2027",
+        "codes": "US31556C1062 N/TWI N/TPCT N/PREL F/RT=\"2026-11-26T18:21:04.266377Z\" F/PT=\"2026-11-26T18:21:04.409546Z\" F/UN=UCPPNCX P/NONP P/UCPI F/UCPPID=\"fd490db9-08bb-4cc3-8919-e3174fe1b817\"",
+        "file_alpha": "NCX0604",
+        "publisher": "noop",
+        "routing": "WEBM_MTD_SBKPRD NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261126/1A0vFWDpj_182104481173.txt",
+        "headline": "Kaplan Fox Reminds Investors of Fervo Energy Company (NASDAQ: FRVO) to a Securities Class Action Deadline - Contact the Firm Before January 19, 2027",
+        "codes": "US31556C1062 N/TWI N/TPCT N/PREL F/RT=\"2026-11-26T18:21:04.266377Z\" F/PT=\"2026-11-26T18:21:04.409546Z\" F/UN=UCPPNCX P/NONP P/UCPI F/UCPPID=\"fd490db9-08bb-4cc3-8919-e3174fe1b817\"",
+        "file_alpha": "NCX0605",
+        "publisher": "noop",
+        "routing": "WEBM_PTM_SBKQA NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261126/1A0vFWDpj_182104484333.txt",
+        "headline": "Kaplan Fox Reminds Investors of Fervo Energy Company (NASDAQ: FRVO) to a Securities Class Action Deadline - Contact the Firm Before January 19, 2027",
+        "codes": "US31556C1062 N/TWI N/TPCT N/PREL F/RT=\"2026-11-26T18:21:04.266377Z\" F/PT=\"2026-11-26T18:21:04.409411Z\" F/UN=UCPPNCX P/NONP P/UCPI F/UCPPID=\"fd490db9-08bb-4cc3-8919-e3174fe1b817\"",
+        "file_alpha": "NCX0606",
+        "publisher": "noop",
+        "routing": "WEBM_MTD_SECPRD NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261126/1A0vFWDpj_182104495093.txt",
+        "headline": "Kaplan Fox Reminds Investors of Fervo Energy Company (NASDAQ: FRVO) to a Securities Class Action Deadline - Contact the Firm Before January 19, 2027",
+        "codes": "US31556C1062 N/TWI N/TPCT N/PREL F/RT=\"2026-11-26T18:21:04.266377Z\" F/PT=\"2026-11-26T18:21:04.409885Z\" F/UN=UCPPNCX P/NONP P/UCPI F/UCPPID=\"fd490db9-08bb-4cc3-8919-e3174fe1b817\"",
+        "file_alpha": "NCX0607",
+        "publisher": "noop",
+        "routing": "WEBM_PTM_SECQA NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261126/rtns_1A0vFWDpj_182104457134.txt",
+        "headline": "Kaplan Fox Reminds Investors of Fervo Energy Company (NASDAQ: FRVO) to a Securities Class Action Deadline - Contact the Firm Before January 19, 2027",
+        "codes": "",
+        "file_alpha": "NCX0608",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261126/rtns_1A0vFWDpj_182104460707.txt",
+        "headline": "Kaplan Fox Reminds Investors of Fervo Energy Company (NASDAQ: FRVO) to a Securities Class Action Deadline - Contact the Firm Before January 19, 2027",
+        "codes": "",
+        "file_alpha": "NCX0609",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261126/1A0vFWDpj_182104432788.txt",
+        "headline": "Kaplan Fox Reminds Investors of Fervo Energy Company (NASDAQ: FRVO) to a Securities Class Action Deadline - Contact the Firm Before January 19, 2027",
+        "codes": "US31556C1062 N/TWI N/TPCT N/PREL F/RT=\"2026-11-26T18:21:04.266377Z\" F/PT=\"2026-11-26T18:21:04.410358Z\" F/UN=UCPPNCX P/NONP P/UCPI F/UCPPID=\"fd490db9-08bb-4cc3-8919-e3174fe1b817\"",
+        "file_alpha": "NCX0610",
+        "publisher": "pubs",
+        "routing": " PUBLISH NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ncx_sftppush/20261126/rtns_1A0vFWDpj_182104497296.txt",
+        "headline": "Kaplan Fox Reminds Investors of Fervo Energy Company (NASDAQ: FRVO) to a Securities Class Action Deadline - Contact the Firm Before January 19, 2027",
+        "codes": "",
+        "file_alpha": "NCX0611",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "ncx_sftppush",
+    "manifest_id": "ncx_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 142,
+    "saved_as": "1A0vFWDpj.xml"
+  }
+]

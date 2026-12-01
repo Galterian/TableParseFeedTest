@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <title>FTC Highlights Efforts to Combat Imposter Scams and Protect Consumers </title>
+  <description>Agency stopped 19 FTC-impersonation websites and secured more than $80 million in consumer redress 
+&lt;p&gt;The Federal Trade Commission released the following highlights from the agency’s ongoing efforts to combat impersonation scams and protect consumers, including removal of 19 FTC-imposter websites and enforcement actions resulting in more than $80 million in consumer redress since the FTC’s Impersonation Rule went into effect in 2024.&lt;/p&gt;&lt;a href="https://www.ftc.gov/news-events/news/press-releases/2026/10/ftc-highlights-efforts-combat-imposter-scams-protect-consumers"&gt;View Press Release&lt;/a&gt;
+</description>
+  <link>https://www.ftc.gov/news-events/news/press-releases/2026/10/ftc-highlights-efforts-combat-imposter-scams-protect-consumers</link>
+  <pubDate>Thu, 29 Oct 2026 08:00:00 -0400</pubDate>
+  <guid>338570</guid>
+  <creator xmlns="http://purl.org/dc/elements/1.1/">ndrayton</creator>
+</item>

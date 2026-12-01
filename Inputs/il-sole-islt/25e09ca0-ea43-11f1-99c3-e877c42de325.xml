@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?><doc>
+<articolo>
+<titolazione>
+<titolo>
+<p>Gli azionisti di Imperial Brands probabilmente accetterebbero un'offerta da Altria -- Market Talk<chain/>
+</p>
+</titolo>
+</titolazione>
+<testo>
+<p> (Il Sole 24 Ore Radiocor) - Milano, <data>27 nov</data> - Gli azionisti di Imperial Brands accetterebbero probabilmente un'offerta da parte della più grande società statunitense del settore, Altria, a un prezzo superiore alla sua valutazione più alta degli ultimi cinque anni, scrivono gli analisti di Jefferies Andrei Andon-Ionita ed Edward Mundy. Giovedì le azioni del produttore delle sigarette Davidoff e Gauloises hanno toccato il massimo degli ultimi nove anni sulla scia delle notizie secondo cui il produttore statunitense delle sigarette Marlboro stava valutando un'offerta per la società quotata a Londra. </p>
+<p>Imperial ha dichiarato di non aver ricevuto alcuna proposta, ma che avrebbe preso in considerazione qualsiasi offerta qualora fosse stata avanzata. Jefferies ha assegnato al titolo un rating "hold" e un prezzo obiettivo di 27,00 sterline.</p>
+<p> Le azioni sono in rialzo dello 0,1% a 34,36 sterline, dopo aver chiuso in rialzo del 13% nella seduta precedente. (ian.walker@wsj.com) </p>
+</testo>
+</articolo>
+<dbMetadata>
+<sys>
+<dbid>33</dbid>
+<loid>9.0.2133795526</loid>
+<uuid>25e09ca0-ea43-11f1-99c3-e877c42de325</uuid>
+<path>/Radiocor/2026/11/27/Testi/DN20261127001505.xml/DN20261127001505@Radiocor-Agenzie-TRL.xml</path>
+<name>DN20261127001505@Radiocor-Agenzie-TRL.xml</name>
+<description/>
+<type>EOM::CompoundStory</type>
+<owner>SCHYAE99</owner>
+<creator>SCHYAE99</creator>
+<timeCreated>1795770954</timeCreated>
+<lastModifier>WEBPHI99</lastModifier>
+<timeModified>1795773623</timeModified>
+<locker>WEBPHI99</locker>
+<timeLocked>1795773577</timeLocked>
+<statusName>RCO-Articoli/Redazione_DJ</statusName>
+<statusIdentifier>RGB(255,0,0)</statusIdentifier>
+<size>2059</size>
+<updateCounter>62</updateCounter>
+<props>
+	<workFolder>/Radiocor-Agenzie/Dow Jones Radiocor</workFolder>
+	<productInfo>
+		<name>Radiocor-Agenzie</name>
+		<edition>TRL</edition>
+		<issueDate>20261127</issueDate>
+		<section/>
+	</productInfo>
+	<process>
+		<type>spelling</type>
+		<user>SCHYAE99</user>
+	</process>
+	<inherit>Radiocor-Agenzie</inherit>
+	
+	
+	
+	
+	
+<charsCount>1006</charsCount>
+<wordCount>153</wordCount>
+<summary>(Il Sole 24 Ore Radiocor) - , 27 nov - Gli azionisti di Imperial Brands accetterebbero probabilmente un'offerta da parte della più grande società statunitense del settore, Altria, a un prezzo superiore alla sua valutazione più alta degli ultimi cinque anni, scrivono gli analisti di Jefferies Andrei Andon-Ionita ed Edward Mundy. Giovedì le azioni del produttore delle sigarette Davidoff e Gauloises hanno toccato il massimo degli ultimi nove anni sulla scia delle notizie secondo cui il produttore statunitense</summary>
+<templateName>/SysConfig/Radiocor/Templates/Standard/Articolo.xml</templateName>
+<title>(DJR) Gli azionisti di Imperial Brands probabilmente accetterebbero un'offerta da Altria -- Market Talk</title>
+</props>
+</sys>
+<Metadata>    <DowJonesMetadata>      <djn-mdata accession-number="20261127001505" brand="DJ" display-date="20261127T0914Z" hot="N" original-source="FW" page-citation="" retention="N" temp-perm="P">        <djn-coding>          <djn-company>            <c>IMB.LN</c>            <c>IMBBY</c>            <c>MO</c>          </djn-company>          <djn-isin>            <c>GB0004544929</c>            <c>US02209S1033</c>            <c>US45262P1021</c>          </djn-isin>          <djn-industry>            <c>I/FBT</c>            <c>I/TOB</c>            <c>I/XDJGI</c>            <c>I/XDJLC</c>            <c>I/XEX6</c>            <c>I/XFCS</c>            <c>I/XFT1</c>            <c>I/XNYA</c>            <c>I/XPGT</c>            <c>I/XRUS</c>            <c>I/XSLI</c>            <c>I/XSP1</c>            <c>I/XSP5</c>          </djn-industry>          <djn-page>            <c>5015</c>          </djn-page>          <djn-subject>            <c>N/BKG</c>            <c>N/CMDI</c>            <c>N/CMR</c>            <c>N/DJEN</c>            <c>N/DJG</c>            <c>N/DJG7</c>            <c>N/DJGP</c>            <c>N/DJI</c>            <c>N/DJN</c>            <c>N/DJRT</c>            <c>N/DN</c>            <c>N/ECR</c>            <c>N/EUCM</c>            <c>N/EWR</c>            <c>N/FNVW</c>            <c>N/FXW</c>            <c>N/MADN</c>            <c>N/OSOV</c>            <c>N/UKMR</c>            <c>N/WED</c>            <c>N/WER</c>            <c>N/ADR</c>            <c>N/ALMT</c>            <c>N/ANL</c>            <c>N/ARG</c>            <c>N/CAC</c>            <c>N/CNW</c>            <c>N/DJMT</c>            <c>N/DJWI</c>            <c>N/ENTR</c>            <c>N/ERP</c>            <c>N/HDY</c>            <c>N/SMC</c>            <c>N/STK</c>            <c>N/TNM</c>            <c>N/WEI</c>          </djn-subject>          <djn-market>            <c>M/NCY</c>            <c>M/NND</c>          </djn-market>          <djn-product>            <c>P/ABO</c>            <c>P/ACTW</c>            <c>P/AEI</c>            <c>P/AEQI</c>            <c>P/AFXI</c>            <c>P/BCL</c>            <c>P/E2LL</c>            <c>P/EQE</c>            <c>P/EWR</c>            <c>P/FNVW</c>            <c>P/LLM</c>            <c>P/MAAD</c>            <c>P/MC1</c>            <c>P/MTSN</c>            <c>P/NAE</c>            <c>P/NIP</c>            <c>P/PACT</c>            <c>P/PSH</c>            <c>P/RCC</c>            <c>P/SGN</c>            <c>P/UKMC</c>            <c>P/UKMG</c>            <c>P/WMMI</c>          </djn-product>          <djn-geo>            <c>R/EU</c>            <c>R/NME</c>            <c>R/NY</c>            <c>R/UK</c>            <c>R/US</c>            <c>R/USE</c>            <c>R/WEU</c>          </djn-geo>        </djn-coding>      </djn-mdata>    </DowJonesMetadata>    <General>      <DocCategory>Dow Jones Radiocor</DocCategory>      <DocKeywords>        <DocKeyword/>      </DocKeywords>      <DocDesk>Milano</DocDesk>      <DocTitle>Gli azionisti di Imperial Brands probabilmente accetterebbero un'offerta da Altria -- Market Talk</DocTitle>      <DocAuthor/>      <Custom_Source>RCO</Custom_Source>      <DocType>Take</DocType>      <fromMail/>      <Swing_Footer>PROD- 10:32 27/11</Swing_Footer>      <Publish>TRUE</Publish>      <Note/>      <ConvertToDigital/>    </General>    <PubInfo>      <PubData>        <BusinessUnit>Radiocor-Agenzie</BusinessUnit>        <DocTypology>Notiziario</DocTypology>        <Product>RCO</Product>        <ProgressiveNumber/>        <DateTimePublication/>        <DocDateEmbargo/>        <ClearEmbargo/>        <AlertInterval/>      </PubData>    </PubInfo>    <CogitoManagement>      <SendCogito>Si</SendCogito>      <ResetClassify>No</ResetClassify>      <IsClassified>Si</IsClassified>      <ArticleCreationDate/>      <ClassificationReviewed>false</ClassificationReviewed>    </CogitoManagement>    <TechnicalData>      <ReferenceDate>20261127</ReferenceDate>      <DocCreator>SCHYAE99</DocCreator>      <CreationDate>1795770954</CreationDate>      <DocLastModifier>SCHYAE99</DocLastModifier>      <LastModifiedDate>1795771973</LastModifiedDate>      <DocAbbreviation>DJR</DocAbbreviation>      <SwingModified>20261127</SwingModified>    </TechnicalData>    <ClassificationData>      <GlobalPrimaryArgument/>      <PrimaryArgument/>      <DocPeople/>      <DocCompanies cogito="OK" ranking="100">Imperial Tobacco</DocCompanies>      <DocCompanies cogito="OK" ranking="89">Altria Group</DocCompanies>      <DocCompanies cogito="OK" ranking="69">London Stock Exchange</DocCompanies>      <DocCompanies cogito="OK" ranking="61">Marlboro</DocCompanies>      <DocCompanies cogito="OK" ranking="61">Gauloises</DocCompanies>      <DocCompanies cogito="OK" ranking="61">Davidoff</DocCompanies>      <DocArgument cogito="APPROX" id="-1" ranking="26">società quotata</DocArgument>      <DocArgument cogito="APPROX" id="-1" ranking="27">rialzo</DocArgument>      <DocArgument cogito="APPROX" id="-1" ranking="27">rating</DocArgument>      <DocArgument cogito="APPROX" id="-1" ranking="36">Gauloises</DocArgument>      <DocArgument cogito="APPROX" id="-1" ranking="36">Marlboro</DocArgument>      <DocArgument cogito="APPROX" id="-1" ranking="36">Davidoff</DocArgument>      <DocArgument cogito="OK" id="-1" ranking="53">produttore</DocArgument>      <DocArgument cogito="OK" id="-1" ranking="56">sigaretta</DocArgument>      <DocArgument cogito="OK" id="-1" ranking="72">proposta</DocArgument>      <DocArgument cogito="OK" id="-1" ranking="85">azionista</DocArgument>      <DocBrand/>      <DocProduct/>      <GeographicalPlaces/>      <ClassificationTypology/>      <Typologies/>      <IndustrialSectors/>      <Authors>        <Author>          <AuthorName/>          <AuthorFirstName/>          <AuthorLastName/>          <Signature/>          <Twitter/>          <Gender/>          <Known/>        </Author>      </Authors>      <ClassificationTag RANK="16" TYPE="CONCEPTS" URL="massimo.html" WIKIID="" cogito="OK" ranking="69">massimo</ClassificationTag>      <ClassificationTag RANK="15" TYPE="CONCEPTS" URL="titolo-azionario.html" WIKIID="" cogito="OK" ranking="74">titolo azionario</ClassificationTag>      <ClassificationTag RANK="14" TYPE="CONCEPTS" URL="analista.html" WIKIID="" cogito="OK" ranking="81">analista</ClassificationTag>      <ClassificationTag RANK="13" TYPE="CONCEPTS" URL="societa-quotata.html" WIKIID="" cogito="OK" ranking="88">società quotata</ClassificationTag>      <ClassificationTag RANK="12" TYPE="CONCEPTS" URL="rialzo.html" WIKIID="" cogito="OK" ranking="90">rialzo</ClassificationTag>      <ClassificationTag RANK="11" TYPE="CONCEPTS" URL="rating.html" WIKIID="" cogito="OK" ranking="92">rating</ClassificationTag>      <ClassificationTag RANK="10" TYPE="CONCEPTS" URL="gauloises.html" WIKIID="Q543987" cogito="OK" ranking="120">Gauloises</ClassificationTag>      <ClassificationTag RANK="9" TYPE="CONCEPTS" URL="marlboro.html" WIKIID="Q15075" cogito="OK" ranking="120">Marlboro</ClassificationTag>      <ClassificationTag RANK="8" TYPE="CONCEPTS" URL="davidoff.html" WIKIID="Q501422" cogito="OK" ranking="120">Davidoff</ClassificationTag>      <ClassificationTag RANK="7" TYPE="ORGANIZATIONS" URL="london-stock-exchange.html" WIKIID="Q171240" cogito="OK" ranking="172">London Stock Exchange</ClassificationTag>      <ClassificationTag RANK="6" TYPE="CONCEPTS" URL="produttore.html" WIKIID="" cogito="OK" ranking="180">produttore</ClassificationTag>      <ClassificationTag RANK="5" TYPE="CONCEPTS" URL="sigaretta.html" WIKIID="" cogito="OK" ranking="190">sigaretta</ClassificationTag>      <ClassificationTag RANK="4" TYPE="CONCEPTS" URL="proposta.html" WIKIID="" cogito="OK" ranking="242">proposta</ClassificationTag>      <ClassificationTag RANK="3" TYPE="CONCEPTS" URL="azionista.html" WIKIID="" cogito="OK" ranking="286">azionista</ClassificationTag>      <ClassificationTag RANK="2" TYPE="ORGANIZATIONS" URL="altria-group.html" WIKIID="Q445007" cogito="OK" ranking="344">Altria Group</ClassificationTag>      <ClassificationTag RANK="1" TYPE="ORGANIZATIONS" URL="imperial-tobacco.html" WIKIID="Q1471161" cogito="OK" ranking="444">Imperial Tobacco</ClassificationTag>      <Topic/>      <StrumentiFinanziari>        <Societa>          <descrizione>Altria Group Inc</descrizione>          <codice>60029</codice>          <strumento>            <descrizioneStrumento>MO.NY</descrizioneStrumento>            <codice>US02209S1033</codice>          </strumento>        </Societa>        <Societa>          <descrizione>Imperial Tobacco Group</descrizione>          <codice>60239</codice>          <strumento>            <descrizioneStrumento>E:IMT.LSE</descrizioneStrumento>            <codice>GB0004544929</codice>          </strumento>        </Societa>      </StrumentiFinanziari>    </ClassificationData>    <DescriptiveMetadata>      <IndustrialSectors/>      <DocPeople/>      <GeographicalPlaces/>      <Category/>      <DocCompanies>ALTRIA_GROUP_INC</DocCompanies>      <DocCompanies>IMPERIAL_TOBACCO_GROUP</DocCompanies>      <Concept>azionista</Concept>      <Concept>proposta</Concept>      <Concept>sigaretta</Concept>      <Concept>produttore</Concept>      <Concept>Davidoff</Concept>      <Concept>Marlboro</Concept>      <Concept>Gauloises</Concept>      <Concept>rating</Concept>      <Concept>rialzo</Concept>      <Concept>societa_quotata</Concept>      <Concept>analista</Concept>      <Concept>titolo_azionario</Concept>      <Concept>massimo</Concept>    </DescriptiveMetadata>  <DateTimeSent>20261127110024</DateTimeSent>
+</Metadata>
+</dbMetadata>
+</doc>

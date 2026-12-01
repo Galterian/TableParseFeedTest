@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<NewsML Version="1.2">
+  <Catalog Href="http://www.prnewswire.com/newsml/catalog.xml" />
+  <NewsEnvelope>
+    <TransmissionId>202611270400PR_NEWS_USPR_____HSTEST1</TransmissionId>
+    <SentFrom>
+      <Party FormalName="PR Newswire" />
+    </SentFrom>
+    <DateAndTime>20261127T040000-0500</DateAndTime>
+    <NewsProduct FormalName="Public" Scheme="Routing" />
+    <Priority FormalName="4" />
+  </NewsEnvelope>
+  <NewsItem xml:lang="en-US">
+    <Identification>
+      <NewsIdentifier>
+        <ProviderId>prnewswire.com</ProviderId>
+        <DateId>20261127</DateId>
+        <NewsItemId>HSTEST1</NewsItemId>
+        <RevisionId PreviousRevision="0" Update="N">1</RevisionId>
+        <PublicIdentifier>urn:newsml:prnewswire.com:20261127:HSTEST1:1</PublicIdentifier>
+      </NewsIdentifier>
+    </Identification>
+    <NewsManagement>
+      <NewsItemType FormalName="Press Release" />
+      <FirstCreated>20261127T040000-0500</FirstCreated>
+      <ThisRevisionCreated>20261127T040000-0500</ThisRevisionCreated>
+      <Status FormalName="Usable" />
+    </NewsManagement>
+    <NewsComponent Essential="yes" EquivalentsList="yes">
+      <Role FormalName="Main" />
+      <BasisForChoice>MimeType/@FormalName</BasisForChoice>
+      <NewsLines>
+        <HeadLine>Following Is a Test Release</HeadLine>
+        <DateLine>Nov. 27</DateLine>
+        <SlugLine>This-Is-A-Test</SlugLine>
+      </NewsLines>
+      <AdministrativeMetadata>
+        <FileName>202611270400PR_NEWS_USPR_____HSTEST1.xml</FileName>
+        <Provider>
+          <Party FormalName="PR Newswire" />
+        </Provider>
+        <Creator>
+          <Party FormalName="Name">
+            <Property FormalName="Name" Value="USES TEST ACCOUNT 2" />
+          </Party>
+          <Contribution FormalName="Supplier" />
+        </Creator>
+        <Contributor>
+          <Party FormalName="Name">
+            <Property FormalName="Name" Value="PR" />
+          </Party>
+          <Contribution FormalName="Editor" />
+        </Contributor>
+        <Property FormalName="Source" Value="PRN Test" />
+      </AdministrativeMetadata>
+      <DescriptiveMetadata>
+        <Language FormalName="en-US" />
+        <Genre FormalName="Press Release" />
+        <Property FormalName="CompanyName" Value="PRN Test" />
+        <Property FormalName="Contact" Value="PR Newswire Operations, +1-201-360-6120" />
+      </DescriptiveMetadata>
+      <ContentItem>
+        <MimeType FormalName="application/xhtml+xml" />
+        <DataContent>
+          <html xmlns:xn="http://www.xmlnews.org/ns/" xmlns="http://www.w3.org/1999/xhtml">
+            <head>
+              <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+              <title>Following Is a Test Release</title>
+              <style type="text/css">
+/* Style Definitions */
+span.prnews_span
+{
+font-size:8pt;
+font-family:"Arial";
+color:black;
+}
+a.prnews_a
+{
+color:blue;
+}
+li.prnews_li
+{
+font-size:8pt;
+font-family:"Arial";
+color:black;
+}
+p.prnews_p
+{
+font-size:0.62em;
+font-family:"Arial";
+color:black;
+margin:0in;
+}
+
+</style>
+            </head>
+            <body><div class="xn-newslines"><h1 class="xn-hedline">Following Is a Test Release</h1><p class="xn-distributor">PR Newswire</p><p class="xn-dateline">Nov. 27</p></div><div class="xn-content"><p>,TESTING - TESTING - TESTING<br />TESTING - TESTING - TESTING</p><p>TESTING - TESTING - TESTING<br />TESTING - TESTING - TESTING</p><p>TESTING - TESTING - TESTING<br />TESTING - TESTING - TESTING</p><p>TESTING - TESTING - TESTING<br />TESTING - TESTING - TESTING</p><p>TESTING - TESTING - TESTING<br />TESTING - TESTING - TESTING</p><p>TESTING - TESTING - TESTING<br />TESTING - TESTING - TESTING</p><p>TESTING - TESTING - TESTING<br />TESTING - TESTING - TESTING</p><p>TESTING - TESTING - TESTING<br />TESTING - TESTING - TESTING</p><p>TESTING - TESTING - TESTING<br />TESTING - TESTING - TESTING</p><p>TESTING - TESTING - TESTING<br />TESTING - TESTING - TESTING</p><p id="PURL"><img title="Cision" width="12" height="12" alt="Cision" src="https://edge.prnewswire.com/c/img/favicon.png?sn=HSTEST1&amp;sd=2026-11-27" /> View original content:<a id="PRNURL" rel="nofollow" href="https://www.prnewswire.com/news-releases/following-is-a-test-release-301710789.html" target="_blank">https://www.prnewswire.com/news-releases/following-is-a-test-release-301710789.html</a></p><p>SOURCE PRN Test</p></div><img alt="" src="https://rt.prnewswire.com/rt.gif?NewsItemId=HSTEST1&amp;Transmission_Id=202611270400PR_NEWS_USPR_____HSTEST1&amp;DateId=20261127" style="border:0px; width:1px; height:1px;" /></body>
+          </html>
+        </DataContent>
+      </ContentItem>
+    </NewsComponent>
+  </NewsItem>
+</NewsML>

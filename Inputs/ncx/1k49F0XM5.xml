@@ -1,0 +1,99 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<!DOCTYPE NewsML PUBLIC "urn:newsml:iptc.org:20001006:NewsMLv1.2:1" "http://www.afp.com/dtd/NewsMLv1.2.dtd" [
+<!ENTITY % nitf PUBLIC "-//IPTC//NITF DTD 2.5//EN" "http://www.afp.com/dtd/nitf-2-5.dtd">
+%nitf;
+]>
+
+<NewsML Version="1.2">
+<!--Catalog Href="[link To Catalog: PLACEHOLDER]"/-->
+<NewsEnvelope>
+<TransmissionId>1k98FQDxm</TransmissionId>
+<SentFrom>
+<Party FormalName="Kaplan Fox"/>
+</SentFrom>
+<DateAndTime>20261126T153000-0600</DateAndTime>
+<Priority FormalName="4"/>
+</NewsEnvelope>
+<NewsItem xml:lang="en-US">
+<Identification>
+<NewsIdentifier>
+<ProviderId>Kaplan Fox</ProviderId>
+<DateId>20261126</DateId>
+<NewsItemId>1k49F0XM5</NewsItemId>
+<RevisionId PreviousRevision="0" Update="N">1</RevisionId>
+<PublicIdentifier>1k49F0XM5</PublicIdentifier>
+</NewsIdentifier>
+</Identification>
+
+<NewsManagement>
+<NewsItemType FormalName="News"/>
+<FirstCreated>20261126T153000-0600</FirstCreated>
+<ThisRevisionCreated>20261126T153000-0600</ThisRevisionCreated>
+<Status FormalName="Usable"/>
+</NewsManagement>
+<NewsComponent Essential="yes">
+<Role FormalName="Main"/>
+<TopicSet FormalName="Companies">
+<Topic>
+<TopicType FormalName="Company"/>
+<FormalName Scheme="ISIN">US29358P1012</FormalName>
+</Topic>
+</TopicSet>
+<NewsLines>
+<HeadLine>Kaplan Fox Alerts Investors to a Deadline for a Securities Fraud Class Action Lawsuit Against The Ensign Group, Inc. (NASDAQ: ENSG) on December 7, 2026</HeadLine>
+<DateLine>Nov 26th, 2026</DateLine>
+<CopyrightLine>Copyright (c) 2026 TheNewswire - All rights reserved.</CopyrightLine>
+</NewsLines>
+
+<ContentItem>
+<MediaType FormalName="Text"/>
+<Format FormalName="NITF"/>
+<DataContent>
+<nitf>
+	<head>
+		<docdata>
+			<doc-id id-string='1k49F0XM5' />
+			<date.issue norm='20261126T153000-0600' />
+		</docdata>
+	</head>
+	<body>
+		<body.head>
+			<hedline>
+				<hl1>Kaplan Fox Alerts Investors to a Deadline for a Securities Fraud Class Action Lawsuit Against The Ensign Group, Inc. (NASDAQ: ENSG) on December 7, 2026</hl1>
+			</hedline>
+			<byline>TheNewswire</byline>
+			<distributor>
+				<org idsrc='NASDAQ' value='ENSG'>Kaplan Fox</org>
+			</distributor>
+		</body.head>
+		<body.content>
+<p>(NewMediaWire)</p>
+<div><p class="dateline">NEW YORK, NY - November 26, 2026 (<a href="https://www.newmediawire.com">NEWMEDIAWIRE</a>) - Kaplan Fox &amp; Kilsheimer LLP announces that a class action lawsuit has been filed against The Ensign Group, Inc. (“Ensign” or the “Company”) (NASDAQ: ENSG) on behalf of investors that purchased or otherwise acquired Ensign securities between February 10, 2022 and June 18, 2026 (the “Class Period”).</p>
+<p align="center"><a href="https://www.kaplanfox.com/case/the-ensign-group-ensg-class-action/?utm_source=NewMediaWire&amp;utm_medium=Press+Release&amp;utm_campaign=ENSG+NMW&amp;utm_id=Ensign">CLICK HERE TO JOIN THE CASE</a></p>
+<p><b>If you are an investor in Ensign and have suffered losses, you may </b><a href="https://www.kaplanfox.com/case/the-ensign-group-ensg-class-action/?utm_source=NewMediaWire&amp;utm_medium=Press+Release&amp;utm_campaign=ENSG+NMW&amp;utm_id=Ensign"><b>CLICK HERE</b></a><b> to contact us. You may also contact Kaplan Fox by emailing </b><a href="mailto:pmayer@kaplanfox.com"><b>pmayer@kaplanfox.com</b></a><b> or by calling (646) 315-9003.</b></p>
+<div style="width: 240px; max-width: 100%; margin-bottom: 20px; float: left; margin-right: 20px;" align="left" class="nmw-image"><img src="http://newmediawire.s3.amazonaws.com/6a318fe4da846f464e663374_1" alt="" width="240" style="width: 240px; max-width: 100%; height: auto;" /></div>
+<p><b>DEADLINE REMINDER</b>: If you are a member of the proposed Class, you may move the court <b><u>no later than December 7, 2026</u></b> for an opportunity to be lead plaintiff for the purported class.  If you have losses we encourage you to contact us to learn more about the lead plaintiff process. You need not seek to become a lead plaintiff in order to share in any possible recovery.</p>
+<p>A complaint has been filed against Ensign and certain executives alleging that Ensign’s business model depends on the systematic and widespread neglect of elderly people who live in its facilities, including those with needs for high levels of care, that Ensign uses self-reporting measures as a way to cover up its systematic neglect of patients, defrauds Medicaid and Medicare, and has engaged in an illegal scheme, including the falsification of records.</p>
+<p>According to the complaint, the truth began to emerge on June 8, 2026, when Hunterbrook Media published a report entitled “Ensign: The Nursing Home Empire Built On Fatal Neglect.”  The report alleges that “Ensign’s business model relies on delivering inadequate care to patients while gaming data on quality, according to Hunterbrook’s five-month investigation.” The report further alleges “[f]ormer employees in different states described systematic misrepresentations.”</p>
+<p>Following this news, the price of Ensign stock fell $13.88 per share, or 8.15%, to close at $156.42 per share on June 8, 2026.</p>
+<p align="center"><a href="https://www.kaplanfox.com/case/the-ensign-group-ensg-class-action/?utm_source=NewMediaWire&amp;utm_medium=Press+Release&amp;utm_campaign=ENSG+NMW&amp;utm_id=Ensign">CLICK HERE TO LEARN MORE</a></p>
+<p><b>WHY CONTACT KAPLAN FOX?</b></p>
+<p>Kaplan Fox &amp; Kilsheimer LLP is a nationally recognized law firm focused on complex litigation, with offices in New York, Oakland, Los Angeles, Chicago, and New Jersey. Founded in 1956, the firm has spent more than 50 years prosecuting securities, antitrust, and consumer protection actions in federal and state courts nationwide, recovering more than $10 billion for clients and the classes it has represented.</p>
+<p>Kaplan Fox is widely regarded as one of the nation's premier plaintiffs' securities litigation firms and has received recognition from Chambers and Partners, Benchmark Litigation, Super Lawyers, and Lawdragon. Serving as lead or co-lead counsel in many landmark cases, the firm has secured some of the largest recoveries in the history of securities litigation, including a $2.425 billion recovery on behalf of Bank of America shareholders in <i>In re Bank of America - </i>the largest recovery ever obtained for claims under Section 14(a) of the Securities Exchange Act - $800 million recovered for the Arkansas Teacher Retirement System and other pension funds in <i>ATRS v. Allianz Global Investors</i>, and a $475 million settlement in <i>In re Merrill Lynch</i>.</p>
+<p>For decades, Kaplan Fox has represented public pension funds, institutional investors, businesses, and individuals in high-stakes litigation. Through its successful advocacy and precedent-setting victories, the firm has helped shape important areas of securities and corporate law while advancing accountability and protecting investor interests.</p>
+<p>This press release may be considered Attorney Advertising in some jurisdictions under the applicable law and ethical rules. Past results do not guarantee future outcomes.</p>
+<p>If you have any questions about this Notice, your rights, or your interests, please contact:</p>
+<p><b>CONTACT:<br /></b>Pamela A. Mayer<br />KAPLAN FOX &amp; KILSHEIMER LLP<br />800 Third Avenue, 38th Floor<br />New York, New York 10022<br />(646) 315-9003<br /><a href="mailto:pmayer@kaplanfox.com">pmayer@kaplanfox.com</a></p>
+<p>Laurence D. King<br />KAPLAN FOX &amp; KILSHEIMER LLP<br />1999 Harrison Street, Suite 1501<br />Oakland, California 94612<br />(415) 772-4704<br /><a href="mailto:lking@kaplanfox.com">lking@kaplanfox.com</a></p>
+<p>Contacting or submitting information to Kaplan Fox &amp; Kilsheimer LLP does not create an attorney-client relationship, nor an obligation on the part of Kaplan Fox to retain you as a client.</p>
+<p><a href="https://www.kaplanfox.com/case/the-ensign-group-ensg-class-action/?utm_source=NewMediaWire&amp;utm_medium=Press+Release&amp;utm_campaign=ENSG+NMW&amp;utm_id=Ensign">https://www.kaplanfox.com/case/the-ensign-group-ensg-class-action/</a></p><p class="nmw_link">View the original release on  <a href="https://www.newmediawire.com/nmw_release/?rid=6b0648dada846f7a08208e26/kaplan-fox-alerts-investors-to-a-deadline-for-a-securities-fraud-class-action-lawsuit-against-the-ensign-group-inc-nasdaq-ensg-on-december-7-2026">www.newmediawire.com</a></p></div>
+
+<p>Copyright (c) 2026 TheNewswire - All rights reserved.</p>
+		</body.content>
+	</body>
+</nitf>
+</DataContent>
+</ContentItem>
+</NewsComponent>
+</NewsItem>
+</NewsML>

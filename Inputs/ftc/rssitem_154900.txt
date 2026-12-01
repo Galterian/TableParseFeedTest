@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <title>New Details Emerge in Amazon Ads Auction-Rigging Case</title>
+  <description>Newly unredacted material sheds light on Amazon’s alleged scheme to manipulate auction results to meet corporate financial targets
+&lt;p&gt;The Federal Trade Commission and 22 states recently filed an updated version of their complaint against Amazon with unredacted details about Amazon’s alleged use of deceptive and unfair practices to secretly inflate prices in its online search advertising auction.&lt;/p&gt;&lt;a href="https://www.ftc.gov/news-events/news/press-releases/2026/11/new-details-emerge-amazon-ads-auction-rigging-case"&gt;View Press Release&lt;/a&gt;
+</description>
+  <link>https://www.ftc.gov/news-events/news/press-releases/2026/11/new-details-emerge-amazon-ads-auction-rigging-case</link>
+  <pubDate>Thu, 05 Nov 2026 07:00:00 -0500</pubDate>
+  <guid>338796</guid>
+  <creator xmlns="http://purl.org/dc/elements/1.1/">bacree</creator>
+</item>

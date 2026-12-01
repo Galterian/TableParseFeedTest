@@ -1,0 +1,269 @@
+<?xml version="1.0" encoding="utf-8"?>
+<newsItem xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:sens="http://JSE/Schemas/SENS/NewsML/Extensions/" xmlns="http://iptc.org/std/nar/2006-10-01/" guid="urn:newsml:jse.co.za:2026-11-27:SENS:S607488:ITNI" version="1" standard="NewsML-G2" standardversion="2.9" conformance="power" xml:lang="en">
+    <catalogRef href="http://www.jse.co.za/is/sens/newsml/catalog/JSE_NewsML_Catalog_1.xml" />
+    <catalogRef href="http://www.iptc.org/std/catalog/catalog.IPTC-G2-Standards_17.xml" />
+    <rightsInfo>
+        <usageTerms>Produced by the JSE SENS Department. The SENS service is an information dissemination service administered by the JSE Limited ('JSE'). 
+The JSE does not, whether expressly, tacitly or implicitly, represent, warrant or in any way guarantee the truth, accuracy or completeness of
+the information published on SENS. The JSE, their officers, employees and agents accept no liability for (or in respect of) any direct, 
+indirect, incidental or consequential loss or damage of any kind or nature, howsoever arising, from the use of SENS or the use of, or reliance on,
+information disseminated through SENS.</usageTerms>
+    </rightsInfo>
+    <itemMeta>
+        <itemClass qcode="ninat:composite" />
+        <provider literal="JSE Ltd" />
+        <versionCreated>2026-11-27T12:05:00.195Z</versionCreated>
+        <firstCreated>2026-11-27T12:05:00.195Z</firstCreated>
+        <embargoed>2026-11-27T12:05:00.000Z</embargoed>
+        <pubStatus qcode="stat:usable" />
+        <fileName>SENS_20261127_S607488_ITNI.XML</fileName>
+        <generator versioninfo="1.0.0.0">JSE.IS.Sens.NewsML</generator>
+        <service qcode="SrvTyp:SENS" />
+    </itemMeta>
+    <contentMeta>
+        <urgency>4</urgency>
+        <contentCreated>2026-11-27T11:55:40.155Z</contentCreated>
+        <located literal="Johannesburg" />
+        <infoSource qcode="OrgId:1867" />
+        <creator qcode="OrgId:1867" />
+        <audience qcode="PrdCde:ITNI" />
+        <altId type="AltIdTyp:AnnNo">202611270057A</altId>
+        <altId type="AltIdTyp:AnnRefNo">S607488</altId>
+        <language tag="en" />
+        <genre qcode="RelTyp:101" />
+        <headline>Dealing by the Super Group Limited Share Appreciation Rights Scheme</headline>
+        <subject qcode="AnnTyp:123">
+            <name>Dealings</name>
+            <narrower qcode="AnnSubTyp:330">
+                <name>Share Incentive schemes</name>
+            </narrower>
+        </subject>
+        <subject qcode="OrgId:1867" />
+        <subject qcode="OrgId:3065" />
+        <subject qcode="InsNumCde:1886" />
+        <subject qcode="InsNumCde:200004892" />
+        <subject qcode="InsNumCde:200005105" />
+        <subject qcode="InsNumCde:200005429" />
+        <subject qcode="InsNumCde:200005774" />
+        <subject qcode="InsNumCde:200005776" />
+        <subject qcode="InsNumCde:200007866" />
+        <subject qcode="InsNumCde:200007867" />
+        <sens:AnnouncementRegulatoryCode qcode="AnnRegCde:N" />
+        <sens:PriceSensitivityIndicator qcode="PrcSenInd:N" />
+    </contentMeta>
+    <assert qcode="OrgId:1867">
+        <related rel="RelNat:hasRelSeq" literal="1" />
+        <related rel="RelNat:hasRole" qcode="AnnRol:ISSE" />
+        <related rel="RelNat:hasRoleOn" qcode="MIC:XJSE" />
+        <related rel="RelNat:isRegisteredIn" qcode="iso3166-1a2:ZA" />
+        <sameAs qcode="OrgAlphaCde:SPG" />
+        <name role="nrol:short">SUPRGRP</name>
+        <name role="nrol:full">SUPER GROUP LIMITED</name>
+    </assert>
+    <assert qcode="OrgId:3065">
+        <related rel="RelNat:hasRelSeq" literal="2" />
+        <related rel="RelNat:hasRole" qcode="AnnRol:ISSB" />
+        <related rel="RelNat:hasRoleOn" qcode="MIC:XJSE" />
+        <related rel="RelNat:isRegisteredIn" qcode="iso3166-1a2:ZA" />
+        <sameAs qcode="OrgAlphaCde:BISGL" />
+        <name role="nrol:short">SUPRGRP</name>
+        <name role="nrol:full">SUPER GROUP LIMITED</name>
+    </assert>
+    <assert qcode="InsNumCde:1886">
+        <related rel="RelNat:hasRelSeq" literal="1" />
+        <related rel="RelNat:isIssuedBy" qcode="OrgId:1867" />
+        <related rel="RelNat:isIssuedIn" qcode="iso3166-1a2:ZA" />
+        <related rel="RelNat:hasListingType" qcode="LstTyp:Primary" />
+        <related rel="RelNat:isListedOn" qcode="MIC:XJSE" />
+        <related rel="RelNat:isListedOn" qcode="MktTyp:EM" />
+        <related rel="RelNat:isListedOn" qcode="BrdTyp:Main" />
+        <related rel="RelNat:hasSubSector" qcode="ICBSubSec:50206060" />
+        <sameAs qcode="isin:ZAE000161832" />
+        <sameAs qcode="TIDM:null" />
+        <sameAs qcode="InsAlphaCde:SPG" />
+        <name role="nrol:short">SUPRGRP</name>
+        <name role="nrol:full">Super Group Ltd</name>
+    </assert>
+    <assert qcode="InsNumCde:200004892">
+        <related rel="RelNat:hasRelSeq" literal="2" />
+        <related rel="RelNat:isIssuedBy" qcode="OrgId:3065" />
+        <related rel="RelNat:isIssuedIn" qcode="iso3166-1a2:ZA" />
+        <related rel="RelNat:hasListingType" qcode="LstTyp:Primary" />
+        <related rel="RelNat:isListedOn" qcode="MIC:XJSE" />
+        <related rel="RelNat:isListedOn" qcode="MktTyp:Interest Rate Market" />
+        <related rel="RelNat:isListedOn" qcode="BrdTyp:No Board" />
+        <related rel="RelNat:hasSubSector" qcode="ICBSubSec:E10" />
+        <sameAs qcode="isin:ZAG000195009" />
+        <sameAs qcode="InsAlphaCde:SPG012" />
+        <name role="nrol:short">SUPER GROUP LIM/VARI FRN 20280329</name>
+        <name role="nrol:full">SUPER GROUP LIM/VARI FRN 20280329</name>
+    </assert>
+    <assert qcode="InsNumCde:200005105">
+        <related rel="RelNat:hasRelSeq" literal="3" />
+        <related rel="RelNat:isIssuedBy" qcode="OrgId:3065" />
+        <related rel="RelNat:isIssuedIn" qcode="iso3166-1a2:ZA" />
+        <related rel="RelNat:hasListingType" qcode="LstTyp:Primary" />
+        <related rel="RelNat:isListedOn" qcode="MIC:XJSE" />
+        <related rel="RelNat:isListedOn" qcode="MktTyp:Interest Rate Market" />
+        <related rel="RelNat:isListedOn" qcode="BrdTyp:No Board" />
+        <related rel="RelNat:hasSubSector" qcode="ICBSubSec:E10" />
+        <sameAs qcode="isin:ZAG000197104" />
+        <sameAs qcode="InsAlphaCde:SPG013" />
+        <name role="nrol:short">SUPER GROUP LIM/VARI FRN 20280703</name>
+        <name role="nrol:full">SUPER GROUP LIM/VARI FRN 20280703</name>
+    </assert>
+    <assert qcode="InsNumCde:200005429">
+        <related rel="RelNat:hasRelSeq" literal="4" />
+        <related rel="RelNat:isIssuedBy" qcode="OrgId:3065" />
+        <related rel="RelNat:isIssuedIn" qcode="iso3166-1a2:ZA" />
+        <related rel="RelNat:hasListingType" qcode="LstTyp:Primary" />
+        <related rel="RelNat:isListedOn" qcode="MIC:XJSE" />
+        <related rel="RelNat:isListedOn" qcode="MktTyp:Interest Rate Market" />
+        <related rel="RelNat:isListedOn" qcode="BrdTyp:No Board" />
+        <related rel="RelNat:hasSubSector" qcode="ICBSubSec:E10" />
+        <sameAs qcode="isin:ZAG000200312" />
+        <sameAs qcode="InsAlphaCde:SPG015" />
+        <name role="nrol:short">SUPER GROUP LIM/VARI FRN 20281026</name>
+        <name role="nrol:full">SUPER GROUP LIM/VARI FRN 20281026</name>
+    </assert>
+    <assert qcode="InsNumCde:200005774">
+        <related rel="RelNat:hasRelSeq" literal="5" />
+        <related rel="RelNat:isIssuedBy" qcode="OrgId:3065" />
+        <related rel="RelNat:isIssuedIn" qcode="iso3166-1a2:ZA" />
+        <related rel="RelNat:hasListingType" qcode="LstTyp:Primary" />
+        <related rel="RelNat:isListedOn" qcode="MIC:XJSE" />
+        <related rel="RelNat:isListedOn" qcode="MktTyp:Interest Rate Market" />
+        <related rel="RelNat:isListedOn" qcode="BrdTyp:No Board" />
+        <related rel="RelNat:hasSubSector" qcode="ICBSubSec:E10" />
+        <sameAs qcode="isin:ZAG000203670" />
+        <sameAs qcode="InsAlphaCde:SPG016" />
+        <name role="nrol:short">SUPER GROUP LIM/VARI FRN 20270315</name>
+        <name role="nrol:full">SUPER GROUP LIM/VARI FRN 20270315</name>
+    </assert>
+    <assert qcode="InsNumCde:200005776">
+        <related rel="RelNat:hasRelSeq" literal="6" />
+        <related rel="RelNat:isIssuedBy" qcode="OrgId:3065" />
+        <related rel="RelNat:isIssuedIn" qcode="iso3166-1a2:ZA" />
+        <related rel="RelNat:hasListingType" qcode="LstTyp:Primary" />
+        <related rel="RelNat:isListedOn" qcode="MIC:XJSE" />
+        <related rel="RelNat:isListedOn" qcode="MktTyp:Interest Rate Market" />
+        <related rel="RelNat:isListedOn" qcode="BrdTyp:No Board" />
+        <related rel="RelNat:hasSubSector" qcode="ICBSubSec:E10" />
+        <sameAs qcode="isin:ZAG000203696" />
+        <sameAs qcode="InsAlphaCde:SPG017" />
+        <name role="nrol:short">SUPER GROUP LIM/VARI FRN 20290315</name>
+        <name role="nrol:full">SUPER GROUP LIM/VARI FRN 20290315</name>
+    </assert>
+    <assert qcode="InsNumCde:200007866">
+        <related rel="RelNat:hasRelSeq" literal="7" />
+        <related rel="RelNat:isIssuedBy" qcode="OrgId:3065" />
+        <related rel="RelNat:isIssuedIn" qcode="iso3166-1a2:ZA" />
+        <related rel="RelNat:hasListingType" qcode="LstTyp:Primary" />
+        <related rel="RelNat:isListedOn" qcode="MIC:XJSE" />
+        <related rel="RelNat:isListedOn" qcode="MktTyp:Interest Rate Market" />
+        <related rel="RelNat:isListedOn" qcode="BrdTyp:No Board" />
+        <related rel="RelNat:hasSubSector" qcode="ICBSubSec:E10" />
+        <sameAs qcode="isin:ZAG000223892" />
+        <sameAs qcode="InsAlphaCde:SPG018" />
+        <name role="nrol:short">SUPER GROUP LIM/VARI FRN 20290923</name>
+        <name role="nrol:full">SUPER GROUP LIM/VARI FRN 20290923</name>
+    </assert>
+    <assert qcode="InsNumCde:200007867">
+        <related rel="RelNat:hasRelSeq" literal="8" />
+        <related rel="RelNat:isIssuedBy" qcode="OrgId:3065" />
+        <related rel="RelNat:isIssuedIn" qcode="iso3166-1a2:ZA" />
+        <related rel="RelNat:hasListingType" qcode="LstTyp:Primary" />
+        <related rel="RelNat:isListedOn" qcode="MIC:XJSE" />
+        <related rel="RelNat:isListedOn" qcode="MktTyp:Interest Rate Market" />
+        <related rel="RelNat:isListedOn" qcode="BrdTyp:No Board" />
+        <related rel="RelNat:hasSubSector" qcode="ICBSubSec:E10" />
+        <sameAs qcode="isin:ZAG000223900" />
+        <sameAs qcode="InsAlphaCde:SPG019" />
+        <name role="nrol:short">SUPER GROUP LIM/VARI FRN 20310323</name>
+        <name role="nrol:full">SUPER GROUP LIM/VARI FRN 20310323</name>
+    </assert>
+    <contentSet>
+        <remoteContent contenttype="application/pdf" size="201731" href="file/jse/regulatory/news/standard/pdf/2026/202611/20261127/v1/S607488/S607488-Announcement.pdf" />
+        <inlineData contenttype="text/plain" xml:space="preserve">Dealing by the Super Group Limited Share Appreciation Rights Scheme
+
+Super Group Limited
+(Incorporated in the Republic of South Africa)
+(Registration number: 1943/016107/06)
+Share code: SPG
+ISIN: ZAE000161832
+Legal Entity Identifier: 378900A8FDADE26AD654
+Debt company code: BISGL
+(“Super Group”)
+
+DEALING BY THE SUPER GROUP LIMITED SHARE APPRECIATION RIGHTS SCHEME
+
+In compliance with paragraph 6.90 of the JSE Limited (“JSE”) Listings Requirements (the “Requirements”) and
+paragraphs 6.45 to 6.48 of the JSE Debt and Specialist Securities Listings Requirements (“the DSS Requirements”), the
+following information is disclosed: -
+
+
+Group share-based incentive plan     : Super Group Limited Share Appreciation Rights Scheme (“SARS Share Plan”)
+Company                              : Super Group
+Transaction date                     : 24 November 2026
+Number of shares                     : 274 574
+Class of shares                      : Super Group ordinary shares
+Total value of transaction           : R4 669 405.44
+Highest price per share              : R17.1900
+Lowest price per share               : R16.8000
+Volume weighted average
+price per share                      : R17.0060
+Nature of transaction                : On market acquisition of Super Group ordinary shares to satisfy the Super
+                                       Group SARS Share Plan’s obligation toward its participants for awards that have
+                                       vested
+Nature of interest                   : Indirect beneficial
+Clearance                            : Clearance has been received in accordance with paragraph 6.83 of the
+                                       Requirements and paragraph 6.48 of the DSS Requirements
+
+
+Group share-based incentive plan     : Super Group Limited SARS Share Plan
+Company                              : Super Group
+Transaction date                     : 25 November 2026
+Number of shares                     : 310 634
+Class of shares                      : Super Group ordinary shares
+Total value of transaction           : R5 143 819.47
+Highest price per share              : R16.7900
+Lowest price per share               : R16.3900
+Volume weighted average
+price per share                      : R16.5591
+Nature of transaction                : On market acquisition of Super Group ordinary shares to satisfy the Super Group
+                                       SARS Share Plan’s obligation toward its participants for awards that have vested.
+Nature of interest                   : Indirect beneficial
+Clearance                            : Clearance has been received in accordance with paragraph 6.83 of the
+                                       Requirements and paragraph 6.48 of the DSS Requirements
+
+
+Group share-based incentive plan     : Super Group Limited SARS Share Plan
+Company                              : Super Group
+Transaction date                     : 26 November 2026
+Number of shares                     : 175 059
+Class of shares                      : Super Group ordinary shares
+Total value of transaction           : R2 885 497.50
+Highest price per share              : R16.5500
+Lowest price per share               : R16.42000
+Volume weighted average
+price per share                      : R16.4830
+Nature of transaction                : On market acquisition of Super Group ordinary shares to satisfy the Super Group
+                                       SARS Share Plan’s obligation toward its participants for awards that have vested
+Nature of interest                   : Indirect beneficial
+Clearance                            : Clearance has been received in accordance with paragraph 6.83 of the
+                                       Requirements and paragraph 6.48 of the DSS Requirements
+
+
+Sandton
+27 November 2026
+
+Sponsor: Investec Bank Limited
+Debt Sponsor: Questco Proprietary Limited
+Date: 27/11/2026 02:05:00
+Produced by the JSE SENS Department. The SENS service is an information dissemination service administered by the JSE Limited ('JSE'). 
+The JSE does not, whether expressly, tacitly or implicitly, represent, warrant or in any way guarantee the truth, accuracy or completeness of
+the information published on SENS. The JSE, their officers, employees and agents accept no liability for (or in respect of) any direct, 
+indirect, incidental or consequential loss or damage of any kind or nature, howsoever arising, from the use of SENS or the use of, or reliance on,
+information disseminated through SENS.</inlineData>
+    </contentSet>
+</newsItem>

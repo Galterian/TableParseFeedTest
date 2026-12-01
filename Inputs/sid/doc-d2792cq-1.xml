@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<isdmeldung>
+  <sidstory>
+    <id>http://doc.afp.com/D2792CQ</id>
+    <status>usable</status>
+    <version>1</version>
+    <verein1></verein1>
+    <verein2></verein2>
+    <datetime>20261004105511</datetime>
+    <rubrik>
+      <value id='1'>Wintersport</value>
+    </rubrik>
+    <sportart>Ski alpin</sportart>
+    <disziplin></disziplin>
+    <kategorie>Weltcup</kategorie>
+    <headline>Ski-Olympiasiegerin Goggia kämpft gegen zwei Virusinfektionen</headline>
+    <subteaser>Die Italienerin kann ihren Saisonauftakt noch nicht planen.</subteaser>
+    <meldung>
+      <p>Die italienische Ski-Olympiasiegerin Sofia Goggia weiß noch nicht, wann sie in die Weltcupsaison starten kann. Ihre Vorbereitung sei durch zwei Virusinfektionen stark beeinträchtigt, erklärte die 31-Jährige. &quot;Ich kann keine Pläne machen&quot;, sagte Goggia.</p>
+      <p>Bei einem Trainingsaufenthalt in Ushuaia in Argentinien im September hatte die Speed-Spezialistin plötzlich über ungewöhnlich starke Gelenkschmerzen geklagt. Zurück in Italien, wurde anhand von Blutuntersuchungen die Ursache gefunden: Goggia hatte sich nach einem Mückenstich mit dem Chikungunya-Virus infiziert.</p>
+      <p>Anschließend kam eine weitere Infektion mit dem Parvovirus B19 hinzu. Gerade diese zweite Infektion ist bei Erwachsenen vergleichsweise selten. Sie kann unter anderem neurologische Beschwerden, starke Gelenkschmerzen und ausgeprägte Erschöpfung verursachen.</p>
+      <p>Eine spezielle Behandlung gebe es nicht, berichtete Goggia italienischen Medien. Sie müsse abwarten, bis ihr Körper die Viren überwunden habe. Die akute Phase sei inzwischen überstanden, vollständig genesen sei sie aber noch nicht. &quot;Ich habe Tage, an denen es mir besser geht, und andere, an denen ich aufstehe und mich völlig am Boden fühle&quot;, schilderte Goggia.</p>
+      <p>Die Erkrankung habe deutliche Spuren hinterlassen. Nun müsse sie ihrem Körper die nötige Zeit zur Erholung geben. Die Abfahrts-Olympiasiegerin von 2018 hatte bei ihren &quot;Heimspielen&quot; im Februar in Cortina d&apos;Ampezzo Bronze in ihrer Spezialdisziplin gewonnen. Außerdem sicherte sie sich den Gesamtsieg im Super-G-Weltcup.</p>
+      <p>Der alpine Skiwinter startet am 24. Oktober traditionell mit dem Riesenslalom in Sölden/Österreich. Der Höhepunkt des Winters, die Weltmeisterschaften 2027 in Crans-Montana (Schweiz), finden vom 1. bis 14. Februar 2027 statt.</p>
+    </meldung>
+    <editor></editor>
+    <geschlecht>W</geschlecht>
+    <ort>Köln</ort>
+    <land>Deutschland</land>
+  </sidstory>
+  <timestamp>
+    <datum>2026-10-04</datum>
+    <zeit>10:55</zeit>
+  </timestamp>
+  <copyright>
+    <ctext>© 2026 Sport-Informations-Dienst, Köln</ctext>
+    <clink>https://www.sid.de</clink>
+    <cmail>info@sid.de</cmail>
+  </copyright>
+</isdmeldung>

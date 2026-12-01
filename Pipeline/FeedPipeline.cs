@@ -1,10 +1,14 @@
 using Com.Dowjones.CopyFlow.Helper;
 using Com.Dowjones.Ucpp.DynamoDb;
 using Com.Dowjones.Ucpp.JsonLogic.Net;
+using Com.Dowjones.Ucpp.JsonLogic.Net.Feeds.ABM;
+using Com.Dowjones.Ucpp.JsonLogic.Net.InterchangeStory.Configuration;
+using Com.Dowjones.Ucpp.JsonLogic.Net.UcppEnricherOperations.Ada;
 using Com.Dowjones.Ucpp.JsonLogic.Net.UcppStoryProducerOperations;
 using Com.Dowjones.Ucpp.Logging;
 using Com.Dowjones.Ucpp.Mesh.Service.Services;
 using Com.Dowjones.Ucpp.Payloads.Payloads.ManifestPayloads.Normalizers;
+using Com.Dowjones.Ucpp.ServiceConfiguration.Services;
 using Grpc.Core;
 using Newtonsoft.Json;
 using Newtonsoft.Json.Linq;
@@ -33,9 +37,17 @@ public class FeedPipeline
     private readonly IReadOnlyDictionary<string, JObject> _lookupTables;
     private readonly string _databasePath;
     private readonly bool _managedEngine;
+    private readonly string? _modulesDirectory;
+    private readonly string? _compareConfigPath;
+    private readonly string? _serviceManagedConfigPath;
 
-    public FeedPipeline(UcppManifest manifest, List<object> storyRules, IReadOnlyDictionary<string, JObject> lookupTables, string databasePath, bool managedEngine = false)
+    public FeedPipeline(UcppManifest manifest, List<object> storyRules, IReadOnlyDictionary<string, JObject> lookupTables, string databasePath,
+        bool managedEngine = false, string? modulesDirectory = null, string? compareConfigPath = null,
+        string? serviceManagedConfigPath = null)
     {
+        _serviceManagedConfigPath = serviceManagedConfigPath;
+        _compareConfigPath = compareConfigPath;
+        _modulesDirectory = modulesDirectory;
         _manifest = manifest;
         _storyRules = storyRules;
         _lookupTables = lookupTables;
@@ -47,7 +59,12 @@ public class FeedPipeline
     {
         var result = new PipelineResult();
         var logging = LogProxy.Create<ILogging<EvaluateOperators>>();
-        var router = new InProcessRouter(new LocalParserTableParse(_databasePath, _managedEngine), LogProxy.Create<IScopedLogging<TableParseUcppService>>());
+        var parserTableParse = _compareConfigPath != null
+            ? LocalParserTableParse.Comparing(_databasePath, _compareConfigPath)
+            : _serviceManagedConfigPath != null
+                ? LocalParserTableParse.ServiceManaged(_databasePath, _serviceManagedConfigPath)
+                : new LocalParserTableParse(_databasePath, _managedEngine);
+        var router = new InProcessRouter(parserTableParse, LogProxy.Create<IScopedLogging<TableParseUcppService>>());
 
         var normalizerRoute = FindRoute(_manifest.Routes, "normalizer")
             ?? throw new InvalidOperationException($"Manifest '{_manifest.Id}' has no Normalizer route");
@@ -69,35 +86,51 @@ public class FeedPipeline
 
         // --- ucpp-enricher: GRPC/UcppService.PerformProcessing -> Services/Processor.Process
         Console.WriteLine("[enricher]   manifest enrichment rules (tableparse -> ucpp-tableparse HtmlParser -> wrapper -> libTableParser.so)");
-        var enricherOperations = CreateEnricherOperations(router, logging);
+        var enricherOperations = CreateEnricherOperations(router, logging, _modulesDirectory);
         OfflineOperators.Register(enricherOperations, _lookupTables, result.Notes);
         var enrichment = await new Processor(new JsonLogicEvaluator(enricherOperations))
             .Process(result.NormalizedData, enricherRoute.Enrichment, headers);
         result.EnrichedData = new Dictionary<string, string>(enrichment.EnrichedData);
+        // Compare: the managed runs are in the background; wait for them so their log lines are in services.log.
+        if (parserTableParse.Comparison is { } comparison && !comparison.Drain(TimeSpan.FromMinutes(10)))
+        {
+            Console.WriteLine("             managed comparisons did not finish in 10 min");
+        }
         result.TableParseCalls = router.TableParseCalls;
         Console.WriteLine($"             {router.TableParseCalls.Count} tableparse calls, {router.TableParseCalls.Count(c => c.Response.ContainsKey("error"))} failed");
 
         // --- ucpp-storyproducer: Services/PostEnrichmentProcessor.CreateData + Services/StoryEvaluator.Evaluate
         Console.WriteLine("[story]      story rules (parser-feedback-content -> NDF)");
         var storyData = CreateStoryData(result.EnrichedData, headers);
-        var storyOperations = new StoryProducerOperationManager(null!, null!, new Sha256HashService(), logging, new CopyflowSequenceGenerator(), null!);
+        var storyOperations = new StoryProducerOperationManager(null!, InterchangeStoryConfig, new Sha256HashService(), logging, new CopyflowSequenceGenerator(), null!);
+        OfflineOperators.RegisterStory(storyOperations, result.Notes);
         result.Stories = (await new JsonLogicEvaluator(storyOperations).EvaluateAsync<UcppStory>(_storyRules, storyData, headers)).ToList();
         Console.WriteLine($"             {result.Stories.Count} stories");
 
         return result;
     }
 
-    private static EnricherOperationManager CreateEnricherOperations(InProcessRouter router, ILogging<EvaluateOperators> logging)
+    // ucpp-storyproducer's InterchangeStory:HeadlinePrefix (appsettings, not in this workspace); interchange-story
+    // writes it as "<prefix> <headline> - <transmission time>". Value taken from the int regression outputs
+    // (ucpp-files-test-automation Files/int/ftx/.../outputs/ucpp: "UCPP - RTN Interchange Message -  Fitch ...").
+    private static readonly InterchangeStoryConfig InterchangeStoryConfig = new() { HeadlinePrefix = "UCPP - RTN Interchange Message -" };
+
+    private static EnricherOperationManager CreateEnricherOperations(InProcessRouter router, ILogging<EvaluateOperators> logging, string? modulesDirectory)
         => new(
             router,
-            null!, null!, null!, null!, null!, null!, null!, null!, null!, // feed enrichers (ABM, ECB, SCOM, MOFPF, DGAP, DCE)
+            new AbmEnricher(new OfflineCodeFilterCache()),                  // ABM; the other feed enrichers:
+            null!, null!, null!, null!, null!, null!, null!, null!,         // ECB, SCOM, MOFPF, DGAP, DCE
             null!, null!, null!, null!,                                     // html-to-text, lookup, ISIN, WSJ executors
-            null!, null!,                                                   // Redis, module rules
+            null!,                                                          // Redis
+            new OfflineModuleRulesCache(modulesDirectory),                  // use-module
             logging,
-            null!, null!, null!, null!, null!, null!, null!,                // YOM/Giants, alerts, Slack, TDNet, DynamoDB
+            null!, null!, null!,                                            // YOM/Giants
+            NoopProxy.Create<IAlertService>(), NoopProxy.Create<ISlackNotificationService>(), // ADA validation failures
+            null!, null!,                                                   // TDNet, DynamoDB
             null!, null!, null!, null!, null!,                              // INFG, comparison values, Korean earnings
             new Sha256HashService(),
-            null!, null!, null!, null!, null!,                              // CAPI, HK earnings, HTML validator, S3, regional config
+            new CapiToHtmlConverter(), null!, new HtmlValidatorService(),   // generate-ada-content; HK earnings
+            null!, null!,                                                   // S3, regional config
             new CopyflowSequenceGenerator(),
             null!);
 

@@ -1,0 +1,222 @@
+<?xml version="1.0" encoding="utf-8"?>
+<newsMessage xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://iptc.org/std/nar/2006-10-01/ https://www.iptc.org/std/NewsML-G2/2.24/specification/NewsML-G2_2.24-spec-All-Power.xsd" xmlns="http://iptc.org/std/nar/2006-10-01/">
+	<header>
+		<sent>2026-11-27T11:28:15.2Z</sent>
+		<sender qcode="PBLorg:62840">PubT</sender>
+		<transmitId>urn:newsml:publicnow.com:20261127-217</transmitId>
+		<destination qcode="PBLdist:217" />
+	</header>
+	<itemSet>
+		<newsItem standard="NewsML-G2" standardversion="2.24" conformance="power" guid="urn:newsml:publicnow.com:20261127:136481024" xml:lang="en">
+			<catalogRef href="http://www.iptc.org/std/catalog/catalog.IPTC-G2-Standards_3.xml" />
+			<rightsInfo>
+				<copyrightHolder qcode="PBLorg:33810" literal="Elisa Oyj" />
+				<copyrightNotice xml:lang="en">(C) Copyright 2026 - Elisa Oyj</copyrightNotice>
+			</rightsInfo>
+			<itemMeta>
+				<itemClass qcode="icls:text" />
+				<provider qcode="PBLorg:62840" />
+				<versionCreated>2026-11-27T11:28:15.2Z</versionCreated>
+				<firstCreated>2026-11-27T11:28:15.2Z</firstCreated>
+				<pubStatus qcode="stat:usable" />
+				<fileName>npbl_nml_20261127_01_136481024_217.xml</fileName>
+				<incomingFeedId qcode="PBLfeedId:CFD000042239005" role="feedIdRole:provFeedId" />
+			</itemMeta>
+			<contentMeta>
+				<contentCreated>2026-11-27T00:00:00.0000000Z</contentCreated>
+				<located>
+					<name>Finland</name>
+				</located>
+				<infoSource qcode="PBLorg:33810" role="cRole:source" />
+				<creator qcode="PBLorg:33810" role="cRole:source" />
+				<contributor qcode="PBLorg:62840" role="cRole:enhancer" />
+				<altId type="idType:TPCID">136481024</altId>
+				<language tag="fi" />
+				<headline>Elisa Oyj - Korjattu: Häiriö Elisan laajakaistayhteyksissä Helsingissä 27.11.2026 11:14 - 27.11.2026 12:19</headline>
+				<creditline>Elisa Oyj published this content on November 27, 2026, and is solely responsible for the information contained herein. Distributed via Public Technologies (PUBT), unedited and unaltered, on November 27, 2026 at 11:28 UTC.</creditline>
+				<description role="descRole:caption">Elisa Oyj:Häiriö alkanut: 27.11.2026 11:14 Häiriö korjattu: 27.11.2026 12:19 Elisan kiinteissä laajakaistayhteyksissä oli häiriöitä alueella: Helsinki: Sompasaari. Häiriö vaikutti kiinteiden laajakaistaliittymien sekä kiinteää laajakaistaa käyttävien palveluiden toimivuuteen, mm. Elisa Viihde- ja Elisa Yritysverkko -palveluun. Häiriön vuoksi kiinteän internetliittymän kautta käytettävät internetpalvelut eivät toimineet normaalisti.
+ [...]</description>
+				<subject qcode="subj:04000000" />
+				<subject qcode="subj:04008026" />
+				<subject qcode="subj:04016000" />
+				<subject qcode="subj:13000000" />
+				<subject qcode="PBLptg:GTG000008" />
+				<subject qcode="PBLptg:GTG000018" />
+				<subject qcode="PBLptg:GTG004" />
+				<subject qcode="PBLptg:GTG004013" />
+				<subject qcode="PBLptg:GTG004150" />
+				<subject qcode="PBLptg:GTG004160" />
+				<subject qcode="PBLptg:GTG004170" />
+				<subject qcode="PBLptg:GTG004180" />
+				<subject qcode="PBLptg:GTG004220" />
+				<subject qcode="PBLptg:NTG000076" />
+				<subject qcode="PBLptg:NTG000100" />
+				<subject qcode="PBLptg:NTG000102" />
+				<subject qcode="PBLptg:NTG000343" />
+				<subject qcode="PBLptg:NTG000697" />
+				<subject qcode="PBLptg:NTG001021" />
+				<subject qcode="PBLptg:NTG001087" />
+				<subject qcode="PBLptg:NTG001318" />
+				<subject qcode="PBLptg:NTG001325" />
+				<subject qcode="PBLptg:NTG001359" />
+				<subject qcode="PBLptg:NTG001480" />
+				<subject qcode="PBLptg:NTG002024" />
+				<subject qcode="PBLptg:NTG002188" />
+				<subject qcode="PBLptg:NTG002626" />
+				<subject qcode="PBLptg:NTG002671" />
+				<subject qcode="PBLptg:NTG005000" />
+				<subject qcode="PBLptg:NTG010110" />
+				<subject qcode="PBLptg:NTG049000" />
+				<subject qcode="PBLptg:NTG101030" />
+				<subject qcode="PBLptg:NTG101040" />
+				<subject qcode="PBLptg:NTG102011" />
+				<subject qcode="PBLptg:NTG102100" />
+				<subject qcode="PBLptg:NTG102102" />
+				<subject qcode="PBLptg:NTG102200" />
+				<subject qcode="PBLptg:NTG102205" />
+				<subject qcode="PBLptg:NTG002654" />
+				<subject qcode="PBLptg:NTG102302" />
+				<subject qcode="PBLptg:NTG102320" />
+				<subject qcode="PBLptg:NTG102300" />
+				<subject qcode="PBLptg:NTG060000" />
+				<subject qcode="PBLsch:THE003040190040" />
+				<subject qcode="PBLsch:THE003020020" />
+				<subject qcode="PBLsch:THE003030" />
+				<subject qcode="PBLsco:GEO004013" />
+				<subject qcode="PBLsgr:AZN001015001" />
+				<subject qcode="PBLsgr:AZN001015" />
+				<subject qcode="PBLsgr:AZN001015002" />
+				<subject qcode="PBLsgr:AZN001015007" />
+				<subject qcode="PBLsgr:AZN001015029" />
+				<subject qcode="PBLsgr:AZN001015030" />
+				<subject qcode="PBLsgr:AZN001015031" />
+				<subject qcode="PBLsgr:AZN001015032" />
+				<subject qcode="PBLsgr:AZN001015033" />
+				<subject qcode="PBLsgr:AZN001015040" />
+				<subject qcode="PBLsgr:AZN001015058" />
+				<subject qcode="PBLsgr:AZN001015111" />
+				<subject qcode="PBLsgr:AZN001015181" />
+				<subject qcode="PBLsgr:AZN001015013020" />
+				<subject qcode="PBLsgr:AZN001070030010" />
+				<subject qcode="PBLsgr:AZN001015190010050" />
+				<subject qcode="PBLsgr:AZN001015190010060" />
+				<subject qcode="PBLsgr:AZN001015190010040" />
+				<subject qcode="PBLsgr:AZN001015550" />
+				<subject qcode="PBLsgr:AZN001015590" />
+				<subject qcode="PBLsgr:AZN001015665" />
+				<subject qcode="PBLsgr:AZN001015550010" />
+				<subject qcode="PBLsgr:AZN001015091" />
+				<subject qcode="PBLsgr:AZN001015740" />
+				<subject qcode="PBLsgr:AZN001015940" />
+				<subject qcode="PBLsgr:AZN001015950" />
+				<subject qcode="PBLspl:GEO004013" />
+				<subject qcode="PBLspl:GEO000008" />
+				<subject qcode="PBLspl:GEO000018" />
+				<subject qcode="PBLspl:GEO004220" />
+				<subject qcode="PBLspl:GEO004180" />
+				<subject qcode="PBLspl:GEO004170" />
+				<subject qcode="PBLspl:GEO004160" />
+				<subject qcode="PBLspl:GEO004150" />
+				<subject qcode="PBLspl:GEO004240" />
+			</contentMeta>
+			<assert qcode="PBLorg:62840" uri="http://www.publicnow.com/">
+				<name>Public Technologies (PUBT)</name>
+				<type qcode="cptType:8" />
+			</assert>
+			<assert qcode="PBLorg:33810" uri="http://www.elisa.com">
+				<name>Elisa Oyj</name>
+				<organisationDetails>
+					<hasInstrument symbol="1ELIS" symbolsrc="symSrc:PBL" market="mic:XMIL" marketlabel="Borsa Italiana" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="0I8Y" symbolsrc="symSrc:PBL" market="mic:XLON" marketlabel="London Stock Exchange (LSE)" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="EIA" symbolsrc="symSrc:PBL" market="mic:XFRA" marketlabel="Frankfurt Stock Exchange" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="EIA" symbolsrc="symSrc:PBL" market="mic:XDUS" marketlabel="Dusseldorf Stock Exchange" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="EIA" symbolsrc="symSrc:PBL" market="mic:XMUN" marketlabel="Munich Stock Exchange" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="EIA" symbolsrc="symSrc:PBL" market="mic:XSTU" marketlabel="Stuttgart Stock Exchange" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="ELISAN" symbolsrc="symSrc:PBL" market="mic:XMEX" marketlabel="Bolsa Mexicana de Valores (BMV)" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="ELMUF" symbolsrc="symSrc:PBL" market="mic:OTCM" marketlabel="OTC Markets" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="ELMUY" symbolsrc="symSrc:PBL" market="mic:OTCM" marketlabel="OTC Markets" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="ELISAh" symbolsrc="symSrc:PBL" market="mic:TRQX" marketlabel="Turquoise" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="FI0009007884" symbolsrc="symSrc:PBL" market="ISIN" marketlabel="ISIN" marketlabelsrc="mktLblSrc:PBL" type="symType:ISIN" rank="0" />
+					<hasInstrument symbol="EIA" symbolsrc="symSrc:PBL" market="mic:XBRN" marketlabel="BX Swiss" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="EIA" symbolsrc="symSrc:PBL" market="mic:XGAT" marketlabel="Tradegate BSX" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="ELISA" symbolsrc="symSrc:PBL" market="mic:XHEL" marketlabel="Nasdaq Helsinki" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="1" />
+					<hasInstrument symbol="EIA" symbolsrc="symSrc:PBL" market="mic:XHAM" marketlabel="Hamburg Stock Exchange" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="EIA" symbolsrc="symSrc:PBL" market="mic:XHAN" marketlabel="Hannover Stock Exchange" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="ELISAh" symbolsrc="symSrc:PBL" market="mic:BATE" marketlabel="Cboe BXE Europe" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="ELISAh" symbolsrc="symSrc:PBL" market="mic:CHIX" marketlabel="Cboe CXE Europe" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="ELMUFn" symbolsrc="symSrc:PBL" market="mic:BOTC" marketlabel="Cboe Off Exchange" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="ELISAh" symbolsrc="symSrc:PBL" market="mic:BOTC" marketlabel="Cboe Off Exchange" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="ELISAh" symbolsrc="symSrc:PBL" market="mic:XEQT" marketlabel="Equiduct" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="ELISAh" symbolsrc="symSrc:PBL" market="mic:AQXE" marketlabel="Aquis Exchange" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="ELISAh" symbolsrc="symSrc:PBL" market="mic:SGMX" marketlabel="SIGMA X MTF" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="ELISAN" symbolsrc="symSrc:PBL" market="mic:BIVA" marketlabel="Bolsa Institucional de Valores (BIVA)" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="743700TU2S3DXWGU7H32" symbolsrc="symSrc:PBL" market="LEI" marketlabel="Legal Entity Identifier (LEI)" marketlabelsrc="mktLblSrc:PBL" type="symType:Custom" rank="0" />
+					<hasInstrument symbol="ELISAh" symbolsrc="symSrc:PBL" market="mic:AQEU" marketlabel="Aquis Exchange Europe" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+				</organisationDetails>
+				<type qcode="cptType:8" />
+				<sameAs qcode="P:5000040066" uri="https://permid.org/1-5000040066" />
+			</assert>
+			<contentSet>
+				<inlineXML contenttype="application/xhtml+html">
+					<html xmlns="http://www.w3.org/1999/xhtml">
+  <head>
+    <meta name="generator" content="HTML Tidy, see www.w3.org" />
+    <meta charset="utf-8" />
+    <title>
+      Korjattu: Häiriö Elisan laajakaistayhteyksissä Helsingissä 27.11.2026 11:14 - 27.11.2026 12:19
+    </title>
+  </head>
+  <body>
+    <div dir="auto">
+      <p dir="auto">
+        Häiriö alkanut: 27.11.2026 11:14<br />
+         Häiriö korjattu: 27.11.2026 12:19
+      </p>
+      <p dir="auto">
+        Elisan kiinteissä laajakaistayhteyksissä oli häiriöitä alueella: Helsinki: Sompasaari. Häiriö vaikutti kiinteiden laajakaistaliittymien sekä kiinteää laajakaistaa käyttävien palveluiden toimivuuteen, mm. Elisa Viihde- ja Elisa Yritysverkko -palveluun.
+      </p>
+      <p dir="auto">
+        Häiriön vuoksi kiinteän internetliittymän kautta käytettävät internetpalvelut eivät toimineet normaalisti.
+      </p>
+      <p dir="auto">
+        Vika on korjattu.
+      </p>
+      <p dir="auto">
+        Pahoittelemme häiriön aiheuttamaa haittaa.
+      </p>
+      <p dir="auto">
+        Saat tietoa Elisan verkon häiriöistä ja huoltotöistä osoitteesta <a href="https://elisa.fi/verkkoapuri" target="_blank" rel="nofollow">elisa.fi/verkkoapuri</a>. Häiriö- ja muutostiedotteet näet myös Elisan kaapeli-TV:n infokanavalta 380.<br />
+      </p>
+    </div>
+    <div id="public_attachments">
+      <p>
+        <strong>Attachments</strong>
+      </p>
+      <ul>
+        <li>
+          <a target="_blank" href="https://elisa.fi/yhtiotieto/uutishuone/tiedotteet/korjattu:-h%C3%A4iri%C3%B6-elisan-laajakaistayhteyksiss%C3%A4-helsingiss%C3%A4-27-11-2026-11:14---27-11-2026-12:19-/577901/?tag=elisa.fi%3Adisturbance" alt="https://elisa.fi/yhtiotieto/uutishuone/tiedotteet/korjattu:-häiriö-elisan-laajakaistayhteyksissä-helsingissä-27-11-2026-11:14---27-11-2026-12:19-/577901/?tag=elisa.fi%3Adisturbance">Original document</a>
+        </li>
+        <li>
+          <a target="_blank" href="https://www.publicnow.com/view/02A7836BBFE0A23519C33A84B55E91B39AA26E45" alt="https://www.publicnow.com/view/02A7836BBFE0A23519C33A84B55E91B39AA26E45">Permalink</a>
+        </li>
+      </ul>
+    </div>
+    <div id="public_disclaimer">
+      <p>
+        <strong>Disclaimer</strong>
+      </p>
+      <p id="disclaimer_value">
+        Elisa Oyj published this content on <strong>November 27, 2026</strong>, and is solely responsible for the information contained herein. Distributed via <a href="https://www.publicnow.com" target="_blank">Public Technologies (PUBT)</a>, unedited and unaltered, on <strong>November 27, 2026</strong> at <strong>11:28 UTC</strong>.
+      </p>
+    </div>
+  </body>
+</html>
+				</inlineXML>
+				<remoteContent href="https://elisa.fi/yhtiotieto/uutishuone/tiedotteet/korjattu:-häiriö-elisan-laajakaistayhteyksissä-helsingissä-27-11-2026-11:14---27-11-2026-12:19-/577901/?tag=elisa.fi%253Adisturbance" contenttype="text/html">
+					<altLoc type="locType:http" role="locRole:permalink">https://www.publicnow.com/view/02A7836BBFE0A23519C33A84B55E91B39AA26E45</altLoc>
+					<remoteContentExtProperty qcode="PBLorg:33810" rel="extCptRel:wasProvidedBy" />
+				</remoteContent>
+			</contentSet>
+		</newsItem>
+	</itemSet>
+</newsMessage>

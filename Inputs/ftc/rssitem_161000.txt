@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <title>FTC and States Take Action Against Toast Inc. over Hidden and Unauthorized Fees, Deceptive Subscription and Cancellation Practices and Other Unlawful Conduct</title>
+  <description>Agencies allege restaurant software and fintech firm deceptively touts costs and “24/7/365” customer support
+&lt;p&gt;The Federal Trade Commission, the People of the State of California by and through the Los Angeles County Counsel and San Francisco City Attorney, and the Attorneys General of the States of Colorado, Florida, Illinois, Iowa, Nebraska, Oklahoma and Utah, &lt;a href="https://www.ftc.gov/system/files/ftc_gov/pdf/Toast-Redacted-Complaint-Filed.pdf"&gt;filed a lawsuit today against Toast Inc.&lt;a href="https://www.ftc.gov/news-events/news/press-releases/2026/10/ftc-states-take-action-against-toast-inc-over-hidden-unauthorized-fees-deceptive-subscription"&gt;View Press Release&lt;/a&gt;
+&lt;/a&gt;&lt;/p&gt;</description>
+  <link>https://www.ftc.gov/news-events/news/press-releases/2026/10/ftc-states-take-action-against-toast-inc-over-hidden-unauthorized-fees-deceptive-subscription</link>
+  <pubDate>Thu, 29 Oct 2026 08:00:00 -0400</pubDate>
+  <guid>338557</guid>
+  <creator xmlns="http://purl.org/dc/elements/1.1/">ndrayton</creator>
+</item>

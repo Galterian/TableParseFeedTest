@@ -1,0 +1,238 @@
+<?xml version="1.0" encoding="utf-8"?>
+<newsMessage xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://iptc.org/std/nar/2006-10-01/ https://www.iptc.org/std/NewsML-G2/2.24/specification/NewsML-G2_2.24-spec-All-Power.xsd" xmlns="http://iptc.org/std/nar/2006-10-01/">
+	<header>
+		<sent>2026-11-27T11:12:01.55Z</sent>
+		<sender qcode="PBLorg:62840">PubT</sender>
+		<transmitId>urn:newsml:publicnow.com:20261127-217</transmitId>
+		<destination qcode="PBLdist:217" />
+	</header>
+	<itemSet>
+		<newsItem standard="NewsML-G2" standardversion="2.24" conformance="power" guid="urn:newsml:publicnow.com:20261127:136480450" xml:lang="en">
+			<catalogRef href="http://www.iptc.org/std/catalog/catalog.IPTC-G2-Standards_3.xml" />
+			<rightsInfo>
+				<copyrightHolder qcode="PBLorg:141791" literal="OSB Group plc" />
+				<copyrightNotice xml:lang="en">(C) Copyright 2026 - OSB Group plc</copyrightNotice>
+			</rightsInfo>
+			<itemMeta>
+				<itemClass qcode="icls:text" />
+				<provider qcode="PBLorg:62840" />
+				<versionCreated>2026-11-27T11:12:01.55Z</versionCreated>
+				<firstCreated>2026-11-27T11:12:01.55Z</firstCreated>
+				<pubStatus qcode="stat:usable" />
+				<fileName>npbl_nml_20261127_01_136480450_217.xml</fileName>
+				<incomingFeedId qcode="PBLfeedId:CFD000042239010" role="feedIdRole:provFeedId" />
+			</itemMeta>
+			<contentMeta>
+				<contentCreated>2026-11-26T00:00:00.0000000Z</contentCreated>
+				<located>
+					<name>United Kingdom</name>
+				</located>
+				<infoSource qcode="PBLorg:141791" role="cRole:source" />
+				<creator qcode="PBLorg:141791" role="cRole:source" />
+				<contributor qcode="PBLorg:62840" role="cRole:enhancer" />
+				<altId type="idType:TPCID">136480450</altId>
+				<language tag="en" />
+				<headline>OSB Group plc - One residential market, many borrower journeys</headline>
+				<creditline>OSB Group plc published this content on November 26, 2026, and is solely responsible for the information contained herein. Distributed via Public Technologies (PUBT), unedited and unaltered, on November 27, 2026 at 11:12 UTC.</creditline>
+				<description role="descRole:caption">OSB Group plc:Emily Hollands, Group Head of Intermediary Sales and Distribution, OSB Group Every mortgage application starts with a different objective, shaped by a customer's circumstances, priorities and plans for the future.
+ [...]</description>
+				<subject qcode="subj:04000000" />
+				<subject qcode="subj:04006011" />
+				<subject qcode="subj:04008026" />
+				<subject qcode="subj:04016000" />
+				<subject qcode="subj:04018000" />
+				<subject qcode="PBLptg:GTG000004" />
+				<subject qcode="PBLptg:GTG000005" />
+				<subject qcode="PBLptg:GTG000006" />
+				<subject qcode="PBLptg:GTG000008" />
+				<subject qcode="PBLptg:GTG000017" />
+				<subject qcode="PBLptg:GTG000018" />
+				<subject qcode="PBLptg:GTG000067" />
+				<subject qcode="PBLptg:GTG004" />
+				<subject qcode="PBLptg:GTG004037" />
+				<subject qcode="PBLptg:GTG004150" />
+				<subject qcode="PBLptg:GTG004220" />
+				<subject qcode="PBLptg:NTG000100" />
+				<subject qcode="PBLptg:NTG000102" />
+				<subject qcode="PBLptg:NTG000236" />
+				<subject qcode="PBLptg:NTG000365" />
+				<subject qcode="PBLptg:NTG000697" />
+				<subject qcode="PBLptg:NTG001021" />
+				<subject qcode="PBLptg:NTG001087" />
+				<subject qcode="PBLptg:NTG001318" />
+				<subject qcode="PBLptg:NTG001359" />
+				<subject qcode="PBLptg:NTG001435" />
+				<subject qcode="PBLptg:NTG002024" />
+				<subject qcode="PBLptg:NTG002188" />
+				<subject qcode="PBLptg:NTG002671" />
+				<subject qcode="PBLptg:NTG005000" />
+				<subject qcode="PBLptg:NTG010110" />
+				<subject qcode="PBLptg:NTG049000" />
+				<subject qcode="PBLptg:NTG050000" />
+				<subject qcode="PBLptg:NTG101030" />
+				<subject qcode="PBLptg:NTG101040" />
+				<subject qcode="PBLptg:NTG102003" />
+				<subject qcode="PBLptg:NTG102100" />
+				<subject qcode="PBLptg:NTG102102" />
+				<subject qcode="PBLptg:NTG102200" />
+				<subject qcode="PBLptg:NTG102205" />
+				<subject qcode="PBLptg:NTG102211" />
+				<subject qcode="PBLptg:NTG102301" />
+				<subject qcode="PBLptg:NTG102300" />
+				<subject qcode="PBLptg:NTG060000" />
+				<subject qcode="PBLsch:THE003040110" />
+				<subject qcode="PBLsch:THE003020020" />
+				<subject qcode="PBLsch:THE003030" />
+				<subject qcode="PBLsco:GEO004037" />
+				<subject qcode="PBLsgr:AZN001015" />
+				<subject qcode="PBLsgr:AZN001015002" />
+				<subject qcode="PBLsgr:AZN001015007" />
+				<subject qcode="PBLsgr:AZN001015029" />
+				<subject qcode="PBLsgr:AZN001015030" />
+				<subject qcode="PBLsgr:AZN001015032" />
+				<subject qcode="PBLsgr:AZN001015033" />
+				<subject qcode="PBLsgr:AZN001015058" />
+				<subject qcode="PBLsgr:AZN001009060010010020010" />
+				<subject qcode="PBLsgr:AZN001015190010050" />
+				<subject qcode="PBLsgr:AZN001015190010060" />
+				<subject qcode="PBLsgr:AZN001015190010040" />
+				<subject qcode="PBLsgr:AZN001015550" />
+				<subject qcode="PBLsgr:AZN001015590" />
+				<subject qcode="PBLsgr:AZN001015091" />
+				<subject qcode="PBLsgr:AZN001015940" />
+				<subject qcode="PBLsgr:AZN001015950" />
+				<subject qcode="PBLspl:GEO004037" />
+				<subject qcode="PBLspl:GEO000008" />
+				<subject qcode="PBLspl:GEO000004" />
+				<subject qcode="PBLspl:GEO000005" />
+				<subject qcode="PBLspl:GEO000006" />
+				<subject qcode="PBLspl:GEO000017" />
+				<subject qcode="PBLspl:GEO000018" />
+				<subject qcode="PBLspl:GEO000067" />
+				<subject qcode="PBLspl:GEO004220" />
+				<subject qcode="PBLspl:GEO004150" />
+				<subject qcode="PBLspl:GEO004215" />
+				<subject qcode="PBLspl:GEO004240" />
+			</contentMeta>
+			<assert qcode="PBLorg:62840" uri="http://www.publicnow.com/">
+				<name>Public Technologies (PUBT)</name>
+				<type qcode="cptType:8" />
+			</assert>
+			<assert qcode="PBLorg:141791" uri="http://www.osb.co.uk">
+				<name>OSB Group plc</name>
+				<organisationDetails>
+					<hasInstrument symbol="2UK" symbolsrc="symSrc:PBL" market="mic:XFRA" marketlabel="Frankfurt Stock Exchange" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="OSB" symbolsrc="symSrc:PBL" market="mic:XLON" marketlabel="London Stock Exchange (LSE)" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="1" />
+					<hasInstrument symbol="2UK" symbolsrc="symSrc:PBL" market="mic:XDUS" marketlabel="Dusseldorf Stock Exchange" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="2UK" symbolsrc="symSrc:PBL" market="mic:XMUN" marketlabel="Munich Stock Exchange" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="2UK" symbolsrc="symSrc:PBL" market="mic:XSTU" marketlabel="Stuttgart Stock Exchange" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="OSBGF" symbolsrc="symSrc:PBL" market="mic:OTCM" marketlabel="OTC Markets" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="OSBl" symbolsrc="symSrc:PBL" market="mic:AQXE" marketlabel="Aquis Exchange" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="OSBl" symbolsrc="symSrc:PBL" market="mic:BOTC" marketlabel="Cboe Off Exchange" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="OSBl" symbolsrc="symSrc:PBL" market="mic:BATE" marketlabel="Cboe BXE Europe" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="OSBl" symbolsrc="symSrc:PBL" market="mic:CHIX" marketlabel="Cboe CXE Europe" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="OSBl" symbolsrc="symSrc:PBL" market="mic:XEQT" marketlabel="Equiduct" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="GB00BLDRH360" symbolsrc="symSrc:PBL" market="ISIN" marketlabel="ISIN" marketlabelsrc="mktLblSrc:PBL" type="symType:ISIN" rank="0" />
+					<hasInstrument symbol="213800ZBKL9BHSL2K459" symbolsrc="symSrc:PBL" market="LEI" marketlabel="Legal Entity Identifier (LEI)" marketlabelsrc="mktLblSrc:PBL" type="symType:Custom" rank="0" />
+					<hasInstrument symbol="OSBOl" symbolsrc="symSrc:PBL" market="mic:SGMX" marketlabel="SIGMA X MTF" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="OSBl" symbolsrc="symSrc:PBL" market="mic:TRQX" marketlabel="Turquoise" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+				</organisationDetails>
+				<type qcode="cptType:8" />
+				<sameAs qcode="P:5073629086" uri="https://permid.org/1-5073629086" />
+			</assert>
+			<contentSet>
+				<inlineXML contenttype="application/xhtml+html">
+					<html xmlns="http://www.w3.org/1999/xhtml">
+  <head>
+    <meta name="generator" content="HTML Tidy, see www.w3.org" />
+    <meta charset="utf-8" />
+    <title>
+      One residential market, many borrower journeys
+    </title>
+  </head>
+  <body>
+    <div dir="auto">
+      <p dir="auto">
+        <strong>Emily Hollands, Group Head of Intermediary Sales and Distribution, OSB Group</strong>
+      </p>
+      <p dir="auto">
+        Every mortgage application starts with a different objective, shaped by a customer's circumstances, priorities and plans for the future.
+      </p>
+      <p dir="auto">
+        Someone buying their first home, moving property or approaching the end of a fixed-rate deal may all be looking for a mortgage, but the challenges they are trying to solve can be fundamentally different. While they may share similar characteristics on paper, their priorities, expectations and objectives are often shaped by where they are in their lives rather than how the industry categorises them.
+      </p>
+      <p dir="auto">
+        As an industry, we have traditionally been very effective at segmenting customers according to lending characteristics. Loan to value bands, credit profiles, income types and product categories all play an important role in helping lenders assess risk and structure their propositions.
+      </p>
+      <p dir="auto">
+        The challenge is that these classifications do not necessarily reflect how customers experience the market.
+      </p>
+      <p dir="auto">
+        Customers purchasing their first property, moving home or reviewing an existing mortgage may all require finance, but the factors that shape their decision-making can be very different. Affordability, certainty, timing and flexibility do not carry the same weight for every customer group, which raises an important question about how products should be designed in the first place.
+      </p>
+      <p dir="auto">
+        Those differences may sound subtle, but they have important implications for how products are designed.
+      </p>
+      <p dir="auto">
+        For many years, product innovation has often focused on refining criteria, creating new tiers or introducing additional variations to meet specific lending requirements. Those developments have helped support a diverse range of borrowing needs, but they can also result in products being built around lender-defined segments rather than customer-defined goals.
+      </p>
+      <p dir="auto">
+        Rather than beginning with the question of which product category a customer belongs to, lenders could begin with the challenge that customer is trying to solve.
+      </p>
+      <p dir="auto">
+        Brokers see these differences every day. The conversations they have with a first-time buyer are often very different from those they have with a customer approaching the end of a fixed-rate deal, even when the underlying lending profile appears similar.
+      </p>
+      <p dir="auto">
+        Customers at different stages of homeownership often value different outcomes. In many cases, factors such as certainty, timing, flexibility or simplicity can be just as important as the product itself. Understanding those priorities creates an opportunity to design propositions that feel more relevant to the circumstances customers are navigating.
+      </p>
+      <p dir="auto">
+        These differences are about more than personal preference. They influence how customers engage with the mortgage market and what they need from the lending process. Some need confidence that home ownership is achievable, others place greater value on certainty that a transaction will complete on time, while many approaching the end of an existing deal simply want a straightforward route to their next mortgage.
+      </p>
+      <p dir="auto">
+        Technology is helping make this possible. Better data and more sophisticated decision-making tools allow lenders to build a broader understanding of customer circumstances and apply greater consistency throughout the mortgage process.
+      </p>
+      <p dir="auto">
+        That doesn't remove the need for responsible lending or robust underwriting. Those foundations remain essential. What it does create is the opportunity to align products, pricing and eligibility more closely with customer needs and objectives.
+      </p>
+      <p dir="auto">
+        At Precise, that philosophy informed the development of our new residential platform, where the range of products is built around customer groups such as first-time buyers, home movers and remortgage customers, recognising that each group enters the market with different objectives and expectations. The aim is to create products and pricing that better reflect what customers are trying to achieve at that particular stage of their borrowing journey.
+      </p>
+      <p dir="auto">
+        The mortgage market has evolved continuously to reflect changing customer needs, and product development should be no different.
+      </p>
+      <p dir="auto">
+        The market has spent decades refining how it assesses risk. The next opportunity may be refining how it responds to customer needs. After all, customers do not experience the mortgage market through product categories and lending segments; they experience it through the goals they are trying to achieve.
+      </p>
+    </div>
+    <div id="public_attachments">
+      <p>
+        <strong>Attachments</strong>
+      </p>
+      <ul>
+        <li>
+          <a target="_blank" href="https://www.osb.co.uk/media-centre/one-residential-market-many-borrower-journeys" alt="https://www.osb.co.uk/media-centre/one-residential-market-many-borrower-journeys">Original document</a>
+        </li>
+        <li>
+          <a target="_blank" href="https://www.publicnow.com/view/45AFA9C77EB7C82541A877E12D293A36AE97251E" alt="https://www.publicnow.com/view/45AFA9C77EB7C82541A877E12D293A36AE97251E">Permalink</a>
+        </li>
+      </ul>
+    </div>
+    <div id="public_disclaimer">
+      <p>
+        <strong>Disclaimer</strong>
+      </p>
+      <p id="disclaimer_value">
+        OSB Group plc published this content on <strong>November 26, 2026</strong>, and is solely responsible for the information contained herein. Distributed via <a href="https://www.publicnow.com" target="_blank">Public Technologies (PUBT)</a>, unedited and unaltered, on <strong>November 27, 2026</strong> at <strong>11:12 UTC</strong>.
+      </p>
+    </div>
+  </body>
+</html>
+				</inlineXML>
+				<remoteContent href="https://www.osb.co.uk/media-centre/one-residential-market-many-borrower-journeys" contenttype="text/html">
+					<altLoc type="locType:http" role="locRole:permalink">https://www.publicnow.com/view/45AFA9C77EB7C82541A877E12D293A36AE97251E</altLoc>
+					<remoteContentExtProperty qcode="PBLorg:141791" rel="extCptRel:wasProvidedBy" />
+				</remoteContent>
+			</contentSet>
+		</newsItem>
+	</itemSet>
+</newsMessage>

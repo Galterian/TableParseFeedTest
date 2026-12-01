@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="utf-8"?>
+<NewsML Version="1.2">
+  <Catalog Href="http://www.prnewswire.com/newsml/catalog.xml" />
+  <NewsEnvelope>
+    <TransmissionId>202611270241PR_NEWS_USPR_____IO07279</TransmissionId>
+    <SentFrom>
+      <Party FormalName="PR Newswire" />
+    </SentFrom>
+    <DateAndTime>20261127T024100-0500</DateAndTime>
+    <NewsProduct FormalName="Public" Scheme="Routing" />
+    <Priority FormalName="4" />
+  </NewsEnvelope>
+  <NewsItem xml:lang="en-US">
+    <Identification>
+      <NewsIdentifier>
+        <ProviderId>prnewswire.com</ProviderId>
+        <DateId>20261127</DateId>
+        <NewsItemId>IO07279</NewsItemId>
+        <RevisionId PreviousRevision="0" Update="N">1</RevisionId>
+        <PublicIdentifier>urn:newsml:prnewswire.com:20261127:IO07279:1</PublicIdentifier>
+      </NewsIdentifier>
+    </Identification>
+    <NewsManagement>
+      <NewsItemType FormalName="Press Release" />
+      <FirstCreated>20261127T024100-0500</FirstCreated>
+      <ThisRevisionCreated>20261127T024100-0500</ThisRevisionCreated>
+      <Status FormalName="Usable" />
+    </NewsManagement>
+    <NewsComponent Essential="yes" EquivalentsList="yes">
+      <Role FormalName="Main" />
+      <BasisForChoice>MimeType/@FormalName</BasisForChoice>
+      <NewsLines>
+        <HeadLine>TruDoc Names Dr. Tarek Turk, MD, PhD, as Chief Executive Officer to Continue Leading its Rapid Multinational Growth</HeadLine>
+        <DateLine>DUBAI, UAE, Nov. 27, 2026</DateLine>
+        <SlugLine>Trudoc-Health</SlugLine>
+      </NewsLines>
+      <AdministrativeMetadata>
+        <FileName>202611270241PR_NEWS_USPR_____IO07279.xml</FileName>
+        <Provider>
+          <Party FormalName="PR Newswire" />
+        </Provider>
+        <Creator>
+          <Party FormalName="Name">
+            <Property FormalName="Name" Value="Wellthy Therapeutics Pvt Ltd" />
+          </Party>
+          <Contribution FormalName="Supplier" />
+        </Creator>
+        <Contributor>
+          <Party FormalName="Name">
+            <Property FormalName="Name" Value="PR" />
+          </Party>
+          <Contribution FormalName="Editor" />
+        </Contributor>
+        <Property FormalName="Source" Value="Trudoc Health" />
+      </AdministrativeMetadata>
+      <DescriptiveMetadata>
+        <Language FormalName="en-US" />
+        <Genre FormalName="Press Release" />
+        <SubjectCode>
+          <Subject FormalName="HEA" Scheme="IndustryCode" />
+        </SubjectCode>
+        <SubjectCode>
+          <Subject FormalName="MEQ" Scheme="IndustryCode" />
+        </SubjectCode>
+        <SubjectCode>
+          <Subject FormalName="MTC" Scheme="IndustryCode" />
+        </SubjectCode>
+        <SubjectCode>
+          <Subject FormalName="PER" Scheme="SubjectCode" />
+        </SubjectCode>
+        <SubjectCode>
+          <Subject FormalName="VEN" Scheme="SubjectCode" />
+        </SubjectCode>
+        <Property FormalName="CompanyName" Value="Trudoc Health" />
+        <Property FormalName="GeographyCode" Value="United Arab Emirates" />
+        <Property FormalName="Photo" Value="https://mmx.prnewswire.com/media/MS2043703/PHOTO-2026-11-19-23-05-24.jpg?id=OA3103012" />
+        <Property FormalName="Photo" Value="https://mmx.prnewswire.com/media/MS1802352/TruDoc-Logo.jpg?id=OA3103014" />
+      </DescriptiveMetadata>
+      <ContentItem>
+        <MimeType FormalName="application/xhtml+xml" />
+        <DataContent>
+          <html xmlns:xn="http://www.xmlnews.org/ns/" xmlns="http://www.w3.org/1999/xhtml">
+            <head>
+              <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+              <title>TruDoc Names Dr. Tarek Turk, MD, PhD, as Chief Executive Officer to Continue Leading its Rapid Multinational Growth</title>
+              <style type="text/css">
+/* Style Definitions */
+span.prnews_span
+{
+font-size:8pt;
+font-family:"Arial";
+color:black;
+}
+a.prnews_a
+{
+color:blue;
+}
+li.prnews_li
+{
+font-size:8pt;
+font-family:"Arial";
+color:black;
+}
+p.prnews_p
+{
+font-size:0.62em;
+font-family:"Arial";
+color:black;
+margin:0in;
+}
+.prntac{
+TEXT-ALIGN: CENTER
+}
+
+</style>
+            </head>
+            <body><div class="xn-newslines"><h1 class="xn-hedline">TruDoc Names Dr. Tarek Turk, MD, PhD, as Chief Executive Officer to Continue Leading its Rapid Multinational Growth</h1><p class="xn-distributor">PR Newswire</p><p class="xn-dateline">DUBAI, UAE, Nov. 27, 2026</p></div><div class="xn-content">
+<p class="prntac"><b><i>Leadership appointment follows TruDoc's $15 million Pre-Series B funding round </i></b></p><p><span class="legendSpanClass">DUBAI, UAE</span>, <span class="legendSpanClass">Nov. 27, 2026</span> /PRNewswire/ -- TruDoc Healthcare has announced <b>Dr. Tarek Turk, MD, PhD, as Chief Executive Officer</b>, following its <b>$15 million Pre-Series B funding round</b> and the milestone of serving more than <b>2.5 million lives over 15 years</b>.</p>
+    <div class="PRN_ImbeddedAssetReference" id="DivAssetPlaceHolder1">
+                <p>
+                    <img src="https://mmx.prnewswire.com/media/MS2043703/PHOTO-2026-11-19-23-05-24.jpg?id=OA3103012" title="TruDoc Names Dr. Tarek Turk, MD, PhD, as Chief Executive Officer" alt="TruDoc Names Dr. Tarek Turk, MD, PhD, as Chief Executive Officer" />
+                </p>
+    </div>
+<p>Since joining TruDoc in 2022, Dr. Turk has held senior leadership positions, including Product Owner, Chief Medical Officer, Chief Medical &amp; Operations Officer, and Chief of Staff.</p><p><b>Driving the Next Chapter of Regional Growth</b></p><p>As CEO, Dr. Turk will lead TruDoc's strategic growth and operational expansion across the UAE, Saudi Arabia, and wider global markets, with a focus on strengthening partnerships with governments, insurers, healthcare institutions, and corporate organizations. Central to his vision is the development of TruDoc's virtual-first healthcare model, which brings together primary care, chronic disease management, home diagnostics, pharmacy services, medical value travel and hospital-at-home solutions. He will also oversee the evolution of TruDoc's Super Health App.</p><p><b>A Leadership Appointment Built on Proven Experience</b></p><p>Commenting on the appointment, <b>Vish Narain, Executive Chairman of TruDoc</b>, said, "<i>Dr. Tarek has been instrumental in shaping TruDoc into the healthcare organization it is today. He is more of a cofounder to this great company</i>."</p><p><b>Advancing a More Accessible and Connected Healthcare Future</b></p><p>Reflecting on his appointment, <b>Dr. Tarek Turk, Chief Executive Officer of TruDoc</b>, said, "<i>I am honored to take on the role of CEO at such an important moment in TruDoc's journey. My priority is to build on the strong foundation we have established, deepen our partnerships across the GCC, and scale solutions that deliver sustainable improvements in patient outcomes and healthcare accessibility</i>."</p><p><b>A Distinguished Career Across Medicine, Research, and Digital Health</b></p><p>Dr. Turk brings more than 15 years of international experience. He holds a <b>PhD from the University of Alberta, Canada</b>, and a <b>Doctor of Medicine degree from Damascus University</b>. Prior to TruDoc, his professional experience included serving as an Advisor to the <b>World Health Organization (WHO)</b> in Switzerland, Senior Research Lead at the University of Alberta, Medical Director at Medicus AI, and Referee and Author for The Cochrane Collaboration in the United Kingdom.</p><p><b><u>About TruDoc</u></b></p><p>TruDoc is the region's largest virtual-first healthcare provider, dedicated to leading care beyond hospital walls.</p><p><b><i>Media Contact:</i></b></p><p>Marketing Communications – TruDoc Healthcare <br />Email: <a href="mailto:marcom@trudochealth.com" target="_blank" rel="nofollow">marcom@trudochealth.com</a> <br />Website: <a href="https://trudocgroup.com/" target="_blank" rel="nofollow">https://trudocgroup.com/</a></p><p> </p><p> </p>
+<div class="PRN_ImbeddedAssetReference" id="DivAssetPlaceHolder2">
+                <p>
+                    <img src="https://mmx.prnewswire.com/media/MS1802352/TruDoc-Logo.jpg?id=OA3103014" title="TruDoc is a virtual-first healthcare provider delivering scalable, continuous care across the GCC." alt="TruDoc is a virtual-first healthcare provider delivering scalable, continuous care across the GCC." />
+                </p>
+</div>
+
+
+
+<p id="PURL"><img title="Cision" width="12" height="12" alt="Cision" src="https://edge.prnewswire.com/c/img/favicon.png?sn=IO07279&amp;sd=2026-11-27" /> View original content to download multimedia:<a id="PRNURL" rel="nofollow" href="https://www.prnewswire.com/news-releases/trudoc-names-dr-tarek-turk-md-phd-as-chief-executive-officer-to-continue-leading-its-rapid-multinational-growth-302951600.html" target="_blank">https://www.prnewswire.com/news-releases/trudoc-names-dr-tarek-turk-md-phd-as-chief-executive-officer-to-continue-leading-its-rapid-multinational-growth-302951600.html</a></p><p>SOURCE Trudoc Health</p></div><img alt="" src="https://rt.prnewswire.com/rt.gif?NewsItemId=IO07279&amp;Transmission_Id=202611270241PR_NEWS_USPR_____IO07279&amp;DateId=20261127" style="border:0px; width:1px; height:1px;" /></body>
+          </html>
+        </DataContent>
+      </ContentItem>
+    </NewsComponent>
+  </NewsItem>
+</NewsML>

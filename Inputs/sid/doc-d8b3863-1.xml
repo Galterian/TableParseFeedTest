@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<isdmeldung>
+  <sidstory>
+    <id>http://doc.afp.com/D8B3863</id>
+    <status>usable</status>
+    <version>1</version>
+    <verein1></verein1>
+    <verein2></verein2>
+    <datetime>20261122180633</datetime>
+    <rubrik>
+      <value id='1'>Wintersport</value>
+      <value id='2'>Top News</value>
+    </rubrik>
+    <sportart>Skispringen</sportart>
+    <disziplin></disziplin>
+    <kategorie>Weltcup</kategorie>
+    <headline>Nur Raimund solide: DSV-Adler enttäuschen in Lillehammer</headline>
+    <subteaser>Zum Abschluss des Weltcup-Auftakts ist der Olympiasieger als 20. mit Abstand bester Deutscher. Am Sonntag siegt der Norweger Sundal.</subteaser>
+    <meldung>
+      <p>Die deutschen Skispringer mit Olympiasieger Philipp Raimund an der Spitze haben beim Weltcup-Auftakt im norwegischen Lillehammer eine herbe Enttäuschung erlebt. Beim Debüt des neuen Bundestrainers Andreas Mitter kam Raimund am Sonntag im abschließenden Einzelspringen als bester DSV-Adler beim ersten Weltcupsieg des Norwegers Kristoffer Eriksen Sundal nicht über Platz 20 hinaus und war einziger Deutscher im zweiten Durchgang.</p>
+      <p>Während fünf Wochen vor dem Beginn der Vierschanzentournee vor allem die Norweger und Österreicher groß auftrumpften, blieb für das deutsche Team der 15. Platz Raimunds im ersten Springen das beste Ergebnis. Damit war es der schwächste Auftaktwochenende seit 2010, damals hatte Michael Neumayer in Ruka mit Platz 21 für das deutsche Topergebnis gesorgt.</p>
+      <p>Raimund zeigte mit 129,5 im ersten und vor allem mit 136,5 m im Finale zumindest vielversprechende Ansätze. Für den Kampf um die Podestplätze war dies aber deutlich zu wenig. Rund 21 Meter fehlten der deutschen Nummer eins auf Rang drei.</p>
+      <p>Kristoffer Eriksen Sundal setzte sich mit Sprüngen auf 136,0 und 138,0 m (304,0 Punkte) hauchdünn vor Überraschungsmann Raffael Zimmermann aus Österreich (303,8) durch. Der Nachrücker für den verletzten Jonas Schuster landete damit auch in seinem zweiten Weltcupspringen auf dem Podest. Dritter wurde Isak Andreas Langmo (Norwegen/299,2). Österreichs Jungstar Stephan Embacher, der am Samstag vor Halvor Egner Granerud (Norwegen) und Zimmermann seinen ersten Weltcupsieg gefeiert hatte, kam auf Rang sechs.</p>
+      <p>Hinter Raimund klaffte eine gewaltige Lücke: Für Routinier Pius Paschke, am Samstag als 18. noch einer von nur zwei DSV-Startern im zweiten Durchgang, reichte es diesmal nicht zum Finale und nur zu Rang 35.</p>
+      <p>Der zweimalige Olympiasieger Andreas Wellinger qualifizierte sich zwar anders als noch am Freitag für den Wettkampf. Dort reichte es auf der Anlage, auf der sich seit dem ersten Weltcupstart vor 14 Jahren Lust (zweimal Podest) und Frust (dreimal Quali-Aus) abwechseln, mit Platz 41 nicht zum zweiten Durchgang.</p>
+      <p>Diesen verpassten auch Ben Bayer als 36. und Felix Hoffmann auf Rang 37. Hoffmann, der bereits am Samstag das Finale nicht erreicht hatte, ist noch weit von der Glanzform entfernt, in der er im Vorjahr in Lillehammer überraschend auf das Podest geflogen war. In der Vorausscheidung am frühen Nachmittag schied von den sechs Deutschen nur Youngster Max Unglaube aus, der am Tag zuvor bei seinem Weltcup-Debüt 47. geworden war.</p>
+    </meldung>
+    <editor></editor>
+    <geschlecht>M</geschlecht>
+    <ort>Köln</ort>
+    <land>Deutschland</land>
+  </sidstory>
+  <timestamp>
+    <datum>2026-11-22</datum>
+    <zeit>18:06</zeit>
+  </timestamp>
+  <copyright>
+    <ctext>© 2026 Sport-Informations-Dienst, Köln</ctext>
+    <clink>https://www.sid.de</clink>
+    <cmail>info@sid.de</cmail>
+  </copyright>
+</isdmeldung>

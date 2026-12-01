@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?><doc>
+<articolo>
+<titolazione>
+<titolo>
+<p>Le restrizioni tecnologiche USA rappresentano una sfida più pressante per la Cina rispetto ai dazi -- Market Talk<chain/>
+</p>
+</titolo>
+</titolazione>
+<testo>
+<p> (Il Sole 24 Ore Radiocor) - Milano, <data>27 nov</data> - Le restrizioni tecnologiche statunitensi rappresentano una sfida più pressante per la Cina rispetto ai dazi, secondo una nota di HSBC.</p>
+<p> Le restrizioni più severe sull’accesso ai chip controllati dagli Stati Uniti nei data center del Sud-Est asiatico stanno "inevitabilmente creando difficoltà a breve termine per le aziende cinesi della Cina continentale operanti nel settore dell’intelligenza artificiale che cercano ulteriore potenza di calcolo", afferma la banca. </p>
+<p>Anche i data center al di fuori della Cina devono fare i conti con norme più severe se intendono fornire alle aziende della Cina continentale una capacità di calcolo superiore a una soglia specificata, aggiunge.</p>
+<p> Detto questo, ciò rafforzerà anche l’obiettivo a lungo termine della Cina continentale di ridurre la dipendenza dalla tecnologia straniera e di sostenere i produttori nazionali di chip, sostiene HSBC. (tracy.qu@wsj.com) </p>
+</testo>
+</articolo>
+<dbMetadata>
+<sys>
+<dbid>33</dbid>
+<loid>9.0.2134387632</loid>
+<uuid>a6b0f6b8-ea48-11f1-99c3-e877c42de325</uuid>
+<path>/Radiocor/2026/11/27/Testi/DN20261127001750.xml/DN20261127001750@Radiocor-Agenzie-TRL.xml</path>
+<name>DN20261127001750@Radiocor-Agenzie-TRL.xml</name>
+<description/>
+<type>EOM::CompoundStory</type>
+<owner>SCHYAE99</owner>
+<creator>SCHYAE99</creator>
+<timeCreated>1795773318</timeCreated>
+<lastModifier>WEBPHI99</lastModifier>
+<timeModified>1795775699</timeModified>
+<locker>WEBPHI99</locker>
+<timeLocked>1795775657</timeLocked>
+<statusName>RCO-Articoli/Redazione_DJ</statusName>
+<statusIdentifier>RGB(255,0,0)</statusIdentifier>
+<size>2057</size>
+<updateCounter>68</updateCounter>
+<props>
+	<workFolder>/Radiocor-Agenzie/Dow Jones Radiocor</workFolder>
+	<productInfo>
+		<name>Radiocor-Agenzie</name>
+		<edition>TRL</edition>
+		<issueDate>20261127</issueDate>
+		<section/>
+	</productInfo>
+	<process>
+		<type>spelling</type>
+		<user>SCHYAE99</user>
+	</process>
+	<inherit>Radiocor-Agenzie</inherit>
+	<charsCount>971</charsCount>
+	<wordCount>146</wordCount>
+	<summary>(Il Sole 24 Ore Radiocor) - , 27 nov - Le restrizioni tecnologiche statunitensi rappresentano una sfida più pressante per la Cina rispetto ai dazi, secondo una nota di HSBC.</summary>
+	<templateName>/SysConfig/Radiocor/Templates/Standard/Articolo.xml</templateName>
+	<title>(DJR) Le restrizioni tecnologiche USA rappresentano una sfida più pressante per la Cina rispetto ai dazi -- Market Talk</title>
+</props>
+</sys>
+<Metadata>    <DowJonesMetadata>      <djn-mdata accession-number="20261127001750" brand="DJ" display-date="20261127T0954Z" hot="N" original-source="FW" page-citation="" retention="N" temp-perm="P">        <djn-coding>          <djn-industry>            <c>I/CMT</c>            <c>I/CPR</c>            <c>I/ISV</c>            <c>I/SEM</c>            <c>I/SOF</c>            <c>I/TSX</c>          </djn-industry>          <djn-page>            <c>1012</c>            <c>1085</c>            <c>5063</c>            <c>55113</c>          </djn-page>          <djn-subject>            <c>N/AER</c>            <c>N/BKG</c>            <c>N/CMDI</c>            <c>N/CMR</c>            <c>N/DJAE</c>            <c>N/DJEN</c>            <c>N/DJG</c>            <c>N/DJG7</c>            <c>N/DJI</c>            <c>N/DJMS</c>            <c>N/DJN</c>            <c>N/DJRT</c>            <c>N/DN</c>            <c>N/EMR</c>            <c>N/EWR</c>            <c>N/FXW</c>            <c>N/OSOV</c>            <c>N/WED</c>            <c>N/WER</c>            <c>N/AI</c>            <c>N/ALMT</c>            <c>N/ANL</c>            <c>N/ASMT</c>            <c>N/CNMT</c>            <c>N/DJMT</c>            <c>N/DJWI</c>            <c>N/ENTR</c>            <c>N/FXTR</c>            <c>N/GENI</c>            <c>N/IEN</c>            <c>N/STK</c>            <c>N/TECH</c>            <c>N/TRD</c>          </djn-subject>          <djn-market>            <c>M/CYC</c>            <c>M/NND</c>            <c>M/TEC</c>          </djn-market>          <djn-product>            <c>P/FXTR</c>            <c>P/ACTW</c>            <c>P/AEI</c>            <c>P/AEQI</c>            <c>P/AFXB</c>            <c>P/AFXI</c>            <c>P/AFXP</c>            <c>P/ASIA</c>            <c>P/E2LL</c>            <c>P/EMG</c>            <c>P/EQA</c>            <c>P/LLM</c>            <c>P/MC1</c>            <c>P/MCT</c>            <c>P/MTFN</c>            <c>P/MTSN</c>            <c>P/MTSS</c>            <c>P/MTTN</c>            <c>P/NAE</c>            <c>P/PACT</c>            <c>P/PSH</c>            <c>P/RCC</c>            <c>P/WMMI</c>          </djn-product>          <djn-geo>            <c>R/ASI</c>            <c>R/CH</c>            <c>R/FE</c>            <c>R/FEO</c>            <c>R/NME</c>            <c>R/PRM</c>            <c>R/SSA</c>            <c>R/US</c>          </djn-geo>        </djn-coding>      </djn-mdata>    </DowJonesMetadata>    <General>      <DocCategory>Dow Jones Radiocor</DocCategory>      <DocKeywords>        <DocKeyword/>      </DocKeywords>      <DocDesk>Milano</DocDesk>      <DocTitle>Le restrizioni tecnologiche USA rappresentano una sfida più pressante per la Cina rispetto ai dazi -- Market Talk</DocTitle>      <DocAuthor/>      <Custom_Source>RCO</Custom_Source>      <DocType>Take</DocType>      <fromMail/>      <Swing_Footer>PROD- 11:34 27/11</Swing_Footer>      <Publish>TRUE</Publish>      <Note/>      <ConvertToDigital/>    </General>    <PubInfo>      <PubData>        <BusinessUnit>Radiocor-Agenzie</BusinessUnit>        <DocTypology>Notiziario</DocTypology>        <Product>RCO</Product>        <ProgressiveNumber/>        <DateTimePublication/>        <DocDateEmbargo/>        <ClearEmbargo/>        <AlertInterval/>      </PubData>    </PubInfo>    <CogitoManagement>      <SendCogito>Si</SendCogito>      <ResetClassify>No</ResetClassify>      <IsClassified>Si</IsClassified>      <ArticleCreationDate/>      <ClassificationReviewed>false</ClassificationReviewed>    </CogitoManagement>    <TechnicalData>      <ReferenceDate>20261127</ReferenceDate>      <DocCreator>SCHYAE99</DocCreator>      <CreationDate>1795773318</CreationDate>      <DocLastModifier>WEBPHI99</DocLastModifier>      <LastModifiedDate>1795775694</LastModifiedDate>      <DocAbbreviation>DJR</DocAbbreviation>      <SwingModified>20261127</SwingModified>    </TechnicalData>    <ClassificationData>      <GlobalPrimaryArgument/>      <PrimaryArgument/>      <DocPeople/>      <DocCompanies cogito="OK" ranking="100">HSBC Holdings</DocCompanies>      <DocArgument cogito="APPROX" id="-1" ranking="27">impresa</DocArgument>      <DocArgument cogito="OK" id="-1" ranking="52">dazio</DocArgument>      <DocArgument cogito="OK" id="-1" ranking="53">sfida</DocArgument>      <DocArgument cogito="OK" id="-1" ranking="60">potenza di calcolo</DocArgument>      <DocArgument cogito="OK" id="-1" ranking="65">chip</DocArgument>      <DocArgument cogito="OK" id="-1" ranking="69">data center</DocArgument>      <DocArgument cogito="OK" id="-1" ranking="85">contenimento</DocArgument>      <DocBrand/>      <DocProduct/>      <GeographicalPlaces cogito="OK" ranking="80">Asia/Cina</GeographicalPlaces>      <GeographicalPlaces cogito="OK" ranking="80">America del Nord/Stati Uniti d'America</GeographicalPlaces>      <GeographicalPlaces cogito="OK" ranking="80">Asia/Sud-est asiatico</GeographicalPlaces>      <ClassificationTypology/>      <Typologies/>      <IndustrialSectors/>      <Authors>        <Author>          <AuthorName/>          <AuthorFirstName/>          <AuthorLastName/>          <Signature/>          <Twitter/>          <Gender/>          <Known/>        </Author>      </Authors>      <ClassificationTag RANK="13" TYPE="PLACES" URL="sud-est-asiatico.html" WIKIID="Q11708" cogito="APPROX" ranking="50">Sud-est asiatico</ClassificationTag>      <ClassificationTag RANK="12" TYPE="CONCEPTS" URL="obiettivo.html" WIKIID="" cogito="OK" ranking="67">obiettivo</ClassificationTag>      <ClassificationTag RANK="11" TYPE="CONCEPTS" URL="produttore.html" WIKIID="" cogito="OK" ranking="72">produttore</ClassificationTag>      <ClassificationTag RANK="10" TYPE="CONCEPTS" URL="impresa.html" WIKIID="" cogito="OK" ranking="92">impresa</ClassificationTag>      <ClassificationTag RANK="9" TYPE="CONCEPTS" URL="dazio.html" WIKIID="" cogito="OK" ranking="180">dazio</ClassificationTag>      <ClassificationTag RANK="8" TYPE="CONCEPTS" URL="sfida.html" WIKIID="" cogito="OK" ranking="181">sfida</ClassificationTag>      <ClassificationTag RANK="7" TYPE="CONCEPTS" URL="potenza-di-calcolo.html" WIKIID="" cogito="OK" ranking="205">potenza di calcolo</ClassificationTag>      <ClassificationTag RANK="6" TYPE="CONCEPTS" URL="chip.html" WIKIID="" cogito="OK" ranking="225">chip</ClassificationTag>      <ClassificationTag RANK="5" TYPE="CONCEPTS" URL="data-center.html" WIKIID="" cogito="OK" ranking="236">data center</ClassificationTag>      <ClassificationTag RANK="4" TYPE="ORGANIZATIONS" URL="hsbc-holdings.html" WIKIID="Q190464" cogito="OK" ranking="289">HSBC Holdings</ClassificationTag>      <ClassificationTag RANK="3" TYPE="CONCEPTS" URL="contenimento.html" WIKIID="" cogito="OK" ranking="292">contenimento</ClassificationTag>      <ClassificationTag RANK="2" TYPE="PLACES" URL="stati-uniti-d-america.html" WIKIID="Q30" cogito="OK" ranking="349">Stati Uniti d'America</ClassificationTag>      <ClassificationTag RANK="1" TYPE="PLACES" URL="cina.html" WIKIID="Q148" cogito="OK" ranking="495">Cina</ClassificationTag>      <Topic/>      <StrumentiFinanziari>        <Societa>          <descrizione>Hsbc Holdings</descrizione>          <codice>60232</codice>          <strumento>            <descrizioneStrumento>E:HSBA.LSE</descrizioneStrumento>            <codice>GB0005405286</codice>          </strumento>        </Societa>      </StrumentiFinanziari>    </ClassificationData>    <DescriptiveMetadata>      <IndustrialSectors/>      <DocPeople/>      <Category/>      <GeographicalPlaces>Asia</GeographicalPlaces>      <GeographicalPlaces>Sud_est_asiatico</GeographicalPlaces>      <GeographicalPlaces>America_del_Nord</GeographicalPlaces>      <GeographicalPlaces>Stati_Uniti_d_America</GeographicalPlaces>      <GeographicalPlaces>Cina</GeographicalPlaces>      <DocCompanies>HSBC_HOLDINGS</DocCompanies>      <Concept>contenimento</Concept>      <Concept>data_center</Concept>      <Concept>chip</Concept>      <Concept>potenza_di_calcolo</Concept>      <Concept>sfida</Concept>      <Concept>dazio</Concept>      <Concept>impresa</Concept>      <Concept>produttore</Concept>      <Concept>obiettivo</Concept>    </DescriptiveMetadata>  <DateTimeSent>20261127113459</DateTimeSent>
+</Metadata>
+</dbMetadata>
+</doc>

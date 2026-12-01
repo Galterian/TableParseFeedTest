@@ -1,0 +1,235 @@
+<?xml version="1.0" encoding="utf-8"?>
+<newsMessage xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://iptc.org/std/nar/2006-10-01/ https://www.iptc.org/std/NewsML-G2/2.24/specification/NewsML-G2_2.24-spec-All-Power.xsd" xmlns="http://iptc.org/std/nar/2006-10-01/">
+	<header>
+		<sent>2026-11-27T11:03:17.38Z</sent>
+		<sender qcode="PBLorg:62840">PubT</sender>
+		<transmitId>urn:newsml:publicnow.com:20261127-217</transmitId>
+		<destination qcode="PBLdist:217" />
+	</header>
+	<itemSet>
+		<newsItem standard="NewsML-G2" standardversion="2.24" conformance="power" guid="urn:newsml:publicnow.com:20261127:136480028" xml:lang="en">
+			<catalogRef href="http://www.iptc.org/std/catalog/catalog.IPTC-G2-Standards_3.xml" />
+			<rightsInfo>
+				<copyrightHolder qcode="PBLorg:63210" literal="Naturenergie Holding AG" />
+				<copyrightNotice xml:lang="en">(C) Copyright 2026 - Naturenergie Holding AG</copyrightNotice>
+			</rightsInfo>
+			<itemMeta>
+				<itemClass qcode="icls:text" />
+				<provider qcode="PBLorg:62840" />
+				<versionCreated>2026-11-27T11:03:17.38Z</versionCreated>
+				<firstCreated>2026-11-27T11:03:17.38Z</firstCreated>
+				<pubStatus qcode="stat:usable" />
+				<fileName>npbl_nml_20261127_01_136480028_217.xml</fileName>
+				<incomingFeedId qcode="PBLfeedId:CFD000042239012" role="feedIdRole:provFeedId" />
+			</itemMeta>
+			<contentMeta>
+				<contentCreated>2026-11-27T00:00:00.0000000Z</contentCreated>
+				<located>
+					<name>Switzerland</name>
+				</located>
+				<infoSource qcode="PBLorg:63210" role="cRole:source" />
+				<creator qcode="PBLorg:63210" role="cRole:source" />
+				<contributor qcode="PBLorg:62840" role="cRole:enhancer" />
+				<altId type="idType:TPCID">136480028</altId>
+				<language tag="de" />
+				<headline>Naturenergie Holding AG - Gemeinsam für den Wald: naturenergie netze setzt Baumpflanzaktion fort</headline>
+				<creditline>Naturenergie Holding AG published this content on November 27, 2026, and is solely responsible for the information contained herein. Distributed via Public Technologies (PUBT), unedited and unaltered, on November 27, 2026 at 11:03 UTC.</creditline>
+				<description role="descRole:caption">Naturenergie Holding AG:teilentweetmitteilenteilenteilen • Mitarbeitende und Schulklasse pflanzen gemeinsam in Mühlhausen-Ehingen • Aktion geht nach erfolgreichem Auftakt 2025 in die zweite Runde Mühlhausen-Ehingen, 27. November 2026. Gemeinsam anpacken für die Biodiversität vor Ort: Mitarbeitende von naturenergie netze haben an zwei Tagen in Mühlhausen-Ehingen gemeinsam mit Schülern der [...]</description>
+				<subject qcode="subj:04000000" />
+				<subject qcode="subj:04008026" />
+				<subject qcode="subj:04016000" />
+				<subject qcode="subj:08000000" />
+				<subject qcode="PBLptg:GTG000008" />
+				<subject qcode="PBLptg:GTG000018" />
+				<subject qcode="PBLptg:GTG000023" />
+				<subject qcode="PBLptg:GTG000067" />
+				<subject qcode="PBLptg:GTG004" />
+				<subject qcode="PBLptg:GTG004048" />
+				<subject qcode="PBLptg:GTG004120" />
+				<subject qcode="PBLptg:GTG004220" />
+				<subject qcode="PBLptg:NTG000100" />
+				<subject qcode="PBLptg:NTG000102" />
+				<subject qcode="PBLptg:NTG000243" />
+				<subject qcode="PBLptg:NTG000374" />
+				<subject qcode="PBLptg:NTG000697" />
+				<subject qcode="PBLptg:NTG001020" />
+				<subject qcode="PBLptg:NTG001021" />
+				<subject qcode="PBLptg:NTG001087" />
+				<subject qcode="PBLptg:NTG001158" />
+				<subject qcode="PBLptg:NTG001300" />
+				<subject qcode="PBLptg:NTG001318" />
+				<subject qcode="PBLptg:NTG001359" />
+				<subject qcode="PBLptg:NTG001477" />
+				<subject qcode="PBLptg:NTG002024" />
+				<subject qcode="PBLptg:NTG002188" />
+				<subject qcode="PBLptg:NTG002210" />
+				<subject qcode="PBLptg:NTG002671" />
+				<subject qcode="PBLptg:NTG005000" />
+				<subject qcode="PBLptg:NTG010110" />
+				<subject qcode="PBLptg:NTG049000" />
+				<subject qcode="PBLptg:NTG101030" />
+				<subject qcode="PBLptg:NTG102011" />
+				<subject qcode="PBLptg:NTG102100" />
+				<subject qcode="PBLptg:NTG102102" />
+				<subject qcode="PBLptg:NTG102200" />
+				<subject qcode="PBLptg:NTG102205" />
+				<subject qcode="PBLptg:NTG102301" />
+				<subject qcode="PBLptg:NTG102300" />
+				<subject qcode="PBLptg:NTG060000" />
+				<subject qcode="PBLsch:THE003040220" />
+				<subject qcode="PBLsch:THE003040080" />
+				<subject qcode="PBLsch:THE003020020" />
+				<subject qcode="PBLsch:THE003030" />
+				<subject qcode="PBLsco:GEO004048" />
+				<subject qcode="PBLsgr:AZN001015" />
+				<subject qcode="PBLsgr:AZN001015002" />
+				<subject qcode="PBLsgr:AZN001015007" />
+				<subject qcode="PBLsgr:AZN001015009" />
+				<subject qcode="PBLsgr:AZN001015029" />
+				<subject qcode="PBLsgr:AZN001015032" />
+				<subject qcode="PBLsgr:AZN001015033" />
+				<subject qcode="PBLsgr:AZN001015058" />
+				<subject qcode="PBLsgr:AZN001015111" />
+				<subject qcode="PBLsgr:AZN001015181" />
+				<subject qcode="PBLsgr:AZN001004010" />
+				<subject qcode="PBLsgr:AZN001015190010050" />
+				<subject qcode="PBLsgr:AZN001015190010060" />
+				<subject qcode="PBLsgr:AZN001015190010040" />
+				<subject qcode="PBLsgr:AZN001015550" />
+				<subject qcode="PBLsgr:AZN001015590" />
+				<subject qcode="PBLsgr:AZN001015940" />
+				<subject qcode="PBLsgr:AZN001015950" />
+				<subject qcode="PBLspl:GEO004048" />
+				<subject qcode="PBLspl:GEO000023" />
+				<subject qcode="PBLspl:GEO000008" />
+				<subject qcode="PBLspl:GEO000018" />
+				<subject qcode="PBLspl:GEO000067" />
+				<subject qcode="PBLspl:GEO004220" />
+				<subject qcode="PBLspl:GEO004135" />
+				<subject qcode="PBLspl:GEO004240" />
+			</contentMeta>
+			<assert qcode="PBLorg:62840" uri="http://www.publicnow.com/">
+				<name>Public Technologies (PUBT)</name>
+				<type qcode="cptType:8" />
+			</assert>
+			<assert qcode="PBLorg:63210" uri="http://www.naturenergie-holding.ch">
+				<name>Naturenergie Holding AG</name>
+				<organisationDetails>
+					<hasInstrument symbol="0QOH" symbolsrc="symSrc:PBL" market="mic:XLON" marketlabel="London Stock Exchange (LSE)" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="KWK3" symbolsrc="symSrc:PBL" market="mic:XFRA" marketlabel="Frankfurt Stock Exchange" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="NEAG" symbolsrc="symSrc:PBL" market="mic:XSWX" marketlabel="SIX Swiss Exchange" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="1" />
+					<hasInstrument symbol="KWK3" symbolsrc="symSrc:PBL" market="mic:XMUN" marketlabel="Munich Stock Exchange" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="KWK3" symbolsrc="symSrc:PBL" market="mic:XSTU" marketlabel="Stuttgart Stock Exchange" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="ENGDF" symbolsrc="symSrc:PBL" market="mic:OTCM" marketlabel="OTC Markets" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="NEAGz" symbolsrc="symSrc:PBL" market="mic:TRQX" marketlabel="Turquoise" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="CH0039651184" symbolsrc="symSrc:PBL" market="ISIN" marketlabel="ISIN" marketlabelsrc="mktLblSrc:PBL" type="symType:ISIN" rank="0" />
+					<hasInstrument symbol="KWK3" symbolsrc="symSrc:PBL" market="mic:XBRN" marketlabel="BX Swiss" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="KWK3" symbolsrc="symSrc:PBL" market="mic:XGAT" marketlabel="Tradegate BSX" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="NEAGz" symbolsrc="symSrc:PBL" market="mic:BATE" marketlabel="Cboe BXE Europe" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="NEAGz" symbolsrc="symSrc:PBL" market="mic:CHIX" marketlabel="Cboe CXE Europe" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="NEAGz" symbolsrc="symSrc:PBL" market="mic:BOTC" marketlabel="Cboe Off Exchange" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="NEAGz" symbolsrc="symSrc:PBL" market="mic:AQXE" marketlabel="Aquis Exchange" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="NEAGz" symbolsrc="symSrc:PBL" market="mic:SGMX" marketlabel="SIGMA X MTF" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="529900B5RUD2Z4UYFD31" symbolsrc="symSrc:PBL" market="LEI" marketlabel="Legal Entity Identifier (LEI)" marketlabelsrc="mktLblSrc:PBL" type="symType:Custom" rank="0" />
+				</organisationDetails>
+				<type qcode="cptType:8" />
+				<sameAs qcode="P:4295890689" uri="https://permid.org/1-4295890689" />
+			</assert>
+			<contentSet>
+				<inlineXML contenttype="application/xhtml+html">
+					<html xmlns="http://www.w3.org/1999/xhtml">
+  <head>
+    <meta name="generator" content="HTML Tidy, see www.w3.org" />
+    <meta charset="utf-8" />
+    <title>
+      Gemeinsam für den Wald: naturenergie netze setzt Baumpflanzaktion fort
+    </title>
+  </head>
+  <body>
+    <div dir="auto">
+      <div>
+        <span><a href="https://www.facebook.com/sharer.php?u=https://www.naturenergie-holding.ch/presse-detail/seite?tx_news_pi1%5Bnews%5D=3082&amp;cHash=ddaf0846929d67d37e98de120d2e06a1">teilen</a></span><span><a href="https://twitter.com/share?url=https://www.naturenergie-holding.ch/presse-detail/seite?tx_news_pi1%5Bnews%5D=3082&amp;cHash=ddaf0846929d67d37e98de120d2e06a1">tweet</a></span><span><a href="https://www.linkedin.com/shareArticle?url=https://www.naturenergie-holding.ch/presse-detail/seite?tx_news_pi1%5Bnews%5D=3082&amp;cHash=ddaf0846929d67d37e98de120d2e06a1">mitteilen</a></span><span><a href="https://www.xing.com/spi/shares/new?url=https://www.naturenergie-holding.ch/presse-detail/seite?tx_news_pi1%5Bnews%5D=3082&amp;cHash=ddaf0846929d67d37e98de120d2e06a1">teilen</a></span><span><a href="https://wa.me/?text=https://www.naturenergie-holding.ch/presse-detail/seite?tx_news_pi1%5Bnews%5D=3082&amp;cHash=ddaf0846929d67d37e98de120d2e06a1">teilen</a></span>
+      </div>
+      <div>
+        <h4>
+          Gemeinsam für den Wald: naturenergie netze setzt Baumpflanzaktion fort
+        </h4>
+      </div>
+      <div>
+        <p dir="auto">
+          • Mitarbeitende und Schulklasse pflanzen gemeinsam in Mühlhausen-Ehingen<br />
+           • Aktion geht nach erfolgreichem Auftakt 2025 in die zweite Runde
+        </p>
+      </div>
+      <div>
+        <p dir="auto">
+          <strong>Mühlhausen-Ehingen, 27. November 2026.</strong> Gemeinsam anpacken für die Biodiversität vor Ort: Mitarbeitende von naturenergie netze haben an zwei Tagen in Mühlhausen-Ehingen gemeinsam mit Schülern der Grundschule Mühlhausen-Ehingen insgesamt 1.000 junge Bäume gepflanzt. Damit setzte der Netzbetreiber seine im vergangenen Jahr gestartete Baumpflanzaktion fort.
+        </p>
+        <p dir="auto">
+          Am zweiten Pflanztag beteiligten sich 23 Schülerinnen und Schüler an der Pflanzung. Gemeinsam mit 22 Mitarbeitenden und 7 Auszubildenden von naturenergie netze brachten sie an den beiden Tagen auf einer Fläche von einem Hektar zahlreiche Douglasien, Schwarznuss-, Spitzahorn- sowie Kirschbäume und Roteichen in den Boden. Die Baumarten wurden vom lokalen Revierleiter Werner Hornstein aufgrund ihrer Anpassung und Flexibilität gegenüber Trockenheit ausgewählt.
+        </p>
+        <p dir="auto">
+          "Es war schön zu sehen, wie viele Menschen gemeinsam mit angepackt haben. Mit der Pflanzaktion möchten wir Biodiversität vor Ort konkret unterstützen und gleichzeitig junge Menschen für die Natur in ihrer Region sensibilisieren", sagt Mareike Noé, Energie- und Umweltmanagement naturenergie netze.
+        </p>
+        <p dir="auto">
+          Bereits 2025 hatten 27 Mitarbeitende und sechs Auszubildende von naturenergie netze gemeinsam mit einer örtlichen Schule in Herrischried 1.025 Bäume gepflanzt. Die Aktion wurde nun in Mühlhausen-Ehingen fortgeführt.
+        </p>
+        <p dir="auto">
+          Die Baumpflanzaktion ist Teil des Umweltmanagements von naturenergie netze. Im Mittelpunkt stehen konkrete Maßnahmen zur Förderung der Biodiversität. Gleichzeitig bringt die Aktion Mitarbeitende, Schüler sowie Akteure vor Ort zusammen.
+        </p>
+        <p dir="auto">
+          <a href="https://www.naturenergie-holding.ch/fileadmin/energiedienst/bilder/Presse/PM_2026/nen_Baumpflanz_1.jpg">Bild 1</a> / <a href="https://www.naturenergie-holding.ch/fileadmin/energiedienst/bilder/Presse/PM_2026/nen_Baumpflanz_2.jpg">Bild 2</a> / <a href="https://www.naturenergie-holding.ch/fileadmin/energiedienst/bilder/Presse/PM_2026/nen_Baumpflanz_3.jpg">Bild 3</a> / <a href="https://www.naturenergie-holding.ch/fileadmin/energiedienst/bilder/Presse/PM_2026/nen_Baumpflanz_4.jpg">Bild 4</a>: Gemeinsam für den Wald: Eine Klasse der Grundschule Mühlhausen-Ehingen sowie Mitarbeitende und Auszubildende von naturenergie netze pflanzen an zwei Tagen junge Bäume. Die Pflanzaktion unterstützt die Biodiversität vor Ort. Bilder: naturenergie netze GmbH
+        </p>
+        <p dir="auto">
+          <strong>Unternehmensinformation</strong><br />
+           Die naturenergie netze GmbH betreibt, modernisiert und erweitert Stromverteilnetze in Südbaden. Sie sorgt für eine zuverlässige Stromversorgung und entwickelt die Netzinfrastruktur kontinuierlich weiter.  Als Partner von Kommunen unterstützt das Unternehmen zudem bei Infrastrukturdienstleistungen wie der Wasserversorgung und der Straßenbeleuchtung. Die naturenergie netze GmbH gehört zur deutsch-schweizerischen naturenergie-Gruppe. <a href="http://www.naturenergie-netze.de/">www.naturenergie-netze.de</a> 
+        </p>
+      </div>
+      <div>
+        <div>
+          <p dir="auto">
+            <strong>Pressekontakt</strong><br />
+             Alexandra Edlinger<br />
+             Corporate Communication<br />
+             Tel.: +49 7763/81-2664<br />
+             Fax: +49 7763/81-2701<br />
+             <a href="https://www.naturenergie-holding.ch/presse-detail/news/#">alexandra.edlinger@</a><a href="https://www.naturenergie-holding.ch/presse-detail/news/#">naturenergie.ch</a>
+          </p>
+        </div>
+        <div>
+          <span><a href="https://www.facebook.com/sharer.php?u=https://www.naturenergie-holding.ch/presse-detail/seite?tx_news_pi1%5Bnews%5D=3082&amp;cHash=ddaf0846929d67d37e98de120d2e06a1">teilen</a></span><span><a href="https://twitter.com/share?url=https://www.naturenergie-holding.ch/presse-detail/seite?tx_news_pi1%5Bnews%5D=3082&amp;cHash=ddaf0846929d67d37e98de120d2e06a1">tweet</a></span><span><a href="https://www.linkedin.com/shareArticle?url=https://www.naturenergie-holding.ch/presse-detail/seite?tx_news_pi1%5Bnews%5D=3082&amp;cHash=ddaf0846929d67d37e98de120d2e06a1">mitteilen</a></span><span><a href="https://www.xing.com/spi/shares/new?url=https://www.naturenergie-holding.ch/presse-detail/seite?tx_news_pi1%5Bnews%5D=3082&amp;cHash=ddaf0846929d67d37e98de120d2e06a1">teilen</a></span><span><a href="https://wa.me/?text=https://www.naturenergie-holding.ch/presse-detail/seite?tx_news_pi1%5Bnews%5D=3082&amp;cHash=ddaf0846929d67d37e98de120d2e06a1">teilen</a></span>
+        </div>
+      </div>
+    </div>
+    <div id="public_attachments">
+      <p>
+        <strong>Attachments</strong>
+      </p>
+      <ul>
+        <li>
+          <a target="_blank" href="https://www.naturenergie-holding.ch/presse-detail/news/3082-gemeinsam-fuer-den-wald-naturenergie-netze-setzt-baumpflanzaktion-fort" alt="https://www.naturenergie-holding.ch/presse-detail/news/3082-gemeinsam-fuer-den-wald-naturenergie-netze-setzt-baumpflanzaktion-fort">Original document</a>
+        </li>
+        <li>
+          <a target="_blank" href="https://www.publicnow.com/view/A2FE359C6B71338CEBB10242880DE0312D6D1D51" alt="https://www.publicnow.com/view/A2FE359C6B71338CEBB10242880DE0312D6D1D51">Permalink</a>
+        </li>
+      </ul>
+    </div>
+    <div id="public_disclaimer">
+      <p>
+        <strong>Disclaimer</strong>
+      </p>
+      <p id="disclaimer_value">
+        Naturenergie Holding AG published this content on <strong>November 27, 2026</strong>, and is solely responsible for the information contained herein. Distributed via <a href="https://www.publicnow.com" target="_blank">Public Technologies (PUBT)</a>, unedited and unaltered, on <strong>November 27, 2026</strong> at <strong>11:03 UTC</strong>.
+      </p>
+    </div>
+  </body>
+</html>
+				</inlineXML>
+				<remoteContent href="https://www.naturenergie-holding.ch/presse-detail/news/3082-gemeinsam-fuer-den-wald-naturenergie-netze-setzt-baumpflanzaktion-fort" contenttype="text/html">
+					<altLoc type="locType:http" role="locRole:permalink">https://www.publicnow.com/view/A2FE359C6B71338CEBB10242880DE0312D6D1D51</altLoc>
+					<remoteContentExtProperty qcode="PBLorg:63210" rel="extCptRel:wasProvidedBy" />
+				</remoteContent>
+			</contentSet>
+		</newsItem>
+	</itemSet>
+</newsMessage>

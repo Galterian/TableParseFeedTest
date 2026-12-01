@@ -1,0 +1,188 @@
+<?xml version="1.0" encoding="utf-8"?>
+<newsItem xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:sens="http://JSE/Schemas/SENS/NewsML/Extensions/" xmlns="http://iptc.org/std/nar/2006-10-01/" guid="urn:newsml:jse.co.za:2026-11-27:SENS:S607486:ITNI" version="1" standard="NewsML-G2" standardversion="2.9" conformance="power" xml:lang="en">
+    <catalogRef href="http://www.jse.co.za/is/sens/newsml/catalog/JSE_NewsML_Catalog_1.xml" />
+    <catalogRef href="http://www.iptc.org/std/catalog/catalog.IPTC-G2-Standards_17.xml" />
+    <rightsInfo>
+        <usageTerms>Produced by the JSE SENS Department. The SENS service is an information dissemination service administered by the JSE Limited ('JSE'). 
+The JSE does not, whether expressly, tacitly or implicitly, represent, warrant or in any way guarantee the truth, accuracy or completeness of
+the information published on SENS. The JSE, their officers, employees and agents accept no liability for (or in respect of) any direct, 
+indirect, incidental or consequential loss or damage of any kind or nature, howsoever arising, from the use of SENS or the use of, or reliance on,
+information disseminated through SENS.</usageTerms>
+    </rightsInfo>
+    <itemMeta>
+        <itemClass qcode="ninat:composite" />
+        <provider literal="JSE Ltd" />
+        <versionCreated>2026-11-27T11:28:00.230Z</versionCreated>
+        <firstCreated>2026-11-27T11:28:00.230Z</firstCreated>
+        <embargoed>2026-11-27T11:28:00.000Z</embargoed>
+        <pubStatus qcode="stat:usable" />
+        <fileName>SENS_20261127_S607486_ITNI.XML</fileName>
+        <generator versioninfo="1.0.0.0">JSE.IS.Sens.NewsML</generator>
+        <service qcode="SrvTyp:SENS" />
+    </itemMeta>
+    <contentMeta>
+        <urgency>4</urgency>
+        <contentCreated>2026-11-27T11:17:30.282Z</contentCreated>
+        <located literal="Johannesburg" />
+        <infoSource qcode="OrgId:4280" />
+        <creator qcode="OrgId:4280" />
+        <audience qcode="PrdCde:ITNI" />
+        <altId type="AltIdTyp:AnnNo">202611270055A</altId>
+        <altId type="AltIdTyp:AnnRefNo">S607486</altId>
+        <language tag="en" />
+        <genre qcode="RelTyp:101" />
+        <headline>New Financial Instrument Listing Announcement - “SRN016”</headline>
+        <subject qcode="AnnTyp:156">
+            <name>New Listing (Board/ Instrument)</name>
+            <narrower qcode="AnnSubTyp:246">
+                <name>Other products</name>
+            </narrower>
+        </subject>
+        <subject qcode="AnnTyp:230">
+            <name>Debt Instrument</name>
+            <narrower qcode="AnnSubTyp:293">
+                <name>Full redemption</name>
+            </narrower>
+        </subject>
+        <subject qcode="OrgId:4280" />
+        <subject qcode="InsNumCde:130688" />
+        <sens:AnnouncementRegulatoryCode qcode="AnnRegCde:N" />
+        <sens:PriceSensitivityIndicator qcode="PrcSenInd:N" />
+    </contentMeta>
+    <assert qcode="OrgId:4280">
+        <related rel="RelNat:hasRelSeq" literal="1" />
+        <related rel="RelNat:hasRole" qcode="AnnRol:ISSP" />
+        <related rel="RelNat:hasRoleOn" qcode="MIC:XJSE" />
+        <related rel="RelNat:isRegisteredIn" qcode="iso3166-1a2:ZA" />
+        <sameAs qcode="OrgAlphaCde:SCIBP" />
+        <name role="nrol:short">STDBSA</name>
+        <name role="nrol:full">THE STANDARD BANK OF SOUTH AFRICA LIMITED</name>
+    </assert>
+    <assert qcode="InsNumCde:130688">
+        <related rel="RelNat:hasRelSeq" literal="1" />
+        <related rel="RelNat:isIssuedBy" qcode="OrgId:4280" />
+        <related rel="RelNat:isIssuedIn" qcode="iso3166-1a2:ZA" />
+        <related rel="RelNat:hasListingType" qcode="LstTyp:Primary" />
+        <related rel="RelNat:isListedOn" qcode="MIC:XJSE" />
+        <related rel="RelNat:isListedOn" qcode="MktTyp:EM" />
+        <related rel="RelNat:isListedOn" qcode="BrdTyp:Main" />
+        <related rel="RelNat:hasSubSector" qcode="ICBSubSec:0000A151" />
+        <sameAs qcode="isin:ZAE000373031" />
+        <sameAs qcode="TIDM:null" />
+        <sameAs qcode="InsAlphaCde:SRN016" />
+        <name role="nrol:short">SRN016</name>
+        <name role="nrol:full">Standard Retail Note 016</name>
+    </assert>
+    <contentSet>
+        <remoteContent contenttype="application/pdf" size="70064" href="file/jse/regulatory/news/standard/pdf/2026/202611/20261127/v1/S607486/S607486-Announcement.pdf" />
+        <inlineData contenttype="text/plain" xml:space="preserve">New Financial Instrument Listing Announcement - “SRN016”
+
+The Standard Bank of South Africa Limited
+New Financial Instrument Listing Announcement - “SRN016”
+
+Stock Code: SRN016
+ISIN Code: ZAE000373031
+
+The JSE Limited has granted a listing to The Standard Bank of
+South Africa Limited – SRN016 Equity Index Linked Notes due -
+04 December 2031- sponsored by The Standard Bank of South Africa
+Limited (“the Issuer”) under its Structured Note Programme (“the
+Programme”) dated 20 December 2024 which can be found on the
+Issuer’s website.
+
+Authorised Programme size           ZAR150,000,000,000
+
+Total notes issued                  ZAR138,234,276,830.82
+(including current issue)
+
+Full Note details are as follows:
+
+Issue Date:                         30 November 2026
+
+Nominal Issued:                     ZAR116,704,000
+
+Redemption Basis:                   Equity Index Linked
+
+Issue Price:                        100 000 ZA cents per Note
+
+Number of Notes:                    116,704
+
+Declaration Dates:                  12 November 2031, and if
+                                    such day is not an Exchange
+                                    Business Day, the Exchange
+                                    Business   Day   immediately
+                                    preceding that day.
+
+Final Index Level Determination
+Date:                               24 November 2031, subject to
+                                    adjustment   in   accordance
+                                    with the provisions of this
+                                    Pricing Supplement and the
+                                    Equity    Terms.    If   the
+                                    scheduled Final Index Level
+                                    Determination     Date    is
+                                    adjusted, such adjusted date
+                                    will be the actual Final
+                                    Index Level Determination
+                                    Date for purposes of this
+                                    Pricing Supplement.
+Finalisation Date at 13:00 pm:      26 November 2031, and if
+                                    such day is not an Exchange
+                                    Business Day, the Exchange
+                                    Business   Day   immediately
+                                    preceding that day.
+Last Date to Trade:
+                                    26 November 2031, and if
+                                    such day is not an Exchange
+                                    Business Day, the Exchange
+                                    Business   Day   immediately
+                                    preceding that day.
+
+
+Suspension Date:                    27 November 2031, and if
+                                    such day is not an Exchange
+                                    Business Day, the Exchange
+                                    Business   Day   immediately
+                                    preceding that day.
+
+Record Date:                        01 December 2031, and if
+                                    such day is not an Exchange
+                                    Business Day, the Exchange
+                                    Business   Day   immediately
+                                    preceding that day.
+
+Maturity/Delivery Date:             04 December 2031, and if
+                                    such day is not an Exchange
+                                    Business Day, the Exchange
+                                    Business   Day   immediately
+                                    preceding that day.
+
+De-Listing Date:                    05 December 2031
+
+Business Day Convention:            Preceding Business Day
+
+Placement Agent:                    The Standard Bank of South
+                                    Africa Limited
+
+
+Additional Terms and Conditions: Investors must read the
+Pricing Supplement for full details of the specific terms and
+conditions applicable to this specific Note issuance.
+
+Notes will be deposited in the Central Securities Depository
+(“CSD”) and settlement will take place electronically in terms
+of JSE Rules.
+
+Dated: 27 November 2026
+Sponsor – The Standard Bank of South Africa Limited
+For further information on the Notes issued please contact:
+Exchange Traded Funds              SBSA (Sponsor)
+Email: ExchangeTradedFunds@standardbank.co.za
+Date: 27/11/2026 01:28:00
+Produced by the JSE SENS Department. The SENS service is an information dissemination service administered by the JSE Limited ('JSE'). 
+The JSE does not, whether expressly, tacitly or implicitly, represent, warrant or in any way guarantee the truth, accuracy or completeness of
+the information published on SENS. The JSE, their officers, employees and agents accept no liability for (or in respect of) any direct, 
+indirect, incidental or consequential loss or damage of any kind or nature, howsoever arising, from the use of SENS or the use of, or reliance on,
+information disseminated through SENS.</inlineData>
+    </contentSet>
+</newsItem>

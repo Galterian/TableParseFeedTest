@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="utf-8"?>
+<NewsML Version="1.2">
+  <Catalog Href="http://www.prnewswire.com/newsml/catalog.xml" />
+  <NewsEnvelope>
+    <TransmissionId>202607190030PR_NEWS_USPR_____DA06952</TransmissionId>
+    <SentFrom>
+      <Party FormalName="PR Newswire" />
+    </SentFrom>
+    <DateAndTime>20260719T021800-0400</DateAndTime>
+    <NewsProduct FormalName="Public" Scheme="Routing" />
+    <Priority FormalName="4" />
+  </NewsEnvelope>
+  <NewsItem xml:lang="en-US">
+    <Identification>
+      <NewsIdentifier>
+        <ProviderId>prnewswire.com</ProviderId>
+        <DateId>20260719</DateId>
+        <NewsItemId>DA06952</NewsItemId>
+        <RevisionId PreviousRevision="0" Update="N">1</RevisionId>
+        <PublicIdentifier>urn:newsml:prnewswire.com:20260719:DA06952:1</PublicIdentifier>
+      </NewsIdentifier>
+    </Identification>
+    <NewsManagement>
+      <NewsItemType FormalName="Press Release" />
+      <FirstCreated>20260719T021800-0400</FirstCreated>
+      <ThisRevisionCreated>20260719T021800-0400</ThisRevisionCreated>
+      <Status FormalName="Usable" />
+    </NewsManagement>
+    <NewsComponent Essential="yes" EquivalentsList="yes">
+      <Role FormalName="Main" />
+      <BasisForChoice>MimeType/@FormalName</BasisForChoice>
+      <NewsLines>
+        <HeadLine>Singtel Receives Four Frost &amp; Sullivan 2026 Recognitions for Leadership in Enterprise Connectivity, Cybersecurity, and Digital Transformation</HeadLine>
+        <DateLine>SAN ANTONIO, July 19, 2026</DateLine>
+        <SlugLine>FROST&amp;SULLIVAN-Awards</SlugLine>
+      </NewsLines>
+      <AdministrativeMetadata>
+        <FileName>202607190030PR_NEWS_USPR_____DA06952.xml</FileName>
+        <Provider>
+          <Party FormalName="PR Newswire" />
+        </Provider>
+        <Creator>
+          <Party FormalName="Name">
+            <Property FormalName="Name" Value="Frost &amp; Sullivan" />
+          </Party>
+          <Contribution FormalName="Supplier" />
+        </Creator>
+        <Contributor>
+          <Party FormalName="Name">
+            <Property FormalName="Name" Value="PR" />
+          </Party>
+          <Contribution FormalName="Editor" />
+        </Contributor>
+        <Property FormalName="Source" Value="Frost &amp; Sullivan" />
+      </AdministrativeMetadata>
+      <DescriptiveMetadata>
+        <Language FormalName="en-US" />
+        <Genre FormalName="Press Release" />
+        <SubjectCode>
+          <Subject FormalName="TCS" Scheme="IndustryCode" />
+        </SubjectCode>
+        <SubjectCode>
+          <Subject FormalName="CPR" Scheme="IndustryCode" />
+        </SubjectCode>
+        <SubjectCode>
+          <Subject FormalName="ITE" Scheme="IndustryCode" />
+        </SubjectCode>
+        <SubjectCode>
+          <Subject FormalName="HTS" Scheme="IndustryCode" />
+        </SubjectCode>
+        <SubjectCode>
+          <Subject FormalName="TLS" Scheme="IndustryCode" />
+        </SubjectCode>
+        <SubjectCode>
+          <Subject FormalName="IOT" Scheme="IndustryCode" />
+        </SubjectCode>
+        <SubjectCode>
+          <Subject FormalName="AFI" Scheme="IndustryCode" />
+        </SubjectCode>
+        <SubjectCode>
+          <Subject FormalName="AWD" Scheme="SubjectCode" />
+        </SubjectCode>
+        <Property FormalName="CompanyName" Value="Frost &amp; Sullivan" />
+        <Property FormalName="GeographyCode" Value="Texas" />
+        <Property FormalName="GeographyCode" Value="Singapore" />
+        <Property FormalName="GeographyCode" Value="California" />
+      </DescriptiveMetadata>
+      <ContentItem>
+        <MimeType FormalName="application/xhtml+xml" />
+        <DataContent>
+          <html xmlns:xn="http://www.xmlnews.org/ns/" xmlns="http://www.w3.org/1999/xhtml">
+            <head>
+              <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+              <title>Singtel Receives Four Frost &amp; Sullivan 2026 Recognitions for Leadership in Enterprise Connectivity, Cybersecurity, and Digital Transformation</title>
+              <style type="text/css">
+/* Style Definitions */
+span.prnews_span
+{
+font-size:8pt;
+font-family:"Arial";
+color:black;
+}
+a.prnews_a
+{
+color:blue;
+}
+li.prnews_li
+{
+font-size:8pt;
+font-family:"Arial";
+color:black;
+}
+p.prnews_p
+{
+font-size:0.62em;
+font-family:"Arial";
+color:black;
+margin:0in;
+}
+
+</style>
+            </head>
+            <body>
+              <div class="xn-newslines">
+                <h1 class="xn-hedline">Singtel Receives Four Frost &amp; Sullivan 2026 Recognitions for Leadership in Enterprise Connectivity, Cybersecurity, and Digital Transformation</h1>
+                <p class="xn-distributor">PR Newswire</p>
+                <p class="xn-dateline">SAN ANTONIO, July 19, 2026</p>
+              </div>
+              <div class="xn-content">
+<p>The recognitions highlight Singtel's leadership in secure connectivity, network transformation, IoT innovation, and cybersecurity, delivering customer value through intelligent digital infrastructure and AI-enabled enterprise services.</p><p><span class="legendSpanClass">SAN ANTONIO</span>, <span class="legendSpanClass">July 19, 2026</span> /PRNewswire/ -- <a href="https://edge.prnewswire.com/c/link/?t=0&amp;l=en&amp;o=4733900-1&amp;h=1853654639&amp;u=https%3A%2F%2Fwww.frost.com%2F&amp;a=Frost+%26+Sullivan" target="_blank" rel="nofollow">Frost &amp; Sullivan</a> is pleased to honor <a href="https://edge.prnewswire.com/c/link/?t=0&amp;l=en&amp;o=4733900-1&amp;h=2846948261&amp;u=http%3A%2F%2Fwww.singtel.com%2F&amp;a=Singtel" target="_blank" rel="nofollow">Singtel</a> with the 2026 Southeast Asia IoT Connectivity Service Provider Company of the Year, 2026 Singapore Network Transformation Customer Value Leadership, 2026 Singapore Cybersecurity Services Company of the Year, and 2026 Singapore SD-WAN and SASE Service Provider Company of the Year recognitions. These acknowledgements reflect Singtel's outstanding achievements in delivering secure, intelligent, and scalable digital infrastructure that enables enterprises to modernize operations, simplify complexity, and accelerate digital transformation across Singapore and Southeast Asia. They underscore the company's consistent leadership in strategy execution, customer value creation, and innovation across enterprise connectivity, cybersecurity, software-defined networking, and IoT connectivity services.</p>
+<p>Frost &amp; Sullivan evaluates companies through a rigorous benchmarking process across two core dimensions: strategy effectiveness and strategy execution. Singtel excelled in both, demonstrating its ability to anticipate evolving enterprise requirements while consistently translating long-term vision into measurable customer outcomes. Through platforms such as Singtel CUBΣ (CUBE) and its multidomestic IoT connectivity architecture, the company continues to unify networking, cybersecurity, automation, and AI-driven intelligence into integrated solutions that address the growing complexity of hybrid, multicloud, and connected environments. "Singtel has established itself as a benchmark for enterprise digital infrastructure by converging connectivity, cybersecurity, network intelligence, and IoT orchestration into a unified, customer-centric ecosystem. Its disciplined execution, platform-led innovation, and commitment to simplifying complex enterprise environments continue to strengthen operational resilience and deliver sustained value for organizations across the region," said Kenny Yeo, Director at Frost &amp; Sullivan.</p><p>Guided by a long-term strategy focused on digital innovation, intelligent infrastructure, and customer-centric transformation, Singtel has moved well-beyond traditional telecommunications to a trusted technology partner for enterprises navigating increasingly connected and data-driven environments. Its strategic investments in AI-enabled operations, cloud-native platforms, secure connectivity, and ecosystem partnerships enable organizations to modernize critical infrastructure while maintaining the flexibility to support future business growth.</p><p>The company's strategic agility and sustained investment in integrated digital platforms have enabled it to scale innovative services across local, regional, and global enterprise environments. Innovation remains central to Singtel's approach through solutions including the CUBΣ connected intelligence platform, multidomestic IoT connectivity powered by eSIM orchestration, managed cybersecurity services, AI-driven network automation, and network-as-a-service capabilities. These solutions simplify network and security management, strengthen cyber resilience, improve operational visibility, and provide enterprises with scalable, secure, and high-performing connectivity across cloud, edge, IoT, and hybrid infrastructures.</p><p>By streamlining service delivery through intelligent automation, centralized orchestration, proactive monitoring, and flexible managed and co-managed service models, Singtel continues to help organizations reduce operational complexity while improving service reliability and business agility. Its ability to integrate best-of-breed technologies in a unified operational framework, combined with strong regional network ownership and localized expertise, enables customers to confidently scale digital initiatives while maintaining security, governance, and operational excellence.</p><p>Frost &amp; Sullivan commends Singtel for setting a high standard in competitive strategy, execution, and customer value across multiple technology domains. By combining intelligent networking, secure digital infrastructure, AI-enabled operations, and cross-border IoT capabilities in an integrated platform strategy, the company is shaping the future of enterprise connectivity while helping organizations build resilient, future-ready digital ecosystems.</p><p>Each year, Frost &amp; Sullivan presents its Company of the Year and Customer Value Leadership recognitions to organizations that demonstrate outstanding strategy development and implementation, resulting in measurable improvements in customer satisfaction, competitive positioning, and business performance. These recognitions honor forward-thinking companies that continuously raise industry standards through innovation, operational excellence, and long-term value creation.</p><p><b>Frost &amp; Sullivan Best Practices Recognition<br /></b>Frost &amp; Sullivan's Best Practices Recognitions honor companies across regional and global markets that exhibit exceptional achievement and consistent excellence in areas such as leadership, technological innovation, customer experience, and strategic product development. Each recognition is the result of a rigorous analytical process in which Frost &amp; Sullivan industry experts benchmark performance through comprehensive interviews, deep-dive analysis, and extensive secondary research. The goal is to identify true best-in-class organizations that are driving transformative growth and setting new industry standards.<br /><a href="https://edge.prnewswire.com/c/link/?t=0&amp;l=en&amp;o=4733900-1&amp;h=3353347749&amp;u=https%3A%2F%2Fww2.frost.com%2Fcontact-us%2F&amp;a=Contact+us%3A+Start+the+discussion" target="_blank" rel="nofollow"><b>Contact us: Start the discussion</b></a><b>.</b></p><p><b>Contact:<br /></b>Tarini Singh<br />E: <a href="mailto:Tarini.Singh@frost.com" target="_blank" rel="nofollow">Tarini.Singh@frost.com</a></p><p> </p>
+
+
+
+<p id="PURL"><img title="Cision" width="12" height="12" alt="Cision" src="https://edge.prnewswire.com/c/img/favicon.png?sn=DA06952&amp;sd=2026-07-19" /> View original content:<a id="PRNURL" rel="nofollow" href="https://www.prnewswire.com/news-releases/singtel-receives-four-frost--sullivan-2026-recognitions-for-leadership-in-enterprise-connectivity-cybersecurity-and-digital-transformation-302829112.html" target="_blank">https://www.prnewswire.com/news-releases/singtel-receives-four-frost--sullivan-2026-recognitions-for-leadership-in-enterprise-connectivity-cybersecurity-and-digital-transformation-302829112.html</a></p><p>SOURCE Frost &amp; Sullivan</p></div>
+              <img alt="" src="https://rt.prnewswire.com/rt.gif?NewsItemId=DA06952&amp;Transmission_Id=202607190030PR_NEWS_USPR_____DA06952&amp;DateId=20260719" style="border:0px; width:1px; height:1px;" />
+            </body>
+          </html>
+        </DataContent>
+      </ContentItem>
+    </NewsComponent>
+  </NewsItem>
+</NewsML>

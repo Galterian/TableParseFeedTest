@@ -1,0 +1,231 @@
+<?xml version="1.0" encoding="utf-8"?>
+<newsMessage xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://iptc.org/std/nar/2006-10-01/ https://www.iptc.org/std/NewsML-G2/2.24/specification/NewsML-G2_2.24-spec-All-Power.xsd" xmlns="http://iptc.org/std/nar/2006-10-01/">
+	<header>
+		<sent>2026-11-27T12:24:30.31Z</sent>
+		<sender qcode="PBLorg:62840">PubT</sender>
+		<transmitId>urn:newsml:publicnow.com:20261127-217</transmitId>
+		<destination qcode="PBLdist:217" />
+	</header>
+	<itemSet>
+		<newsItem standard="NewsML-G2" standardversion="2.24" conformance="power" guid="urn:newsml:publicnow.com:20261127:136483504" xml:lang="en">
+			<catalogRef href="http://www.iptc.org/std/catalog/catalog.IPTC-G2-Standards_3.xml" />
+			<rightsInfo>
+				<copyrightHolder qcode="PBLorg:188377" literal="Aiforia Technologies Oyj" />
+				<copyrightNotice xml:lang="en">(C) Copyright 2026 - Aiforia Technologies Oyj</copyrightNotice>
+			</rightsInfo>
+			<itemMeta>
+				<itemClass qcode="icls:text" />
+				<provider qcode="PBLorg:62840" />
+				<versionCreated>2026-11-27T12:24:30.31Z</versionCreated>
+				<firstCreated>2026-11-27T12:24:30.31Z</firstCreated>
+				<pubStatus qcode="stat:usable" />
+				<fileName>npbl_nml_20261127_01_136483504_217.xml</fileName>
+				<incomingFeedId qcode="PBLfeedId:CFD000042239003" role="feedIdRole:provFeedId" />
+			</itemMeta>
+			<contentMeta>
+				<contentCreated>2026-11-27T00:00:00.0000000Z</contentCreated>
+				<located>
+					<name>Finland</name>
+				</located>
+				<infoSource qcode="PBLorg:188377" role="cRole:source" />
+				<creator qcode="PBLorg:188377" role="cRole:source" />
+				<contributor qcode="PBLorg:62840" role="cRole:enhancer" />
+				<altId type="idType:TPCID">136483504</altId>
+				<language tag="en" />
+				<headline>Aiforia Technologies Oyj - Aiforia Technologies Plc draws down a loan tranche of EUR 5 million under its EUR 20 million venture debt financing agreement and issues warrants in relation thereto</headline>
+				<creditline>Aiforia Technologies Oyj published this content on November 27, 2026, and is solely responsible for the information contained herein. Distributed via Public Technologies (PUBT), unedited and unaltered, on November 27, 2026 at 12:24 UTC.</creditline>
+				<description role="descRole:caption">Aiforia Technologies Oyj:English Finnish Published: 2026-11-27 13:20:00 CET Aiforia Technologies Oyj - Other information disclosed according to the rules of the Exchange Aiforia Technologies Plc, Company release, November 27, 2026 at 2:20 p.m. EET Aiforia Technologies Plc ("Aiforia") announced on July 31, 2026 that it had signed a binding venture debt financing agreement of up to EUR 20 million with the European Investment Bank [...]</description>
+				<subject qcode="subj:04000000" />
+				<subject qcode="subj:04008021" />
+				<subject qcode="subj:04008026" />
+				<subject qcode="subj:04016000" />
+				<subject qcode="subj:04016052" />
+				<subject qcode="subj:04018000" />
+				<subject qcode="subj:13000000" />
+				<subject qcode="PBLptg:GTG000008" />
+				<subject qcode="PBLptg:GTG000018" />
+				<subject qcode="PBLptg:GTG004" />
+				<subject qcode="PBLptg:GTG004013" />
+				<subject qcode="PBLptg:GTG004150" />
+				<subject qcode="PBLptg:GTG004160" />
+				<subject qcode="PBLptg:GTG004170" />
+				<subject qcode="PBLptg:GTG004180" />
+				<subject qcode="PBLptg:GTG004220" />
+				<subject qcode="PBLptg:NTG000100" />
+				<subject qcode="PBLptg:NTG000225" />
+				<subject qcode="PBLptg:NTG000228" />
+				<subject qcode="PBLptg:NTG000343" />
+				<subject qcode="PBLptg:NTG000365" />
+				<subject qcode="PBLptg:NTG000373" />
+				<subject qcode="PBLptg:NTG000595" />
+				<subject qcode="PBLptg:NTG000618" />
+				<subject qcode="PBLptg:NTG000697" />
+				<subject qcode="PBLptg:NTG001020" />
+				<subject qcode="PBLptg:NTG001021" />
+				<subject qcode="PBLptg:NTG001087" />
+				<subject qcode="PBLptg:NTG001136" />
+				<subject qcode="PBLptg:NTG001318" />
+				<subject qcode="PBLptg:NTG001359" />
+				<subject qcode="PBLptg:NTG001435" />
+				<subject qcode="PBLptg:NTG001438" />
+				<subject qcode="PBLptg:NTG001477" />
+				<subject qcode="PBLptg:NTG001498" />
+				<subject qcode="PBLptg:NTG001740" />
+				<subject qcode="PBLptg:NTG001901" />
+				<subject qcode="PBLptg:NTG002024" />
+				<subject qcode="PBLptg:NTG002188" />
+				<subject qcode="PBLptg:NTG002671" />
+				<subject qcode="PBLptg:NTG005000" />
+				<subject qcode="PBLptg:NTG010110" />
+				<subject qcode="PBLptg:NTG017000" />
+				<subject qcode="PBLptg:NTG040010" />
+				<subject qcode="PBLptg:NTG049001" />
+				<subject qcode="PBLptg:NTG101030" />
+				<subject qcode="PBLptg:NTG102100" />
+				<subject qcode="PBLptg:NTG102102" />
+				<subject qcode="PBLptg:NTG102200" />
+				<subject qcode="PBLptg:NTG102205" />
+				<subject qcode="PBLptg:NTG102301" />
+				<subject qcode="PBLptg:NTG102300" />
+				<subject qcode="PBLptg:NTG060000" />
+				<subject qcode="PBLsch:THE003040190020" />
+				<subject qcode="PBLsch:THE003020020" />
+				<subject qcode="PBLsch:THE003030" />
+				<subject qcode="PBLsco:GEO004013" />
+				<subject qcode="PBLsgr:AZN001015" />
+				<subject qcode="PBLsgr:AZN001015007" />
+				<subject qcode="PBLsgr:AZN001015029" />
+				<subject qcode="PBLsgr:AZN001015030" />
+				<subject qcode="PBLsgr:AZN001015031" />
+				<subject qcode="PBLsgr:AZN001015032" />
+				<subject qcode="PBLsgr:AZN001015033" />
+				<subject qcode="PBLsgr:AZN001015181" />
+				<subject qcode="PBLsgr:AZN001015013020" />
+				<subject qcode="PBLsgr:AZN001070010020030" />
+				<subject qcode="PBLsgr:AZN001015190010040" />
+				<subject qcode="PBLsgr:AZN001015740" />
+				<subject qcode="PBLsgr:AZN001015950" />
+				<subject qcode="PBLspl:GEO004013" />
+			</contentMeta>
+			<assert qcode="PBLorg:62840" uri="http://www.publicnow.com/">
+				<name>Public Technologies (PUBT)</name>
+				<type qcode="cptType:8" />
+			</assert>
+			<assert qcode="PBLorg:188377" uri="http://www.aiforia.com">
+				<name>Aiforia Technologies Oyj</name>
+				<organisationDetails>
+					<hasInstrument symbol="L6J" symbolsrc="symSrc:PBL" market="mic:XFRA" marketlabel="Frankfurt Stock Exchange" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="L6J" symbolsrc="symSrc:PBL" market="mic:XDUS" marketlabel="Dusseldorf Stock Exchange" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="L6J" symbolsrc="symSrc:PBL" market="mic:XMUN" marketlabel="Munich Stock Exchange" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="L6J" symbolsrc="symSrc:PBL" market="mic:XSTU" marketlabel="Stuttgart Stock Exchange" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="FI4000507934" symbolsrc="symSrc:PBL" market="ISIN" marketlabel="ISIN" marketlabelsrc="mktLblSrc:PBL" type="symType:ISIN" rank="0" />
+					<hasInstrument symbol="L6J" symbolsrc="symSrc:PBL" market="mic:XGAT" marketlabel="Tradegate BSX" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="AIFORIA" symbolsrc="symSrc:PBL" market="mic:XHEL" marketlabel="Nasdaq Helsinki" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="1" />
+					<hasInstrument symbol="L6J" symbolsrc="symSrc:PBL" market="mic:XHAM" marketlabel="Hamburg Stock Exchange" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="L6J" symbolsrc="symSrc:PBL" market="mic:XHAN" marketlabel="Hannover Stock Exchange" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="AIFORH" symbolsrc="symSrc:PBL" market="mic:BOTC" marketlabel="Cboe Off Exchange" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="743700TJRVBX7420Y723" symbolsrc="symSrc:PBL" market="LEI" marketlabel="Legal Entity Identifier (LEI)" marketlabelsrc="mktLblSrc:PBL" type="symType:Custom" rank="0" />
+				</organisationDetails>
+				<type qcode="cptType:8" />
+				<sameAs qcode="P:5060556803" uri="https://permid.org/1-5060556803" />
+			</assert>
+			<contentSet>
+				<inlineXML contenttype="application/xhtml+html">
+					<html xmlns="http://www.w3.org/1999/xhtml">
+  <head>
+    <meta name="generator" content="HTML Tidy, see www.w3.org" />
+    <meta charset="utf-8" />
+    <title>
+      Aiforia Technologies Plc draws down a loan tranche of EUR 5 million under its EUR 20 million venture debt financing agreement and issues warrants in relation thereto
+    </title>
+  </head>
+  <body>
+    <div dir="auto">
+      English Finnish <span>Published: 2026-11-27 13:20:00 CET</span> <span>Aiforia Technologies Oyj - Other information disclosed according to the rules of the Exchange</span> 
+      <h4>
+        Aiforia Technologies Plc draws down a loan tranche of EUR 5 million under its EUR 20 million venture debt financing agreement and issues warrants in relation thereto
+      </h4>
+      <div>
+        <p dir="auto">
+          Aiforia Technologies Plc, Company release, November 27, 2026 at 2:20 p.m. EET
+        </p>
+        <p dir="auto">
+          <strong>Aiforia Technologies Plc draws down a loan tranche of EUR 5 million under its EUR 20 million venture debt financing agreement and issues warrants in relation thereto</strong>
+        </p>
+        <p dir="auto">
+          Aiforia Technologies Plc ("Aiforia") announced on July 31, 2026 that it had signed a binding venture debt financing agreement of up to EUR 20 million with the European Investment Bank ("EIB"). As a condition for the financing, Aiforia has also entered into a warrant arrangement with EIB (the "Warrant Agreement") substantially on similar terms as earlier announced.
+        </p>
+        <p dir="auto">
+          Aiforia has today drawn down the first loan tranche of EUR 5 million under its financing agreement with EIB. Aiforia plans to use the financing to accelerate its product development projects related to existing and new image analysis solutions, as well as to boost its commercial operations. Upon the drawdown of the loan tranche, 2,951,167 warrants have been issued to EIB in accordance with the Warrant Agreement.
+        </p>
+        <p dir="auto">
+          The terms of the Warrant Agreement are consistent with those announced on June 15, 2026, other than that, based on further negotiations with the EIB and subject to certain conditions specified in the Warrant Agreement, the rights under the warrants may also upon EIB's request be settled by issuing new shares in Aiforia to EIB in a directed share issue as an alternative to cash settlement. If EIB elects to exercise its right to subscribe for shares under the Warrant Agreement, the share issue will require that the board of directors of Aiforia either has a valid authorisation to resolve on the directed share issuance or that an extraordinary general meeting is convened upon exercise to resolve on such issuance. If such authorisation is not in place or a resolution in respect of a directed share issue or authorisation is not received, the warrants will be settled in cash. Consequently, no dilution of Aiforia's existing shareholders will occur without the consent of the requisite majority of Aiforia's shareholders.
+        </p>
+        <p dir="auto">
+          As earlier announced, the warrants would be granted to EIB without cost upon the disbursement of each loan tranche in an amount corresponding to one-half of the loan principal available in the first tranche of EUR 5 million, forty percent of the loan principal available in the second tranche of EUR 7 million, and one-third of the loan principal available in the final tranche of EUR 8 million. The warrants remain in force until exercised by EIB, either on its own initiative or following Aiforia's exercise of its call option under the Warrant Agreement. Both EIB's right to exercise the warrants and Aiforia's call option may be exercised upon certain customary trigger events. The strike price of the warrants will be 95 percent of the market price of the share preceding the time of issuance of each warrant tranche. If the warrants are settled by issuing new shares, the subscription price per share will equal the strike price of the relevant warrants.
+        </p>
+        <p dir="auto">
+          <strong>Further inquiries<br />
+          </strong> Jukka Tapaninen, CEO, Aiforia Technologies Plc<br />
+           tel. +33 61 041 6686<br />
+           <a href="https://investors.aiforia.com/">https://investors.aiforia.com/</a>
+        </p>
+        <p dir="auto">
+          <strong>Certified Adviser</strong><br />
+           UB Corporate Finance Ltd<br />
+           <a href="mailto:ubcf@unitedbankers.fi">ubcf@unitedbankers.fi</a>
+        </p>
+        <p dir="auto">
+          <strong>About Aiforia</strong>
+        </p>
+        <p dir="auto">
+          Aiforia is a medical software company whose mission is to transform image analysis through artificial intelligence (AI). Aiforia provides pathologists and researchers in clinical, preclinical and academic laboratories with advanced AI software that enables remarkable medical discoveries both today and in the future. By improving the efficiency, accuracy and reproducibility of pathology image analysis, Aiforia enables better care for more patients. Thousands of AI models have already been developed for research use on Aiforia's platform. Aiforia's AI solutions are used internationally in clinical diagnostics. In Europe, Aiforia is the leading provider of CE-IVD marked AI-powered solutions for digital pathology.
+        </p>
+        <p dir="auto">
+          Founded in 2013, Aiforia is a publicly traded company whose shares are listed on the First North Growth Market of the Helsinki Stock Exchange. Headquartered in Helsinki, Finland, the company also operates subsidiaries in the United States and France, and maintains a network of local representatives across Europe and North America. Aiforia's international team includes experienced AI and software developers, pathologists, medical scientists, and business professionals.
+        </p>
+        <p dir="auto">
+          Find out more at www.aiforia.com
+        </p>
+      </div>
+      <div>
+        <div>
+          Company News Subscribe European Market Activity Nasdaq Europe
+        </div>
+        <div>
+          <span>© 2026, Nasdaq, Inc. All Rights Reserved.</span>
+        </div>
+      </div>
+    </div>
+    <div id="public_attachments">
+      <p>
+        <strong>Attachments</strong>
+      </p>
+      <ul>
+        <li>
+          <a target="_blank" href="https://view.news.eu.nasdaq.com/view?id=b57e0cd005518cebad968a81713c1eac2&amp;lang=en&amp;src=listed" alt="https://view.news.eu.nasdaq.com/view?id=b57e0cd005518cebad968a81713c1eac2&amp;lang=en&amp;src=listed">Original document</a>
+        </li>
+        <li>
+          <a target="_blank" href="https://www.publicnow.com/view/C944AB7605337937DC0A6B4C0A0D56336453B951" alt="https://www.publicnow.com/view/C944AB7605337937DC0A6B4C0A0D56336453B951">Permalink</a>
+        </li>
+      </ul>
+    </div>
+    <div id="public_disclaimer">
+      <p>
+        <strong>Disclaimer</strong>
+      </p>
+      <p id="disclaimer_value">
+        Aiforia Technologies Oyj published this content on <strong>November 27, 2026</strong>, and is solely responsible for the information contained herein. Distributed via <a href="https://www.publicnow.com" target="_blank">Public Technologies (PUBT)</a>, unedited and unaltered, on <strong>November 27, 2026</strong> at <strong>12:24 UTC</strong>.
+      </p>
+    </div>
+  </body>
+</html>
+				</inlineXML>
+				<remoteContent href="https://view.news.eu.nasdaq.com/view?id=b57e0cd005518cebad968a81713c1eac2&amp;lang=en&amp;src=listed" contenttype="text/html">
+					<altLoc type="locType:http" role="locRole:permalink">https://www.publicnow.com/view/C944AB7605337937DC0A6B4C0A0D56336453B951</altLoc>
+					<remoteContentExtProperty qcode="PBLorg:188377" rel="extCptRel:wasProvidedBy" />
+				</remoteContent>
+			</contentSet>
+		</newsItem>
+	</itemSet>
+</newsMessage>

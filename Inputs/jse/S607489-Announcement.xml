@@ -1,0 +1,852 @@
+<?xml version="1.0" encoding="utf-8"?>
+<newsItem xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:sens="http://JSE/Schemas/SENS/NewsML/Extensions/" xmlns="http://iptc.org/std/nar/2006-10-01/" guid="urn:newsml:jse.co.za:2026-11-27:SENS:S607489:ITNI" version="1" standard="NewsML-G2" standardversion="2.9" conformance="power" xml:lang="en">
+    <catalogRef href="http://www.jse.co.za/is/sens/newsml/catalog/JSE_NewsML_Catalog_1.xml" />
+    <catalogRef href="http://www.iptc.org/std/catalog/catalog.IPTC-G2-Standards_17.xml" />
+    <rightsInfo>
+        <usageTerms>Produced by the JSE SENS Department. The SENS service is an information dissemination service administered by the JSE Limited ('JSE'). 
+The JSE does not, whether expressly, tacitly or implicitly, represent, warrant or in any way guarantee the truth, accuracy or completeness of
+the information published on SENS. The JSE, their officers, employees and agents accept no liability for (or in respect of) any direct, 
+indirect, incidental or consequential loss or damage of any kind or nature, howsoever arising, from the use of SENS or the use of, or reliance on,
+information disseminated through SENS.</usageTerms>
+    </rightsInfo>
+    <itemMeta>
+        <itemClass qcode="ninat:composite" />
+        <provider literal="JSE Ltd" />
+        <versionCreated>2026-11-27T11:49:00.340Z</versionCreated>
+        <firstCreated>2026-11-27T11:49:00.340Z</firstCreated>
+        <embargoed>2026-11-27T11:49:00.000Z</embargoed>
+        <pubStatus qcode="stat:usable" />
+        <fileName>SENS_20261127_S607489_ITNI.XML</fileName>
+        <generator versioninfo="1.0.0.0">JSE.IS.Sens.NewsML</generator>
+        <service qcode="SrvTyp:SENS" />
+    </itemMeta>
+    <contentMeta>
+        <urgency>4</urgency>
+        <contentCreated>2026-11-27T11:39:51.410Z</contentCreated>
+        <located literal="Johannesburg" />
+        <infoSource qcode="OrgId:1459" />
+        <creator qcode="OrgId:1459" />
+        <audience qcode="PrdCde:ITNI" />
+        <altId type="AltIdTyp:AnnNo">202611270056A</altId>
+        <altId type="AltIdTyp:AnnRefNo">S607489</altId>
+        <language tag="en" />
+        <genre qcode="RelTyp:101" />
+        <headline>Pillar 3 quarterly disclosures as at 30 September 2026</headline>
+        <subject qcode="AnnTyp:186">
+            <name>Statements</name>
+            <narrower qcode="AnnSubTyp:190">
+                <name>Trading Update</name>
+            </narrower>
+        </subject>
+        <subject qcode="OrgId:1459" />
+        <subject qcode="OrgId:4278" />
+        <subject qcode="OrgId:4508" />
+        <subject qcode="InsNumCde:209" />
+        <subject qcode="InsNumCde:200007711" />
+        <subject qcode="InsNumCde:200008426" />
+        <subject qcode="InsNumCde:200008423" />
+        <subject qcode="InsNumCde:200007712" />
+        <subject qcode="InsNumCde:200007713" />
+        <subject qcode="InsNumCde:200007714" />
+        <subject qcode="InsNumCde:200007780" />
+        <subject qcode="InsNumCde:200008029" />
+        <subject qcode="InsNumCde:200008030" />
+        <subject qcode="InsNumCde:200008080" />
+        <subject qcode="InsNumCde:200008081" />
+        <subject qcode="InsNumCde:200008079" />
+        <subject qcode="InsNumCde:200008246" />
+        <subject qcode="InsNumCde:200008247" />
+        <subject qcode="InsNumCde:200008248" />
+        <subject qcode="InsNumCde:200008249" />
+        <subject qcode="InsNumCde:200008427" />
+        <subject qcode="InsNumCde:200008424" />
+        <subject qcode="InsNumCde:200008422" />
+        <subject qcode="InsNumCde:1014" />
+        <subject qcode="InsNumCde:5985" />
+        <subject qcode="InsNumCde:200003407" />
+        <subject qcode="InsNumCde:200003870" />
+        <subject qcode="InsNumCde:200004184" />
+        <subject qcode="InsNumCde:200004585" />
+        <subject qcode="InsNumCde:200005042" />
+        <subject qcode="InsNumCde:200005468" />
+        <subject qcode="InsNumCde:200005967" />
+        <subject qcode="InsNumCde:200006667" />
+        <subject qcode="InsNumCde:200007058" />
+        <subject qcode="InsNumCde:200007538" />
+        <subject qcode="InsNumCde:200007751" />
+        <subject qcode="InsNumCde:200007989" />
+        <subject qcode="InsNumCde:200008507" />
+        <subject qcode="InsNumCde:200008509" />
+        <subject qcode="InsNumCde:200005398" />
+        <subject qcode="InsNumCde:200006883" />
+        <subject qcode="InsNumCde:200007231" />
+        <subject qcode="InsNumCde:200007458" />
+        <subject qcode="InsNumCde:200007928" />
+        <subject qcode="InsNumCde:200008161" />
+        <subject qcode="InsNumCde:200008307" />
+        <subject qcode="InsNumCde:200003569" />
+        <subject qcode="InsNumCde:200004319" />
+        <subject qcode="InsNumCde:200004814" />
+        <subject qcode="InsNumCde:200005784" />
+        <subject qcode="InsNumCde:200006513" />
+        <sens:AnnouncementRegulatoryCode qcode="AnnRegCde:N" />
+        <sens:PriceSensitivityIndicator qcode="PrcSenInd:N" />
+    </contentMeta>
+    <assert qcode="OrgId:1459">
+        <related rel="RelNat:hasRelSeq" literal="1" />
+        <related rel="RelNat:hasRole" qcode="AnnRol:ISSE" />
+        <related rel="RelNat:hasRoleOn" qcode="MIC:XJSE" />
+        <related rel="RelNat:isRegisteredIn" qcode="iso3166-1a2:ZA" />
+        <sameAs qcode="OrgAlphaCde:SBK" />
+        <name role="nrol:short">STANBANK</name>
+        <name role="nrol:full">STANDARD BANK GROUP LIMITED</name>
+    </assert>
+    <assert qcode="OrgId:4278">
+        <related rel="RelNat:hasRelSeq" literal="2" />
+        <related rel="RelNat:hasRole" qcode="AnnRol:ISSH" />
+        <related rel="RelNat:hasRoleOn" qcode="MIC:XJSE" />
+        <related rel="RelNat:isRegisteredIn" qcode="iso3166-1a2:ZA" />
+        <sameAs qcode="OrgAlphaCde:SBKH" />
+        <name role="nrol:short">STANBANK</name>
+        <name role="nrol:full">STANDARD BANK GROUP LIMITED</name>
+    </assert>
+    <assert qcode="OrgId:4508">
+        <related rel="RelNat:hasRelSeq" literal="3" />
+        <related rel="RelNat:hasRole" qcode="AnnRol:ISSB" />
+        <related rel="RelNat:hasRoleOn" qcode="MIC:XJSE" />
+        <related rel="RelNat:isRegisteredIn" qcode="iso3166-1a2:ZA" />
+        <sameAs qcode="OrgAlphaCde:SBKI" />
+        <name role="nrol:short">STANBANK</name>
+        <name role="nrol:full">STANDARD BANK GROUP LIMITED</name>
+    </assert>
+    <assert qcode="InsNumCde:209">
+        <related rel="RelNat:hasRelSeq" literal="1" />
+        <related rel="RelNat:isIssuedBy" qcode="OrgId:1459" />
+        <related rel="RelNat:isIssuedIn" qcode="iso3166-1a2:ZA" />
+        <related rel="RelNat:hasListingType" qcode="LstTyp:Primary" />
+        <related rel="RelNat:isListedOn" qcode="MIC:XJSE" />
+        <related rel="RelNat:isListedOn" qcode="MktTyp:EM" />
+        <related rel="RelNat:isListedOn" qcode="BrdTyp:Main" />
+        <related rel="RelNat:hasSubSector" qcode="ICBSubSec:30101010" />
+        <sameAs qcode="isin:ZAE000109815" />
+        <sameAs qcode="TIDM:null" />
+        <sameAs qcode="InsAlphaCde:SBK" />
+        <name role="nrol:short">STANBANK</name>
+        <name role="nrol:full">Standard Bank Group Ltd</name>
+    </assert>
+    <assert qcode="InsNumCde:200007711">
+        <related rel="RelNat:hasRelSeq" literal="2" />
+        <related rel="RelNat:isIssuedBy" qcode="OrgId:4508" />
+        <related rel="RelNat:isIssuedIn" qcode="iso3166-1a2:ZA" />
+        <related rel="RelNat:hasListingType" qcode="LstTyp:Primary" />
+        <related rel="RelNat:isListedOn" qcode="MIC:XJSE" />
+        <related rel="RelNat:isListedOn" qcode="MktTyp:Interest Rate Market" />
+        <related rel="RelNat:isListedOn" qcode="BrdTyp:No Board" />
+        <related rel="RelNat:hasSubSector" qcode="ICBSubSec:H10" />
+        <sameAs qcode="isin:ZAG000222431" />
+        <sameAs qcode="InsAlphaCde:SBFF01" />
+        <name role="nrol:short">STANDARD BANK G/7.96 FXD 20340130</name>
+        <name role="nrol:full">STANDARD BANK G/7.96 FXD 20340130</name>
+    </assert>
+    <assert qcode="InsNumCde:200008426">
+        <related rel="RelNat:hasRelSeq" literal="3" />
+        <related rel="RelNat:isIssuedBy" qcode="OrgId:4508" />
+        <related rel="RelNat:isIssuedIn" qcode="iso3166-1a2:ZA" />
+        <related rel="RelNat:hasListingType" qcode="LstTyp:Primary" />
+        <related rel="RelNat:isListedOn" qcode="MIC:XJSE" />
+        <related rel="RelNat:isListedOn" qcode="MktTyp:Interest Rate Market" />
+        <related rel="RelNat:isListedOn" qcode="BrdTyp:No Board" />
+        <related rel="RelNat:hasSubSector" qcode="ICBSubSec:N11" />
+        <sameAs qcode="isin:ZAG000229360" />
+        <sameAs qcode="InsAlphaCde:SBFF02" />
+        <name role="nrol:short">STANDARD BANK G/8.98 FXD 20321022</name>
+        <name role="nrol:full">STANDARD BANK G/8.98 FXD 20321022</name>
+    </assert>
+    <assert qcode="InsNumCde:200008423">
+        <related rel="RelNat:hasRelSeq" literal="4" />
+        <related rel="RelNat:isIssuedBy" qcode="OrgId:4508" />
+        <related rel="RelNat:isIssuedIn" qcode="iso3166-1a2:ZA" />
+        <related rel="RelNat:hasListingType" qcode="LstTyp:Primary" />
+        <related rel="RelNat:isListedOn" qcode="MIC:XJSE" />
+        <related rel="RelNat:isListedOn" qcode="MktTyp:Interest Rate Market" />
+        <related rel="RelNat:isListedOn" qcode="BrdTyp:No Board" />
+        <related rel="RelNat:hasSubSector" qcode="ICBSubSec:N11" />
+        <sameAs qcode="isin:ZAG000229337" />
+        <sameAs qcode="InsAlphaCde:SBFF03" />
+        <name role="nrol:short">STANDARD BANK G/9.24 FXD 20341022</name>
+        <name role="nrol:full">STANDARD BANK G/9.24 FXD 20341022</name>
+    </assert>
+    <assert qcode="InsNumCde:200007712">
+        <related rel="RelNat:hasRelSeq" literal="5" />
+        <related rel="RelNat:isIssuedBy" qcode="OrgId:4508" />
+        <related rel="RelNat:isIssuedIn" qcode="iso3166-1a2:ZA" />
+        <related rel="RelNat:hasListingType" qcode="LstTyp:Primary" />
+        <related rel="RelNat:isListedOn" qcode="MIC:XJSE" />
+        <related rel="RelNat:isListedOn" qcode="MktTyp:Interest Rate Market" />
+        <related rel="RelNat:isListedOn" qcode="BrdTyp:No Board" />
+        <related rel="RelNat:hasSubSector" qcode="ICBSubSec:H10" />
+        <sameAs qcode="isin:ZAG000222449" />
+        <sameAs qcode="InsAlphaCde:SBFZ01" />
+        <name role="nrol:short">STANDARD BANK G/VARI FRN 20300130</name>
+        <name role="nrol:full">STANDARD BANK G/VARI FRN 20300130</name>
+    </assert>
+    <assert qcode="InsNumCde:200007713">
+        <related rel="RelNat:hasRelSeq" literal="6" />
+        <related rel="RelNat:isIssuedBy" qcode="OrgId:4508" />
+        <related rel="RelNat:isIssuedIn" qcode="iso3166-1a2:ZA" />
+        <related rel="RelNat:hasListingType" qcode="LstTyp:Primary" />
+        <related rel="RelNat:isListedOn" qcode="MIC:XJSE" />
+        <related rel="RelNat:isListedOn" qcode="MktTyp:Interest Rate Market" />
+        <related rel="RelNat:isListedOn" qcode="BrdTyp:No Board" />
+        <related rel="RelNat:hasSubSector" qcode="ICBSubSec:H10" />
+        <sameAs qcode="isin:ZAG000222456" />
+        <sameAs qcode="InsAlphaCde:SBFZ02" />
+        <name role="nrol:short">STANDARD BANK G/VARI FRN 20320130</name>
+        <name role="nrol:full">STANDARD BANK G/VARI FRN 20320130</name>
+    </assert>
+    <assert qcode="InsNumCde:200007714">
+        <related rel="RelNat:hasRelSeq" literal="7" />
+        <related rel="RelNat:isIssuedBy" qcode="OrgId:4508" />
+        <related rel="RelNat:isIssuedIn" qcode="iso3166-1a2:ZA" />
+        <related rel="RelNat:hasListingType" qcode="LstTyp:Primary" />
+        <related rel="RelNat:isListedOn" qcode="MIC:XJSE" />
+        <related rel="RelNat:isListedOn" qcode="MktTyp:Interest Rate Market" />
+        <related rel="RelNat:isListedOn" qcode="BrdTyp:No Board" />
+        <related rel="RelNat:hasSubSector" qcode="ICBSubSec:H10" />
+        <sameAs qcode="isin:ZAG000222464" />
+        <sameAs qcode="InsAlphaCde:SBFZ03" />
+        <name role="nrol:short">STANDARD BANK G/VARI FRN 20340130</name>
+        <name role="nrol:full">STANDARD BANK G/VARI FRN 20340130</name>
+    </assert>
+    <assert qcode="InsNumCde:200007780">
+        <related rel="RelNat:hasRelSeq" literal="8" />
+        <related rel="RelNat:isIssuedBy" qcode="OrgId:4508" />
+        <related rel="RelNat:isIssuedIn" qcode="iso3166-1a2:ZA" />
+        <related rel="RelNat:hasListingType" qcode="LstTyp:Primary" />
+        <related rel="RelNat:isListedOn" qcode="MIC:XJSE" />
+        <related rel="RelNat:isListedOn" qcode="MktTyp:Interest Rate Market" />
+        <related rel="RelNat:isListedOn" qcode="BrdTyp:No Board" />
+        <related rel="RelNat:hasSubSector" qcode="ICBSubSec:H10" />
+        <sameAs qcode="isin:ZAG000223066" />
+        <sameAs qcode="InsAlphaCde:SBFZ04" />
+        <name role="nrol:short">STANDARD BANK G/VARI FRN 20370130</name>
+        <name role="nrol:full">STANDARD BANK G/VARI FRN 20370130</name>
+    </assert>
+    <assert qcode="InsNumCde:200008029">
+        <related rel="RelNat:hasRelSeq" literal="9" />
+        <related rel="RelNat:isIssuedBy" qcode="OrgId:4508" />
+        <related rel="RelNat:isIssuedIn" qcode="iso3166-1a2:ZA" />
+        <related rel="RelNat:hasListingType" qcode="LstTyp:Primary" />
+        <related rel="RelNat:isListedOn" qcode="MIC:XJSE" />
+        <related rel="RelNat:isListedOn" qcode="MktTyp:Interest Rate Market" />
+        <related rel="RelNat:isListedOn" qcode="BrdTyp:No Board" />
+        <related rel="RelNat:hasSubSector" qcode="ICBSubSec:N11" />
+        <sameAs qcode="isin:ZAG000225475" />
+        <sameAs qcode="InsAlphaCde:SBFZ05" />
+        <name role="nrol:short">STANDARD BANK G/VARI FRN 20320528</name>
+        <name role="nrol:full">STANDARD BANK G/VARI FRN 20320528</name>
+    </assert>
+    <assert qcode="InsNumCde:200008030">
+        <related rel="RelNat:hasRelSeq" literal="10" />
+        <related rel="RelNat:isIssuedBy" qcode="OrgId:4508" />
+        <related rel="RelNat:isIssuedIn" qcode="iso3166-1a2:ZA" />
+        <related rel="RelNat:hasListingType" qcode="LstTyp:Primary" />
+        <related rel="RelNat:isListedOn" qcode="MIC:XJSE" />
+        <related rel="RelNat:isListedOn" qcode="MktTyp:Interest Rate Market" />
+        <related rel="RelNat:isListedOn" qcode="BrdTyp:No Board" />
+        <related rel="RelNat:hasSubSector" qcode="ICBSubSec:N11" />
+        <sameAs qcode="isin:ZAG000225483" />
+        <sameAs qcode="InsAlphaCde:SBFZ06" />
+        <name role="nrol:short">STANDARD BANK G/VARI FRN 20340528</name>
+        <name role="nrol:full">STANDARD BANK G/VARI FRN 20340528</name>
+    </assert>
+    <assert qcode="InsNumCde:200008080">
+        <related rel="RelNat:hasRelSeq" literal="11" />
+        <related rel="RelNat:isIssuedBy" qcode="OrgId:4508" />
+        <related rel="RelNat:isIssuedIn" qcode="iso3166-1a2:ZA" />
+        <related rel="RelNat:hasListingType" qcode="LstTyp:Primary" />
+        <related rel="RelNat:isListedOn" qcode="MIC:XJSE" />
+        <related rel="RelNat:isListedOn" qcode="MktTyp:Interest Rate Market" />
+        <related rel="RelNat:isListedOn" qcode="BrdTyp:No Board" />
+        <related rel="RelNat:hasSubSector" qcode="ICBSubSec:H10" />
+        <sameAs qcode="isin:ZAG000225962" />
+        <sameAs qcode="InsAlphaCde:SBFZ07" />
+        <name role="nrol:short">STANDARD BANK G/VARI FRN 20300626</name>
+        <name role="nrol:full">STANDARD BANK G/VARI FRN 20300626</name>
+    </assert>
+    <assert qcode="InsNumCde:200008081">
+        <related rel="RelNat:hasRelSeq" literal="12" />
+        <related rel="RelNat:isIssuedBy" qcode="OrgId:4508" />
+        <related rel="RelNat:isIssuedIn" qcode="iso3166-1a2:ZA" />
+        <related rel="RelNat:hasListingType" qcode="LstTyp:Primary" />
+        <related rel="RelNat:isListedOn" qcode="MIC:XJSE" />
+        <related rel="RelNat:isListedOn" qcode="MktTyp:Interest Rate Market" />
+        <related rel="RelNat:isListedOn" qcode="BrdTyp:No Board" />
+        <related rel="RelNat:hasSubSector" qcode="ICBSubSec:H10" />
+        <sameAs qcode="isin:ZAG000225970" />
+        <sameAs qcode="InsAlphaCde:SBFZ08" />
+        <name role="nrol:short">STANDARD BANK G/VARI FRN 20320626</name>
+        <name role="nrol:full">STANDARD BANK G/VARI FRN 20320626</name>
+    </assert>
+    <assert qcode="InsNumCde:200008079">
+        <related rel="RelNat:hasRelSeq" literal="13" />
+        <related rel="RelNat:isIssuedBy" qcode="OrgId:4508" />
+        <related rel="RelNat:isIssuedIn" qcode="iso3166-1a2:ZA" />
+        <related rel="RelNat:hasListingType" qcode="LstTyp:Primary" />
+        <related rel="RelNat:isListedOn" qcode="MIC:XJSE" />
+        <related rel="RelNat:isListedOn" qcode="MktTyp:Interest Rate Market" />
+        <related rel="RelNat:isListedOn" qcode="BrdTyp:No Board" />
+        <related rel="RelNat:hasSubSector" qcode="ICBSubSec:H10" />
+        <sameAs qcode="isin:ZAG000225954" />
+        <sameAs qcode="InsAlphaCde:SBFZ09" />
+        <name role="nrol:short">STANDARD BANK G/VARI FRN 20340626</name>
+        <name role="nrol:full">STANDARD BANK G/VARI FRN 20340626</name>
+    </assert>
+    <assert qcode="InsNumCde:200008246">
+        <related rel="RelNat:hasRelSeq" literal="14" />
+        <related rel="RelNat:isIssuedBy" qcode="OrgId:4508" />
+        <related rel="RelNat:isIssuedIn" qcode="iso3166-1a2:ZA" />
+        <related rel="RelNat:hasListingType" qcode="LstTyp:Primary" />
+        <related rel="RelNat:isListedOn" qcode="MIC:XJSE" />
+        <related rel="RelNat:isListedOn" qcode="MktTyp:Interest Rate Market" />
+        <related rel="RelNat:isListedOn" qcode="BrdTyp:No Board" />
+        <related rel="RelNat:hasSubSector" qcode="ICBSubSec:H10" />
+        <sameAs qcode="isin:ZAG000227596" />
+        <sameAs qcode="InsAlphaCde:SBFZ10" />
+        <name role="nrol:short">STANDARD BANK G/VARI FRN 20300825</name>
+        <name role="nrol:full">STANDARD BANK G/VARI FRN 20300825</name>
+    </assert>
+    <assert qcode="InsNumCde:200008247">
+        <related rel="RelNat:hasRelSeq" literal="15" />
+        <related rel="RelNat:isIssuedBy" qcode="OrgId:4508" />
+        <related rel="RelNat:isIssuedIn" qcode="iso3166-1a2:ZA" />
+        <related rel="RelNat:hasListingType" qcode="LstTyp:Primary" />
+        <related rel="RelNat:isListedOn" qcode="MIC:XJSE" />
+        <related rel="RelNat:isListedOn" qcode="MktTyp:Interest Rate Market" />
+        <related rel="RelNat:isListedOn" qcode="BrdTyp:No Board" />
+        <related rel="RelNat:hasSubSector" qcode="ICBSubSec:H10" />
+        <sameAs qcode="isin:ZAG000227604" />
+        <sameAs qcode="InsAlphaCde:SBFZ11" />
+        <name role="nrol:short">STANDARD BANK G/VARI FRN 20320825</name>
+        <name role="nrol:full">STANDARD BANK G/VARI FRN 20320825</name>
+    </assert>
+    <assert qcode="InsNumCde:200008248">
+        <related rel="RelNat:hasRelSeq" literal="16" />
+        <related rel="RelNat:isIssuedBy" qcode="OrgId:4508" />
+        <related rel="RelNat:isIssuedIn" qcode="iso3166-1a2:ZA" />
+        <related rel="RelNat:hasListingType" qcode="LstTyp:Primary" />
+        <related rel="RelNat:isListedOn" qcode="MIC:XJSE" />
+        <related rel="RelNat:isListedOn" qcode="MktTyp:Interest Rate Market" />
+        <related rel="RelNat:isListedOn" qcode="BrdTyp:No Board" />
+        <related rel="RelNat:hasSubSector" qcode="ICBSubSec:H10" />
+        <sameAs qcode="isin:ZAG000227612" />
+        <sameAs qcode="InsAlphaCde:SBFZ12" />
+        <name role="nrol:short">STANDARD BANK G/VARI FRN 20340825</name>
+        <name role="nrol:full">STANDARD BANK G/VARI FRN 20340825</name>
+    </assert>
+    <assert qcode="InsNumCde:200008249">
+        <related rel="RelNat:hasRelSeq" literal="17" />
+        <related rel="RelNat:isIssuedBy" qcode="OrgId:4508" />
+        <related rel="RelNat:isIssuedIn" qcode="iso3166-1a2:ZA" />
+        <related rel="RelNat:hasListingType" qcode="LstTyp:Primary" />
+        <related rel="RelNat:isListedOn" qcode="MIC:XJSE" />
+        <related rel="RelNat:isListedOn" qcode="MktTyp:Interest Rate Market" />
+        <related rel="RelNat:isListedOn" qcode="BrdTyp:No Board" />
+        <related rel="RelNat:hasSubSector" qcode="ICBSubSec:H10" />
+        <sameAs qcode="isin:ZAG000227620" />
+        <sameAs qcode="InsAlphaCde:SBFZ13" />
+        <name role="nrol:short">STANDARD BANK G/VARI FRN 20370825</name>
+        <name role="nrol:full">STANDARD BANK G/VARI FRN 20370825</name>
+    </assert>
+    <assert qcode="InsNumCde:200008427">
+        <related rel="RelNat:hasRelSeq" literal="18" />
+        <related rel="RelNat:isIssuedBy" qcode="OrgId:4508" />
+        <related rel="RelNat:isIssuedIn" qcode="iso3166-1a2:ZA" />
+        <related rel="RelNat:hasListingType" qcode="LstTyp:Primary" />
+        <related rel="RelNat:isListedOn" qcode="MIC:XJSE" />
+        <related rel="RelNat:isListedOn" qcode="MktTyp:Interest Rate Market" />
+        <related rel="RelNat:isListedOn" qcode="BrdTyp:No Board" />
+        <related rel="RelNat:hasSubSector" qcode="ICBSubSec:N11" />
+        <sameAs qcode="isin:ZAG000229378" />
+        <sameAs qcode="InsAlphaCde:SBFZ14" />
+        <name role="nrol:short">STANDARD BANK G/VARI FRN 20301022</name>
+        <name role="nrol:full">STANDARD BANK G/VARI FRN 20301022</name>
+    </assert>
+    <assert qcode="InsNumCde:200008424">
+        <related rel="RelNat:hasRelSeq" literal="19" />
+        <related rel="RelNat:isIssuedBy" qcode="OrgId:4508" />
+        <related rel="RelNat:isIssuedIn" qcode="iso3166-1a2:ZA" />
+        <related rel="RelNat:hasListingType" qcode="LstTyp:Primary" />
+        <related rel="RelNat:isListedOn" qcode="MIC:XJSE" />
+        <related rel="RelNat:isListedOn" qcode="MktTyp:Interest Rate Market" />
+        <related rel="RelNat:isListedOn" qcode="BrdTyp:No Board" />
+        <related rel="RelNat:hasSubSector" qcode="ICBSubSec:N11" />
+        <sameAs qcode="isin:ZAG000229345" />
+        <sameAs qcode="InsAlphaCde:SBFZ15" />
+        <name role="nrol:short">STANDARD BANK G/VARI FRN 20321022</name>
+        <name role="nrol:full">STANDARD BANK G/VARI FRN 20321022</name>
+    </assert>
+    <assert qcode="InsNumCde:200008422">
+        <related rel="RelNat:hasRelSeq" literal="20" />
+        <related rel="RelNat:isIssuedBy" qcode="OrgId:4508" />
+        <related rel="RelNat:isIssuedIn" qcode="iso3166-1a2:ZA" />
+        <related rel="RelNat:hasListingType" qcode="LstTyp:Primary" />
+        <related rel="RelNat:isListedOn" qcode="MIC:XJSE" />
+        <related rel="RelNat:isListedOn" qcode="MktTyp:Interest Rate Market" />
+        <related rel="RelNat:isListedOn" qcode="BrdTyp:No Board" />
+        <related rel="RelNat:hasSubSector" qcode="ICBSubSec:N11" />
+        <sameAs qcode="isin:ZAG000229329" />
+        <sameAs qcode="InsAlphaCde:SBFZ16" />
+        <name role="nrol:short">STANDARD BANK G/VARI FRN 20341022</name>
+        <name role="nrol:full">STANDARD BANK G/VARI FRN 20341022</name>
+    </assert>
+    <assert qcode="InsNumCde:1014">
+        <related rel="RelNat:hasRelSeq" literal="21" />
+        <related rel="RelNat:isIssuedBy" qcode="OrgId:4278" />
+        <related rel="RelNat:isIssuedIn" qcode="iso3166-1a2:ZA" />
+        <related rel="RelNat:hasListingType" qcode="LstTyp:Primary" />
+        <related rel="RelNat:isListedOn" qcode="MIC:XJSE" />
+        <related rel="RelNat:isListedOn" qcode="MktTyp:EM" />
+        <related rel="RelNat:isListedOn" qcode="BrdTyp:Main" />
+        <related rel="RelNat:hasSubSector" qcode="ICBSubSec:0000A221" />
+        <sameAs qcode="isin:ZAE000038881" />
+        <sameAs qcode="TIDM:null" />
+        <sameAs qcode="InsAlphaCde:SBKP" />
+        <name role="nrol:short">STANBANK6,5%P</name>
+        <name role="nrol:full">Std Bank Group 6,5%Pref</name>
+    </assert>
+    <assert qcode="InsNumCde:5985">
+        <related rel="RelNat:hasRelSeq" literal="22" />
+        <related rel="RelNat:isIssuedBy" qcode="OrgId:4278" />
+        <related rel="RelNat:isIssuedIn" qcode="iso3166-1a2:ZA" />
+        <related rel="RelNat:hasListingType" qcode="LstTyp:Primary" />
+        <related rel="RelNat:isListedOn" qcode="MIC:XJSE" />
+        <related rel="RelNat:isListedOn" qcode="MktTyp:EM" />
+        <related rel="RelNat:isListedOn" qcode="BrdTyp:Main" />
+        <related rel="RelNat:hasSubSector" qcode="ICBSubSec:0000A221" />
+        <sameAs qcode="isin:ZAE000056339" />
+        <sameAs qcode="TIDM:null" />
+        <sameAs qcode="InsAlphaCde:SBPP" />
+        <name role="nrol:short">STANBANK-P</name>
+        <name role="nrol:full">Standard Bank Group Pref</name>
+    </assert>
+    <assert qcode="InsNumCde:200003407">
+        <related rel="RelNat:hasRelSeq" literal="23" />
+        <related rel="RelNat:isIssuedBy" qcode="OrgId:4508" />
+        <related rel="RelNat:isIssuedIn" qcode="iso3166-1a2:ZA" />
+        <related rel="RelNat:hasListingType" qcode="LstTyp:Primary" />
+        <related rel="RelNat:isListedOn" qcode="MIC:XJSE" />
+        <related rel="RelNat:isListedOn" qcode="MktTyp:Interest Rate Market" />
+        <related rel="RelNat:isListedOn" qcode="BrdTyp:No Board" />
+        <related rel="RelNat:hasSubSector" qcode="ICBSubSec:H10" />
+        <sameAs qcode="isin:ZAG000180431" />
+        <sameAs qcode="InsAlphaCde:SBT106" />
+        <name role="nrol:short">STANDARD BANK G/VARI FRN PERP UNSEC</name>
+        <name role="nrol:full">STANDARD BANK G/VARI FRN PERP UNSEC</name>
+    </assert>
+    <assert qcode="InsNumCde:200003870">
+        <related rel="RelNat:hasRelSeq" literal="24" />
+        <related rel="RelNat:isIssuedBy" qcode="OrgId:4508" />
+        <related rel="RelNat:isIssuedIn" qcode="iso3166-1a2:ZA" />
+        <related rel="RelNat:hasListingType" qcode="LstTyp:Primary" />
+        <related rel="RelNat:isListedOn" qcode="MIC:XJSE" />
+        <related rel="RelNat:isListedOn" qcode="MktTyp:Interest Rate Market" />
+        <related rel="RelNat:isListedOn" qcode="BrdTyp:No Board" />
+        <related rel="RelNat:hasSubSector" qcode="ICBSubSec:H10" />
+        <sameAs qcode="isin:ZAG000184896" />
+        <sameAs qcode="InsAlphaCde:SBT107" />
+        <name role="nrol:short">STANDARD BANK G/VARI FRN PERP UNSEC</name>
+        <name role="nrol:full">STANDARD BANK G/VARI FRN PERP UNSEC</name>
+    </assert>
+    <assert qcode="InsNumCde:200004184">
+        <related rel="RelNat:hasRelSeq" literal="25" />
+        <related rel="RelNat:isIssuedBy" qcode="OrgId:4508" />
+        <related rel="RelNat:isIssuedIn" qcode="iso3166-1a2:ZA" />
+        <related rel="RelNat:hasListingType" qcode="LstTyp:Primary" />
+        <related rel="RelNat:isListedOn" qcode="MIC:XJSE" />
+        <related rel="RelNat:isListedOn" qcode="MktTyp:Interest Rate Market" />
+        <related rel="RelNat:isListedOn" qcode="BrdTyp:No Board" />
+        <related rel="RelNat:hasSubSector" qcode="ICBSubSec:H10" />
+        <sameAs qcode="isin:ZAG000187972" />
+        <sameAs qcode="InsAlphaCde:SBT108" />
+        <name role="nrol:short">STANDARD BANK G/VARI FRN PERP UNSEC</name>
+        <name role="nrol:full">STANDARD BANK G/VARI FRN PERP UNSEC</name>
+    </assert>
+    <assert qcode="InsNumCde:200004585">
+        <related rel="RelNat:hasRelSeq" literal="26" />
+        <related rel="RelNat:isIssuedBy" qcode="OrgId:4508" />
+        <related rel="RelNat:isIssuedIn" qcode="iso3166-1a2:ZA" />
+        <related rel="RelNat:hasListingType" qcode="LstTyp:Primary" />
+        <related rel="RelNat:isListedOn" qcode="MIC:XJSE" />
+        <related rel="RelNat:isListedOn" qcode="MktTyp:Interest Rate Market" />
+        <related rel="RelNat:isListedOn" qcode="BrdTyp:No Board" />
+        <related rel="RelNat:hasSubSector" qcode="ICBSubSec:H10" />
+        <sameAs qcode="isin:ZAG000191966" />
+        <sameAs qcode="InsAlphaCde:SBT109" />
+        <name role="nrol:short">STANDARD BANK G/VARI FRN PERP UNSEC</name>
+        <name role="nrol:full">STANDARD BANK G/VARI FRN PERP UNSEC</name>
+    </assert>
+    <assert qcode="InsNumCde:200005042">
+        <related rel="RelNat:hasRelSeq" literal="27" />
+        <related rel="RelNat:isIssuedBy" qcode="OrgId:4508" />
+        <related rel="RelNat:isIssuedIn" qcode="iso3166-1a2:ZA" />
+        <related rel="RelNat:hasListingType" qcode="LstTyp:Primary" />
+        <related rel="RelNat:isListedOn" qcode="MIC:XJSE" />
+        <related rel="RelNat:isListedOn" qcode="MktTyp:Interest Rate Market" />
+        <related rel="RelNat:isListedOn" qcode="BrdTyp:No Board" />
+        <related rel="RelNat:hasSubSector" qcode="ICBSubSec:H10" />
+        <sameAs qcode="isin:ZAG000196478" />
+        <sameAs qcode="InsAlphaCde:SBT110" />
+        <name role="nrol:short">STANDARD BANK G/VARI FRN PERP UNSEC</name>
+        <name role="nrol:full">STANDARD BANK G/VARI FRN PERP UNSEC</name>
+    </assert>
+    <assert qcode="InsNumCde:200005468">
+        <related rel="RelNat:hasRelSeq" literal="28" />
+        <related rel="RelNat:isIssuedBy" qcode="OrgId:4508" />
+        <related rel="RelNat:isIssuedIn" qcode="iso3166-1a2:ZA" />
+        <related rel="RelNat:hasListingType" qcode="LstTyp:Primary" />
+        <related rel="RelNat:isListedOn" qcode="MIC:XJSE" />
+        <related rel="RelNat:isListedOn" qcode="MktTyp:Interest Rate Market" />
+        <related rel="RelNat:isListedOn" qcode="BrdTyp:No Board" />
+        <related rel="RelNat:hasSubSector" qcode="ICBSubSec:H10" />
+        <sameAs qcode="isin:ZAG000200692" />
+        <sameAs qcode="InsAlphaCde:SBT111" />
+        <name role="nrol:short">STANDARD BANK G/VARI FRN PERP UNSEC</name>
+        <name role="nrol:full">STANDARD BANK G/VARI FRN PERP UNSEC</name>
+    </assert>
+    <assert qcode="InsNumCde:200005967">
+        <related rel="RelNat:hasRelSeq" literal="29" />
+        <related rel="RelNat:isIssuedBy" qcode="OrgId:4508" />
+        <related rel="RelNat:isIssuedIn" qcode="iso3166-1a2:ZA" />
+        <related rel="RelNat:hasListingType" qcode="LstTyp:Primary" />
+        <related rel="RelNat:isListedOn" qcode="MIC:XJSE" />
+        <related rel="RelNat:isListedOn" qcode="MktTyp:Interest Rate Market" />
+        <related rel="RelNat:isListedOn" qcode="BrdTyp:No Board" />
+        <related rel="RelNat:hasSubSector" qcode="ICBSubSec:H10" />
+        <sameAs qcode="isin:ZAG000205576" />
+        <sameAs qcode="InsAlphaCde:SBT112" />
+        <name role="nrol:short">STANDARD BANK G/VARI FRN PERP UNSEC</name>
+        <name role="nrol:full">STANDARD BANK G/VARI FRN PERP UNSEC</name>
+    </assert>
+    <assert qcode="InsNumCde:200006667">
+        <related rel="RelNat:hasRelSeq" literal="30" />
+        <related rel="RelNat:isIssuedBy" qcode="OrgId:4508" />
+        <related rel="RelNat:isIssuedIn" qcode="iso3166-1a2:ZA" />
+        <related rel="RelNat:hasListingType" qcode="LstTyp:Primary" />
+        <related rel="RelNat:isListedOn" qcode="MIC:XJSE" />
+        <related rel="RelNat:isListedOn" qcode="MktTyp:Interest Rate Market" />
+        <related rel="RelNat:isListedOn" qcode="BrdTyp:No Board" />
+        <related rel="RelNat:hasSubSector" qcode="ICBSubSec:H10" />
+        <sameAs qcode="isin:ZAG000212374" />
+        <sameAs qcode="InsAlphaCde:SBT113" />
+        <name role="nrol:short">STANDARD BANK G/VARI FRN PERP UNSEC</name>
+        <name role="nrol:full">STANDARD BANK G/VARI FRN PERP UNSEC</name>
+    </assert>
+    <assert qcode="InsNumCde:200007058">
+        <related rel="RelNat:hasRelSeq" literal="31" />
+        <related rel="RelNat:isIssuedBy" qcode="OrgId:4508" />
+        <related rel="RelNat:isIssuedIn" qcode="iso3166-1a2:ZA" />
+        <related rel="RelNat:hasListingType" qcode="LstTyp:Primary" />
+        <related rel="RelNat:isListedOn" qcode="MIC:XJSE" />
+        <related rel="RelNat:isListedOn" qcode="MktTyp:Interest Rate Market" />
+        <related rel="RelNat:isListedOn" qcode="BrdTyp:No Board" />
+        <related rel="RelNat:hasSubSector" qcode="ICBSubSec:H10" />
+        <sameAs qcode="isin:ZAG000216136" />
+        <sameAs qcode="InsAlphaCde:SBT114" />
+        <name role="nrol:short">STANDARD BANK G/VARI FRN PERP UNSEC</name>
+        <name role="nrol:full">STANDARD BANK G/VARI FRN PERP UNSEC</name>
+    </assert>
+    <assert qcode="InsNumCde:200007538">
+        <related rel="RelNat:hasRelSeq" literal="32" />
+        <related rel="RelNat:isIssuedBy" qcode="OrgId:4508" />
+        <related rel="RelNat:isIssuedIn" qcode="iso3166-1a2:ZA" />
+        <related rel="RelNat:hasListingType" qcode="LstTyp:Primary" />
+        <related rel="RelNat:isListedOn" qcode="MIC:XJSE" />
+        <related rel="RelNat:isListedOn" qcode="MktTyp:Interest Rate Market" />
+        <related rel="RelNat:isListedOn" qcode="BrdTyp:No Board" />
+        <related rel="RelNat:hasSubSector" qcode="ICBSubSec:H10" />
+        <sameAs qcode="isin:ZAG000220799" />
+        <sameAs qcode="InsAlphaCde:SBT115" />
+        <name role="nrol:short">STANDARD BANK G/VARI FRN PERP UNSEC</name>
+        <name role="nrol:full">STANDARD BANK G/VARI FRN PERP UNSEC</name>
+    </assert>
+    <assert qcode="InsNumCde:200007751">
+        <related rel="RelNat:hasRelSeq" literal="33" />
+        <related rel="RelNat:isIssuedBy" qcode="OrgId:4508" />
+        <related rel="RelNat:isIssuedIn" qcode="iso3166-1a2:ZA" />
+        <related rel="RelNat:hasListingType" qcode="LstTyp:Primary" />
+        <related rel="RelNat:isListedOn" qcode="MIC:XJSE" />
+        <related rel="RelNat:isListedOn" qcode="MktTyp:Interest Rate Market" />
+        <related rel="RelNat:isListedOn" qcode="BrdTyp:No Board" />
+        <related rel="RelNat:hasSubSector" qcode="ICBSubSec:H10" />
+        <sameAs qcode="isin:ZAG000222803" />
+        <sameAs qcode="InsAlphaCde:SBT116" />
+        <name role="nrol:short">STANDARD BANK G/VARI FRN PERP UNSEC</name>
+        <name role="nrol:full">STANDARD BANK G/VARI FRN PERP UNSEC</name>
+    </assert>
+    <assert qcode="InsNumCde:200007989">
+        <related rel="RelNat:hasRelSeq" literal="34" />
+        <related rel="RelNat:isIssuedBy" qcode="OrgId:4508" />
+        <related rel="RelNat:isIssuedIn" qcode="iso3166-1a2:ZA" />
+        <related rel="RelNat:hasListingType" qcode="LstTyp:Primary" />
+        <related rel="RelNat:isListedOn" qcode="MIC:XJSE" />
+        <related rel="RelNat:isListedOn" qcode="MktTyp:Interest Rate Market" />
+        <related rel="RelNat:isListedOn" qcode="BrdTyp:No Board" />
+        <related rel="RelNat:hasSubSector" qcode="ICBSubSec:H10" />
+        <sameAs qcode="isin:ZAG000225079" />
+        <sameAs qcode="InsAlphaCde:SBT117" />
+        <name role="nrol:short">STANDARD BANK G/VARI FRN PERP UNSEC</name>
+        <name role="nrol:full">STANDARD BANK G/VARI FRN PERP UNSEC</name>
+    </assert>
+    <assert qcode="InsNumCde:200008507">
+        <related rel="RelNat:hasRelSeq" literal="35" />
+        <related rel="RelNat:isIssuedBy" qcode="OrgId:4508" />
+        <related rel="RelNat:isIssuedIn" qcode="iso3166-1a2:ZA" />
+        <related rel="RelNat:hasListingType" qcode="LstTyp:Primary" />
+        <related rel="RelNat:isListedOn" qcode="MIC:XJSE" />
+        <related rel="RelNat:isListedOn" qcode="MktTyp:Interest Rate Market" />
+        <related rel="RelNat:isListedOn" qcode="BrdTyp:No Board" />
+        <related rel="RelNat:hasSubSector" qcode="ICBSubSec:H10" />
+        <sameAs qcode="isin:ZAG000230145" />
+        <sameAs qcode="InsAlphaCde:SBT118" />
+        <name role="nrol:short">STANDARD BANK G/VARI FRN PERP UNSEC</name>
+        <name role="nrol:full">STANDARD BANK G/VARI FRN PERP UNSEC</name>
+    </assert>
+    <assert qcode="InsNumCde:200008509">
+        <related rel="RelNat:hasRelSeq" literal="36" />
+        <related rel="RelNat:isIssuedBy" qcode="OrgId:4508" />
+        <related rel="RelNat:isIssuedIn" qcode="iso3166-1a2:ZA" />
+        <related rel="RelNat:hasListingType" qcode="LstTyp:Primary" />
+        <related rel="RelNat:isListedOn" qcode="MIC:XJSE" />
+        <related rel="RelNat:isListedOn" qcode="MktTyp:Interest Rate Market" />
+        <related rel="RelNat:isListedOn" qcode="BrdTyp:No Board" />
+        <related rel="RelNat:hasSubSector" qcode="ICBSubSec:H10" />
+        <sameAs qcode="isin:ZAG000230160" />
+        <sameAs qcode="InsAlphaCde:SBT119" />
+        <name role="nrol:short">STANDARD BANK G/9.68 STRUCT</name>
+        <name role="nrol:full">STANDARD BANK G/9.68 STRUCT</name>
+    </assert>
+    <assert qcode="InsNumCde:200005398">
+        <related rel="RelNat:hasRelSeq" literal="37" />
+        <related rel="RelNat:isIssuedBy" qcode="OrgId:4508" />
+        <related rel="RelNat:isIssuedIn" qcode="iso3166-1a2:ZA" />
+        <related rel="RelNat:hasListingType" qcode="LstTyp:Primary" />
+        <related rel="RelNat:isListedOn" qcode="MIC:XJSE" />
+        <related rel="RelNat:isListedOn" qcode="MktTyp:Interest Rate Market" />
+        <related rel="RelNat:isListedOn" qcode="BrdTyp:No Board" />
+        <related rel="RelNat:hasSubSector" qcode="ICBSubSec:H10" />
+        <sameAs qcode="isin:ZAG000200007" />
+        <sameAs qcode="InsAlphaCde:SBT210" />
+        <name role="nrol:short">STANDARD BANK G/VARI FRN 20331018</name>
+        <name role="nrol:full">STANDARD BANK G/VARI FRN 20331018</name>
+    </assert>
+    <assert qcode="InsNumCde:200006883">
+        <related rel="RelNat:hasRelSeq" literal="38" />
+        <related rel="RelNat:isIssuedBy" qcode="OrgId:4508" />
+        <related rel="RelNat:isIssuedIn" qcode="iso3166-1a2:ZA" />
+        <related rel="RelNat:hasListingType" qcode="LstTyp:Primary" />
+        <related rel="RelNat:isListedOn" qcode="MIC:XJSE" />
+        <related rel="RelNat:isListedOn" qcode="MktTyp:Interest Rate Market" />
+        <related rel="RelNat:isListedOn" qcode="BrdTyp:No Board" />
+        <related rel="RelNat:hasSubSector" qcode="ICBSubSec:H10" />
+        <sameAs qcode="isin:ZAG000214461" />
+        <sameAs qcode="InsAlphaCde:SBT211" />
+        <name role="nrol:short">STANDARD BANK G/VARI FRN 20350426</name>
+        <name role="nrol:full">STANDARD BANK G/VARI FRN 20350426</name>
+    </assert>
+    <assert qcode="InsNumCde:200007231">
+        <related rel="RelNat:hasRelSeq" literal="39" />
+        <related rel="RelNat:isIssuedBy" qcode="OrgId:4508" />
+        <related rel="RelNat:isIssuedIn" qcode="iso3166-1a2:ZA" />
+        <related rel="RelNat:hasListingType" qcode="LstTyp:Primary" />
+        <related rel="RelNat:isListedOn" qcode="MIC:XJSE" />
+        <related rel="RelNat:isListedOn" qcode="MktTyp:Interest Rate Market" />
+        <related rel="RelNat:isListedOn" qcode="BrdTyp:No Board" />
+        <related rel="RelNat:hasSubSector" qcode="ICBSubSec:H10" />
+        <sameAs qcode="isin:ZAG000217837" />
+        <sameAs qcode="InsAlphaCde:SBT212" />
+        <name role="nrol:short">STANDARD BANK G/VARI FRN 20350812</name>
+        <name role="nrol:full">STANDARD BANK G/VARI FRN 20350812</name>
+    </assert>
+    <assert qcode="InsNumCde:200007458">
+        <related rel="RelNat:hasRelSeq" literal="40" />
+        <related rel="RelNat:isIssuedBy" qcode="OrgId:4508" />
+        <related rel="RelNat:isIssuedIn" qcode="iso3166-1a2:ZA" />
+        <related rel="RelNat:hasListingType" qcode="LstTyp:Primary" />
+        <related rel="RelNat:isListedOn" qcode="MIC:XJSE" />
+        <related rel="RelNat:isListedOn" qcode="MktTyp:Interest Rate Market" />
+        <related rel="RelNat:isListedOn" qcode="BrdTyp:No Board" />
+        <related rel="RelNat:hasSubSector" qcode="ICBSubSec:H10" />
+        <sameAs qcode="isin:ZAG000220039" />
+        <sameAs qcode="InsAlphaCde:SBT213" />
+        <name role="nrol:short">STANDARD BANK G/VARI FRN 20351022</name>
+        <name role="nrol:full">STANDARD BANK G/VARI FRN 20351022</name>
+    </assert>
+    <assert qcode="InsNumCde:200007928">
+        <related rel="RelNat:hasRelSeq" literal="41" />
+        <related rel="RelNat:isIssuedBy" qcode="OrgId:4508" />
+        <related rel="RelNat:isIssuedIn" qcode="iso3166-1a2:ZA" />
+        <related rel="RelNat:hasListingType" qcode="LstTyp:Primary" />
+        <related rel="RelNat:isListedOn" qcode="MIC:XJSE" />
+        <related rel="RelNat:isListedOn" qcode="MktTyp:Interest Rate Market" />
+        <related rel="RelNat:isListedOn" qcode="BrdTyp:No Board" />
+        <related rel="RelNat:hasSubSector" qcode="ICBSubSec:H10" />
+        <sameAs qcode="isin:ZAG000224478" />
+        <sameAs qcode="InsAlphaCde:SBT214" />
+        <name role="nrol:short">STANDARD BANK G/VARI FRN 20360418</name>
+        <name role="nrol:full">STANDARD BANK G/VARI FRN 20360418</name>
+    </assert>
+    <assert qcode="InsNumCde:200008161">
+        <related rel="RelNat:hasRelSeq" literal="42" />
+        <related rel="RelNat:isIssuedBy" qcode="OrgId:4508" />
+        <related rel="RelNat:isIssuedIn" qcode="iso3166-1a2:ZA" />
+        <related rel="RelNat:hasListingType" qcode="LstTyp:Primary" />
+        <related rel="RelNat:isListedOn" qcode="MIC:XJSE" />
+        <related rel="RelNat:isListedOn" qcode="MktTyp:Interest Rate Market" />
+        <related rel="RelNat:isListedOn" qcode="BrdTyp:No Board" />
+        <related rel="RelNat:hasSubSector" qcode="ICBSubSec:H10" />
+        <sameAs qcode="isin:ZAG000226770" />
+        <sameAs qcode="InsAlphaCde:SBT215" />
+        <name role="nrol:short">STANDARD BANK G/VARI FRN 20360722</name>
+        <name role="nrol:full">STANDARD BANK G/VARI FRN 20360722</name>
+    </assert>
+    <assert qcode="InsNumCde:200008307">
+        <related rel="RelNat:hasRelSeq" literal="43" />
+        <related rel="RelNat:isIssuedBy" qcode="OrgId:4508" />
+        <related rel="RelNat:isIssuedIn" qcode="iso3166-1a2:ZA" />
+        <related rel="RelNat:hasListingType" qcode="LstTyp:Primary" />
+        <related rel="RelNat:isListedOn" qcode="MIC:XJSE" />
+        <related rel="RelNat:isListedOn" qcode="MktTyp:Interest Rate Market" />
+        <related rel="RelNat:isListedOn" qcode="BrdTyp:No Board" />
+        <related rel="RelNat:hasSubSector" qcode="ICBSubSec:H10" />
+        <sameAs qcode="isin:ZAG000228198" />
+        <sameAs qcode="InsAlphaCde:SBT216" />
+        <name role="nrol:short">STANDARD BANK G/VARI FRN 20360923</name>
+        <name role="nrol:full">STANDARD BANK G/VARI FRN 20360923</name>
+    </assert>
+    <assert qcode="InsNumCde:200003569">
+        <related rel="RelNat:hasRelSeq" literal="44" />
+        <related rel="RelNat:isIssuedBy" qcode="OrgId:4508" />
+        <related rel="RelNat:isIssuedIn" qcode="iso3166-1a2:ZA" />
+        <related rel="RelNat:hasListingType" qcode="LstTyp:Primary" />
+        <related rel="RelNat:isListedOn" qcode="MIC:XJSE" />
+        <related rel="RelNat:isListedOn" qcode="MktTyp:Interest Rate Market" />
+        <related rel="RelNat:isListedOn" qcode="BrdTyp:No Board" />
+        <related rel="RelNat:hasSubSector" qcode="ICBSubSec:N10" />
+        <sameAs qcode="isin:ZAG000182031" />
+        <sameAs qcode="InsAlphaCde:SST201" />
+        <name role="nrol:short">STANDARD BANK G/VARI FRN 20311208</name>
+        <name role="nrol:full">STANDARD BANK G/VARI FRN 20311208</name>
+    </assert>
+    <assert qcode="InsNumCde:200004319">
+        <related rel="RelNat:hasRelSeq" literal="45" />
+        <related rel="RelNat:isIssuedBy" qcode="OrgId:4508" />
+        <related rel="RelNat:isIssuedIn" qcode="iso3166-1a2:ZA" />
+        <related rel="RelNat:hasListingType" qcode="LstTyp:Primary" />
+        <related rel="RelNat:isListedOn" qcode="MIC:XJSE" />
+        <related rel="RelNat:isListedOn" qcode="MktTyp:Interest Rate Market" />
+        <related rel="RelNat:isListedOn" qcode="BrdTyp:No Board" />
+        <related rel="RelNat:hasSubSector" qcode="ICBSubSec:N10" />
+        <sameAs qcode="isin:ZAG000189325" />
+        <sameAs qcode="InsAlphaCde:SST202" />
+        <name role="nrol:short">STANDARD BANK G/VARI FRN 20320831</name>
+        <name role="nrol:full">STANDARD BANK G/VARI FRN 20320831</name>
+    </assert>
+    <assert qcode="InsNumCde:200004814">
+        <related rel="RelNat:hasRelSeq" literal="46" />
+        <related rel="RelNat:isIssuedBy" qcode="OrgId:4508" />
+        <related rel="RelNat:isIssuedIn" qcode="iso3166-1a2:ZA" />
+        <related rel="RelNat:hasListingType" qcode="LstTyp:Primary" />
+        <related rel="RelNat:isListedOn" qcode="MIC:XJSE" />
+        <related rel="RelNat:isListedOn" qcode="MktTyp:Interest Rate Market" />
+        <related rel="RelNat:isListedOn" qcode="BrdTyp:No Board" />
+        <related rel="RelNat:hasSubSector" qcode="ICBSubSec:N10" />
+        <sameAs qcode="isin:ZAG000194242" />
+        <sameAs qcode="InsAlphaCde:SST203" />
+        <name role="nrol:short">STANDARD BANK G/VARI FRN 20330303</name>
+        <name role="nrol:full">STANDARD BANK G/VARI FRN 20330303</name>
+    </assert>
+    <assert qcode="InsNumCde:200005784">
+        <related rel="RelNat:hasRelSeq" literal="47" />
+        <related rel="RelNat:isIssuedBy" qcode="OrgId:4508" />
+        <related rel="RelNat:isIssuedIn" qcode="iso3166-1a2:ZA" />
+        <related rel="RelNat:hasListingType" qcode="LstTyp:Primary" />
+        <related rel="RelNat:isListedOn" qcode="MIC:XJSE" />
+        <related rel="RelNat:isListedOn" qcode="MktTyp:Interest Rate Market" />
+        <related rel="RelNat:isListedOn" qcode="BrdTyp:No Board" />
+        <related rel="RelNat:hasSubSector" qcode="ICBSubSec:N10" />
+        <sameAs qcode="isin:ZAG000203779" />
+        <sameAs qcode="InsAlphaCde:SST204" />
+        <name role="nrol:short">STANDARD BANK G/VARI FRN 20340320</name>
+        <name role="nrol:full">STANDARD BANK G/VARI FRN 20340320</name>
+    </assert>
+    <assert qcode="InsNumCde:200006513">
+        <related rel="RelNat:hasRelSeq" literal="48" />
+        <related rel="RelNat:isIssuedBy" qcode="OrgId:4508" />
+        <related rel="RelNat:isIssuedIn" qcode="iso3166-1a2:ZA" />
+        <related rel="RelNat:hasListingType" qcode="LstTyp:Primary" />
+        <related rel="RelNat:isListedOn" qcode="MIC:XJSE" />
+        <related rel="RelNat:isListedOn" qcode="MktTyp:Interest Rate Market" />
+        <related rel="RelNat:isListedOn" qcode="BrdTyp:No Board" />
+        <related rel="RelNat:hasSubSector" qcode="ICBSubSec:N11" />
+        <sameAs qcode="isin:ZAG000210956" />
+        <sameAs qcode="InsAlphaCde:SST205" />
+        <name role="nrol:short">STANDARD BANK G/VARI FRN 20341210</name>
+        <name role="nrol:full">STANDARD BANK G/VARI FRN 20341210</name>
+    </assert>
+    <contentSet>
+        <remoteContent contenttype="application/pdf" size="97117" href="file/jse/regulatory/news/standard/pdf/2026/202611/20261127/v1/S607489/S607489-Announcement.pdf" />
+        <inlineData contenttype="text/plain" xml:space="preserve">Pillar 3 quarterly disclosures as at 30 September 2026
+
+Standard Bank Group Limited
+Registration number 1969/017128/06
+Incorporated in the Republic of South Africa
+Website: www.standardbank.com/reporting
+
+Share codes
+JSE and A2X share code: SBK
+ISIN: ZAE000109815
+NSX share code: SNB
+SBKP ZAE000038881 (First preference shares)
+SBPP ZAE000056339 (Second preference shares)
+JSE bond code: SBKI
+(“Standard Bank Group” or “the group”)
+
+
+Pillar 3 quarterly disclosures as at 30 September 2026
+In terms of the requirements under Regulation 43(1)(e)(iii) of the regulations relating to
+banks and the Basel Committee on Banking Supervision (BCBS) Pillar 3 framework ,
+quarterly disclosures on capital adequacy, risk weighted assets, leverage and liquidity are
+required.
+
+Shareholders and noteholders are advised that Standard Bank Group and The Standard
+Bank of South Africa Limited Pillar 3 disclosures for the quarter ended 30 September 2026
+are available on the group’s website:
+
+Capital and Risk Management documents | Standard Bank
+
+At 30 September 2026, the group reported:
+    • CET1 capital adequacy ratio including unappropriated profits of 13.4%;
+    • Liquidity Coverage Ratio of 127.3%; and
+    • Net Stable Funding Ratio of 115.4%.
+
+Shareholders are advised that the information contained in this announcement has not been
+reviewed or reported on by the group’s external auditors.
+
+Johannesburg
+27 November 2026
+
+JSE sponsor
+The Standard Bank of South Africa Limited
+
+Namibian sponsor
+Simonis Storm Securities (Proprietary) Limited
+
+Date: 27/11/2026 01:49:00
+Produced by the JSE SENS Department. The SENS service is an information dissemination service administered by the JSE Limited ('JSE'). 
+The JSE does not, whether expressly, tacitly or implicitly, represent, warrant or in any way guarantee the truth, accuracy or completeness of
+the information published on SENS. The JSE, their officers, employees and agents accept no liability for (or in respect of) any direct, 
+indirect, incidental or consequential loss or damage of any kind or nature, howsoever arising, from the use of SENS or the use of, or reliance on,
+information disseminated through SENS.</inlineData>
+    </contentSet>
+</newsItem>

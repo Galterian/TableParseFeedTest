@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="utf-8"?>
+<NewsML Version="1.2">
+  <Catalog Href="http://www.prnewswire.com/newsml/catalog.xml" />
+  <NewsEnvelope>
+    <TransmissionId>202611270148PR_NEWS_USPR_____LN07153</TransmissionId>
+    <SentFrom>
+      <Party FormalName="PR Newswire" />
+    </SentFrom>
+    <DateAndTime>20261127T014800-0500</DateAndTime>
+    <NewsProduct FormalName="Public" Scheme="Routing" />
+    <Priority FormalName="4" />
+  </NewsEnvelope>
+  <NewsItem xml:lang="en-US">
+    <Identification>
+      <NewsIdentifier>
+        <ProviderId>prnewswire.com</ProviderId>
+        <DateId>20261127</DateId>
+        <NewsItemId>LN07153</NewsItemId>
+        <RevisionId PreviousRevision="0" Update="N">1</RevisionId>
+        <PublicIdentifier>urn:newsml:prnewswire.com:20261127:LN07153:1</PublicIdentifier>
+      </NewsIdentifier>
+    </Identification>
+    <NewsManagement>
+      <NewsItemType FormalName="Press Release" />
+      <FirstCreated>20261127T014800-0500</FirstCreated>
+      <ThisRevisionCreated>20261127T014800-0500</ThisRevisionCreated>
+      <Status FormalName="Usable" />
+    </NewsManagement>
+    <NewsComponent Essential="yes" EquivalentsList="yes">
+      <Role FormalName="Main" />
+      <BasisForChoice>MimeType/@FormalName</BasisForChoice>
+      <NewsLines>
+        <HeadLine>Minimally Invasive Surgery Market to Reach USD 217.3 Billion by 2031, Growing at 15.2% CAGR as Robotic Rivals Challenge Intuitive's Lead: Wissen Research</HeadLine>
+        <DateLine>SHERIDAN, Wyo., Nov. 27, 2026</DateLine>
+        <SlugLine>Wissen-Research-LLC</SlugLine>
+      </NewsLines>
+      <AdministrativeMetadata>
+        <FileName>202611270148PR_NEWS_USPR_____LN07153.xml</FileName>
+        <Provider>
+          <Party FormalName="PR Newswire" />
+        </Provider>
+        <Creator>
+          <Party FormalName="Name">
+            <Property FormalName="Name" Value="Wissen Research LLC" />
+          </Party>
+          <Contribution FormalName="Supplier" />
+        </Creator>
+        <Contributor>
+          <Party FormalName="Name">
+            <Property FormalName="Name" Value="PR" />
+          </Party>
+          <Contribution FormalName="Editor" />
+        </Contributor>
+        <Property FormalName="Source" Value="Wissen Research LLC" />
+      </AdministrativeMetadata>
+      <DescriptiveMetadata>
+        <Language FormalName="en-US" />
+        <Genre FormalName="Press Release" />
+        <SubjectCode>
+          <Subject FormalName="MEQ" Scheme="IndustryCode" />
+        </SubjectCode>
+        <SubjectCode>
+          <Subject FormalName="MRR" Scheme="SubjectCode" />
+        </SubjectCode>
+        <Property FormalName="CompanyName" Value="Wissen Research LLC" />
+        <Property FormalName="GeographyCode" Value="Wyoming" />
+        <Property FormalName="Photo" Value="https://mmx.prnewswire.com/media/MS1837774/Wissen-Research-Logo.jpg?id=OA3102713" />
+      </DescriptiveMetadata>
+      <ContentItem>
+        <MimeType FormalName="application/xhtml+xml" />
+        <DataContent>
+          <html xmlns:xn="http://www.xmlnews.org/ns/" xmlns="http://www.w3.org/1999/xhtml">
+            <head>
+              <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+              <title>Minimally Invasive Surgery Market to Reach USD 217.3 Billion by 2031, Growing at 15.2% CAGR as Robotic Rivals Challenge Intuitive's Lead: Wissen Research</title>
+              <style type="text/css">
+/* Style Definitions */
+span.prnews_span
+{
+font-size:8pt;
+font-family:"Arial";
+color:black;
+}
+a.prnews_a
+{
+color:blue;
+}
+li.prnews_li
+{
+font-size:8pt;
+font-family:"Arial";
+color:black;
+}
+p.prnews_p
+{
+font-size:0.62em;
+font-family:"Arial";
+color:black;
+margin:0in;
+}
+.prntal{
+TEXT-ALIGN: LEFT
+}
+.prntaj{
+TEXT-ALIGN: JUSTIFY
+}
+
+</style>
+            </head>
+            <body><div class="xn-newslines"><h1 class="xn-hedline">Minimally Invasive Surgery Market to Reach USD 217.3 Billion by 2031, Growing at 15.2% CAGR as Robotic Rivals Challenge Intuitive's Lead: Wissen Research</h1><p class="xn-distributor">PR Newswire</p><p class="xn-dateline">SHERIDAN, Wyo., Nov. 27, 2026</p></div><div class="xn-content">
+<p id="temp_ReleaseStart">SHERIDAN, Wyo., <span class="legendSpanClass">Nov. 27, 2026</span> /PRNewswire/ -- The global <a href="https://www.wissenresearch.com/minimally-invasive-surgery-market/?utm_source=prnewswire&amp;utm_medium=pr&amp;utm_campaign=mis_2026" target="_blank" rel="nofollow">minimally invasive surgery market</a> is valued at USD 106.9 billion in 2026 and is projected to reach USD 217.3 billion by 2031, growing at a CAGR of 15.2% over the forecast period (2026-2031), according to a new study by Wissen Research.</p>
+    <div class="PRN_ImbeddedAssetReference" id="DivAssetPlaceHolder1">
+                <p>
+                    <img src="https://mmx.prnewswire.com/media/MS1837774/Wissen-Research-Logo.jpg?id=OA3102713" title="Wissen Research Logo" alt="Wissen Research Logo" />
+                </p>
+    </div>
+<p class="prntaj">Surgery is steadily moving away from large incisions and toward laparoscopic, endoscopic and robotic techniques that cause less tissue disruption and support faster recovery. The report finds that the market is entering a more competitive phase. Intuitive Surgical still leads robotic surgery by a wide margin, but Medtronic, Johnson &amp; Johnson MedTech and Stryker have all made notable moves in recent months, and the contest is increasingly about which platforms can reach more procedures, more hospitals and more countries.</p><p class="prntal"><b>Get a Free Sample of This Report to Explore Key Findings and Data: </b><a href="https://www.wissenresearch.com/request-a-sample/?report=minimally-invasive-surgery-market" target="_blank" rel="nofollow">https://www.wissenresearch.com/request-a-sample/?report=minimally-invasive-surgery-market</a></p><p class="prntaj"><b>Intuitive's Installed Base Sets the Benchmark</b></p><p class="prntaj">Intuitive Surgical reported about 11,106 da Vinci systems installed worldwide at the end of 2025, up from 9,902 a year earlier, and roughly 3.15 million da Vinci procedures during 2025, an 18% increase. Procedures outside the U.S. grew 23% to about 1.14 million. International da Vinci general surgery procedures rose 31%, compared with 18% growth for U.S. general surgery, which shows where demand is expanding fastest. Combined with a trained surgeon base and recurring instrument sales, this installed base is a significant barrier for newcomers, who have to compete for surgeon adoption and procedure volume as well as for new system placements.</p><p><b>Challengers Are Making Their Move</b></p><p>Four developments from the past three months show how the field is shifting:</p><ul type="disc"><li><b>November 2026:</b> Medtronic plc received U.S. FDA 510(k) clearance for its Hugo robotic-assisted surgery system in general surgical procedures, extending its use beyond urology. The clearance covers upper abdominal procedures such as cholecystectomy, gastric bypass, ventral hernia repair and small bowel resection, as well as inguinal hernia repair and appendectomy.</li><li><b>November 2026:</b> Johnson &amp; Johnson MedTech announced the first commercial installation of its OTTAVA Robotic Surgical System at Memorial Hermann-Texas Medical Center in Houston, the start of its U.S. early-access commercial program. OTTAVA received FDA De Novo authorization in July 2026 and integrates four robotic arms into a standard-sized surgical table.</li><li><b>October 2026:</b> Stryker Corporation announced a strategic alliance with CMR Surgical to accelerate commercialization of the Versius portfolio. Stryker will make an approximately USD 400 million preferred equity investment, receive an exclusive option to acquire the remaining equity and act as exclusive U.S. sales agent for Versius.</li><li><b>September 2026:</b> Intuitive Surgical announced CE mark approval for Force Feedback instruments for the da Vinci 5 system, which let surgeons sense and measure forces applied to tissue through console haptics and real-time force indicators, along with more than 100 system updates for European customers.</li></ul><p><b>Competition Is Moving Beyond Hardware</b></p><p>According to the report, the basis of competition is changing in several ways:</p><ul type="disc"><li><b>Operating room integration:</b> J&amp;J reports that OTTAVA's table-integrated arms give it a 30% to 50% smaller footprint than conventional boom-and-cart systems, pointing to space and workflow as selling points.</li><li><b>Affordability and access:</b> SS Innovations, MicroPort MedBot and CMR Surgical are positioning alternative robotic platforms around lower-cost configurations, specialized uses and hospitals outside the premium-system customer base.</li><li><b>Orthopedics and spine:</b> Stryker's Mako, Zimmer Biomet's ROSA and Globus Medical's Excelsius platforms are making procedure-specific technology and clinical evidence the main differentiators.</li><li><b>Utilization over placements:</b> Competitors must win procedure volume, consumables and long-term hospital contracts, not only new installations.</li></ul><p><b>What's Fueling Growth in the Minimally Invasive Surgery Market</b></p><ul type="disc"><li><b>Patient and Provider Preference:</b> Where clinically appropriate, minimally invasive approaches reduce incision size, postoperative pain, wound complications and recovery time compared with open surgery.</li><li><b>Robotics Solving Laparoscopy's Limits:</b> Wristed instruments, better visualization and improved dexterity help surgeons work in confined spaces on technically demanding cases.</li><li><b>Shift to Outpatient Care:</b> Moving suitable procedures to ambulatory surgery centers favors techniques that allow shorter stays and same-day discharge.</li><li><b>Broader Specialty Reach:</b> Regulatory clearance of robotic systems for general, colorectal, gynecologic, thoracic, cardiac and urologic procedures widens the addressable range.</li><li><b>Hospital Robotic Programs:</b> Hospitals that introduce robotic platforms have recorded higher minimally invasive surgery rates for common general surgery procedures.</li></ul><p><b>Adoption Is Rising in Public Health Systems Too</b></p><p class="prntaj">A UK national analysis found that robotic procedures grew from 3,622 in 2014 to 36,209 in 2024, and that 67% of NHS trusts reported using robotic-assisted systems by 2024. In UK general surgery, robotic use rose from 0.4% of operations in 2015 to 7.0% in 2024. Conventional laparoscopy still dominates, though: the UK recorded 41,587 laparoscopic general surgery procedures in 2024, compared with 6,314 robotic ones. That ongoing demand for laparoscopic instruments helps explain why surgical devices are the largest product segment.</p><p class="prntaj"><b>Challenges Facing the Minimally Invasive Surgery Market</b></p><p class="prntaj">Cost and training are the main constraints. Intuitive has disclosed da Vinci system prices generally ranging from USD 0.7 million to USD 3.1 million depending on configuration and geography, with annual service contracts of roughly USD 95,000 to 225,000 and instruments and accessories costing about USD 900 to 3,700 per procedure. A 2024 survey of 1,045 European robotic surgery respondents found that 68% were unaware of a dedicated robotic training curriculum for trainees. A 2026 systematic review of 18 studies in low- and middle-income countries identified limited training capacity, equipment cost and structural limitations as the most commonly reported barriers to wider laparoscopic adoption. Limited reimbursement for some advanced procedures, equipment compatibility and operating room integration also shape purchasing decisions.</p><p><b>Opportunity: Closing a Large Global Surgical Gap</b></p><p class="prntaj">The Lancet Commission on Global Surgery estimated that 5 billion people lack access to safe, affordable surgical and anesthesia care, and Global Surgery 2030 estimated that about 321.5 million additional surgical procedures are needed each year. For manufacturers, that points to demand for cost-efficient platforms, flexible financing models, procedure-specific instruments, single-use technologies and training partnerships, particularly in emerging markets.</p><p class="prntaj"><b>Get a Custom Briefing on This Market for Your Business</b></p><p class="prntaj">Wissen Research's analysts are available to walk through findings specific to your market, region, or competitive set.</p><p><b>Need Insights Specific to Your Business? Request a Customized Version of This Report:</b> <a href="https://www.wissenresearch.com/request-customization/?report=minimally-invasive-surgery-market" target="_blank" rel="nofollow">https://www.wissenresearch.com/request-customization/?report=minimally-invasive-surgery-market</a></p><p><b>Key Insights from Minimally Invasive Surgery Market Analysis</b></p><ul type="disc"><li><b>Surgical devices</b> held the largest share by product type in 2025, supported by their essential role in laparoscopic procedures across specialties. Japan's National Clinical Database recorded 898,643 gastrointestinal and abdominal procedures in 2024, including 120,625 laparoscopic cholecystectomies and 87,819 laparoscopic inguinal hernia repairs.</li><li><b>Hospitals</b> held the largest end-user position in 2025, given their concentration of complex procedures and capacity for high-cost robotic equipment. Intuitive placed 1,721 da Vinci systems in 2025, including 987 in the U.S., 342 in Europe and 269 in Asia.</li><li><b>North America</b> held the largest regional position in 2025. Intuitive's 6,364 U.S. systems represent about 57% of its global installed base.</li><li><b>Asia Pacific</b> is the fastest-growing region.</li><li>The market is moderately fragmented across product categories and surgical applications, with stronger concentration in robotic-assisted surgery, advanced endoscopy and specialized equipment. Established multinationals benefit from broad portfolios and global distribution, while robotic specialists compete on differentiated platforms, procedure-specific innovation and alternative pricing models.</li></ul><p class="prntaj"><b>Key Players in the Minimally Invasive Surgery Market</b></p><p class="prntaj"><i>Leading companies are focusing on robotic-assisted platforms, laparoscopic and endoscopic instruments, visualization, energy devices and wider clinical applications across urology, gynecology, general surgery, orthopedics and gastrointestinal procedures.</i></p><ul type="disc"><li><b>Company Name</b> <b>Key Focus Area</b></li><li><b>Intuitive Surgical, Inc.</b> da Vinci robotic platform, including da Vinci 5 with Force Feedback instruments.</li><li><b>Medtronic plc</b> Hugo robotic-assisted system, now cleared for general surgery as well as urology.</li><li><b>Johnson &amp; Johnson MedTech</b> OTTAVA soft-tissue robotic system with table-integrated arms.</li><li><b>Stryker Corporation</b> Versius alliance with CMR Surgical, plus Mako orthopedic robotics.</li><li><b>Olympus Corporation</b> Endoscopy and surgical visualization.</li></ul><p class="prntaj"><b>Regional Analysis and Growth Opportunities</b></p><p class="prntaj">North America's lead rests on an established robotic surgery infrastructure, high adoption of advanced surgical equipment, the presence of major manufacturers and substantial hospital investment.</p><p class="prntaj">Asia Pacific is the fastest-growing region, supported by expanding hospital infrastructure, rising surgical capacity and growing use of advanced medical technologies in China, India, Japan, South Korea and Australia. Growing private hospital networks and distribution channels are widening access to specialized procedures, although affordability, surgeon training and uneven infrastructure will determine how quickly adoption spreads. In Europe, the OECD's 2025 cancer-care assessment found robotic-assisted surgery available in 19 EU+2 countries, with national or regional programs in 13. Latin America and the Middle East &amp; Africa complete the report's regional coverage.</p><p><b>Market Segmentation Snapshot</b></p><p><i>The global minimally invasive surgery market is segmented by product, application, end user and region:</i></p><ul type="disc"><li><b>By Product:</b><ul type="circle"><li>Surgical Devices (handheld instruments, laparoscopy devices, inflation systems, guiding devices)</li><li>Imaging &amp; Visualization Systems</li><li>Electrosurgical Devices</li><li>Endoscopy Devices</li><li>Medical Robotics</li></ul></li><li><b>By Application:</b><ul type="circle"><li>Gastrointestinal &amp; Abdominal Surgery</li><li>Cardiothoracic Surgery</li><li>Orthopedic Surgery</li><li>Vascular Surgery</li><li>Gynecological Surgery</li><li>Oncological Surgery</li><li>Neurological Surgery</li><li>Urological Surgery</li><li>ENT &amp; Respiratory Surgery</li><li>Cosmetic Surgery</li><li>Dental Surgery</li><li>Other Surgeries</li></ul></li><li><b>By End User:</b><ul type="circle"><li>Hospitals</li><li>Ambulatory Surgery Centers (ASCs)</li><li>Clinics</li><li>Emergency &amp; Trauma Centers</li><li>Other End Users</li></ul></li><li><b>By Region:</b><ul type="circle"><li>North America</li><li>Europe</li><li>Asia-Pacific</li><li>Latin America</li><li>Middle East &amp; Africa</li></ul></li></ul><p><b>Frequently Asked Questions</b></p><p class="prntaj"><b>Q: What is the size of the minimally invasive surgery market?</b> A: The global minimally invasive surgery market is estimated at USD 106.9 billion in 2026 and is projected to reach USD 217.3 billion by 2031.</p><p class="prntaj"><b>Q: What is the growth rate of the minimally invasive surgery market?</b> A: The market is projected to grow at a CAGR of 15.2% between 2026 and 2031.</p><p class="prntaj"><b>Q: What is driving the market?</b> A: Key drivers include a preference for lower-impact surgery, the expansion of robotic platforms into more specialties, growth in outpatient surgery and rising hospital investment in robotic programs.</p><p class="prntaj"><b>Q: Which product type leads the market?</b> A: Surgical devices held the largest share by product type in 2025.</p><p class="prntaj"><b>Q: Which end user leads the market?</b> A: Hospitals held the largest position by end user in 2025.</p><p class="prntaj"><b>Q: Which region leads the minimally invasive surgery market?</b> A: North America held the largest position in 2025, while Asia Pacific is the fastest-growing region.</p><p class="prntaj"><b>Q: Who are the top players in the minimally invasive surgery market?</b> A: Leading companies include Intuitive Surgical, Inc., Medtronic plc, Johnson &amp; Johnson MedTech, Stryker Corporation and Olympus Corporation.</p><p class="prntaj"><b>Q: How consolidated is the market?</b> A: It is moderately fragmented across product categories and applications, with stronger concentration in robotic-assisted surgery, advanced endoscopy and specialized surgical equipment.</p><p class="prntaj">As more companies bring robotic platforms to market and hospitals weigh cost against outcomes, the leaders are likely to be those that pair proven technology with practical training, flexible pricing and strong clinical evidence.</p><p><b>Get the Complete Minimally Invasive Surgery Market Report: Forecasts, Insights &amp; Growth Opportunities:</b> <a href="https://www.wissenresearch.com/market-research-reports-pricings/minimally-invasive-surgery-market/" target="_blank" rel="nofollow">https://www.wissenresearch.com/market-research-reports-pricings/minimally-invasive-surgery-market/</a></p><p><b><u>Expert Profile | Mayur Jain, Wissen Research</u></b> <br /><br /><b>Mayur Jain is a Research Expert at Wissen Research with multidomain expertise with more than 12+ years of experience in market research industry.</b> </p><p><b>Email:</b> <a href="mailto:mayur@wissenresearch.com" target="_blank" rel="nofollow">mayur@wissenresearch.com</a><br /><b>LinkedIn:</b>  <a href="https://www.linkedin.com/in/mayur-jain-0190542a/" target="_blank" rel="nofollow">https://www.linkedin.com/in/mayur-jain-0190542a/</a> </p><p><b><u>About Wissen Research</u></b></p><p>Wissen Research is a global market intelligence and consulting firm specializing in healthcare, life sciences, technology, and emerging industries. The company provides data-driven insights, strategic market analysis, and industry forecasts to help organizations make informed business decisions and identify new growth opportunities across global markets</p><p><b><u>Company Contact:</u></b></p><p>Wissen Research LLC,<br />Gould St, Ste R,<br />Sheridan, WY 82801,<br />Phone: (+1) 510 240 9853<br />Email: <a href="mailto:info@wissenresearch.com" target="_blank" rel="nofollow">info@wissenresearch.com</a><br />Website: <a href="https://www.wissenresearch.com/" target="_blank" rel="nofollow">https://www.wissenresearch.com/</a><br />Blog: <a href="https://www.wissenresearch.com/insights/" target="_blank" rel="nofollow">https://www.wissenresearch.com/insights/</a><br />LinkedIn: <a href="https://www.linkedin.com/company/wissen-research" target="_blank" rel="nofollow">https://www.linkedin.com/company/wissen-research</a> </p>
+
+
+
+<p id="PURL"><img title="Cision" width="12" height="12" alt="Cision" src="https://edge.prnewswire.com/c/img/favicon.png?sn=LN07153&amp;sd=2026-11-27" /> View original content to download multimedia:<a id="PRNURL" rel="nofollow" href="https://www.prnewswire.com/news-releases/minimally-invasive-surgery-market-to-reach-usd-217-3-billion-by-2031--growing-at-15-2-cagr-as-robotic-rivals-challenge-intuitives-lead-wissen-research-302951397.html" target="_blank">https://www.prnewswire.com/news-releases/minimally-invasive-surgery-market-to-reach-usd-217-3-billion-by-2031--growing-at-15-2-cagr-as-robotic-rivals-challenge-intuitives-lead-wissen-research-302951397.html</a></p><p>SOURCE Wissen Research LLC</p></div><img alt="" src="https://rt.prnewswire.com/rt.gif?NewsItemId=LN07153&amp;Transmission_Id=202611270148PR_NEWS_USPR_____LN07153&amp;DateId=20261127" style="border:0px; width:1px; height:1px;" /></body>
+          </html>
+        </DataContent>
+      </ContentItem>
+    </NewsComponent>
+  </NewsItem>
+</NewsML>

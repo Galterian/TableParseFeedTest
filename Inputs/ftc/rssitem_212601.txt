@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <title>FTC Grants In Part and Denies In Part Northrop Grumman Petition to Set Aside Order </title>
+  <description>The modifications to the 2018 order would limit its scope to cover only the sale of large solid rocket motors
+&lt;p&gt;The Federal Trade Commission today modified a 2018 order related to Northrop Grumman Corporation’s acquisition of aerospace and defense contractor Orbital ATK, narrowing the order’s scope to apply only to missile competitions involving large solid rocket motors (SRMs).&lt;/p&gt;&lt;a href="https://www.ftc.gov/news-events/news/press-releases/2026/11/ftc-grants-part-denies-part-northrop-grumman-petition-set-aside-order"&gt;View Press Release&lt;/a&gt;
+</description>
+  <link>https://www.ftc.gov/news-events/news/press-releases/2026/11/ftc-grants-part-denies-part-northrop-grumman-petition-set-aside-order</link>
+  <pubDate>Wed, 25 Nov 2026 07:00:00 -0500</pubDate>
+  <guid>339467</guid>
+  <creator xmlns="http://purl.org/dc/elements/1.1/">jhenderson2</creator>
+</item>

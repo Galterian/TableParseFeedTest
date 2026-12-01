@@ -1,0 +1,783 @@
+[
+  {
+    "id": "ucpp-f28ff501-312d-4711-88df-1a15f9de9b6f",
+    "file_id": "202611270756PR_NEWS_EURO_ND__EN07411.xml",
+    "file_path": "preund_sftppush/20261127/202611270756PR_NEWS_EURO_ND__EN07411_1256378603667.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T12:56:37.865617Z",
+    "date_started_initial_processing": "2026-11-27T12:56:37.871050Z",
+    "date_started_most_recent_processing": "2026-11-27T12:56:37.871050Z",
+    "date_completed_processing": "2026-11-27T12:56:38.041164Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T12:56:38.041164Z",
+    "published_contents": [
+      {
+        "id": "preund_sftppush/20261127/202611270756PR_NEWS_EURO_ND__EN07411_125637929039.txt",
+        "headline": "Zoomlion Showcases Advanced Electric Equipment and Integrated Energy Solutions at bauma CHINA 2026",
+        "codes": "N/TPCT N/GPRW N/PRU O/RNS F/RT=\"2026-11-27T12:56:37.860370Z\" F/PT=\"2026-11-27T12:56:37.913788Z\" F/UN=UCPPPREUND P/NONP P/UCPI F/UCPPID=\"f28ff501-312d-4711-88df-1a15f9de9b6f\"",
+        "file_alpha": "PRE1696",
+        "publisher": "uk",
+        "routing": "PRPRODUCTPUB NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "preund_sftppush/20261127/rtns_202611270756PR_NEWS_EURO_ND__EN07411_125637928567.txt",
+        "headline": "Zoomlion Showcases Advanced Electric Equipment and Integrated Energy Solutions at bauma CHINA 2026",
+        "codes": "",
+        "file_alpha": "PRE1697",
+        "publisher": "uk",
+        "routing": "UCPP_EU5",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "preund_sftppush",
+    "manifest_id": "preund_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 53,
+    "saved_as": "202611270756PR_NEWS_EURO_ND__EN07411.xml"
+  },
+  {
+    "id": "ucpp-d42514c5-76d1-4fd4-ba30-70c13b0a592f",
+    "file_id": "202611270735PR_NEWS_UKDISCLO_0066.xml",
+    "file_path": "preund_sftppush/20261127/202611270735PR_NEWS_UKDISCLO_0066_1235337884252.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T12:35:33.794821Z",
+    "date_started_initial_processing": "2026-11-27T12:35:33.800556Z",
+    "date_started_most_recent_processing": "2026-11-27T12:35:33.800556Z",
+    "date_completed_processing": "2026-11-27T12:35:34.248878Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T12:35:34.248878Z",
+    "published_contents": [
+      {
+        "id": "preund_sftppush/20261127/202611270735PR_NEWS_UKDISCLO_0066_123533874256.txt",
+        "headline": "Strategic Equity Capital Plc - Net Asset Value(s)",
+        "codes": "N/TPCT N/GPRW N/PRU O/RNS F/RT=\"2026-11-27T12:35:33.788429Z\" F/PT=\"2026-11-27T12:35:33.857635Z\" F/UN=UCPPPREUND P/NONP P/UCPI F/UCPPID=\"d42514c5-76d1-4fd4-ba30-70c13b0a592f\"",
+        "file_alpha": "PRE0800",
+        "publisher": "uk",
+        "routing": "PRPRODUCTPUB NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "preund_sftppush/20261127/rtns_202611270735PR_NEWS_UKDISCLO_0066_123533868002.txt",
+        "headline": "Strategic Equity Capital Plc - Net Asset Value(s)",
+        "codes": "",
+        "file_alpha": "PRE0801",
+        "publisher": "uk",
+        "routing": "UCPP_EU7",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "preund_sftppush",
+    "manifest_id": "preund_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 69,
+    "saved_as": "202611270735PR_NEWS_UKDISCLO_0066.xml"
+  },
+  {
+    "id": "ucpp-9b48b9b6-05e6-4970-9983-4be5cbb0cd54",
+    "file_id": "202611270727PR_NEWS_UKDISCLO_0065.xml",
+    "file_path": "preund_sftppush/20261127/202611270727PR_NEWS_UKDISCLO_0065_1228188624610.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T12:28:18.866086Z",
+    "date_started_initial_processing": "2026-11-27T12:28:18.870453Z",
+    "date_started_most_recent_processing": "2026-11-27T12:28:18.870453Z",
+    "date_completed_processing": "2026-11-27T12:28:19.026649Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T12:28:19.026649Z",
+    "published_contents": [
+      {
+        "id": "preund_sftppush/20261127/202611270727PR_NEWS_UKDISCLO_0065_122818921934.txt",
+        "headline": "Janus Henderson China Equity Active Core UCITS ETF - Net Asset Value(s)",
+        "codes": "N/TPCT N/GPRW N/PRU O/RNS F/RT=\"2026-11-27T12:28:18.862466Z\" F/PT=\"2026-11-27T12:28:18.907662Z\" F/UN=UCPPPREUND P/NONP P/UCPI F/UCPPID=\"9b48b9b6-05e6-4970-9983-4be5cbb0cd54\"",
+        "file_alpha": "PRE2532",
+        "publisher": "uk",
+        "routing": "PRPRODUCTPUB NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "preund_sftppush/20261127/rtns_202611270727PR_NEWS_UKDISCLO_0065_122818916630.txt",
+        "headline": "Janus Henderson China Equity Active Core UCITS ETF - Net Asset Value(s)",
+        "codes": "",
+        "file_alpha": "PRE2533",
+        "publisher": "uk",
+        "routing": "UCPP_EU2",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "preund_sftppush",
+    "manifest_id": "preund_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 45,
+    "saved_as": "202611270727PR_NEWS_UKDISCLO_0065.xml"
+  },
+  {
+    "id": "ucpp-e1a4cb08-90c1-4a81-ac67-d847f34366ad",
+    "file_id": "202611270726PR_NEWS_UKDISCLO_0064.xml",
+    "file_path": "preund_sftppush/20261127/202611270726PR_NEWS_UKDISCLO_0064_1226341248859.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T12:26:34.130061Z",
+    "date_started_initial_processing": "2026-11-27T12:26:34.135973Z",
+    "date_started_most_recent_processing": "2026-11-27T12:26:34.135973Z",
+    "date_completed_processing": "2026-11-27T12:26:34.630441Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T12:26:34.630441Z",
+    "published_contents": [
+      {
+        "id": "preund_sftppush/20261127/202611270726PR_NEWS_UKDISCLO_0064_122634193863.txt",
+        "headline": "Janus Henderson Mexico Government Bond USD 10-30Y Core UCITS ETF - Net Asset Value(s)",
+        "codes": "N/TPCT N/GPRW N/PRU O/RNS F/RT=\"2026-11-27T12:26:34.124890Z\" F/PT=\"2026-11-27T12:26:34.182713Z\" F/UN=UCPPPREUND P/NONP P/UCPI F/UCPPID=\"e1a4cb08-90c1-4a81-ac67-d847f34366ad\"",
+        "file_alpha": "PRE1694",
+        "publisher": "uk",
+        "routing": "PRPRODUCTPUB NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "preund_sftppush/20261127/rtns_202611270726PR_NEWS_UKDISCLO_0064_122634199231.txt",
+        "headline": "Janus Henderson Mexico Government Bond USD 10-30Y Core UCITS ETF - Net Asset Value(s)",
+        "codes": "",
+        "file_alpha": "PRE1695",
+        "publisher": "uk",
+        "routing": "UCPP_EU3",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "preund_sftppush",
+    "manifest_id": "preund_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 57,
+    "saved_as": "202611270726PR_NEWS_UKDISCLO_0064.xml"
+  },
+  {
+    "id": "ucpp-4678dce8-f8a5-4264-81f7-616bea2b31a2",
+    "file_id": "202611270723PR_NEWS_EURO_ND__EN07380.xml",
+    "file_path": "preund_sftppush/20261127/202611270723PR_NEWS_EURO_ND__EN07380_1223381678872.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T12:23:38.172486Z",
+    "date_started_initial_processing": "2026-11-27T12:23:38.178042Z",
+    "date_started_most_recent_processing": "2026-11-27T12:23:38.178042Z",
+    "date_completed_processing": "2026-11-27T12:23:38.364159Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T12:23:38.364159Z",
+    "published_contents": [
+      {
+        "id": "preund_sftppush/20261127/202611270723PR_NEWS_EURO_ND__EN07380_122338252352.txt",
+        "headline": "Business of Design Week 2026 Concludes",
+        "codes": "N/TPCT N/GPRW N/PRU O/RNS F/RT=\"2026-11-27T12:23:38.167891Z\" F/PT=\"2026-11-27T12:23:38.218617Z\" F/UN=UCPPPREUND P/NONP P/UCPI F/UCPPID=\"4678dce8-f8a5-4264-81f7-616bea2b31a2\"",
+        "file_alpha": "PRE2528",
+        "publisher": "uk",
+        "routing": "PRPRODUCTPUB NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "preund_sftppush/20261127/rtns_202611270723PR_NEWS_EURO_ND__EN07380_122338260172.txt",
+        "headline": "Business of Design Week 2026 Concludes",
+        "codes": "",
+        "file_alpha": "PRE2529",
+        "publisher": "uk",
+        "routing": "UCPP_EU7",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "preund_sftppush",
+    "manifest_id": "preund_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 51,
+    "saved_as": "202611270723PR_NEWS_EURO_ND__EN07380.xml"
+  },
+  {
+    "id": "ucpp-6702d4fb-e8f8-4adf-9da3-f05d3f38b324",
+    "file_id": "202611270720PR_NEWS_UKDISCLO_0063.xml",
+    "file_path": "preund_sftppush/20261127/202611270720PR_NEWS_UKDISCLO_0063_1220485240802.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T12:20:48.528980Z",
+    "date_started_initial_processing": "2026-11-27T12:20:48.534396Z",
+    "date_started_most_recent_processing": "2026-11-27T12:20:48.534396Z",
+    "date_completed_processing": "2026-11-27T12:20:53.793552Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T12:20:53.793552Z",
+    "published_contents": [
+      {
+        "id": "preund_sftppush/20261127/202611270720PR_NEWS_UKDISCLO_0063_122048602226.txt",
+        "headline": "Janus Henderson Global Research-Engineered Equity Active Core UCITS - Net Asset Value(s)",
+        "codes": "N/TPCT N/GPRW N/PRU O/RNS F/RT=\"2026-11-27T12:20:48.524083Z\" F/PT=\"2026-11-27T12:20:48.584159Z\" F/UN=UCPPPREUND P/NONP P/UCPI F/UCPPID=\"6702d4fb-e8f8-4adf-9da3-f05d3f38b324\"",
+        "file_alpha": "PRE0798",
+        "publisher": "uk",
+        "routing": "PRPRODUCTPUB NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "preund_sftppush/20261127/rtns_rtns_202611270720PR_NEWS_UKDISCLO_0063_122053743064.txt",
+        "headline": "Janus Henderson Global Research-Engineered Equity Active Core UCITS - Net Asset Value(s)",
+        "codes": "",
+        "file_alpha": "PRE1691",
+        "publisher": "uk",
+        "routing": "UCPP_EU6",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "preund_sftppush",
+    "manifest_id": "preund_generic_manifest",
+    "error": "Publisher: Error '1253504' in service 'Publisher' while processing transaction 'ucpp-6702d4fb-e8f8-4adf-9da3-f05d3f38b324'\nFailed to publish: PUBS response status is 'Denied', Timeout \n [Timeout] No ACK/NACK within 5000ms for contextId:1 \n Routing: UCPP_EU3\n Destination Publisher: uk",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 60,
+    "saved_as": "202611270720PR_NEWS_UKDISCLO_0063.xml"
+  },
+  {
+    "id": "ucpp-a4f9e640-b587-4923-bba3-6c8e1c614f50",
+    "file_id": "202611270717PR_NEWS_UKDISCLO_0062.xml",
+    "file_path": "preund_sftppush/20261127/202611270717PR_NEWS_UKDISCLO_0062_1217183504355.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T12:17:18.354564Z",
+    "date_started_initial_processing": "2026-11-27T12:17:18.360615Z",
+    "date_started_most_recent_processing": "2026-11-27T12:17:18.360615Z",
+    "date_completed_processing": "2026-11-27T12:17:18.555714Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T12:17:18.555714Z",
+    "published_contents": [
+      {
+        "id": "preund_sftppush/20261127/202611270717PR_NEWS_UKDISCLO_0062_121718440590.txt",
+        "headline": "Janus Henderson US Transformational Growth High Conviction Equity UCITS ETF - Net Asset Value(s)",
+        "codes": "N/TPCT N/GPRW N/PRU O/RNS F/RT=\"2026-11-27T12:17:18.350440Z\" F/PT=\"2026-11-27T12:17:18.418504Z\" F/UN=UCPPPREUND P/NONP P/UCPI F/UCPPID=\"a4f9e640-b587-4923-bba3-6c8e1c614f50\"",
+        "file_alpha": "PRE2524",
+        "publisher": "uk",
+        "routing": "PRPRODUCTPUB NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "preund_sftppush/20261127/rtns_202611270717PR_NEWS_UKDISCLO_0062_121718445210.txt",
+        "headline": "Janus Henderson US Transformational Growth High Conviction Equity UCITS ETF - Net Asset Value(s)",
+        "codes": "",
+        "file_alpha": "PRE2525",
+        "publisher": "uk",
+        "routing": "UCPP_EU8",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "preund_sftppush",
+    "manifest_id": "preund_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 68,
+    "saved_as": "202611270717PR_NEWS_UKDISCLO_0062.xml"
+  },
+  {
+    "id": "ucpp-66d01267-a2d5-4290-bfbe-37fa6203475b",
+    "file_id": "202611270714PR_NEWS_UKDISCLO_0061.xml",
+    "file_path": "preund_sftppush/20261127/202611270714PR_NEWS_UKDISCLO_0061_1215008908333.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T12:15:00.895369Z",
+    "date_started_initial_processing": "2026-11-27T12:15:00.901205Z",
+    "date_started_most_recent_processing": "2026-11-27T12:15:00.901205Z",
+    "date_completed_processing": "2026-11-27T12:15:01.086821Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T12:15:01.086821Z",
+    "published_contents": [
+      {
+        "id": "preund_sftppush/20261127/202611270714PR_NEWS_UKDISCLO_0061_121500967425.txt",
+        "headline": "Janus Henderson USD Mortgage-Backed Securities Active Core UCITS ETF - Net Asset Value(s)",
+        "codes": "N/TPCT N/GPRW N/PRU O/RNS F/RT=\"2026-11-27T12:15:00.890838Z\" F/PT=\"2026-11-27T12:15:00.955917Z\" F/UN=UCPPPREUND P/NONP P/UCPI F/UCPPID=\"66d01267-a2d5-4290-bfbe-37fa6203475b\"",
+        "file_alpha": "PRE1689",
+        "publisher": "uk",
+        "routing": "PRPRODUCTPUB NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "preund_sftppush/20261127/rtns_202611270714PR_NEWS_UKDISCLO_0061_121500974868.txt",
+        "headline": "Janus Henderson USD Mortgage-Backed Securities Active Core UCITS ETF - Net Asset Value(s)",
+        "codes": "",
+        "file_alpha": "PRE1690",
+        "publisher": "uk",
+        "routing": "UCPP_EU6",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "preund_sftppush",
+    "manifest_id": "preund_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 65,
+    "saved_as": "202611270714PR_NEWS_UKDISCLO_0061.xml"
+  },
+  {
+    "id": "ucpp-93ae4a6b-ab59-498f-87fa-fe46231e508c",
+    "file_id": "202611270714PR_NEWS_UKDISCLO_0060.xml",
+    "file_path": "preund_sftppush/20261127/202611270714PR_NEWS_UKDISCLO_0060_1214170744420.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T12:14:17.078713Z",
+    "date_started_initial_processing": "2026-11-27T12:14:17.083801Z",
+    "date_started_most_recent_processing": "2026-11-27T12:14:17.083801Z",
+    "date_completed_processing": "2026-11-27T12:14:17.547315Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T12:14:17.547315Z",
+    "published_contents": [
+      {
+        "id": "preund_sftppush/20261127/202611270714PR_NEWS_UKDISCLO_0060_121417141414.txt",
+        "headline": "BlackRock Frontiers Investment Trust Plc - Net Asset Value(s)",
+        "codes": "N/TPCT N/GPRW N/PRU O/RNS F/RT=\"2026-11-27T12:14:17.074445Z\" F/PT=\"2026-11-27T12:14:17.118539Z\" F/UN=UCPPPREUND P/NONP P/UCPI F/UCPPID=\"93ae4a6b-ab59-498f-87fa-fe46231e508c\"",
+        "file_alpha": "PRE2522",
+        "publisher": "uk",
+        "routing": "PRPRODUCTPUB NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "preund_sftppush/20261127/rtns_202611270714PR_NEWS_UKDISCLO_0060_121417130187.txt",
+        "headline": "BlackRock Frontiers Investment Trust Plc - Net Asset Value(s)",
+        "codes": "",
+        "file_alpha": "PRE2523",
+        "publisher": "uk",
+        "routing": "UCPP_EU5",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "preund_sftppush",
+    "manifest_id": "preund_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 44,
+    "saved_as": "202611270714PR_NEWS_UKDISCLO_0060.xml"
+  },
+  {
+    "id": "ucpp-aeebb618-9aec-4186-850f-c34d2add5155",
+    "file_id": "202611270713PR_NEWS_UKDISCLO_0059.xml",
+    "file_path": "preund_sftppush/20261127/202611270713PR_NEWS_UKDISCLO_0059_1213313386174.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T12:13:31.342427Z",
+    "date_started_initial_processing": "2026-11-27T12:13:31.348140Z",
+    "date_started_most_recent_processing": "2026-11-27T12:13:31.348140Z",
+    "date_completed_processing": "2026-11-27T12:13:31.882915Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T12:13:31.882915Z",
+    "published_contents": [
+      {
+        "id": "preund_sftppush/20261127/202611270713PR_NEWS_UKDISCLO_0059_121331402691.txt",
+        "headline": "BlackRock Smaller Companies Trust Plc - Net Asset Value(s)",
+        "codes": "N/TPCT N/GPRW N/PRU O/RNS F/RT=\"2026-11-27T12:13:31.338622Z\" F/PT=\"2026-11-27T12:13:31.384752Z\" F/UN=UCPPPREUND P/NONP P/UCPI F/UCPPID=\"aeebb618-9aec-4186-850f-c34d2add5155\"",
+        "file_alpha": "PRE0792",
+        "publisher": "uk",
+        "routing": "PRPRODUCTPUB NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "preund_sftppush/20261127/rtns_202611270713PR_NEWS_UKDISCLO_0059_121331408893.txt",
+        "headline": "BlackRock Smaller Companies Trust Plc - Net Asset Value(s)",
+        "codes": "",
+        "file_alpha": "PRE0793",
+        "publisher": "uk",
+        "routing": "UCPP_EU2",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "preund_sftppush",
+    "manifest_id": "preund_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 46,
+    "saved_as": "202611270713PR_NEWS_UKDISCLO_0059.xml"
+  },
+  {
+    "id": "ucpp-de59d69d-6ff4-4b8f-ac76-36c480c71370",
+    "file_id": "202611270712PR_NEWS_UKDISCLO_0058.xml",
+    "file_path": "preund_sftppush/20261127/202611270712PR_NEWS_UKDISCLO_0058_1213013951637.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T12:13:01.402124Z",
+    "date_started_initial_processing": "2026-11-27T12:13:01.409322Z",
+    "date_started_most_recent_processing": "2026-11-27T12:13:01.409322Z",
+    "date_completed_processing": "2026-11-27T12:13:01.841550Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T12:13:01.841550Z",
+    "published_contents": [
+      {
+        "id": "preund_sftppush/20261127/202611270712PR_NEWS_UKDISCLO_0058_121301462363.txt",
+        "headline": "BlackRock Income and Growth Investment Trust Plc - Net Asset Value(s)",
+        "codes": "N/TPCT N/GPRW N/PRU O/RNS F/RT=\"2026-11-27T12:13:01.395171Z\" F/PT=\"2026-11-27T12:13:01.451495Z\" F/UN=UCPPPREUND P/NONP P/UCPI F/UCPPID=\"de59d69d-6ff4-4b8f-ac76-36c480c71370\"",
+        "file_alpha": "PRE2618",
+        "publisher": "uk",
+        "routing": "PRPRODUCTPUB NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "preund_sftppush/20261127/rtns_202611270712PR_NEWS_UKDISCLO_0058_121301460327.txt",
+        "headline": "BlackRock Income and Growth Investment Trust Plc - Net Asset Value(s)",
+        "codes": "",
+        "file_alpha": "PRE2619",
+        "publisher": "uk",
+        "routing": "UCPP_EU1",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "preund_sftppush",
+    "manifest_id": "preund_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 56,
+    "saved_as": "202611270712PR_NEWS_UKDISCLO_0058.xml"
+  },
+  {
+    "id": "ucpp-0248fa11-b50a-42af-98f1-9bd3d8226119",
+    "file_id": "202611270712PR_NEWS_UKDISCLO_0057.xml",
+    "file_path": "preund_sftppush/20261127/202611270712PR_NEWS_UKDISCLO_0057_1212469873451.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T12:12:46.991289Z",
+    "date_started_initial_processing": "2026-11-27T12:12:46.996591Z",
+    "date_started_most_recent_processing": "2026-11-27T12:12:46.996591Z",
+    "date_completed_processing": "2026-11-27T12:12:47.193954Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T12:12:47.193954Z",
+    "published_contents": [
+      {
+        "id": "preund_sftppush/20261127/202611270712PR_NEWS_UKDISCLO_0057_121247052976.txt",
+        "headline": "Janus Henderson Japan High Conviction Equity UCITS ETF - Net Asset Value(s)",
+        "codes": "N/TPCT N/GPRW N/PRU O/RNS F/RT=\"2026-11-27T12:12:46.987350Z\" F/PT=\"2026-11-27T12:12:47.041784Z\" F/UN=UCPPPREUND P/NONP P/UCPI F/UCPPID=\"0248fa11-b50a-42af-98f1-9bd3d8226119\"",
+        "file_alpha": "PRE0788",
+        "publisher": "uk",
+        "routing": "PRPRODUCTPUB NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "preund_sftppush/20261127/rtns_202611270712PR_NEWS_UKDISCLO_0057_121247050117.txt",
+        "headline": "Janus Henderson Japan High Conviction Equity UCITS ETF - Net Asset Value(s)",
+        "codes": "",
+        "file_alpha": "PRE0789",
+        "publisher": "uk",
+        "routing": "UCPP_EU8",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "preund_sftppush",
+    "manifest_id": "preund_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 54,
+    "saved_as": "202611270712PR_NEWS_UKDISCLO_0057.xml"
+  },
+  {
+    "id": "ucpp-691e3511-6667-4b00-88cd-77e59f38a603",
+    "file_id": "202611270711PR_NEWS_UKDISCLO_0056.xml",
+    "file_path": "preund_sftppush/20261127/202611270711PR_NEWS_UKDISCLO_0056_1212030647187.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T12:12:03.075892Z",
+    "date_started_initial_processing": "2026-11-27T12:12:03.082027Z",
+    "date_started_most_recent_processing": "2026-11-27T12:12:03.082027Z",
+    "date_completed_processing": "2026-11-27T12:12:03.245361Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T12:12:03.245361Z",
+    "published_contents": [
+      {
+        "id": "preund_sftppush/20261127/202611270711PR_NEWS_UKDISCLO_0056_121203144117.txt",
+        "headline": "BlackRock Latin American Investment Trust Plc - Net Asset Value(s)",
+        "codes": "N/TPCT N/GPRW N/PRU O/RNS F/RT=\"2026-11-27T12:12:03.064729Z\" F/PT=\"2026-11-27T12:12:03.132401Z\" F/UN=UCPPPREUND P/NONP P/UCPI F/UCPPID=\"691e3511-6667-4b00-88cd-77e59f38a603\"",
+        "file_alpha": "PRE2428",
+        "publisher": "uk",
+        "routing": "PRPRODUCTPUB NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "preund_sftppush/20261127/rtns_202611270711PR_NEWS_UKDISCLO_0056_121203140616.txt",
+        "headline": "BlackRock Latin American Investment Trust Plc - Net Asset Value(s)",
+        "codes": "",
+        "file_alpha": "PRE2429",
+        "publisher": "uk",
+        "routing": "UCPP_EU6",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "preund_sftppush",
+    "manifest_id": "preund_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 67,
+    "saved_as": "202611270711PR_NEWS_UKDISCLO_0056.xml"
+  },
+  {
+    "id": "ucpp-3b464340-27cc-4af3-b43b-9249423ed4eb",
+    "file_id": "202611270710PR_NEWS_UKDISCLO_0055.xml",
+    "file_path": "preund_sftppush/20261127/202611270710PR_NEWS_UKDISCLO_0055_1210170949668.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T12:10:17.099523Z",
+    "date_started_initial_processing": "2026-11-27T12:10:17.104924Z",
+    "date_started_most_recent_processing": "2026-11-27T12:10:17.104924Z",
+    "date_completed_processing": "2026-11-27T12:10:17.462782Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T12:10:17.462782Z",
+    "published_contents": [
+      {
+        "id": "preund_sftppush/20261127/202611270710PR_NEWS_UKDISCLO_0055_121017172887.txt",
+        "headline": "Janus Henderson EUR Ultrashort IG Bond Paris-Aligned Climate Core UCITS ETF - Net Asset Value(s)",
+        "codes": "N/TPCT N/GPRW N/PRU O/RNS F/RT=\"2026-11-27T12:10:17.094970Z\" F/PT=\"2026-11-27T12:10:17.157309Z\" F/UN=UCPPPREUND P/NONP P/UCPI F/UCPPID=\"3b464340-27cc-4af3-b43b-9249423ed4eb\"",
+        "file_alpha": "PRE2614",
+        "publisher": "uk",
+        "routing": "PRPRODUCTPUB NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "preund_sftppush/20261127/rtns_202611270710PR_NEWS_UKDISCLO_0055_121017168460.txt",
+        "headline": "Janus Henderson EUR Ultrashort IG Bond Paris-Aligned Climate Core UCITS ETF - Net Asset Value(s)",
+        "codes": "",
+        "file_alpha": "PRE2615",
+        "publisher": "uk",
+        "routing": "UCPP_EU3",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "preund_sftppush",
+    "manifest_id": "preund_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 62,
+    "saved_as": "202611270710PR_NEWS_UKDISCLO_0055.xml"
+  },
+  {
+    "id": "ucpp-ab5dfba0-92d6-43a3-81fd-3544c0a010ab",
+    "file_id": "202611270708PR_NEWS_UKDISCLO_0054.xml",
+    "file_path": "preund_sftppush/20261127/202611270708PR_NEWS_UKDISCLO_0054_1208157135435.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T12:08:15.717273Z",
+    "date_started_initial_processing": "2026-11-27T12:08:15.722600Z",
+    "date_started_most_recent_processing": "2026-11-27T12:08:15.722600Z",
+    "date_completed_processing": "2026-11-27T12:08:15.946843Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T12:08:15.946843Z",
+    "published_contents": [
+      {
+        "id": "preund_sftppush/20261127/202611270708PR_NEWS_UKDISCLO_0054_120815843793.txt",
+        "headline": "BlackRock American Income Trust Plc - Net Asset Value(s)",
+        "codes": "N/TPCT N/GPRW N/PRU O/RNS F/RT=\"2026-11-27T12:08:15.713546Z\" F/PT=\"2026-11-27T12:08:15.832708Z\" F/UN=UCPPPREUND P/NONP P/UCPI F/UCPPID=\"ab5dfba0-92d6-43a3-81fd-3544c0a010ab\"",
+        "file_alpha": "PRE0784",
+        "publisher": "uk",
+        "routing": "PRPRODUCTPUB NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "preund_sftppush/20261127/rtns_202611270708PR_NEWS_UKDISCLO_0054_120815847878.txt",
+        "headline": "BlackRock American Income Trust Plc - Net Asset Value(s)",
+        "codes": "",
+        "file_alpha": "PRE0785",
+        "publisher": "uk",
+        "routing": "UCPP_EU4",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "preund_sftppush",
+    "manifest_id": "preund_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 119,
+    "saved_as": "202611270708PR_NEWS_UKDISCLO_0054.xml"
+  },
+  {
+    "id": "ucpp-06780458-e8c9-4dd8-9168-e743c347bb04",
+    "file_id": "202611270707PR_NEWS_UKDISCLO_0053.xml",
+    "file_path": "preund_sftppush/20261127/202611270707PR_NEWS_UKDISCLO_0053_1207483449163.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T12:07:48.350443Z",
+    "date_started_initial_processing": "2026-11-27T12:07:48.356040Z",
+    "date_started_most_recent_processing": "2026-11-27T12:07:48.356040Z",
+    "date_completed_processing": "2026-11-27T12:07:48.847573Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T12:07:48.847573Z",
+    "published_contents": [
+      {
+        "id": "preund_sftppush/20261127/202611270707PR_NEWS_UKDISCLO_0053_120748419635.txt",
+        "headline": "Janus Henderson Global HYFA Paris-aligned Climate Core UCITS ETF - Net Asset Value(s)",
+        "codes": "N/TPCT N/GPRW N/PRU O/RNS F/RT=\"2026-11-27T12:07:48.344920Z\" F/PT=\"2026-11-27T12:07:48.408541Z\" F/UN=UCPPPREUND P/NONP P/UCPI F/UCPPID=\"06780458-e8c9-4dd8-9168-e743c347bb04\"",
+        "file_alpha": "PRE2424",
+        "publisher": "uk",
+        "routing": "PRPRODUCTPUB NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "preund_sftppush/20261127/rtns_202611270707PR_NEWS_UKDISCLO_0053_120748419116.txt",
+        "headline": "Janus Henderson Global HYFA Paris-aligned Climate Core UCITS ETF - Net Asset Value(s)",
+        "codes": "",
+        "file_alpha": "PRE2425",
+        "publisher": "uk",
+        "routing": "UCPP_EU4",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "preund_sftppush",
+    "manifest_id": "preund_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 63,
+    "saved_as": "202611270707PR_NEWS_UKDISCLO_0053.xml"
+  },
+  {
+    "id": "ucpp-d01c13f8-fc85-4381-b611-42b6ccb75907",
+    "file_id": "202611270706PR_NEWS_UKDISCLO_0052.xml",
+    "file_path": "preund_sftppush/20261127/202611270706PR_NEWS_UKDISCLO_0052_1206355824121.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T12:06:35.586386Z",
+    "date_started_initial_processing": "2026-11-27T12:06:35.592312Z",
+    "date_started_most_recent_processing": "2026-11-27T12:06:35.592312Z",
+    "date_completed_processing": "2026-11-27T12:06:35.756061Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T12:06:35.756061Z",
+    "published_contents": [
+      {
+        "id": "preund_sftppush/20261127/202611270706PR_NEWS_UKDISCLO_0052_120635648315.txt",
+        "headline": "BlackRock World Mining Trust Plc - Net Asset Value(s)",
+        "codes": "N/TPCT N/GPRW N/PRU O/RNS F/RT=\"2026-11-27T12:06:35.582417Z\" F/PT=\"2026-11-27T12:06:35.634181Z\" F/UN=UCPPPREUND P/NONP P/UCPI F/UCPPID=\"d01c13f8-fc85-4381-b611-42b6ccb75907\"",
+        "file_alpha": "PRE2422",
+        "publisher": "uk",
+        "routing": "PRPRODUCTPUB NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "preund_sftppush/20261127/rtns_202611270706PR_NEWS_UKDISCLO_0052_120635642749.txt",
+        "headline": "BlackRock World Mining Trust Plc - Net Asset Value(s)",
+        "codes": "",
+        "file_alpha": "PRE2423",
+        "publisher": "uk",
+        "routing": "UCPP_EU7",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "preund_sftppush",
+    "manifest_id": "preund_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 52,
+    "saved_as": "202611270706PR_NEWS_UKDISCLO_0052.xml"
+  },
+  {
+    "id": "ucpp-edbdce1b-4382-4133-b8ce-3010551152a5",
+    "file_id": "202611270705PR_NEWS_UKDISCLO_0051.xml",
+    "file_path": "preund_sftppush/20261127/202611270705PR_NEWS_UKDISCLO_0051_1205308555901.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T12:05:30.859944Z",
+    "date_started_initial_processing": "2026-11-27T12:05:30.865264Z",
+    "date_started_most_recent_processing": "2026-11-27T12:05:30.865264Z",
+    "date_completed_processing": "2026-11-27T12:05:30.983233Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T12:05:30.983233Z",
+    "published_contents": [
+      {
+        "id": "preund_sftppush/20261127/202611270705PR_NEWS_UKDISCLO_0051_120530931053.txt",
+        "headline": "BlackRock Greater Europe Investment Trust Plc - Net Asset Value(s)",
+        "codes": "N/TPCT N/GPRW N/PRU O/RNS F/RT=\"2026-11-27T12:05:30.855596Z\" F/PT=\"2026-11-27T12:05:30.901556Z\" F/UN=UCPPPREUND P/NONP P/UCPI F/UCPPID=\"edbdce1b-4382-4133-b8ce-3010551152a5\"",
+        "file_alpha": "PRE2420",
+        "publisher": "uk",
+        "routing": "PRPRODUCTPUB NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "preund_sftppush/20261127/rtns_202611270705PR_NEWS_UKDISCLO_0051_120530937330.txt",
+        "headline": "BlackRock Greater Europe Investment Trust Plc - Net Asset Value(s)",
+        "codes": "",
+        "file_alpha": "PRE2421",
+        "publisher": "uk",
+        "routing": "UCPP_EU7",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "preund_sftppush",
+    "manifest_id": "preund_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 45,
+    "saved_as": "202611270705PR_NEWS_UKDISCLO_0051.xml"
+  },
+  {
+    "id": "ucpp-5ee27a51-f6d1-4e6b-a31d-5ada73f93ebb",
+    "file_id": "202611270704PR_NEWS_UKDISCLO_0050.xml",
+    "file_path": "preund_sftppush/20261127/202611270704PR_NEWS_UKDISCLO_0050_1204458990619.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T12:04:45.902778Z",
+    "date_started_initial_processing": "2026-11-27T12:04:45.907836Z",
+    "date_started_most_recent_processing": "2026-11-27T12:04:45.907836Z",
+    "date_completed_processing": "2026-11-27T12:04:46.070882Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T12:04:46.070882Z",
+    "published_contents": [
+      {
+        "id": "preund_sftppush/20261127/202611270704PR_NEWS_UKDISCLO_0050_120445958467.txt",
+        "headline": "BlackRock Energy and Resources Income Trust Plc - Net Asset Value(s)",
+        "codes": "N/TPCT N/GPRW N/PRU O/RNS F/RT=\"2026-11-27T12:04:45.899066Z\" F/PT=\"2026-11-27T12:04:45.944113Z\" F/UN=UCPPPREUND P/NONP P/UCPI F/UCPPID=\"5ee27a51-f6d1-4e6b-a31d-5ada73f93ebb\"",
+        "file_alpha": "PRE0780",
+        "publisher": "uk",
+        "routing": "PRPRODUCTPUB NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "preund_sftppush/20261127/rtns_202611270704PR_NEWS_UKDISCLO_0050_120445954666.txt",
+        "headline": "BlackRock Energy and Resources Income Trust Plc - Net Asset Value(s)",
+        "codes": "",
+        "file_alpha": "PRE0781",
+        "publisher": "uk",
+        "routing": "UCPP_EU2",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "preund_sftppush",
+    "manifest_id": "preund_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 45,
+    "saved_as": "202611270704PR_NEWS_UKDISCLO_0050.xml"
+  },
+  {
+    "id": "ucpp-2f9a56b0-a882-4c78-acd1-e6517f584651",
+    "file_id": "202611270704PR_NEWS_UKDISCLO_0049.xml",
+    "file_path": "preund_sftppush/20261127/202611270704PR_NEWS_UKDISCLO_0049_1204317631695.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T12:04:31.767393Z",
+    "date_started_initial_processing": "2026-11-27T12:04:31.773209Z",
+    "date_started_most_recent_processing": "2026-11-27T12:04:31.773209Z",
+    "date_completed_processing": "2026-11-27T12:04:31.944962Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T12:04:31.944962Z",
+    "published_contents": [
+      {
+        "id": "preund_sftppush/20261127/202611270704PR_NEWS_UKDISCLO_0049_120431844830.txt",
+        "headline": "Janus Henderson US Short Duration High Yield Active Core UCITS ETF - Net Asset Value(s)",
+        "codes": "N/TPCT N/GPRW N/PRU O/RNS F/RT=\"2026-11-27T12:04:31.763173Z\" F/PT=\"2026-11-27T12:04:31.829502Z\" F/UN=UCPPPREUND P/NONP P/UCPI F/UCPPID=\"2f9a56b0-a882-4c78-acd1-e6517f584651\"",
+        "file_alpha": "PRE1687",
+        "publisher": "uk",
+        "routing": "PRPRODUCTPUB NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "preund_sftppush/20261127/rtns_202611270704PR_NEWS_UKDISCLO_0049_120431840082.txt",
+        "headline": "Janus Henderson US Short Duration High Yield Active Core UCITS ETF - Net Asset Value(s)",
+        "codes": "",
+        "file_alpha": "PRE1688",
+        "publisher": "uk",
+        "routing": "UCPP_EU3",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "preund_sftppush",
+    "manifest_id": "preund_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 67,
+    "saved_as": "202611270704PR_NEWS_UKDISCLO_0049.xml"
+  }
+]

@@ -1,0 +1,487 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<newsMessage xmlns="http://iptc.org/std/nar/2006-10-01/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <header>
+    <sent>2026-09-24T02:13:51.371Z</sent>
+    <catalogRef href="http://www.iptc.org/std/catalog/catalog.IPTC-G2-Standards_34.xml"/>
+    <sender>Fitch Ratings</sender>
+    <transmitId>tag:fitchratings.com::20262413:10359521:PR-PKG</transmitId>
+    <priority>1</priority>
+    <destination>DOWJONES_NML</destination>
+    <timestamp role="transmitted">2026-09-24T02:13:51.371Z</timestamp>
+    <signal qcode="nmsig:atomic"/>
+  </header>
+  <itemSet>
+    <packageItem standard="NewsML-G2" standardVersion="2.28" conformance="power" guid="urn:newsml:fitchratings.com:20262413:PR_10359521" version="1">
+      <catalogRef href="http://www.iptc.org/std/catalog/catalog.IPTC-G2-Standards_34.xml"/>
+      <itemMeta>
+        <itemClass qcode="ninat:text"/>
+        <provider uri="https://www.fitchratings.com/site/about/"/>
+        <versionCreated>2026-09-24T02:13:51.371Z</versionCreated>
+        <pubStatus qcode="stat:usable"/>
+        <signal qcode="sig:update"/>
+      </itemMeta>
+      <contentMeta>
+        <contentCreated>2026-09-24T02:13:35.921Z</contentCreated>
+        <creator>
+          <name>Declan Murdoch</name>
+        </creator>
+        <located>
+          <name>Sydney</name>
+        </located>
+        <headline>Fitch Assigns Final Ratings to Upsized Panorama Auto Trust 2026-3; Outlook Stable</headline>
+        <infoSource uri="http://www.fitchratings.com"/>
+      </contentMeta>
+      <groupSet root="G1">
+        <group id="G1" role="group:main">
+          <itemRef residref="urn:newsml:fitchratings.com:20262413:PR_10359521_Text" contenttype="application/vnd.iptc.g2.newsitem+xml" size="2345">
+            <itemClass qcode="ninat:text"/>
+            <provider uri="https://www.fitchratings.com/site/about/"/>
+            <pubStatus qcode="stat:usable"/>
+            <title>Fitch Assigns Final Ratings to Upsized Panorama Auto Trust 2026-3; Outlook Stable</title>
+            <description role="drol:summary"> 
+
+
+Fitch Ratings-Sydney-23 September 2026: Fitch Ratings has assigned final ratings to Panorama Auto Trust 2026-3's pass-through floating-rate notes. The notes are backed by a pool of first-ranking Australian automotive lease and loan receivables originated by Angle ...</description>
+          </itemRef>
+        </group>
+      </groupSet>
+    </packageItem>
+    <newsItem guid="urn:newsml:fitchratings.com:20262413:PR_10359521_Text" version="1" standard="NewsML-G2" standardVersion="2.28" conformance="power" xml:lang="en-US">
+      <catalogRef href="http://www.iptc.org/std/catalog/catalog.IPTC-G2-Standards_34.xml"/>
+      <rightsInfo>
+        <copyrightHolder uri="regulatory">
+          <name>Fitch Ratings</name>
+        </copyrightHolder>
+        <copyrightNotice>Copyright 2019 Fitch Ratings</copyrightNotice>
+      </rightsInfo>
+      <itemMeta>
+        <itemClass qcode="ninat:text"/>
+        <provider uri="about/"/>
+        <versionCreated>2026-09-24T02:13:51.371Z</versionCreated>
+        <pubStatus qcode="stat:usable"/>
+        <signal qcode="sig:update"/>
+        <link rel="irel:seeAlso" href="https://www.fitchratings.com/site/pr/10359521"/>
+      </itemMeta>
+      <contentMeta>
+        <contentCreated>2026-09-24T02:13:35.921Z</contentCreated>
+        <creator>
+          <name>Declan Murdoch</name>
+        </creator>
+        <located>
+          <name>Sydney</name>
+        </located>
+        <infoSource uri="http://www.fitchratings.com"/>
+        <headline>Fitch Assigns Final Ratings to Upsized Panorama Auto Trust 2026-3; Outlook Stable</headline>
+      </contentMeta>
+      <contentSet>
+        <inlineXML contentType="application/nitf+xml">
+          <nitf xmlns="http://iptc.org/std/NITF/2006-10-18/">
+            <languageCode>EN</languageCode>
+            <body> 
+
+
+Fitch Ratings-Sydney-23 September 2026: <p>Fitch Ratings has assigned final ratings to Panorama Auto Trust 2026-3's pass-through floating-rate notes. The notes are backed by a pool of first-ranking Australian automotive lease and loan receivables originated by Angle Auto Finance Pty Ltd (AAF). The notes will be issued by Perpetual Corporate Trust Limited as trustee for Panorama Auto Trust 2026-3.</p><p></p><p></p>
+<br/>Panorama Auto Trust 2026-3<br/>----Commission Note AU3FN0113908; Long Term Rating; New Rating; AAAsf; Rating Outlook Stable<br/>----A AU3FN0113916; Long Term Rating; New Rating; AAAsf; Rating Outlook Stable<br/>----B AU3FN0113924; Long Term Rating; New Rating; AAsf; Rating Outlook Stable<br/>----C AU3FN0113932; Long Term Rating; New Rating; Asf; Rating Outlook Stable<br/>----D AU3FN0113940; Long Term Rating; New Rating; BBBsf; Rating Outlook Stable<br/>----E AU3FN0113957; Long Term Rating; New Rating; BBsf; Rating Outlook Stable<br/>----F AU3FN0113965; Long Term Rating; New Rating; Bsf; Rating Outlook Stable<br/>----G ; Long Term Rating; New Rating; NRsf<br/><br/>Transaction Summary
+<p>The total collateral pool at the 6 September 2026 cut-off date was AUD1.4 billion, up from AUD750 million at the time of the expected ratings. The pool consisted of 30,048 receivables with weighted-average (WA) seasoning of 3.7 months, WA remaining maturity of 53.1 months and an average contract balance of AUD46,592.</p><p></p><p></p>
+KEY RATING DRIVERS
+<p><b>Stress Commensurate with Ratings</b>: Our base-case gross-loss expectations (and 'AAAsf' default multiples) are as follows:</p><p>Novated leases: 1.2% (7.9x)</p><p>Consumer loans: 2.5% (6.3x)</p><p>Commercial loans: 4.0% (5.7x)</p><p>The base-case recovery rate is 24.0% for electric vehicles (EVs) and 35.0% for non-EVs, with 'AAAsf' recovery haircuts of 60.0% and 50.0%, respectively. The WA base-case default and recovery assumptions are 2.1% and 31.3%, respectively. The 'AAAsf' portfolio loss is 11.9%, compared with 12.7% for the previous transaction, Panorama Auto Trust 2026-2. This stems from a change in the pool composition, particularly the higher proportion of novated leases (52.7% against 40.0%) and lower proportion of commercial loans (20.3% against 27.5%). </p><p>Portfolio performance is supported by Australia's continued economic growth and tight labour market. GDP growth was 2.1% in the year to June 2026 and the unemployment rate was 4.5% in July 2026. Fitch forecasts GDP growth of 2.2% in 2026 and 2.0% in 2027, with unemployment at 4.4% and 4.5%, respectively.</p><p><b>Commission Note Limits Excess Spread</b>: The transaction includes a commission note to fund the purchase-price component of the unamortised commission paid to introducers for originating receivables. The note ranks senior to the class B to F notes in the interest waterfall. As such, its repayment reduces the excess spread available to cover losses. The note will not be collateralised and will amortise on a set schedule, although missed payments will not constitute an event of default.</p><p><b>Structural Risk Addressed</b>: Counterparty risk is mitigated by documented structural mechanisms that require remedial action should the ratings of the swap provider, liquidity facility provider or transaction account bank fall below a certain level. The class A to F notes will receive principal repayments pro rata upon satisfaction of stepdown criteria. Credit enhancement provided by the G notes will increase as the A to F notes amortise.</p><p>Fitch's cash flow analysis incorporates the transaction's structural features and tests each note's robustness against stressed default and recovery rates, prepayments, interest-rate movements and default timing. All rated notes have passed their relevant rating stresses.</p><p><b>Low Operational and Servicing Risk</b>: All receivables were originated by AAF, which demonstrated adequate capability as originator, underwriter and servicer. Servicer disruption risk is mitigated by standby servicing arrangements. The nominated standby servicer is Perpetual Corporate Trust Limited. We undertook an operational review and found that the operations of the originator and servicer were comparable with those of other auto lenders.</p><p><b>No Residual Value Risk: </b>The transaction has no residual value exposure. However, 58.6% of the portfolio by receivable value has balloon amounts payable at maturity. This has been incorporated into the default multiples.</p>
+RATING SENSITIVITIES
+Factors that Could, Individually or Collectively, Lead to Negative Rating Action/Downgrade
+<p>Transaction performance may be affected by changes in market conditions and the economic environment. Weakening asset performance is strongly correlated with increasing levels of delinquencies and defaults that could reduce credit enhancement available to the notes.</p><p>Unanticipated increases in the frequency of defaults and loss severity on defaulted receivables could produce loss levels higher than Fitch's base case, and are likely to result in a decline in credit enhancement and remaining loss-coverage levels available to the notes. Decreased credit enhancement may make certain note ratings susceptible to negative rating action, depending on the extent of the coverage decline. Hence, Fitch conducts sensitivity analysis by stressing a transaction's initial base-case assumptions; these include increasing WA defaults and decreasing the WA recovery rate.</p><p>Notes: Commission / A / B / C / D / E / F</p><p>Rating: AAAsf / AAAsf / AAsf / Asf / BBBsf / BBsf / Bsf</p><p>10% defaults increase: AAAsf / AAAsf / AA-sf / A-sf / BBB-sf / BB-sf / Bsf</p><p>25% defaults increase: AAAsf / AA+sf / A+sf / BBB+sf / BB+sf / B+sf / Bsf</p><p>50% defaults increase: AAAsf / AA-sf / A-sf / BBBsf / BBsf / Bsf / Less than Bsf</p><p>10% recoveries decrease: AAAsf / AAAsf / AAsf / Asf / BBBsf / BBsf / Bsf</p><p>25% recoveries decrease: AAAsf / AAAsf / AA-sf / Asf / BBB-sf / BBsf / Bsf</p><p>50% recoveries decrease: AAAsf / AAAsf / AA-sf / A-sf / BBB-sf / BB-sf / Bsf</p><p>10% defaults increase / 10% recoveries decrease: AAAsf / AAAsf / AA-sf / A-sf / BBB-sf / BB-sf / Bsf</p><p>25% defaults increase / 25% recoveries decrease: AAAsf / AA+sf / Asf / BBB+sf / BB+sf / B+sf / Less than Bsf</p><p>50% defaults increase / 50% recoveries decrease: AAAsf / A+sf / BBB+sf / BBB-sf / BB-sf / Less than Bsf / Less than Bsf</p>
+Factors that Could, Individually or Collectively, Lead to Positive Rating Action/Upgrade
+<p>Economic conditions, loan performance and credit losses that are better than our baseline scenario or sufficient build-up of credit enhancement that would fully compensate for credit losses and cash flow stresses commensurate with higher rating scenarios, all else being equal.</p><p>The commission note and class A note are at the highest level on Fitch's scale and cannot be upgraded.</p><p>Notes: B / C / D / E / F</p><p>Rating: AAsf / Asf / BBBsf / BBsf / Bsf</p><p>10% defaults decrease / 10% recoveries increase: AA+sf / A+sf / BBB+sf / BB+sf / BB-sf</p>
+USE OF THIRD PARTY DUE DILIGENCE PURSUANT TO SEC RULE 17G -10
+<p>Form ABS Due Diligence-15E was not provided to, or reviewed by, Fitch in relation to this rating action.</p>
+DATA ADEQUACY
+<p>Fitch reviewed the results of a third-party assessment conducted on the asset portfolio information, and concluded that there were no findings that affected the rating analysis.</p><p>Overall, and together with any assumptions referred to above, Fitch's assessment of the information relied upon for the agency's rating analysis according to its applicable rating methodologies indicates that it is adequately reliable.</p>
+REFERENCES FOR SUBSTANTIALLY MATERIAL SOURCE CITED AS KEY DRIVER OF RATING
+The principal sources of information used in the analysis are described in the Applicable Criteria.
+<p>The issuer has informed Fitch that not all relevant underlying information used in the analysis of the rated notes is public.</p>
+REPRESENTATIONS, WARRANTIES AND ENFORCEMENT MECHANISMS
+A description of the transaction's representations, warranties and enforcement mechanisms (RW&amp;Es) that are disclosed in the offering document and which relate to the underlying asset pool is available by clicking the link to the Appendix.  The appendix also contains a comparison of these RW&amp;Es to those Fitch considers typical for the asset class as detailed in the Special Report titled 'Representations, Warranties and Enforcement Mechanisms in Global Structured Finance Transactions'.<br/>
+ESG Considerations
+<p>Panorama Auto Trust 2026-3 has an ESG Relevance Score (RS) of '4' for Energy Management, because EVs form 33.5% of the pool. This has a negative impact on the credit profile and is relevant to the ratings in conjunction with other factors. The ESG RS is higher than the baseline RS of '2' for this general issue in the Australian auto sector, reflecting limited credit performance data for EVs. Available market data also show notable differences in recoveries between EVs and non-EVs. Fitch did not adjust its analytical approach for the 'green' nature of the collateral, but referenced available market data for EVs to derive recovery assumptions.</p><p>The highest level of ESG credit relevance is a score of '3', unless otherwise disclosed in this section. A score of '3' means ESG issues are credit-neutral or have only a minimal credit impact on the entity, either due to their nature or the way in which they are being managed by the entity. Fitch's ESG Relevance Scores are not inputs in the rating process; they are an observation on the relevance and materiality of ESG factors in the rating decision. For more information on Fitch's ESG Relevance Scores, visit https://www.fitchratings.com/topics/esg/products#esg-relevance-scores.</p>
+
+Contacts: <br/>Primary Rating Analyst<br/>Declan Murdoch, CFA<br/>Associate Director<br/>+61 2 8256 0361<br/>declan.murdoch@fitchratings.com<br/>Fitch Australia Pty Ltd<br/>Suite 15.01, Level 15 135 King Street<br/>Sydney 2000<br/><br/>Secondary Rating Analyst<br/>Yilin Lou, <br/>Associate Director<br/>+61 2 8256 0322<br/>yilin.lou@fitchratings.com<br/><br/>Surveillance Rating Analyst<br/>Declan Murdoch, CFA<br/>Associate Director<br/>+61 2 8256 0361<br/>declan.murdoch@fitchratings.com<br/>Fitch Australia Pty Ltd<br/>Suite 15.01, Level 15 135 King Street<br/>Sydney 2000<br/><br/>Committee Chairperson<br/>Chris Stankovski, <br/>Senior Director<br/>+61 2 8256 0341<br/>chris.stankovski@fitchratings.com<br/> <br/>MEDIA RELATIONS: Peter Hoflich, Singapore, Tel: +65 6796 7229, Email: peter.hoflich@thefitchgroup.com<br/>Leslie Tan, Singapore, Tel: +65 6796 7234, Email: leslie.tan@thefitchgroup.com<br/><br/>Additional information is available on www.fitchratings.com<br/><br/><b>APPLICABLE CRITERIA</b> <br/><a href="https://www.fitchratings.com/site/re/10286956">Consumer ABS Rating Criteria (pub. 11 Oct 2024) (including rating assumption sensitivity)</a><br/><a href="https://www.fitchratings.com/site/re/10329635">Global Structured Finance Rating Criteria (pub. 05 Dec 2025) (including rating assumption sensitivity)</a><br/><a href="https://www.fitchratings.com/site/re/10346093">Structured Finance and Covered Bonds Counterparty Rating Criteria (pub. 26 Jun 2026) </a><br/><a href="https://www.fitchratings.com/site/re/10346384">Structured Finance and Covered Bonds Counterparty Rating Criteria Derivative Addendum (pub. 26 Jun 2026) </a><br/><a href="https://www.fitchratings.com/site/re/10325732">Structured Finance and Covered Bonds Interest Rate Stresses Rating Criteria (pub. 24 Oct 2025) </a><br/><br/><b>Applicable Model</b><br/>Numbers in parentheses accompanying applicable model(s) contain hyperlinks to criteria providing description of model(s).<br/>ABS Loss Forecaster Model, v1.3.3 (<a href="https://www.fitchratings.com/site/re/1061608">1</a>)<br/>Consumer ABS Asset Model, v1.3.0 (<a href="https://www.fitchratings.com/site/re/1045798">1</a>)<br/>Multi-Asset Cash Flow Model, v3.9.1 (<a href="https://www.fitchratings.com/site/re/1045798">1</a>)<br/><br/><b>Read More On This Topic</b> <br/><a href="https://www.fitchratings.com/site/re/10356790">Panorama Auto Trust 2026-3 - Representations &amp; Warranties</a><br/><b>ADDITIONAL DISCLOSURES</b><br/><a href="https://www.fitchratings.com/site/dodd-frank-disclosure/10359521">Dodd-Frank Rating Information Disclosure Form</a><br/><a href="https://www.fitchratings.com/site/pr/10359521#solicitation-status">Solicitation Status</a><br/><a href="https://www.fitchratings.com/site/pr/10359521#unsolicited-credit-ratings-disclosures">Additional Disclosures For Unsolicited Credit Ratings</a><br/><a href="https://www.fitchratings.com/site/pr/10359521#endorsement-status">Endorsement Status</a><br/><a href="https://www.fitchratings.com/site/pr/10359521#endorsement-policy">Endorsement Policy</a><br/><br/>ALL FITCH CREDIT RATINGS ARE SUBJECT TO CERTAIN LIMITATIONS AND DISCLAIMERS. PLEASE READ THESE LIMITATIONS AND DISCLAIMERS BY FOLLOWING THIS LINK: <a href="HTTPS://WWW.FITCHRATINGS.COM/UNDERSTANDINGCREDITRATINGS">HTTPS://WWW.FITCHRATINGS.COM/UNDERSTANDINGCREDITRATINGS</a>. IN ADDITION, THE FOLLOWING <a href="https://www.fitchratings.com/rating-definitions-document">HTTPS://WWW.FITCHRATINGS.COM/RATING-DEFINITIONS-DOCUMENT</a> DETAILS FITCH'S RATING DEFINITIONS FOR EACH RATING SCALE AND RATING CATEGORIES, INCLUDING DEFINITIONS RELATING TO DEFAULT. PUBLISHED RATINGS, CRITERIA, AND METHODOLOGIES ARE AVAILABLE FROM THIS SITE AT ALL TIMES. FITCH'S CODE OF CONDUCT, CONFIDENTIALITY, CONFLICTS OF INTEREST, AFFILIATE FIREWALL, COMPLIANCE, AND OTHER RELEVANT POLICIES AND PROCEDURES ARE ALSO AVAILABLE FROM THE CODE OF CONDUCT SECTION OF THIS SITE. DIRECTORS AND SHAREHOLDERS RELEVANT INTERESTS ARE AVAILABLE AT <a href="https://www.fitchratings.com/site/regulatory">HTTPS://WWW.FITCHRATINGS.COM/SITE/REGULATORY</a>. FITCH MAY HAVE PROVIDED ANOTHER PERMISSIBLE SERVICE OR ANCILLARY SERVICE TO THE RATED ENTITY OR ITS RELATED THIRD PARTIES. DETAILS OF PERMISSIBLE SERVICE(S) FOR WHICH THE LEAD ANALYST IS BASED IN AN ESMA- OR FCA-REGISTERED FITCH RATINGS COMPANY (OR BRANCH OF SUCH A COMPANY) OR ANCILLARY SERVICE(S) CAN BE FOUND ON THE ENTITY SUMMARY PAGE FOR THIS ISSUER ON THE FITCH RATINGS WEBSITE.<br/><br/>Copyright &amp;#169; 2022 by Fitch Ratings, Inc., Fitch Ratings Ltd. and its subsidiaries. 33 Whitehall Street, NY, NY 10004. Telephone: 1-800-753-4824, (212) 908-0500. Fax: (212) 480-4435. Reproduction or retransmission in whole or in part is prohibited except by permission. All rights reserved. In issuing and maintaining its ratings and in making other reports (including forecast information), Fitch relies on factual information it receives from issuers and underwriters and from other sources Fitch believes to be credible. Fitch conducts a reasonable investigation of the factual information relied upon by it in accordance with its ratings methodology, and obtains reasonable verification of that information from independent sources, to the extent such sources are available for a given security or in a given jurisdiction. The manner of Fitch’s factual investigation and the scope of the third-party verification it obtains will vary depending on the nature of the rated security and its issuer, the requirements and practices in the jurisdiction in which the rated security is offered and sold and/or the issuer is located, the availability and nature of relevant public information, access to the management of the issuer and its advisers, the availability of pre-existing third-party verifications such as audit reports, agreed-upon procedures letters, appraisals, actuarial reports, engineering reports, legal opinions and other reports provided by third parties, the availability of independent and competent third- party verification sources with respect to the particular security or in the particular jurisdiction of the issuer, and a variety of other factors. Users of Fitch’s ratings and reports should understand that neither an enhanced factual investigation nor any third-party verification can ensure that all of the information Fitch relies on in connection with a rating or a report will be accurate and complete. Ultimately, the issuer and its advisers are responsible for the accuracy of the information they provide to Fitch and to the market in offering documents and other reports. In issuing its ratings and its reports, Fitch must rely on the work of experts, including independent auditors with respect to financial statements and attorneys with respect to legal and tax matters. Further, ratings and forecasts of financial and other information are inherently forward-looking and embody assumptions and predictions about future events that by their nature cannot be verified as facts. As a result, despite any verification of current facts, ratings and forecasts can be affected by future events or conditions that were not anticipated at the time a rating or forecast was issued or affirmed. <br/>The information in this report is provided “as is” without any representation or warranty of any kind, and Fitch does not represent or warrant that the report or any of its contents will meet any of the requirements of a recipient of the report. A Fitch rating is an opinion as to the creditworthiness of a security. This opinion and reports made by Fitch are based on established criteria and methodologies that Fitch is continuously evaluating and updating. Therefore, ratings and reports are the collective work product of Fitch and no individual, or group of individuals, is solely responsible for a rating or   a report. The rating does not address the risk of loss due to risks other than credit risk, unless such risk is specifically mentioned. Fitch is not engaged in the offer or sale of any security. All Fitch reports have shared authorship. Individuals identified in a Fitch report were involved in, but are not solely responsible for, the opinions stated therein. The individuals are named for contact purposes only. A report providing a Fitch rating is neither a prospectus nor a substitute for the information assembled, verified and presented to investors by the issuer and its agents in connection with the sale of the securities. Ratings may be changed or withdrawn at any time for any reason in the sole discretion of Fitch. Fitch does not provide investment advice of any sort. Ratings are not a recommendation to buy, sell, or hold any security. Ratings do not comment on the adequacy of market price, the suitability of any security for a particular investor, or the tax-exempt nature or taxability of payments made in respect to any security. Fitch receives fees from issuers, insurers, guarantors, other obligors, and underwriters for rating securities. Such fees generally vary from US$1,000 to US$750,000 (or the applicable currency equivalent) per issue. In certain cases, Fitch will rate all or a number of issues issued by a particular issuer, or insured or guaranteed by a particular insurer or guarantor, for a single annual fee. Such fees are expected to vary from US$10,000 to US$1,500,000 (or the applicable currency equivalent). The assignment, publication, or dissemination of a rating by Fitch shall not constitute a consent by Fitch to use its name as an expert in connection with any registration statement filed under the United States securities laws, the Financial Services and Markets Act of 2000 of the United Kingdom, or the securities laws of any particular jurisdiction. Due to the relative efficiency of electronic publishing and distribution, Fitch research may be available to electronic subscribers up to three days earlier than to print subscribers. <br/>For Australia, New Zealand, Taiwan and South Korea only: Fitch Australia Pty Ltd holds an Australian financial services license (AFS license no. 337123) which authorizes it to provide credit ratings to wholesale clients only. Credit ratings information published by Fitch is not intended to be used by persons who are retail clients within the meaning of the Corporations Act 2001<br/>Fitch Ratings, Inc. is registered with the U.S. Securities and Exchange Commission as a Nationally Recognized Statistical Rating Organization (the “NRSRO”). While certain of the NRSRO’s credit rating subsidiaries are listed on Item 3 of Form NRSRO and as such are authorized to issue credit ratings on behalf of the NRSRO (see <a href="https://www.fitchratings.com/site/regulatory">https://www.fitchratings.com/site/regulatory</a>), other credit rating subsidiaries are not listed on Form NRSRO (the “non-NRSROs”) and therefore credit ratings issued by those subsidiaries are not issued on behalf of the NRSRO. However, non-NRSRO personnel may participate in determining credit ratings issued by or on behalf of the NRSRO.</body>
+            <disclosure>Additional information is available on www.fitchratings.com</disclosure>
+            <title>Fitch Assigns Final Ratings to Upsized Panorama Auto Trust 2026-3; Outlook Stable</title>
+            <additionalDisclosures>
+              <ridfFormUrl>https://www.fitchratings.com/site/dodd-frank-disclosure/10359521</ridfFormUrl>
+              <solicitationStatus>https://www.fitchratings.com/site/pr/10359521#solicitation-status</solicitationStatus>
+              <unsolicitedCreditRatings>https://www.fitchratings.com/site/pr/10359521#unsolicited-credit-ratings-disclosures</unsolicitedCreditRatings>
+              <endorsementStatus>https://www.fitchratings.com/site/pr/10359521#endorsement-status</endorsementStatus>
+              <endorsementPolicy>https://www.fitchratings.com/site/pr/10359521#endorsement-policy</endorsementPolicy>
+            </additionalDisclosures>
+            <disclaimer>ALL FITCH CREDIT RATINGS ARE SUBJECT TO CERTAIN LIMITATIONS AND DISCLAIMERS. PLEASE READ THESE LIMITATIONS AND DISCLAIMERS BY FOLLOWING THIS LINK: <a href="HTTPS://WWW.FITCHRATINGS.COM/UNDERSTANDINGCREDITRATINGS">HTTPS://WWW.FITCHRATINGS.COM/UNDERSTANDINGCREDITRATINGS</a>. IN ADDITION, THE FOLLOWING <a href="https://www.fitchratings.com/rating-definitions-document">HTTPS://WWW.FITCHRATINGS.COM/RATING-DEFINITIONS-DOCUMENT</a> DETAILS FITCH'S RATING DEFINITIONS FOR EACH RATING SCALE AND RATING CATEGORIES, INCLUDING DEFINITIONS RELATING TO DEFAULT. PUBLISHED RATINGS, CRITERIA, AND METHODOLOGIES ARE AVAILABLE FROM THIS SITE AT ALL TIMES. FITCH'S CODE OF CONDUCT, CONFIDENTIALITY, CONFLICTS OF INTEREST, AFFILIATE FIREWALL, COMPLIANCE, AND OTHER RELEVANT POLICIES AND PROCEDURES ARE ALSO AVAILABLE FROM THE CODE OF CONDUCT SECTION OF THIS SITE. DIRECTORS AND SHAREHOLDERS RELEVANT INTERESTS ARE AVAILABLE AT <a href="https://www.fitchratings.com/site/regulatory">HTTPS://WWW.FITCHRATINGS.COM/SITE/REGULATORY</a>. FITCH MAY HAVE PROVIDED ANOTHER PERMISSIBLE SERVICE OR ANCILLARY SERVICE TO THE RATED ENTITY OR ITS RELATED THIRD PARTIES. DETAILS OF PERMISSIBLE SERVICE(S) FOR WHICH THE LEAD ANALYST IS BASED IN AN ESMA- OR FCA-REGISTERED FITCH RATINGS COMPANY (OR BRANCH OF SUCH A COMPANY) OR ANCILLARY SERVICE(S) CAN BE FOUND ON THE ENTITY SUMMARY PAGE FOR THIS ISSUER ON THE FITCH RATINGS WEBSITE.</disclaimer>
+            <copyRight>Copyright &amp;#169; 2022 by Fitch Ratings, Inc., Fitch Ratings Ltd. and its subsidiaries. 33 Whitehall Street, NY, NY 10004. Telephone: 1-800-753-4824, (212) 908-0500. Fax: (212) 480-4435. Reproduction or retransmission in whole or in part is prohibited except by permission. All rights reserved. In issuing and maintaining its ratings and in making other reports (including forecast information), Fitch relies on factual information it receives from issuers and underwriters and from other sources Fitch believes to be credible. Fitch conducts a reasonable investigation of the factual information relied upon by it in accordance with its ratings methodology, and obtains reasonable verification of that information from independent sources, to the extent such sources are available for a given security or in a given jurisdiction. The manner of Fitch’s factual investigation and the scope of the third-party verification it obtains will vary depending on the nature of the rated security and its issuer, the requirements and practices in the jurisdiction in which the rated security is offered and sold and/or the issuer is located, the availability and nature of relevant public information, access to the management of the issuer and its advisers, the availability of pre-existing third-party verifications such as audit reports, agreed-upon procedures letters, appraisals, actuarial reports, engineering reports, legal opinions and other reports provided by third parties, the availability of independent and competent third- party verification sources with respect to the particular security or in the particular jurisdiction of the issuer, and a variety of other factors. Users of Fitch’s ratings and reports should understand that neither an enhanced factual investigation nor any third-party verification can ensure that all of the information Fitch relies on in connection with a rating or a report will be accurate and complete. Ultimately, the issuer and its advisers are responsible for the accuracy of the information they provide to Fitch and to the market in offering documents and other reports. In issuing its ratings and its reports, Fitch must rely on the work of experts, including independent auditors with respect to financial statements and attorneys with respect to legal and tax matters. Further, ratings and forecasts of financial and other information are inherently forward-looking and embody assumptions and predictions about future events that by their nature cannot be verified as facts. As a result, despite any verification of current facts, ratings and forecasts can be affected by future events or conditions that were not anticipated at the time a rating or forecast was issued or affirmed. <br/>The information in this report is provided “as is” without any representation or warranty of any kind, and Fitch does not represent or warrant that the report or any of its contents will meet any of the requirements of a recipient of the report. A Fitch rating is an opinion as to the creditworthiness of a security. This opinion and reports made by Fitch are based on established criteria and methodologies that Fitch is continuously evaluating and updating. Therefore, ratings and reports are the collective work product of Fitch and no individual, or group of individuals, is solely responsible for a rating or   a report. The rating does not address the risk of loss due to risks other than credit risk, unless such risk is specifically mentioned. Fitch is not engaged in the offer or sale of any security. All Fitch reports have shared authorship. Individuals identified in a Fitch report were involved in, but are not solely responsible for, the opinions stated therein. The individuals are named for contact purposes only. A report providing a Fitch rating is neither a prospectus nor a substitute for the information assembled, verified and presented to investors by the issuer and its agents in connection with the sale of the securities. Ratings may be changed or withdrawn at any time for any reason in the sole discretion of Fitch. Fitch does not provide investment advice of any sort. Ratings are not a recommendation to buy, sell, or hold any security. Ratings do not comment on the adequacy of market price, the suitability of any security for a particular investor, or the tax-exempt nature or taxability of payments made in respect to any security. Fitch receives fees from issuers, insurers, guarantors, other obligors, and underwriters for rating securities. Such fees generally vary from US$1,000 to US$750,000 (or the applicable currency equivalent) per issue. In certain cases, Fitch will rate all or a number of issues issued by a particular issuer, or insured or guaranteed by a particular insurer or guarantor, for a single annual fee. Such fees are expected to vary from US$10,000 to US$1,500,000 (or the applicable currency equivalent). The assignment, publication, or dissemination of a rating by Fitch shall not constitute a consent by Fitch to use its name as an expert in connection with any registration statement filed under the United States securities laws, the Financial Services and Markets Act of 2000 of the United Kingdom, or the securities laws of any particular jurisdiction. Due to the relative efficiency of electronic publishing and distribution, Fitch research may be available to electronic subscribers up to three days earlier than to print subscribers. <br/>For Australia, New Zealand, Taiwan and South Korea only: Fitch Australia Pty Ltd holds an Australian financial services license (AFS license no. 337123) which authorizes it to provide credit ratings to wholesale clients only. Credit ratings information published by Fitch is not intended to be used by persons who are retail clients within the meaning of the Corporations Act 2001<br/>Fitch Ratings, Inc. is registered with the U.S. Securities and Exchange Commission as a Nationally Recognized Statistical Rating Organization (the “NRSRO”). While certain of the NRSRO’s credit rating subsidiaries are listed on Item 3 of Form NRSRO and as such are authorized to issue credit ratings on behalf of the NRSRO (see <a href="https://www.fitchratings.com/site/regulatory">https://www.fitchratings.com/site/regulatory</a>), other credit rating subsidiaries are not listed on Form NRSRO (the “non-NRSROs”) and therefore credit ratings issued by those subsidiaries are not issued on behalf of the NRSRO. However, non-NRSRO personnel may participate in determining credit ratings issued by or on behalf of the NRSRO.</copyRight>
+            <ratingList>
+              <rating>
+                <issuer>Commission Note AU3FN0113908</issuer>
+                <ratingType>Long Term Rating</ratingType>
+                <ratingAction>New Rating</ratingAction>
+                <ratingOutlook>Rating Outlook Stable</ratingOutlook>
+                <ratingEffectiveDate>2026-09-23T00:00:21.000Z</ratingEffectiveDate>
+              </rating>
+              <rating>
+                <issuer>A AU3FN0113916</issuer>
+                <ratingType>Long Term Rating</ratingType>
+                <ratingAction>New Rating</ratingAction>
+                <ratingOutlook>Rating Outlook Stable</ratingOutlook>
+                <ratingEffectiveDate>2026-09-23T00:00:21.000Z</ratingEffectiveDate>
+              </rating>
+              <rating>
+                <issuer>B AU3FN0113924</issuer>
+                <ratingType>Long Term Rating</ratingType>
+                <ratingAction>New Rating</ratingAction>
+                <ratingOutlook>Rating Outlook Stable</ratingOutlook>
+                <ratingEffectiveDate>2026-09-23T00:00:21.000Z</ratingEffectiveDate>
+              </rating>
+              <rating>
+                <issuer>C AU3FN0113932</issuer>
+                <ratingType>Long Term Rating</ratingType>
+                <ratingAction>New Rating</ratingAction>
+                <ratingOutlook>Rating Outlook Stable</ratingOutlook>
+                <ratingEffectiveDate>2026-09-23T00:00:21.000Z</ratingEffectiveDate>
+              </rating>
+              <rating>
+                <issuer>D AU3FN0113940</issuer>
+                <ratingType>Long Term Rating</ratingType>
+                <ratingAction>New Rating</ratingAction>
+                <ratingOutlook>Rating Outlook Stable</ratingOutlook>
+                <ratingEffectiveDate>2026-09-23T00:00:21.000Z</ratingEffectiveDate>
+              </rating>
+              <rating>
+                <issuer>E AU3FN0113957</issuer>
+                <ratingType>Long Term Rating</ratingType>
+                <ratingAction>New Rating</ratingAction>
+                <ratingOutlook>Rating Outlook Stable</ratingOutlook>
+                <ratingEffectiveDate>2026-09-23T00:00:21.000Z</ratingEffectiveDate>
+              </rating>
+              <rating>
+                <issuer>F AU3FN0113965</issuer>
+                <ratingType>Long Term Rating</ratingType>
+                <ratingAction>New Rating</ratingAction>
+                <ratingOutlook>Rating Outlook Stable</ratingOutlook>
+                <ratingEffectiveDate>2026-09-23T00:00:21.000Z</ratingEffectiveDate>
+              </rating>
+              <rating>
+                <issuer>G </issuer>
+                <ratingType>Long Term Rating</ratingType>
+                <ratingAction>New Rating</ratingAction>
+                <ratingEffectiveDate>2026-09-23T00:00:21.000Z</ratingEffectiveDate>
+              </rating>
+            </ratingList>
+            <isinList>
+              <isin>
+                <attributeList>
+                  <attribute>
+                    <attributeName>isinCode</attributeName>
+                    <attributeValue>AU3FN0113908</attributeValue>
+                  </attribute>
+                </attributeList>
+              </isin>
+              <isin>
+                <attributeList>
+                  <attribute>
+                    <attributeName>isinCode</attributeName>
+                    <attributeValue>AU3FN0113916</attributeValue>
+                  </attribute>
+                </attributeList>
+              </isin>
+              <isin>
+                <attributeList>
+                  <attribute>
+                    <attributeName>isinCode</attributeName>
+                    <attributeValue>AU3FN0113924</attributeValue>
+                  </attribute>
+                </attributeList>
+              </isin>
+              <isin>
+                <attributeList>
+                  <attribute>
+                    <attributeName>isinCode</attributeName>
+                    <attributeValue>AU3FN0113932</attributeValue>
+                  </attribute>
+                </attributeList>
+              </isin>
+              <isin>
+                <attributeList>
+                  <attribute>
+                    <attributeName>isinCode</attributeName>
+                    <attributeValue>AU3FN0113940</attributeValue>
+                  </attribute>
+                </attributeList>
+              </isin>
+              <isin>
+                <attributeList>
+                  <attribute>
+                    <attributeName>isinCode</attributeName>
+                    <attributeValue>AU3FN0113957</attributeValue>
+                  </attribute>
+                </attributeList>
+              </isin>
+              <isin>
+                <attributeList>
+                  <attribute>
+                    <attributeName>isinCode</attributeName>
+                    <attributeValue>AU3FN0113965</attributeValue>
+                  </attribute>
+                </attributeList>
+              </isin>
+            </isinList>
+            <marketSectorList>
+              <marketSector>
+                <attributeList>
+                  <attribute>
+                    <attributeName>marketSectorName</attributeName>
+                    <attributeValue>Structured Finance</attributeValue>
+                  </attribute>
+                </attributeList>
+              </marketSector>
+            </marketSectorList>
+            <issuerList>
+              <issuer>
+                <attributeList>
+                  <attribute>
+                    <attributeName>IssuerName</attributeName>
+                    <attributeValue>Panorama Auto Trust 2026-3</attributeValue>
+                  </attribute>
+                </attributeList>
+              </issuer>
+            </issuerList>
+            <countryList>
+              <country>
+                <attributeList>
+                  <attribute>
+                    <attributeName>countryName</attributeName>
+                    <attributeValue>Australia</attributeValue>
+                  </attribute>
+                  <attribute>
+                    <attributeName>countryCode</attributeName>
+                    <attributeValue>AUS</attributeValue>
+                  </attribute>
+                </attributeList>
+              </country>
+            </countryList>
+            <regionList>
+              <region>
+                <attributeList>
+                  <attribute>
+                    <attributeName>regionName</attributeName>
+                    <attributeValue>Australia/Oceania</attributeValue>
+                  </attribute>
+                </attributeList>
+              </region>
+            </regionList>
+            <applicableCriteria>
+              <criteriaReport>
+                <attributeList>
+                  <attribute>
+                    <attributeName>criteriaReportTitle</attributeName>
+                    <attributeValue>Consumer ABS Rating Criteria(pub. 11 Oct 2024)</attributeValue>
+                  </attribute>
+                  <attribute>
+                    <attributeName>criteriaReportURL</attributeName>
+                    <attributeValue>https://www.fitchratings.com/site/re/10286956</attributeValue>
+                  </attribute>
+                </attributeList>
+              </criteriaReport>
+              <criteriaReport>
+                <attributeList>
+                  <attribute>
+                    <attributeName>criteriaReportTitle</attributeName>
+                    <attributeValue>Global Structured Finance Rating Criteria(pub. 05 Dec 2025)</attributeValue>
+                  </attribute>
+                  <attribute>
+                    <attributeName>criteriaReportURL</attributeName>
+                    <attributeValue>https://www.fitchratings.com/site/re/10329635</attributeValue>
+                  </attribute>
+                </attributeList>
+              </criteriaReport>
+              <criteriaReport>
+                <attributeList>
+                  <attribute>
+                    <attributeName>criteriaReportTitle</attributeName>
+                    <attributeValue>Structured Finance and Covered Bonds Counterparty Rating Criteria(pub. 26 Jun 2026)</attributeValue>
+                  </attribute>
+                  <attribute>
+                    <attributeName>criteriaReportURL</attributeName>
+                    <attributeValue>https://www.fitchratings.com/site/re/10346093</attributeValue>
+                  </attribute>
+                </attributeList>
+              </criteriaReport>
+              <criteriaReport>
+                <attributeList>
+                  <attribute>
+                    <attributeName>criteriaReportTitle</attributeName>
+                    <attributeValue>Structured Finance and Covered Bonds Counterparty Rating Criteria Derivative Addendum(pub. 26 Jun 2026)</attributeValue>
+                  </attribute>
+                  <attribute>
+                    <attributeName>criteriaReportURL</attributeName>
+                    <attributeValue>https://www.fitchratings.com/site/re/10346384</attributeValue>
+                  </attribute>
+                </attributeList>
+              </criteriaReport>
+              <criteriaReport>
+                <attributeList>
+                  <attribute>
+                    <attributeName>criteriaReportTitle</attributeName>
+                    <attributeValue>Structured Finance and Covered Bonds Interest Rate Stresses Rating Criteria(pub. 24 Oct 2025)</attributeValue>
+                  </attribute>
+                  <attribute>
+                    <attributeName>criteriaReportURL</attributeName>
+                    <attributeValue>https://www.fitchratings.com/site/re/10325732</attributeValue>
+                  </attribute>
+                </attributeList>
+              </criteriaReport>
+            </applicableCriteria>
+            <applicableModel>
+              <model>
+                <attributeList>
+                  <attribute>
+                    <attributeName>modelName</attributeName>
+                    <attributeValue>ABS Loss Forecaster Model</attributeValue>
+                  </attribute>
+                  <attribute>
+                    <attributeName>modelVersion</attributeName>
+                    <attributeValue>1.3.3</attributeValue>
+                  </attribute>
+                  <modelReportList>
+                    <modelReport>
+                      <modelAttributeList>
+                        <modelAttribute>
+                          <attributeName>modelReportTitle</attributeName>
+                          <attributeValue>U.S. Auto Loan ABS Rating Criteria</attributeValue>
+                        </modelAttribute>
+                        <modelAttribute>
+                          <attributeName>modelReportURL</attributeName>
+                          <attributeValue>https://www.fitchratings.com/site/re/10326281</attributeValue>
+                        </modelAttribute>
+                      </modelAttributeList>
+                    </modelReport>
+                  </modelReportList>
+                </attributeList>
+              </model>
+              <model>
+                <attributeList>
+                  <attribute>
+                    <attributeName>modelName</attributeName>
+                    <attributeValue>Consumer ABS Asset Model</attributeValue>
+                  </attribute>
+                  <attribute>
+                    <attributeName>modelVersion</attributeName>
+                    <attributeValue>1.3.0</attributeValue>
+                  </attribute>
+                  <modelReportList>
+                    <modelReport>
+                      <modelAttributeList>
+                        <modelAttribute>
+                          <attributeName>modelReportTitle</attributeName>
+                          <attributeValue>Consumer ABS Rating Criteria</attributeValue>
+                        </modelAttribute>
+                        <modelAttribute>
+                          <attributeName>modelReportURL</attributeName>
+                          <attributeValue>https://www.fitchratings.com/site/re/10286956</attributeValue>
+                        </modelAttribute>
+                      </modelAttributeList>
+                    </modelReport>
+                  </modelReportList>
+                </attributeList>
+              </model>
+              <model>
+                <attributeList>
+                  <attribute>
+                    <attributeName>modelName</attributeName>
+                    <attributeValue>Multi-Asset Cash Flow Model</attributeValue>
+                  </attribute>
+                  <attribute>
+                    <attributeName>modelVersion</attributeName>
+                    <attributeValue>3.9.1</attributeValue>
+                  </attribute>
+                  <modelReportList>
+                    <modelReport>
+                      <modelAttributeList>
+                        <modelAttribute>
+                          <attributeName>modelReportTitle</attributeName>
+                          <attributeValue>Consumer ABS Rating Criteria</attributeValue>
+                        </modelAttribute>
+                        <modelAttribute>
+                          <attributeName>modelReportURL</attributeName>
+                          <attributeValue>https://www.fitchratings.com/site/re/10286956</attributeValue>
+                        </modelAttribute>
+                      </modelAttributeList>
+                    </modelReport>
+                  </modelReportList>
+                </attributeList>
+              </model>
+            </applicableModel>
+            <relatedReportList>
+              <relatedReport>
+                <attributeList>
+                  <attribute>
+                    <attributeName>relatedReportTitle</attributeName>
+                    <attributeValue>Panorama Auto Trust 2026-3 - Representations &amp; Warranties</attributeValue>
+                  </attribute>
+                  <attribute>
+                    <attributeName>relatedReportURL</attributeName>
+                    <attributeValue>https://www.fitchratings.com/site/re/10356790</attributeValue>
+                  </attribute>
+                </attributeList>
+              </relatedReport>
+            </relatedReportList>
+            <mediaContactsList>
+              <mediaContact>
+                <attributeList>
+                  <attribute>
+                    <attributeName>firstName</attributeName>
+                    <attributeValue>Peter</attributeValue>
+                  </attribute>
+                  <attribute>
+                    <attributeName>lastName</attributeName>
+                    <attributeValue>Hoflich</attributeValue>
+                  </attribute>
+                  <attribute>
+                    <attributeName>email</attributeName>
+                    <attributeValue>peter.hoflich@thefitchgroup.com</attributeValue>
+                  </attribute>
+                  <attribute>
+                    <attributeName>phone</attributeName>
+                    <attributeValue>+65 6796 7229</attributeValue>
+                  </attribute>
+                  <attribute>
+                    <attributeName>location</attributeName>
+                    <attributeValue>Singapore</attributeValue>
+                  </attribute>
+                </attributeList>
+              </mediaContact>
+              <mediaContact>
+                <attributeList>
+                  <attribute>
+                    <attributeName>firstName</attributeName>
+                    <attributeValue>Leslie</attributeValue>
+                  </attribute>
+                  <attribute>
+                    <attributeName>lastName</attributeName>
+                    <attributeValue>Tan</attributeValue>
+                  </attribute>
+                  <attribute>
+                    <attributeName>email</attributeName>
+                    <attributeValue>leslie.tan@thefitchgroup.com</attributeValue>
+                  </attribute>
+                  <attribute>
+                    <attributeName>phone</attributeName>
+                    <attributeValue>+65 6796 7234</attributeValue>
+                  </attribute>
+                  <attribute>
+                    <attributeName>location</attributeName>
+                    <attributeValue>Singapore</attributeValue>
+                  </attribute>
+                </attributeList>
+              </mediaContact>
+            </mediaContactsList>
+          </nitf>
+        </inlineXML>
+      </contentSet>
+    </newsItem>
+  </itemSet>
+</newsMessage>

@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<isdmeldung>
+  <sidstory>
+    <id>http://doc.afp.com/D8TD9T3</id>
+    <status>usable</status>
+    <version>1</version>
+    <verein1></verein1>
+    <verein2></verein2>
+    <datetime>20261127121328</datetime>
+    <rubrik>
+      <value id='1'>Wintersport</value>
+      <value id='2'>Top News</value>
+    </rubrik>
+    <sportart>Bob</sportart>
+    <disziplin></disziplin>
+    <kategorie>Weltcup</kategorie>
+    <headline>Perfekter Weltcupstart im Monobob: Nolte gewinnt in Altenberg</headline>
+    <subteaser>Die 28-Jährige geht wieder als große Favoritin in den Winter. Der Auftakt gelingt.</subteaser>
+    <meldung>
+      <p>Bob-Dominatorin Laura Nolte hat einen perfekten Start in die neue Weltcup-Saison hingelegt. Die Olympia-Zweite gewann den Auftakt im Monobob im sächsischen Altenberg souverän mit 0,25 Sekunden Vorsprung auf Teamkollegin Lisa Buckwitz. Weltcup-Debütantin Leona Klein rundete ein starkes deutsches Ergebnis als Fünfte (+1,13) ab. Den dritten Platz sicherte sich die Australierin Bree Walker (+0,54).</p>
+      <p>Die 28 Jahre alte Nolte vom BSC Winterberg setzte damit im ersten internationalen Rennen nach den Olympischen Spielen in Cortina d&apos;Ampezzo das erhoffte Ausrufezeichen. Ihren Vorsprung von 0,27 Sekunden nach dem ersten Lauf brachte sie mit einer sehr sauberen zweiten Fahrt sicher ins Ziel.</p>
+      <p>In Norditalien hatte Nolte, die im neuen Winter dank einer Kooperation mit dem Vereinslogo von Borussia Dortmund auf dem Schlitten fährt, im Februar Silber im Monobob und Gold im Zweierbob gewonnen. Bei den deutschen Meisterschaften musste sie sich zuletzt im Mono aber Buckwitz (BRC Thüringen) geschlagen geben.</p>
+      <p>Die deutschen Pilotinnen gelten auch in diesem Winter als klare Favoritinnen - zumal die große internationale Konkurrenz fehlt: Monobob-Olympiasiegerin Elana Meyers Taylor (USA) verpasst die gesamte Saison aus gesundheitlichen Gründen, Kaillie Humphries (USA), zweimalige Bronzemedaillengewinnerin in Norditalien, erwartet ihr zweites Kind und setzt ebenfalls aus. Mit Kim Kalicki (Meniskusriss) fehlt dem deutschen Team allerdings ebenfalls eine erfahrene Pilotin im Weltcup.</p>
+      <p>Für die Frauen steht am Sonntag noch das Zweierbob-Rennen auf der anspruchsvollen Bahn in Altenberg an. Die Männer um den langjährigen Dominator Francesco Friedrich steigen am Samstag im Zweier in den Weltcup ein.</p>
+      <p></p>
+      <p></p>
+      <p></p>
+    </meldung>
+    <editor></editor>
+    <geschlecht>W</geschlecht>
+    <ort>Altenberg</ort>
+    <land>Deutschland</land>
+  </sidstory>
+  <timestamp>
+    <datum>2026-11-27</datum>
+    <zeit>12:13</zeit>
+  </timestamp>
+  <copyright>
+    <ctext>© 2026 Sport-Informations-Dienst, Köln</ctext>
+    <clink>https://www.sid.de</clink>
+    <cmail>info@sid.de</cmail>
+  </copyright>
+</isdmeldung>

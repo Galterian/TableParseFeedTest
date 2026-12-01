@@ -1,0 +1,251 @@
+<?xml version="1.0" encoding="utf-8"?>
+<newsMessage xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://iptc.org/std/nar/2006-10-01/ https://www.iptc.org/std/NewsML-G2/2.24/specification/NewsML-G2_2.24-spec-All-Power.xsd" xmlns="http://iptc.org/std/nar/2006-10-01/">
+	<header>
+		<sent>2026-11-27T11:11:19.3Z</sent>
+		<sender qcode="PBLorg:62840">PubT</sender>
+		<transmitId>urn:newsml:publicnow.com:20261127-217</transmitId>
+		<destination qcode="PBLdist:217" />
+	</header>
+	<itemSet>
+		<newsItem standard="NewsML-G2" standardversion="2.24" conformance="power" guid="urn:newsml:publicnow.com:20261127:136480364" xml:lang="en">
+			<catalogRef href="http://www.iptc.org/std/catalog/catalog.IPTC-G2-Standards_3.xml" />
+			<rightsInfo>
+				<copyrightHolder qcode="PBLorg:108705" literal="Tele Columbus AG" />
+				<copyrightNotice xml:lang="en">(C) Copyright 2026 - Tele Columbus AG</copyrightNotice>
+			</rightsInfo>
+			<itemMeta>
+				<itemClass qcode="icls:text" />
+				<provider qcode="PBLorg:62840" />
+				<versionCreated>2026-11-27T11:11:19.3Z</versionCreated>
+				<firstCreated>2026-11-27T11:11:19.3Z</firstCreated>
+				<pubStatus qcode="stat:usable" />
+				<fileName>npbl_nml_20261127_01_136480364_217.xml</fileName>
+				<incomingFeedId qcode="PBLfeedId:CFD000042239012" role="feedIdRole:provFeedId" />
+			</itemMeta>
+			<contentMeta>
+				<contentCreated>2026-11-27T00:00:00.0000000Z</contentCreated>
+				<located>
+					<name>Germany</name>
+				</located>
+				<infoSource qcode="PBLorg:108705" role="cRole:source" />
+				<creator qcode="PBLorg:108705" role="cRole:source" />
+				<contributor qcode="PBLorg:62840" role="cRole:enhancer" />
+				<altId type="idType:TPCID">136480364</altId>
+				<language tag="de" />
+				<headline>Tele Columbus AG - Transformation bei Tele Columbus trägt Früchte: umfassende Rekapitalisierung vereinbart, Fokus auf Wachstum</headline>
+				<creditline>Tele Columbus AG published this content on November 27, 2026, and is solely responsible for the information contained herein. Distributed via Public Technologies (PUBT), unedited and unaltered, on November 27, 2026 at 11:11 UTC.</creditline>
+				<description role="descRole:caption">Tele Columbus AG:Finanzmeldung Berichtetes EBITDA Jan-Sep steigt um 24,2 % auf EUR 133,5 Mio. (9M 2025: EUR 107,5 Mio.), auch durch den Entkonsolidierungsgewinn aus dem Beteiligungsverkauf Gesamtumsatz mit EUR 306,3 Mio. geringfügig gesunken gegenüber dem Vorjahreszeitraum (-3,6 %); bereinigt um den Portfolioeffekt bleibt der Gesamtumsatz nahezu stabil Personalaufwand Jan-Sep sinkt um 29,8 % auf EUR 69,0 Mio. (9M [...]</description>
+				<subject qcode="subj:04000000" />
+				<subject qcode="subj:04008026" />
+				<subject qcode="subj:04016000" />
+				<subject qcode="subj:04016005" />
+				<subject qcode="subj:04016018" />
+				<subject qcode="subj:04016048" />
+				<subject qcode="subj:04018000" />
+				<subject qcode="subj:13000000" />
+				<subject qcode="PBLptg:GTG000004" />
+				<subject qcode="PBLptg:GTG000005" />
+				<subject qcode="PBLptg:GTG000006" />
+				<subject qcode="PBLptg:GTG000007" />
+				<subject qcode="PBLptg:GTG000008" />
+				<subject qcode="PBLptg:GTG000011" />
+				<subject qcode="PBLptg:GTG000017" />
+				<subject qcode="PBLptg:GTG000018" />
+				<subject qcode="PBLptg:GTG000067" />
+				<subject qcode="PBLptg:GTG000071" />
+				<subject qcode="PBLptg:GTG004" />
+				<subject qcode="PBLptg:GTG004016" />
+				<subject qcode="PBLptg:GTG004120" />
+				<subject qcode="PBLptg:GTG004150" />
+				<subject qcode="PBLptg:GTG004160" />
+				<subject qcode="PBLptg:GTG004220" />
+				<subject qcode="PBLptg:GTG007" />
+				<subject qcode="PBLptg:GTG007047" />
+				<subject qcode="PBLptg:GTG007047010" />
+				<subject qcode="PBLptg:GTG007047010050" />
+				<subject qcode="PBLptg:GTG007047400" />
+				<subject qcode="PBLptg:GTG007047600" />
+				<subject qcode="PBLptg:NTG000076" />
+				<subject qcode="PBLptg:NTG000100" />
+				<subject qcode="PBLptg:NTG000365" />
+				<subject qcode="PBLptg:NTG000697" />
+				<subject qcode="PBLptg:NTG000719" />
+				<subject qcode="PBLptg:NTG000796" />
+				<subject qcode="PBLptg:NTG001018" />
+				<subject qcode="PBLptg:NTG001020" />
+				<subject qcode="PBLptg:NTG001021" />
+				<subject qcode="PBLptg:NTG001087" />
+				<subject qcode="PBLptg:NTG001318" />
+				<subject qcode="PBLptg:NTG001357" />
+				<subject qcode="PBLptg:NTG001359" />
+				<subject qcode="PBLptg:NTG001371" />
+				<subject qcode="PBLptg:NTG001435" />
+				<subject qcode="PBLptg:NTG001438" />
+				<subject qcode="PBLptg:NTG001477" />
+				<subject qcode="PBLptg:NTG001498" />
+				<subject qcode="PBLptg:NTG001499" />
+				<subject qcode="PBLptg:NTG001743" />
+				<subject qcode="PBLptg:NTG002024" />
+				<subject qcode="PBLptg:NTG002188" />
+				<subject qcode="PBLptg:NTG002671" />
+				<subject qcode="PBLptg:NTG002723" />
+				<subject qcode="PBLptg:NTG005000" />
+				<subject qcode="PBLptg:NTG008033" />
+				<subject qcode="PBLptg:NTG010110" />
+				<subject qcode="PBLptg:NTG049000" />
+				<subject qcode="PBLptg:NTG101030" />
+				<subject qcode="PBLptg:NTG102011" />
+				<subject qcode="PBLptg:NTG102100" />
+				<subject qcode="PBLptg:NTG102102" />
+				<subject qcode="PBLptg:NTG102200" />
+				<subject qcode="PBLptg:NTG102205" />
+				<subject qcode="PBLptg:NTG102211" />
+				<subject qcode="PBLptg:NTG002654" />
+				<subject qcode="PBLptg:NTG102302" />
+				<subject qcode="PBLptg:NTG102320" />
+				<subject qcode="PBLptg:NTG102300" />
+				<subject qcode="PBLptg:NTG060000" />
+				<subject qcode="PBLsch:THE003040190040" />
+				<subject qcode="PBLsch:THE003020020" />
+				<subject qcode="PBLsch:THE003030" />
+				<subject qcode="PBLsco:GEO004016" />
+				<subject qcode="PBLsgr:AZN001015" />
+				<subject qcode="PBLsgr:AZN001015002" />
+				<subject qcode="PBLsgr:AZN001015031" />
+				<subject qcode="PBLsgr:AZN001070030010" />
+				<subject qcode="PBLsgr:AZN001015190010040" />
+				<subject qcode="PBLsgr:AZN001015950" />
+				<subject qcode="PBLspl:GEO004016" />
+			</contentMeta>
+			<assert qcode="PBLorg:62840" uri="http://www.publicnow.com/">
+				<name>Public Technologies (PUBT)</name>
+				<type qcode="cptType:8" />
+			</assert>
+			<assert qcode="PBLorg:108705" uri="http://www.telecolumbus.com">
+				<name>Tele Columbus AG</name>
+				<organisationDetails>
+					<hasInstrument symbol="0R50" symbolsrc="symSrc:PBL" market="mic:XLON" marketlabel="London Stock Exchange (LSE)" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="DE000TCAG172" symbolsrc="symSrc:PBL" market="ISIN" marketlabel="ISIN" marketlabelsrc="mktLblSrc:PBL" type="symType:ISIN" rank="0" />
+					<hasInstrument symbol="TC1" symbolsrc="symSrc:PBL" market="mic:XHAM" marketlabel="Hamburg Stock Exchange" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="1" />
+					<hasInstrument symbol="TC1d" symbolsrc="symSrc:PBL" market="mic:BOTC" marketlabel="Cboe Off Exchange" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="3912004GMFDLY04RUQ19" symbolsrc="symSrc:PBL" market="LEI" marketlabel="Legal Entity Identifier (LEI)" marketlabelsrc="mktLblSrc:PBL" type="symType:Custom" rank="0" />
+				</organisationDetails>
+				<type qcode="cptType:8" />
+				<sameAs qcode="P:4297216605" uri="https://permid.org/1-4297216605" />
+			</assert>
+			<contentSet>
+				<inlineXML contenttype="application/xhtml+html">
+					<html xmlns="http://www.w3.org/1999/xhtml">
+  <head>
+    <meta name="generator" content="HTML Tidy, see www.w3.org" />
+    <meta charset="utf-8" />
+    <title>
+      Transformation bei Tele Columbus trägt Früchte: umfassende Rekapitalisierung vereinbart, Fokus auf Wachstum
+    </title>
+  </head>
+  <body>
+    <div dir="auto">
+      <p dir="auto">
+        Finanzmeldung
+      </p>
+      <ul>
+        <li>
+          Berichtetes EBITDA Jan-Sep steigt um 24,2 % auf EUR 133,5 Mio. (9M 2025: EUR 107,5 Mio.), auch durch den Entkonsolidierungsgewinn aus dem Beteiligungsverkauf
+        </li>
+        <li>
+          Gesamtumsatz mit EUR 306,3 Mio. geringfügig gesunken gegenüber dem Vorjahreszeitraum (-3,6 %); bereinigt um den Portfolioeffekt bleibt der Gesamtumsatz nahezu stabil
+        </li>
+        <li>
+          Personalaufwand Jan-Sep sinkt um 29,8 % auf EUR 69,0 Mio. (9M 2025: EUR 98,2 Mio.), Ergebnis des Restrukturierungsprogramms und geringerer Mitarbeiterzahl
+        </li>
+        <li>
+          Periodenfehlbetrag Jan-Sep nahezu halbiert auf EUR 110,9 Mio. (9M 2025: EUR 214,6 Mio.)
+        </li>
+        <li>
+          Internetkundenbasis wächst operativ um 2,8 %, die Glasfaserreichweite steigt um 15,7 % auf 257 Tsd. Wohneinheiten
+        </li>
+        <li>
+          Normalisiertes EBITDA sinkt um 5,7 % auf EUR 126,2 Mio. (9M 2025: EUR 133,9 Mio.), getrieben durch den Umsatzrückgang aus einem Beteiligungsverkauf
+        </li>
+        <li>
+          Umfassende Rekapitalisierung vereinbart: EUR 342 Mio. frisches Kapital
+        </li>
+      </ul>
+      <p dir="auto">
+        Berlin, 27. November 2026. Die Tele Columbus AG, einer der führenden deutschen Glasfasernetzbetreiber, hat heute ihre Ergebnisse für das dritte Quartal und die ersten neun Monate 2026 veröffentlicht. Am 24. November 2026 hatte das Unternehmen mitgeteilt, dass es sich mit einer Gruppe seiner Finanzgläubiger, die zusammen rund 69 Prozent der bestehenden Finanzierung halten, auf die Eckpunkte einer umfassenden Rekapitalisierung geeinigt hat.
+      </p>
+      <p dir="auto">
+        Christoph Lüthe, CEO der Tele Columbus AG: "Die Transformation zeigt Wirkung: Wir haben unsere Kosten deutlich gesenkt, unser Internetgeschäft wächst operativ weiter, und mit der Einigung auf eine umfassende Rekapitalisierung haben wir einen wichtigen Meilenstein erreicht. Damit schaffen wir die Voraussetzungen, Kundenwachstum im Internetgeschäft sowie den Glasfaserausbau gemeinsam mit der Wohnungswirtschaft jetzt wieder gezielt voranzutreiben."
+      </p>
+      <h4>
+        <strong>Rekapitalisierung: Einigung mit wesentlichen Finanzgläubigern</strong>
+      </h4>
+      <p dir="auto">
+        Die Gläubiger stellen EUR 342 Mio. frisches Kapital als neue Finanzierung bereit. Im Gegenzug für ihren Beitrag sollen die Gläubiger, die sich an der neuen Finanzierung beteiligen, neue Anteilseigner von Tele Columbus werden. Die Rekapitalisierung soll nach dem Unternehmensstabilisierungs- und -restrukturierungsgesetz (StaRUG) umgesetzt werden. Die Umsetzung steht unter dem Vorbehalt der erforderlichen Zustimmungen der Gläubigermehrheiten und der gerichtlichen Bestätigung.
+      </p>
+      <h4>
+        <strong>Kosten gesenkt, berichtetes EBITDA gestützt durch Entkonsolidierungsgewinn</strong>
+      </h4>
+      <p dir="auto">
+        Das berichtete EBITDA lag in den ersten neun Monaten 2026 bei EUR 133,5 Mio. (Vorjahr: EUR 107,5 Mio.). Treiber waren die Restrukturierungs- und Effizienzmaßnahmen sowie die Kostendisziplin bei Personal-, Marketing- und Direktkosten. Der Entkonsolidierungsgewinn aus dem Verkauf einer strategisch unwesentlichen Beteiligung hat den Anstieg zusätzlich stark gestützt. Das normalisierte EBITDA sank auf EUR 126,2 Mio. Die operative Marge lag bei 41,2 % (Vorjahr: 42,1 %).
+      </p>
+      <p dir="auto">
+        Der Periodenfehlbetrag sank um knapp die Hälfte auf EUR 110,9 Mio. (Vorjahr: EUR 214,6 Mio.), vor allem wegen des Finanzergebnisses. Dort wirkten die Bewertung eingebetteter Derivate und geringere Zinsen nach der Wandlung des Gesellschafterdarlehens in Eigenkapital.
+      </p>
+      <h4>
+        <strong>Internet wächst operativ, TV bleibt unter Druck</strong>
+      </h4>
+      <p dir="auto">
+        Die Internetkundenbasis wächst operativ um 2,8 %. Die Internet-RGUs lagen zum 30. September 2026 bei rund 716 Tsd., -3,5 % gegenüber dem Jahresende 2025, überwiegend durch den Verkauf der unwesentlichen Beteiligung. Die Umsatzerlöse aus TV, Internet/Telefonie und digitalen Zusatzdiensten sanken um 2,7 % auf EUR 263,9 Mio. Die Telefon-RGUs gingen um 9,2 % auf rund 519 Tsd. zurück. Die Kabel-TV-RGUs sanken um 10,1 % auf rund 923 Tsd., die Premium-TV-RGUs um 9,5 % auf rund 440 Tsd.
+      </p>
+      <h4>
+        <strong>Glasfaserausbau schreitet voran</strong>
+      </h4>
+      <p dir="auto">
+        Die Glasfaserreichweite stieg um 15,7 % auf 257 Tsd. Wohneinheiten, die Gigabit-Reichweite auf 85,1 % (31. Dezember 2025: 81,3 %). Die Investitionen (CapEx) sanken um 43,6 % auf EUR 57,7 Mio. (9M 2025: EUR 102,3 Mio.). Das spiegelt die seit 2025 selektivere Kapitalallokation wider: Projekte werden stärker nach Rentabilität und CapEx-Rendite ausgewählt.
+      </p>
+      <h4>
+        <strong>Ausblick 2026</strong>
+      </h4>
+      <p dir="auto">
+        Der Vorstand passt die Prognose für das berichtete EBITDA 2026 an und erwartet nun ein Ergebnis auf Vorjahresniveau (EUR 128,1 Mio.); ursprünglich war ein Anstieg im niedrigen bis mittleren zweistelligen Millionenbereich vorgesehen. Grund sind die anhaltenden Aufwendungen im Zuge der Rekapitalisierung. Der Umsatz wird wegen des Beteiligungsverkaufs im niedrigen zweistelligen Millionenbereich zurückgehen, während Internet und Telefonie weiter wachsen. Die Investitionen (CapEx) sollen ebenfalls im niedrigen zweistelligen Millionenbereich sinken.
+      </p>
+      <p dir="auto">
+        Tim Rhönisch, CFO der Tele Columbus AG: "Mit der Einigung auf eine umfassende Rekapitalisierung gewinnen wir Planungssicherheit für die kommenden Jahre. Die Anpassung unserer EBITDA-Prognose spiegelt die damit einhergehenden Aufwendungen wider, nicht eine Abkehr von unserem operativen Kurs. Die Kostendisziplin und die Effizienzmaßnahmen greifen, das Internetgeschäft wächst, und wir können jetzt gezielt in Glasfaser und Kundenwachstum investieren."
+      </p>
+      <div>
+        Teilen:
+      </div>
+    </div>
+    <div id="public_attachments">
+      <p>
+        <strong>Attachments</strong>
+      </p>
+      <ul>
+        <li>
+          <a target="_blank" href="https://www.telecolumbus.com/finanznachrichten/transformation-bei-tele-columbus-traegt-fruechte-umfassende-rekapitalisierung-vereinbart-fokus-auf-wachstum/" alt="https://www.telecolumbus.com/finanznachrichten/transformation-bei-tele-columbus-traegt-fruechte-umfassende-rekapitalisierung-vereinbart-fokus-auf-wachstum/">Original document</a>
+        </li>
+        <li>
+          <a target="_blank" href="https://www.publicnow.com/view/55916F09B71A4C0E5C17D3CB4ADF0D86BCFCE511" alt="https://www.publicnow.com/view/55916F09B71A4C0E5C17D3CB4ADF0D86BCFCE511">Permalink</a>
+        </li>
+      </ul>
+    </div>
+    <div id="public_disclaimer">
+      <p>
+        <strong>Disclaimer</strong>
+      </p>
+      <p id="disclaimer_value">
+        Tele Columbus AG published this content on <strong>November 27, 2026</strong>, and is solely responsible for the information contained herein. Distributed via <a href="https://www.publicnow.com" target="_blank">Public Technologies (PUBT)</a>, unedited and unaltered, on <strong>November 27, 2026</strong> at <strong>11:11 UTC</strong>.
+      </p>
+    </div>
+  </body>
+</html>
+				</inlineXML>
+				<remoteContent href="https://www.telecolumbus.com/finanznachrichten/transformation-bei-tele-columbus-traegt-fruechte-umfassende-rekapitalisierung-vereinbart-fokus-auf-wachstum/" contenttype="text/html">
+					<altLoc type="locType:http" role="locRole:permalink">https://www.publicnow.com/view/55916F09B71A4C0E5C17D3CB4ADF0D86BCFCE511</altLoc>
+					<remoteContentExtProperty qcode="PBLorg:108705" rel="extCptRel:wasProvidedBy" />
+				</remoteContent>
+			</contentSet>
+		</newsItem>
+	</itemSet>
+</newsMessage>

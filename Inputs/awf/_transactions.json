@@ -1,0 +1,1322 @@
+[
+  {
+    "id": "ucpp-61b01228-4886-40d2-94ac-2480259c4d58",
+    "file_id": "news_release-1393662.xml",
+    "file_path": "awf_sftppush/20261127/news_release-1393662_1250454539575.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T12:50:45.457393Z",
+    "date_started_initial_processing": "2026-11-27T12:50:45.462506Z",
+    "date_started_most_recent_processing": "2026-11-27T12:50:45.462506Z",
+    "date_completed_processing": "2026-11-27T12:50:45.519059Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T12:50:45.519059Z",
+    "published_contents": [
+      {
+        "headline": "Class Action Filed Against O-I Glass, Inc. (OI) Alleging Securities Law Violations - Contact Levi & Korsinsky",
+        "codes": "",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 2
+      },
+      {
+        "headline": "Class Action Filed Against O-I Glass, Inc. (OI) Alleging Securities Law Violations - Contact Levi & Korsinsky",
+        "codes": "",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 2
+      },
+      {
+        "headline": "Class Action Filed Against O-I Glass, Inc. (OI) Alleging Securities Law Violations - Contact Levi & Korsinsky",
+        "codes": "",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 2
+      },
+      {
+        "headline": "Class Action Filed Against O-I Glass, Inc. (OI) Alleging Securities Law Violations - Contact Levi & Korsinsky",
+        "codes": "N/AW OI F/TICKER=\"OI\" F/RT=\"###RECEIVED_TIME###\" F/PT=\"###PUBLISH_TIME###\" F/UN=UCPP###PROVIDER_SYMBOL### P/NONP P/UCPI F/UCPPID=\"###OUTERTRANSACTION###\"",
+        "publisher": "pubs",
+        "routing": "PUBLISH NDF",
+        "publication_status": 2
+      },
+      {
+        "headline": "Class Action Filed Against O-I Glass, Inc. (OI) Alleging Securities Law Violations - Contact Levi & Korsinsky",
+        "codes": "",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL4",
+        "publication_status": 2
+      },
+      {
+        "headline": "Class Action Filed Against O-I Glass, Inc. (OI) Alleging Securities Law Violations - Contact Levi & Korsinsky",
+        "codes": "",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 2
+      }
+    ],
+    "provider_id": "awf_sftppush",
+    "manifest_id": "awf_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 65,
+    "saved_as": "news_release-1393662.xml"
+  },
+  {
+    "id": "ucpp-cdaf13bf-aca2-4f59-889a-d2b86529406c",
+    "file_id": "news_release-1394373.xml",
+    "file_path": "awf_sftppush/20261127/news_release-1394373_1250453277925.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T12:50:45.331061Z",
+    "date_started_initial_processing": "2026-11-27T12:50:45.335989Z",
+    "date_started_most_recent_processing": "2026-11-27T12:50:45.335989Z",
+    "date_completed_processing": "2026-11-27T12:50:45.374606Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T12:50:45.374606Z",
+    "published_contents": [
+      {
+        "headline": "GoodRx (GDRX) Restates Financial Results, Discloses Material Weaknesses - Kehoe Law Firm Investigating",
+        "codes": "",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 2
+      },
+      {
+        "headline": "GoodRx (GDRX) Restates Financial Results, Discloses Material Weaknesses - Kehoe Law Firm Investigating",
+        "codes": "",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 2
+      },
+      {
+        "headline": "GoodRx (GDRX) Restates Financial Results, Discloses Material Weaknesses - Kehoe Law Firm Investigating",
+        "codes": "",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 2
+      },
+      {
+        "headline": "GoodRx (GDRX) Restates Financial Results, Discloses Material Weaknesses - Kehoe Law Firm Investigating",
+        "codes": "N/AW GDRX F/TICKER=\"GDRX\" F/RT=\"###RECEIVED_TIME###\" F/PT=\"###PUBLISH_TIME###\" F/UN=UCPP###PROVIDER_SYMBOL### P/NONP P/UCPI F/UCPPID=\"###OUTERTRANSACTION###\"",
+        "publisher": "pubs",
+        "routing": "PUBLISH NDF",
+        "publication_status": 2
+      },
+      {
+        "headline": "GoodRx (GDRX) Restates Financial Results, Discloses Material Weaknesses - Kehoe Law Firm Investigating",
+        "codes": "",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL7",
+        "publication_status": 2
+      },
+      {
+        "headline": "GoodRx (GDRX) Restates Financial Results, Discloses Material Weaknesses - Kehoe Law Firm Investigating",
+        "codes": "",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 2
+      }
+    ],
+    "provider_id": "awf_sftppush",
+    "manifest_id": "awf_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 46,
+    "saved_as": "news_release-1394373.xml"
+  },
+  {
+    "id": "ucpp-46b34a06-3dba-4e91-b435-1084aa348b6f",
+    "file_id": "news_release-1393664.xml",
+    "file_path": "awf_sftppush/20261127/news_release-1393664_1250451966772.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T12:50:45.199459Z",
+    "date_started_initial_processing": "2026-11-27T12:50:45.204280Z",
+    "date_started_most_recent_processing": "2026-11-27T12:50:45.204280Z",
+    "date_completed_processing": "2026-11-27T12:50:45.239956Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T12:50:45.239956Z",
+    "published_contents": [
+      {
+        "headline": "Levi & Korsinsky Notifies D-Wave Quantum Inc. (QBTS) Shareholders of Class Action Lawsuit and December 15, 2026 Lead Plaintiff Deadline",
+        "codes": "",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 2
+      },
+      {
+        "headline": "Levi & Korsinsky Notifies D-Wave Quantum Inc. (QBTS) Shareholders of Class Action Lawsuit and December 15, 2026 Lead Plaintiff Deadline",
+        "codes": "",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 2
+      },
+      {
+        "headline": "Levi & Korsinsky Notifies D-Wave Quantum Inc. (QBTS) Shareholders of Class Action Lawsuit and December 15, 2026 Lead Plaintiff Deadline",
+        "codes": "",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 2
+      },
+      {
+        "headline": "Levi & Korsinsky Notifies D-Wave Quantum Inc. (QBTS) Shareholders of Class Action Lawsuit and December 15, 2026 Lead Plaintiff Deadline",
+        "codes": "N/AW QBTS F/TICKER=\"QBTS\" F/RT=\"###RECEIVED_TIME###\" F/PT=\"###PUBLISH_TIME###\" F/UN=UCPP###PROVIDER_SYMBOL### P/NONP P/UCPI F/UCPPID=\"###OUTERTRANSACTION###\"",
+        "publisher": "pubs",
+        "routing": "PUBLISH NDF",
+        "publication_status": 2
+      },
+      {
+        "headline": "Levi & Korsinsky Notifies D-Wave Quantum Inc. (QBTS) Shareholders of Class Action Lawsuit and December 15, 2026 Lead Plaintiff Deadline",
+        "codes": "",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL2",
+        "publication_status": 2
+      },
+      {
+        "headline": "Levi & Korsinsky Notifies D-Wave Quantum Inc. (QBTS) Shareholders of Class Action Lawsuit and December 15, 2026 Lead Plaintiff Deadline",
+        "codes": "",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 2
+      }
+    ],
+    "provider_id": "awf_sftppush",
+    "manifest_id": "awf_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 43,
+    "saved_as": "news_release-1393664.xml"
+  },
+  {
+    "id": "ucpp-088b7052-ea7a-4307-aafe-507bedfbffdd",
+    "file_id": "news_release-1393657.xml",
+    "file_path": "awf_sftppush/20261127/news_release-1393657_1250450738076.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T12:50:45.077202Z",
+    "date_started_initial_processing": "2026-11-27T12:50:45.086183Z",
+    "date_started_most_recent_processing": "2026-11-27T12:50:45.086183Z",
+    "date_completed_processing": "2026-11-27T12:50:45.126832Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T12:50:45.126832Z",
+    "published_contents": [
+      {
+        "headline": "Levi & Korsinsky Notifies Duolingo, Inc. (DUOL) Shareholders of Class Action Lawsuit and December 7, 2026 Lead Plaintiff Deadline",
+        "codes": "",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 2
+      },
+      {
+        "headline": "Levi & Korsinsky Notifies Duolingo, Inc. (DUOL) Shareholders of Class Action Lawsuit and December 7, 2026 Lead Plaintiff Deadline",
+        "codes": "",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 2
+      },
+      {
+        "headline": "Levi & Korsinsky Notifies Duolingo, Inc. (DUOL) Shareholders of Class Action Lawsuit and December 7, 2026 Lead Plaintiff Deadline",
+        "codes": "",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 2
+      },
+      {
+        "headline": "Levi & Korsinsky Notifies Duolingo, Inc. (DUOL) Shareholders of Class Action Lawsuit and December 7, 2026 Lead Plaintiff Deadline",
+        "codes": "N/AW DUOL F/TICKER=\"DUOL\" F/RT=\"###RECEIVED_TIME###\" F/PT=\"###PUBLISH_TIME###\" F/UN=UCPP###PROVIDER_SYMBOL### P/NONP P/UCPI F/UCPPID=\"###OUTERTRANSACTION###\"",
+        "publisher": "pubs",
+        "routing": "PUBLISH NDF",
+        "publication_status": 2
+      },
+      {
+        "headline": "Levi & Korsinsky Notifies Duolingo, Inc. (DUOL) Shareholders of Class Action Lawsuit and December 7, 2026 Lead Plaintiff Deadline",
+        "codes": "",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL1",
+        "publication_status": 2
+      },
+      {
+        "headline": "Levi & Korsinsky Notifies Duolingo, Inc. (DUOL) Shareholders of Class Action Lawsuit and December 7, 2026 Lead Plaintiff Deadline",
+        "codes": "",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 2
+      }
+    ],
+    "provider_id": "awf_sftppush",
+    "manifest_id": "awf_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 53,
+    "saved_as": "news_release-1393657.xml"
+  },
+  {
+    "id": "ucpp-b94a8ce6-6683-477e-8c91-790be963459e",
+    "file_id": "news_release-1393664.xml",
+    "file_path": "awf_sftppush/20261127/news_release-1393664_1250012394383.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T12:50:01.242671Z",
+    "date_started_initial_processing": "2026-11-27T12:50:01.247559Z",
+    "date_started_most_recent_processing": "2026-11-27T12:50:01.247559Z",
+    "date_completed_processing": "2026-11-27T12:50:01.350751Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T12:50:01.350751Z",
+    "published_contents": [
+      {
+        "headline": "Levi & Korsinsky Notifies D-Wave Quantum Inc. (QBTS) Shareholders of Class Action Lawsuit and December 15, 2026 Lead Plaintiff Deadline",
+        "codes": "",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 2
+      },
+      {
+        "headline": "Levi & Korsinsky Notifies D-Wave Quantum Inc. (QBTS) Shareholders of Class Action Lawsuit and December 15, 2026 Lead Plaintiff Deadline",
+        "codes": "",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 2
+      },
+      {
+        "headline": "Levi & Korsinsky Notifies D-Wave Quantum Inc. (QBTS) Shareholders of Class Action Lawsuit and December 15, 2026 Lead Plaintiff Deadline",
+        "codes": "",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 2
+      },
+      {
+        "headline": "Levi & Korsinsky Notifies D-Wave Quantum Inc. (QBTS) Shareholders of Class Action Lawsuit and December 15, 2026 Lead Plaintiff Deadline",
+        "codes": "N/AW QBTS F/TICKER=\"QBTS\" F/RT=\"###RECEIVED_TIME###\" F/PT=\"###PUBLISH_TIME###\" F/UN=UCPP###PROVIDER_SYMBOL### P/NONP P/UCPI F/UCPPID=\"###OUTERTRANSACTION###\"",
+        "publisher": "pubs",
+        "routing": "PUBLISH NDF",
+        "publication_status": 2
+      },
+      {
+        "headline": "Levi & Korsinsky Notifies D-Wave Quantum Inc. (QBTS) Shareholders of Class Action Lawsuit and December 15, 2026 Lead Plaintiff Deadline",
+        "codes": "",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL7",
+        "publication_status": 2
+      },
+      {
+        "headline": "Levi & Korsinsky Notifies D-Wave Quantum Inc. (QBTS) Shareholders of Class Action Lawsuit and December 15, 2026 Lead Plaintiff Deadline",
+        "codes": "",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 2
+      }
+    ],
+    "provider_id": "awf_sftppush",
+    "manifest_id": "awf_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 111,
+    "saved_as": "ucpp-b94a8ce6-6683-477e-8c91-790be963459e_news_release-1393664.xml"
+  },
+  {
+    "id": "ucpp-f620ad6e-353d-4c4e-a07b-316f18d5e881",
+    "file_id": "news_release-1394373.xml",
+    "file_path": "awf_sftppush/20261127/news_release-1394373_1250010582941.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T12:50:01.061565Z",
+    "date_started_initial_processing": "2026-11-27T12:50:01.066491Z",
+    "date_started_most_recent_processing": "2026-11-27T12:50:01.066491Z",
+    "date_completed_processing": "2026-11-27T12:50:01.105308Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T12:50:01.105308Z",
+    "published_contents": [
+      {
+        "headline": "GoodRx (GDRX) Restates Financial Results, Discloses Material Weaknesses - Kehoe Law Firm Investigating",
+        "codes": "",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 2
+      },
+      {
+        "headline": "GoodRx (GDRX) Restates Financial Results, Discloses Material Weaknesses - Kehoe Law Firm Investigating",
+        "codes": "",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 2
+      },
+      {
+        "headline": "GoodRx (GDRX) Restates Financial Results, Discloses Material Weaknesses - Kehoe Law Firm Investigating",
+        "codes": "",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 2
+      },
+      {
+        "headline": "GoodRx (GDRX) Restates Financial Results, Discloses Material Weaknesses - Kehoe Law Firm Investigating",
+        "codes": "N/AW GDRX F/TICKER=\"GDRX\" F/RT=\"###RECEIVED_TIME###\" F/PT=\"###PUBLISH_TIME###\" F/UN=UCPP###PROVIDER_SYMBOL### P/NONP P/UCPI F/UCPPID=\"###OUTERTRANSACTION###\"",
+        "publisher": "pubs",
+        "routing": "PUBLISH NDF",
+        "publication_status": 2
+      },
+      {
+        "headline": "GoodRx (GDRX) Restates Financial Results, Discloses Material Weaknesses - Kehoe Law Firm Investigating",
+        "codes": "",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL6",
+        "publication_status": 2
+      },
+      {
+        "headline": "GoodRx (GDRX) Restates Financial Results, Discloses Material Weaknesses - Kehoe Law Firm Investigating",
+        "codes": "",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 2
+      }
+    ],
+    "provider_id": "awf_sftppush",
+    "manifest_id": "awf_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 46,
+    "saved_as": "ucpp-f620ad6e-353d-4c4e-a07b-316f18d5e881_news_release-1394373.xml"
+  },
+  {
+    "id": "ucpp-040c5841-44a4-4828-b3ee-29bebaede60c",
+    "file_id": "news_release-1393657.xml",
+    "file_path": "awf_sftppush/20261127/news_release-1393657_1250010217610.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T12:50:01.024111Z",
+    "date_started_initial_processing": "2026-11-27T12:50:01.028919Z",
+    "date_started_most_recent_processing": "2026-11-27T12:50:01.028919Z",
+    "date_completed_processing": "2026-11-27T12:50:01.109907Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T12:50:01.109907Z",
+    "published_contents": [
+      {
+        "headline": "Levi & Korsinsky Notifies Duolingo, Inc. (DUOL) Shareholders of Class Action Lawsuit and December 7, 2026 Lead Plaintiff Deadline",
+        "codes": "",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 2
+      },
+      {
+        "headline": "Levi & Korsinsky Notifies Duolingo, Inc. (DUOL) Shareholders of Class Action Lawsuit and December 7, 2026 Lead Plaintiff Deadline",
+        "codes": "",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 2
+      },
+      {
+        "headline": "Levi & Korsinsky Notifies Duolingo, Inc. (DUOL) Shareholders of Class Action Lawsuit and December 7, 2026 Lead Plaintiff Deadline",
+        "codes": "",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 2
+      },
+      {
+        "headline": "Levi & Korsinsky Notifies Duolingo, Inc. (DUOL) Shareholders of Class Action Lawsuit and December 7, 2026 Lead Plaintiff Deadline",
+        "codes": "N/AW DUOL F/TICKER=\"DUOL\" F/RT=\"###RECEIVED_TIME###\" F/PT=\"###PUBLISH_TIME###\" F/UN=UCPP###PROVIDER_SYMBOL### P/NONP P/UCPI F/UCPPID=\"###OUTERTRANSACTION###\"",
+        "publisher": "pubs",
+        "routing": "PUBLISH NDF",
+        "publication_status": 2
+      },
+      {
+        "headline": "Levi & Korsinsky Notifies Duolingo, Inc. (DUOL) Shareholders of Class Action Lawsuit and December 7, 2026 Lead Plaintiff Deadline",
+        "codes": "",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL7",
+        "publication_status": 2
+      },
+      {
+        "headline": "Levi & Korsinsky Notifies Duolingo, Inc. (DUOL) Shareholders of Class Action Lawsuit and December 7, 2026 Lead Plaintiff Deadline",
+        "codes": "",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 2
+      }
+    ],
+    "provider_id": "awf_sftppush",
+    "manifest_id": "awf_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 88,
+    "saved_as": "ucpp-040c5841-44a4-4828-b3ee-29bebaede60c_news_release-1393657.xml"
+  },
+  {
+    "id": "ucpp-94c6135c-dc8e-4aca-ae0b-642d4c1777f2",
+    "file_id": "news_release-1393662.xml",
+    "file_path": "awf_sftppush/20261127/news_release-1393662_1250009056986.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T12:50:00.909743Z",
+    "date_started_initial_processing": "2026-11-27T12:50:00.914808Z",
+    "date_started_most_recent_processing": "2026-11-27T12:50:00.914808Z",
+    "date_completed_processing": "2026-11-27T12:50:00.968676Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T12:50:00.968676Z",
+    "published_contents": [
+      {
+        "headline": "Class Action Filed Against O-I Glass, Inc. (OI) Alleging Securities Law Violations - Contact Levi & Korsinsky",
+        "codes": "",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 2
+      },
+      {
+        "headline": "Class Action Filed Against O-I Glass, Inc. (OI) Alleging Securities Law Violations - Contact Levi & Korsinsky",
+        "codes": "",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 2
+      },
+      {
+        "headline": "Class Action Filed Against O-I Glass, Inc. (OI) Alleging Securities Law Violations - Contact Levi & Korsinsky",
+        "codes": "",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 2
+      },
+      {
+        "headline": "Class Action Filed Against O-I Glass, Inc. (OI) Alleging Securities Law Violations - Contact Levi & Korsinsky",
+        "codes": "N/AW OI F/TICKER=\"OI\" F/RT=\"###RECEIVED_TIME###\" F/PT=\"###PUBLISH_TIME###\" F/UN=UCPP###PROVIDER_SYMBOL### P/NONP P/UCPI F/UCPPID=\"###OUTERTRANSACTION###\"",
+        "publisher": "pubs",
+        "routing": "PUBLISH NDF",
+        "publication_status": 2
+      },
+      {
+        "headline": "Class Action Filed Against O-I Glass, Inc. (OI) Alleging Securities Law Violations - Contact Levi & Korsinsky",
+        "codes": "",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL6",
+        "publication_status": 2
+      },
+      {
+        "headline": "Class Action Filed Against O-I Glass, Inc. (OI) Alleging Securities Law Violations - Contact Levi & Korsinsky",
+        "codes": "",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 2
+      }
+    ],
+    "provider_id": "awf_sftppush",
+    "manifest_id": "awf_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 62,
+    "saved_as": "ucpp-94c6135c-dc8e-4aca-ae0b-642d4c1777f2_news_release-1393662.xml"
+  },
+  {
+    "id": "ucpp-bc1ca183-5d3b-4184-878b-55255b6968a0",
+    "file_id": "news_release-1393664.xml",
+    "file_path": "awf_sftppush/20261127/news_release-1393664_1250009011400.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T12:50:00.903797Z",
+    "date_started_initial_processing": "2026-11-27T12:50:00.908284Z",
+    "date_started_most_recent_processing": "2026-11-27T12:50:00.908284Z",
+    "date_completed_processing": "2026-11-27T12:50:01.802867Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T12:50:01.802867Z",
+    "published_contents": [
+      {
+        "id": "awf_sftppush/20261127/rtns_news_release-1393664_125001774755.txt",
+        "headline": "Levi & Korsinsky Notifies D-Wave Quantum Inc. (QBTS) Shareholders of Class Action Lawsuit and December 15, 2026 Lead Plaintiff Deadline",
+        "codes": "",
+        "file_alpha": "AWF0361",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "awf_sftppush/20261127/rtns_news_release-1393664_125001481683.txt",
+        "headline": "Levi & Korsinsky Notifies D-Wave Quantum Inc. (QBTS) Shareholders of Class Action Lawsuit and December 15, 2026 Lead Plaintiff Deadline",
+        "codes": "",
+        "file_alpha": "AWF0362",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "awf_sftppush/20261127/rtns_news_release-1393664_125001729326.txt",
+        "headline": "Levi & Korsinsky Notifies D-Wave Quantum Inc. (QBTS) Shareholders of Class Action Lawsuit and December 15, 2026 Lead Plaintiff Deadline",
+        "codes": "",
+        "file_alpha": "AWF0363",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "awf_sftppush/20261127/news_release-1393664_125000984312.txt",
+        "headline": "Levi & Korsinsky Notifies D-Wave Quantum Inc. (QBTS) Shareholders of Class Action Lawsuit and December 15, 2026 Lead Plaintiff Deadline",
+        "codes": "N/AW QBTS F/TICKER=\"QBTS\" F/RT=\"2026-11-27T12:50:00.901145Z\" F/PT=\"2026-11-27T12:50:00.972129Z\" F/UN=UCPPAWF P/NONP P/UCPI F/UCPPID=\"bc1ca183-5d3b-4184-878b-55255b6968a0\"",
+        "file_alpha": "AWF0364",
+        "publisher": "pubs",
+        "routing": "PUBLISH NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "awf_sftppush/20261127/rtns_news_release-1393664_125000979100.txt",
+        "headline": "Levi & Korsinsky Notifies D-Wave Quantum Inc. (QBTS) Shareholders of Class Action Lawsuit and December 15, 2026 Lead Plaintiff Deadline",
+        "codes": "",
+        "file_alpha": "AWF0365",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL6",
+        "publication_status": 1
+      },
+      {
+        "id": "awf_sftppush/20261127/rtns_news_release-1393664_125001692949.txt",
+        "headline": "Levi & Korsinsky Notifies D-Wave Quantum Inc. (QBTS) Shareholders of Class Action Lawsuit and December 15, 2026 Lead Plaintiff Deadline",
+        "codes": "",
+        "file_alpha": "AWF0366",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "awf_sftppush",
+    "manifest_id": "awf_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 70,
+    "saved_as": "ucpp-bc1ca183-5d3b-4184-878b-55255b6968a0_news_release-1393664.xml"
+  },
+  {
+    "id": "ucpp-336c6746-696f-468b-86e3-1eedd17b4d72",
+    "file_id": "news_release-1393662.xml",
+    "file_path": "awf_sftppush/20261127/news_release-1393662_1250007797204.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T12:50:00.782423Z",
+    "date_started_initial_processing": "2026-11-27T12:50:00.786851Z",
+    "date_started_most_recent_processing": "2026-11-27T12:50:00.786851Z",
+    "date_completed_processing": "2026-11-27T12:50:01.505278Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T12:50:01.505278Z",
+    "published_contents": [
+      {
+        "id": "awf_sftppush/20261127/rtns_news_release-1393662_125001301446.txt",
+        "headline": "Class Action Filed Against O-I Glass, Inc. (OI) Alleging Securities Law Violations - Contact Levi & Korsinsky",
+        "codes": "",
+        "file_alpha": "AWF0355",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "awf_sftppush/20261127/rtns_news_release-1393662_125001448204.txt",
+        "headline": "Class Action Filed Against O-I Glass, Inc. (OI) Alleging Securities Law Violations - Contact Levi & Korsinsky",
+        "codes": "",
+        "file_alpha": "AWF0356",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "awf_sftppush/20261127/rtns_news_release-1393662_125001479836.txt",
+        "headline": "Class Action Filed Against O-I Glass, Inc. (OI) Alleging Securities Law Violations - Contact Levi & Korsinsky",
+        "codes": "",
+        "file_alpha": "AWF0357",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "awf_sftppush/20261127/news_release-1393662_125000867084.txt",
+        "headline": "Class Action Filed Against O-I Glass, Inc. (OI) Alleging Securities Law Violations - Contact Levi & Korsinsky",
+        "codes": "N/AW OI F/TICKER=\"OI\" F/RT=\"2026-11-27T12:50:00.779728Z\" F/PT=\"2026-11-27T12:50:00.855403Z\" F/UN=UCPPAWF P/NONP P/UCPI F/UCPPID=\"336c6746-696f-468b-86e3-1eedd17b4d72\"",
+        "file_alpha": "AWF0358",
+        "publisher": "pubs",
+        "routing": "PUBLISH NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "awf_sftppush/20261127/rtns_news_release-1393662_125000860246.txt",
+        "headline": "Class Action Filed Against O-I Glass, Inc. (OI) Alleging Securities Law Violations - Contact Levi & Korsinsky",
+        "codes": "",
+        "file_alpha": "AWF0359",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL2",
+        "publication_status": 1
+      },
+      {
+        "id": "awf_sftppush/20261127/rtns_news_release-1393662_125000975531.txt",
+        "headline": "Class Action Filed Against O-I Glass, Inc. (OI) Alleging Securities Law Violations - Contact Levi & Korsinsky",
+        "codes": "",
+        "file_alpha": "AWF0360",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "awf_sftppush",
+    "manifest_id": "awf_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 75,
+    "saved_as": "ucpp-336c6746-696f-468b-86e3-1eedd17b4d72_news_release-1393662.xml"
+  },
+  {
+    "id": "ucpp-de0aefbf-d04e-4a9b-be09-b4639c8adcb9",
+    "file_id": "news_release-1393657.xml",
+    "file_path": "awf_sftppush/20261127/news_release-1393657_1250007770876.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T12:50:00.780377Z",
+    "date_started_initial_processing": "2026-11-27T12:50:00.785135Z",
+    "date_started_most_recent_processing": "2026-11-27T12:50:00.785135Z",
+    "date_completed_processing": "2026-11-27T12:50:01.286893Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T12:50:01.286893Z",
+    "published_contents": [
+      {
+        "id": "awf_sftppush/20261127/rtns_news_release-1393657_125001249311.txt",
+        "headline": "Levi & Korsinsky Notifies Duolingo, Inc. (DUOL) Shareholders of Class Action Lawsuit and December 7, 2026 Lead Plaintiff Deadline",
+        "codes": "",
+        "file_alpha": "AWF0454",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "awf_sftppush/20261127/rtns_news_release-1393657_125001273927.txt",
+        "headline": "Levi & Korsinsky Notifies Duolingo, Inc. (DUOL) Shareholders of Class Action Lawsuit and December 7, 2026 Lead Plaintiff Deadline",
+        "codes": "",
+        "file_alpha": "AWF0455",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "awf_sftppush/20261127/rtns_news_release-1393657_125000906742.txt",
+        "headline": "Levi & Korsinsky Notifies Duolingo, Inc. (DUOL) Shareholders of Class Action Lawsuit and December 7, 2026 Lead Plaintiff Deadline",
+        "codes": "",
+        "file_alpha": "AWF0456",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "awf_sftppush/20261127/news_release-1393657_125000855023.txt",
+        "headline": "Levi & Korsinsky Notifies Duolingo, Inc. (DUOL) Shareholders of Class Action Lawsuit and December 7, 2026 Lead Plaintiff Deadline",
+        "codes": "N/AW DUOL F/TICKER=\"DUOL\" F/RT=\"2026-11-27T12:50:00.777092Z\" F/PT=\"2026-11-27T12:50:00.839769Z\" F/UN=UCPPAWF P/NONP P/UCPI F/UCPPID=\"de0aefbf-d04e-4a9b-be09-b4639c8adcb9\"",
+        "file_alpha": "AWF0457",
+        "publisher": "pubs",
+        "routing": "PUBLISH NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "awf_sftppush/20261127/rtns_news_release-1393657_125000847149.txt",
+        "headline": "Levi & Korsinsky Notifies Duolingo, Inc. (DUOL) Shareholders of Class Action Lawsuit and December 7, 2026 Lead Plaintiff Deadline",
+        "codes": "",
+        "file_alpha": "AWF0458",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL2",
+        "publication_status": 1
+      },
+      {
+        "id": "awf_sftppush/20261127/rtns_news_release-1393657_125000948282.txt",
+        "headline": "Levi & Korsinsky Notifies Duolingo, Inc. (DUOL) Shareholders of Class Action Lawsuit and December 7, 2026 Lead Plaintiff Deadline",
+        "codes": "",
+        "file_alpha": "AWF0459",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "awf_sftppush",
+    "manifest_id": "awf_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 62,
+    "saved_as": "ucpp-de0aefbf-d04e-4a9b-be09-b4639c8adcb9_news_release-1393657.xml"
+  },
+  {
+    "id": "ucpp-b95a4d89-fa7b-4d49-8ecd-ce8be70d9f19",
+    "file_id": "news_release-1394373.xml",
+    "file_path": "awf_sftppush/20261127/news_release-1394373_1250006523807.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T12:50:00.655792Z",
+    "date_started_initial_processing": "2026-11-27T12:50:00.661047Z",
+    "date_started_most_recent_processing": "2026-11-27T12:50:00.661047Z",
+    "date_completed_processing": "2026-11-27T12:50:01.133463Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T12:50:01.133463Z",
+    "published_contents": [
+      {
+        "id": "awf_sftppush/20261127/rtns_news_release-1394373_125000774767.txt",
+        "headline": "GoodRx (GDRX) Restates Financial Results, Discloses Material Weaknesses - Kehoe Law Firm Investigating",
+        "codes": "",
+        "file_alpha": "AWF9847",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "awf_sftppush/20261127/rtns_news_release-1394373_125000750071.txt",
+        "headline": "GoodRx (GDRX) Restates Financial Results, Discloses Material Weaknesses - Kehoe Law Firm Investigating",
+        "codes": "",
+        "file_alpha": "AWF0449",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "awf_sftppush/20261127/rtns_news_release-1394373_125000796705.txt",
+        "headline": "GoodRx (GDRX) Restates Financial Results, Discloses Material Weaknesses - Kehoe Law Firm Investigating",
+        "codes": "",
+        "file_alpha": "AWF0450",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "awf_sftppush/20261127/news_release-1394373_125000748856.txt",
+        "headline": "GoodRx (GDRX) Restates Financial Results, Discloses Material Weaknesses - Kehoe Law Firm Investigating",
+        "codes": "N/AW GDRX F/TICKER=\"GDRX\" F/RT=\"2026-11-27T12:50:00.652385Z\" F/PT=\"2026-11-27T12:50:00.721943Z\" F/UN=UCPPAWF P/NONP P/UCPI F/UCPPID=\"b95a4d89-fa7b-4d49-8ecd-ce8be70d9f19\"",
+        "file_alpha": "AWF0451",
+        "publisher": "pubs",
+        "routing": "PUBLISH NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "awf_sftppush/20261127/rtns_news_release-1394373_125000736686.txt",
+        "headline": "GoodRx (GDRX) Restates Financial Results, Discloses Material Weaknesses - Kehoe Law Firm Investigating",
+        "codes": "",
+        "file_alpha": "AWF0452",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL2",
+        "publication_status": 1
+      },
+      {
+        "id": "awf_sftppush/20261127/rtns_news_release-1394373_125001120340.txt",
+        "headline": "GoodRx (GDRX) Restates Financial Results, Discloses Material Weaknesses - Kehoe Law Firm Investigating",
+        "codes": "",
+        "file_alpha": "AWF0453",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "awf_sftppush",
+    "manifest_id": "awf_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 69,
+    "saved_as": "ucpp-b95a4d89-fa7b-4d49-8ecd-ce8be70d9f19_news_release-1394373.xml"
+  },
+  {
+    "id": "ucpp-09bedf42-78b7-48b4-beab-9cd4437c97e1",
+    "file_id": "news_release-1393661.xml",
+    "file_path": "awf_sftppush/20261127/news_release-1393661_1245018394929.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T12:45:01.842131Z",
+    "date_started_initial_processing": "2026-11-27T12:45:01.889817Z",
+    "date_started_most_recent_processing": "2026-11-27T12:45:01.889817Z",
+    "date_completed_processing": "2026-11-27T12:45:01.928199Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T12:45:01.928199Z",
+    "published_contents": [
+      {
+        "headline": "Intel Corporation (INTC) Class Action Lawsuit: Levi & Korsinsky Reminds Investors of January 12, 2027 Lead Plaintiff Deadline",
+        "codes": "",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 2
+      },
+      {
+        "headline": "Intel Corporation (INTC) Class Action Lawsuit: Levi & Korsinsky Reminds Investors of January 12, 2027 Lead Plaintiff Deadline",
+        "codes": "",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 2
+      },
+      {
+        "headline": "Intel Corporation (INTC) Class Action Lawsuit: Levi & Korsinsky Reminds Investors of January 12, 2027 Lead Plaintiff Deadline",
+        "codes": "",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 2
+      },
+      {
+        "headline": "Intel Corporation (INTC) Class Action Lawsuit: Levi & Korsinsky Reminds Investors of January 12, 2027 Lead Plaintiff Deadline",
+        "codes": "N/AW INTC F/TICKER=\"INTC\" F/RT=\"###RECEIVED_TIME###\" F/PT=\"###PUBLISH_TIME###\" F/UN=UCPP###PROVIDER_SYMBOL### P/NONP P/UCPI F/UCPPID=\"###OUTERTRANSACTION###\"",
+        "publisher": "pubs",
+        "routing": "PUBLISH NDF",
+        "publication_status": 2
+      },
+      {
+        "headline": "Intel Corporation (INTC) Class Action Lawsuit: Levi & Korsinsky Reminds Investors of January 12, 2027 Lead Plaintiff Deadline",
+        "codes": "",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL3",
+        "publication_status": 2
+      },
+      {
+        "headline": "Intel Corporation (INTC) Class Action Lawsuit: Levi & Korsinsky Reminds Investors of January 12, 2027 Lead Plaintiff Deadline",
+        "codes": "",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 2
+      }
+    ],
+    "provider_id": "awf_sftppush",
+    "manifest_id": "awf_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 88,
+    "saved_as": "news_release-1393661.xml"
+  },
+  {
+    "id": "ucpp-fd2b2573-0eb7-4cce-8daf-ea310cbdff2e",
+    "file_id": "news_release-1393659.xml",
+    "file_path": "awf_sftppush/20261127/news_release-1393659_1245018217216.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T12:45:01.824901Z",
+    "date_started_initial_processing": "2026-11-27T12:45:01.839265Z",
+    "date_started_most_recent_processing": "2026-11-27T12:45:01.839265Z",
+    "date_completed_processing": "2026-11-27T12:45:01.924763Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T12:45:01.924763Z",
+    "published_contents": [
+      {
+        "headline": "Levi & Korsinsky Reminds Millrose Properties, Inc. Investors of the Pending Class Action Lawsuit With a Lead Plaintiff Deadline of December 8, 2026 - MRP",
+        "codes": "",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 2
+      },
+      {
+        "headline": "Levi & Korsinsky Reminds Millrose Properties, Inc. Investors of the Pending Class Action Lawsuit With a Lead Plaintiff Deadline of December 8, 2026 - MRP",
+        "codes": "",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 2
+      },
+      {
+        "headline": "Levi & Korsinsky Reminds Millrose Properties, Inc. Investors of the Pending Class Action Lawsuit With a Lead Plaintiff Deadline of December 8, 2026 - MRP",
+        "codes": "",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 2
+      },
+      {
+        "headline": "Levi & Korsinsky Reminds Millrose Properties, Inc. Investors of the Pending Class Action Lawsuit With a Lead Plaintiff Deadline of December 8, 2026 - MRP",
+        "codes": "N/AW MRP F/TICKER=\"MRP\" F/RT=\"###RECEIVED_TIME###\" F/PT=\"###PUBLISH_TIME###\" F/UN=UCPP###PROVIDER_SYMBOL### P/NONP P/UCPI F/UCPPID=\"###OUTERTRANSACTION###\"",
+        "publisher": "pubs",
+        "routing": "PUBLISH NDF",
+        "publication_status": 2
+      },
+      {
+        "headline": "Levi & Korsinsky Reminds Millrose Properties, Inc. Investors of the Pending Class Action Lawsuit With a Lead Plaintiff Deadline of December 8, 2026 - MRP",
+        "codes": "",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL1",
+        "publication_status": 2
+      },
+      {
+        "headline": "Levi & Korsinsky Reminds Millrose Properties, Inc. Investors of the Pending Class Action Lawsuit With a Lead Plaintiff Deadline of December 8, 2026 - MRP",
+        "codes": "",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 2
+      }
+    ],
+    "provider_id": "awf_sftppush",
+    "manifest_id": "awf_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 103,
+    "saved_as": "news_release-1393659.xml"
+  },
+  {
+    "id": "ucpp-e3616798-2ead-4956-8d84-eef55c235e08",
+    "file_id": "news_release-1393655.xml",
+    "file_path": "awf_sftppush/20261127/news_release-1393655_1245015627528.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T12:45:01.565691Z",
+    "date_started_initial_processing": "2026-11-27T12:45:01.569749Z",
+    "date_started_most_recent_processing": "2026-11-27T12:45:01.569749Z",
+    "date_completed_processing": "2026-11-27T12:45:01.604871Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T12:45:01.604871Z",
+    "published_contents": [
+      {
+        "headline": "EG UPCOMING DEADLINE: Levi & Korsinsky Alerts Everest Group, Ltd. Stockholders of Securities Class Action - Contact Levi & Korsinsky",
+        "codes": "",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 2
+      },
+      {
+        "headline": "EG UPCOMING DEADLINE: Levi & Korsinsky Alerts Everest Group, Ltd. Stockholders of Securities Class Action - Contact Levi & Korsinsky",
+        "codes": "",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 2
+      },
+      {
+        "headline": "EG UPCOMING DEADLINE: Levi & Korsinsky Alerts Everest Group, Ltd. Stockholders of Securities Class Action - Contact Levi & Korsinsky",
+        "codes": "",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 2
+      },
+      {
+        "headline": "EG UPCOMING DEADLINE: Levi & Korsinsky Alerts Everest Group, Ltd. Stockholders of Securities Class Action - Contact Levi & Korsinsky",
+        "codes": "N/AW EG F/TICKER=\"EG\" F/RT=\"###RECEIVED_TIME###\" F/PT=\"###PUBLISH_TIME###\" F/UN=UCPP###PROVIDER_SYMBOL### P/NONP P/UCPI F/UCPPID=\"###OUTERTRANSACTION###\"",
+        "publisher": "pubs",
+        "routing": "PUBLISH NDF",
+        "publication_status": 2
+      },
+      {
+        "headline": "EG UPCOMING DEADLINE: Levi & Korsinsky Alerts Everest Group, Ltd. Stockholders of Securities Class Action - Contact Levi & Korsinsky",
+        "codes": "",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL1",
+        "publication_status": 2
+      },
+      {
+        "headline": "EG UPCOMING DEADLINE: Levi & Korsinsky Alerts Everest Group, Ltd. Stockholders of Securities Class Action - Contact Levi & Korsinsky",
+        "codes": "",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 2
+      }
+    ],
+    "provider_id": "awf_sftppush",
+    "manifest_id": "awf_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 42,
+    "saved_as": "news_release-1393655.xml"
+  },
+  {
+    "id": "ucpp-57fa08fd-59dd-48e4-a24f-56a3dd551df6",
+    "file_id": "news_release-1394601.xml",
+    "file_path": "awf_sftppush/20261127/news_release-1394601_1245015585396.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T12:45:01.563527Z",
+    "date_started_initial_processing": "2026-11-27T12:45:01.568011Z",
+    "date_started_most_recent_processing": "2026-11-27T12:45:01.568011Z",
+    "date_completed_processing": "2026-11-27T12:45:01.605722Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T12:45:01.605722Z",
+    "published_contents": [
+      {
+        "headline": "Predictiv AI Announces Change to Board of Directors",
+        "codes": "",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 2
+      },
+      {
+        "headline": "Predictiv AI Announces Change to Board of Directors",
+        "codes": "",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 2
+      },
+      {
+        "headline": "Predictiv AI Announces Change to Board of Directors",
+        "codes": "",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 2
+      },
+      {
+        "headline": "Predictiv AI Announces Change to Board of Directors",
+        "codes": "N/AW PAI.L 7IT.FF F/TICKER=\"PAI.L\" F/TICKER=\"7IT.FF\" F/RT=\"###RECEIVED_TIME###\" F/PT=\"###PUBLISH_TIME###\" F/UN=UCPP###PROVIDER_SYMBOL### P/NONP P/UCPI F/UCPPID=\"###OUTERTRANSACTION###\"",
+        "publisher": "pubs",
+        "routing": "PUBLISH NDF",
+        "publication_status": 2
+      },
+      {
+        "headline": "Predictiv AI Announces Change to Board of Directors",
+        "codes": "",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL6",
+        "publication_status": 2
+      },
+      {
+        "headline": "Predictiv AI Announces Change to Board of Directors",
+        "codes": "",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 2
+      }
+    ],
+    "provider_id": "awf_sftppush",
+    "manifest_id": "awf_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 47,
+    "saved_as": "news_release-1394601.xml"
+  },
+  {
+    "id": "ucpp-13ebe04e-3d0e-40a1-835d-76b06364d413",
+    "file_id": "news_release-1393659.xml",
+    "file_path": "awf_sftppush/20261127/news_release-1393659_1245014559672.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T12:45:01.458820Z",
+    "date_started_initial_processing": "2026-11-27T12:45:01.467228Z",
+    "date_started_most_recent_processing": "2026-11-27T12:45:01.467228Z",
+    "date_completed_processing": "2026-11-27T12:45:01.533705Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T12:45:01.533705Z",
+    "published_contents": [
+      {
+        "headline": "Levi & Korsinsky Reminds Millrose Properties, Inc. Investors of the Pending Class Action Lawsuit With a Lead Plaintiff Deadline of December 8, 2026 - MRP",
+        "codes": "",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 2
+      },
+      {
+        "headline": "Levi & Korsinsky Reminds Millrose Properties, Inc. Investors of the Pending Class Action Lawsuit With a Lead Plaintiff Deadline of December 8, 2026 - MRP",
+        "codes": "",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 2
+      },
+      {
+        "headline": "Levi & Korsinsky Reminds Millrose Properties, Inc. Investors of the Pending Class Action Lawsuit With a Lead Plaintiff Deadline of December 8, 2026 - MRP",
+        "codes": "",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 2
+      },
+      {
+        "headline": "Levi & Korsinsky Reminds Millrose Properties, Inc. Investors of the Pending Class Action Lawsuit With a Lead Plaintiff Deadline of December 8, 2026 - MRP",
+        "codes": "N/AW MRP F/TICKER=\"MRP\" F/RT=\"###RECEIVED_TIME###\" F/PT=\"###PUBLISH_TIME###\" F/UN=UCPP###PROVIDER_SYMBOL### P/NONP P/UCPI F/UCPPID=\"###OUTERTRANSACTION###\"",
+        "publisher": "pubs",
+        "routing": "PUBLISH NDF",
+        "publication_status": 2
+      },
+      {
+        "headline": "Levi & Korsinsky Reminds Millrose Properties, Inc. Investors of the Pending Class Action Lawsuit With a Lead Plaintiff Deadline of December 8, 2026 - MRP",
+        "codes": "",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL5",
+        "publication_status": 2
+      },
+      {
+        "headline": "Levi & Korsinsky Reminds Millrose Properties, Inc. Investors of the Pending Class Action Lawsuit With a Lead Plaintiff Deadline of December 8, 2026 - MRP",
+        "codes": "",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 2
+      }
+    ],
+    "provider_id": "awf_sftppush",
+    "manifest_id": "awf_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 77,
+    "saved_as": "ucpp-13ebe04e-3d0e-40a1-835d-76b06364d413_news_release-1393659.xml"
+  },
+  {
+    "id": "ucpp-5545759b-9fe2-43b4-b0d9-ffce6e59b5e1",
+    "file_id": "news_release-1394601.xml",
+    "file_path": "awf_sftppush/20261127/news_release-1394601_1245013232773.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T12:45:01.326662Z",
+    "date_started_initial_processing": "2026-11-27T12:45:01.331909Z",
+    "date_started_most_recent_processing": "2026-11-27T12:45:01.331909Z",
+    "date_completed_processing": "2026-11-27T12:45:01.374471Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T12:45:01.374471Z",
+    "published_contents": [
+      {
+        "headline": "Predictiv AI Announces Change to Board of Directors",
+        "codes": "",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 2
+      },
+      {
+        "headline": "Predictiv AI Announces Change to Board of Directors",
+        "codes": "",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 2
+      },
+      {
+        "headline": "Predictiv AI Announces Change to Board of Directors",
+        "codes": "",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 2
+      },
+      {
+        "headline": "Predictiv AI Announces Change to Board of Directors",
+        "codes": "N/AW PAI.L 7IT.FF F/TICKER=\"PAI.L\" F/TICKER=\"7IT.FF\" F/RT=\"###RECEIVED_TIME###\" F/PT=\"###PUBLISH_TIME###\" F/UN=UCPP###PROVIDER_SYMBOL### P/NONP P/UCPI F/UCPPID=\"###OUTERTRANSACTION###\"",
+        "publisher": "pubs",
+        "routing": "PUBLISH NDF",
+        "publication_status": 2
+      },
+      {
+        "headline": "Predictiv AI Announces Change to Board of Directors",
+        "codes": "",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL1",
+        "publication_status": 2
+      },
+      {
+        "headline": "Predictiv AI Announces Change to Board of Directors",
+        "codes": "",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 2
+      }
+    ],
+    "provider_id": "awf_sftppush",
+    "manifest_id": "awf_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 51,
+    "saved_as": "ucpp-5545759b-9fe2-43b4-b0d9-ffce6e59b5e1_news_release-1394601.xml"
+  },
+  {
+    "id": "ucpp-89572874-8cfc-4727-94a7-09dbae1f7d63",
+    "file_id": "news_release-1393659.xml",
+    "file_path": "awf_sftppush/20261127/news_release-1393659_1245011483520.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T12:45:01.151059Z",
+    "date_started_initial_processing": "2026-11-27T12:45:01.155623Z",
+    "date_started_most_recent_processing": "2026-11-27T12:45:01.155623Z",
+    "date_completed_processing": "2026-11-27T12:45:01.538127Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T12:45:01.538127Z",
+    "published_contents": [
+      {
+        "id": "awf_sftppush/20261127/rtns_news_release-1393659_124501474958.txt",
+        "headline": "Levi & Korsinsky Reminds Millrose Properties, Inc. Investors of the Pending Class Action Lawsuit With a Lead Plaintiff Deadline of December 8, 2026 - MRP",
+        "codes": "",
+        "file_alpha": "AWF9841",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "awf_sftppush/20261127/rtns_news_release-1393659_124501375871.txt",
+        "headline": "Levi & Korsinsky Reminds Millrose Properties, Inc. Investors of the Pending Class Action Lawsuit With a Lead Plaintiff Deadline of December 8, 2026 - MRP",
+        "codes": "",
+        "file_alpha": "AWF9842",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "awf_sftppush/20261127/rtns_news_release-1393659_124501340487.txt",
+        "headline": "Levi & Korsinsky Reminds Millrose Properties, Inc. Investors of the Pending Class Action Lawsuit With a Lead Plaintiff Deadline of December 8, 2026 - MRP",
+        "codes": "",
+        "file_alpha": "AWF9843",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "awf_sftppush/20261127/news_release-1393659_124501273458.txt",
+        "headline": "Levi & Korsinsky Reminds Millrose Properties, Inc. Investors of the Pending Class Action Lawsuit With a Lead Plaintiff Deadline of December 8, 2026 - MRP",
+        "codes": "N/AW MRP F/TICKER=\"MRP\" F/RT=\"2026-11-27T12:45:01.148355Z\" F/PT=\"2026-11-27T12:45:01.238111Z\" F/UN=UCPPAWF P/NONP P/UCPI F/UCPPID=\"89572874-8cfc-4727-94a7-09dbae1f7d63\"",
+        "file_alpha": "AWF9844",
+        "publisher": "pubs",
+        "routing": "PUBLISH NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "awf_sftppush/20261127/rtns_news_release-1393659_124501267122.txt",
+        "headline": "Levi & Korsinsky Reminds Millrose Properties, Inc. Investors of the Pending Class Action Lawsuit With a Lead Plaintiff Deadline of December 8, 2026 - MRP",
+        "codes": "",
+        "file_alpha": "AWF9845",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL2",
+        "publication_status": 1
+      },
+      {
+        "id": "awf_sftppush/20261127/rtns_news_release-1393659_124501524689.txt",
+        "headline": "Levi & Korsinsky Reminds Millrose Properties, Inc. Investors of the Pending Class Action Lawsuit With a Lead Plaintiff Deadline of December 8, 2026 - MRP",
+        "codes": "",
+        "file_alpha": "AWF9846",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "awf_sftppush",
+    "manifest_id": "awf_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 89,
+    "saved_as": "ucpp-89572874-8cfc-4727-94a7-09dbae1f7d63_news_release-1393659.xml"
+  },
+  {
+    "id": "ucpp-e5f04e6f-babb-4f34-bfa2-9855daf593c9",
+    "file_id": "news_release-1393661.xml",
+    "file_path": "awf_sftppush/20261127/news_release-1393661_1245011309165.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T12:45:01.133620Z",
+    "date_started_initial_processing": "2026-11-27T12:45:01.140198Z",
+    "date_started_most_recent_processing": "2026-11-27T12:45:01.140198Z",
+    "date_completed_processing": "2026-11-27T12:45:01.178702Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T12:45:01.178702Z",
+    "published_contents": [
+      {
+        "headline": "Intel Corporation (INTC) Class Action Lawsuit: Levi & Korsinsky Reminds Investors of January 12, 2027 Lead Plaintiff Deadline",
+        "codes": "",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 2
+      },
+      {
+        "headline": "Intel Corporation (INTC) Class Action Lawsuit: Levi & Korsinsky Reminds Investors of January 12, 2027 Lead Plaintiff Deadline",
+        "codes": "",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 2
+      },
+      {
+        "headline": "Intel Corporation (INTC) Class Action Lawsuit: Levi & Korsinsky Reminds Investors of January 12, 2027 Lead Plaintiff Deadline",
+        "codes": "",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 2
+      },
+      {
+        "headline": "Intel Corporation (INTC) Class Action Lawsuit: Levi & Korsinsky Reminds Investors of January 12, 2027 Lead Plaintiff Deadline",
+        "codes": "N/AW INTC F/TICKER=\"INTC\" F/RT=\"###RECEIVED_TIME###\" F/PT=\"###PUBLISH_TIME###\" F/UN=UCPP###PROVIDER_SYMBOL### P/NONP P/UCPI F/UCPPID=\"###OUTERTRANSACTION###\"",
+        "publisher": "pubs",
+        "routing": "PUBLISH NDF",
+        "publication_status": 2
+      },
+      {
+        "headline": "Intel Corporation (INTC) Class Action Lawsuit: Levi & Korsinsky Reminds Investors of January 12, 2027 Lead Plaintiff Deadline",
+        "codes": "",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL2",
+        "publication_status": 2
+      },
+      {
+        "headline": "Intel Corporation (INTC) Class Action Lawsuit: Levi & Korsinsky Reminds Investors of January 12, 2027 Lead Plaintiff Deadline",
+        "codes": "",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 2
+      }
+    ],
+    "provider_id": "awf_sftppush",
+    "manifest_id": "awf_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 47,
+    "saved_as": "ucpp-e5f04e6f-babb-4f34-bfa2-9855daf593c9_news_release-1393661.xml"
+  }
+]

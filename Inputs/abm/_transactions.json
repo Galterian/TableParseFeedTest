@@ -1,0 +1,854 @@
+[
+  {
+    "id": "ucpp-6329475f-06ca-4f2d-8f89-8e339e7f30cd",
+    "file_id": "1172245-nl-be-newsmlg2.xml",
+    "file_path": "abm_sftppush/20261127/1172245-nl-be-newsmlg2_1256599798279.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T12:56:59.983829Z",
+    "date_started_initial_processing": "2026-11-27T12:56:59.989512Z",
+    "date_started_most_recent_processing": "2026-11-27T12:56:59.989512Z",
+    "date_completed_processing": "2026-11-27T12:57:00.165212Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T12:57:00.165212Z",
+    "published_contents": [
+      {
+        "id": "abm_sftppush/20261127/1172245-nl-be-newsmlg2_125700067171.txt",
+        "headline": "Beursupdate: Bel20 weet winst vast te houden",
+        "codes": " BE0974293251 BE0389555039 BE0389856130 BE0389857146 F/COPYRIGHT=\"ABM\" F/PROVIDER=\"ABM_F\" N/DJFL O/DJFL N/CBK R/BEL P/ABM N/NENG N/FLEM F/SU=\"BEURS_UPDATE\" F/SU=\"NOT_HEADLINE_ONLY\" F/RT=\"2026-11-27T12:56:59.979832Z\" F/PT=\"2026-11-27T12:57:00.054821Z\" F/UN=UCPPABM P/NONP P/UCPI F/UCPPID=\"6329475f-06ca-4f2d-8f89-8e339e7f30cd\"",
+        "file_alpha": "ABM6746",
+        "publisher": "pubs",
+        "routing": "UCPP PUBLISH NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "abm_sftppush/20261127/rtns_1172245-nl-be-newsmlg2_125700063492.txt",
+        "headline": "Beursupdate: Bel20 weet winst vast te houden",
+        "codes": "",
+        "file_alpha": "ABM6747",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL1",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "abm_sftppush",
+    "manifest_id": "abm_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 74,
+    "saved_as": "1172245-nl-be-newsmlg2.xml"
+  },
+  {
+    "id": "ucpp-fd0bd5f6-e466-497d-b538-5b25dfc7405e",
+    "file_id": "1172241-nl-newsmlg2.xml",
+    "file_path": "abm_sftppush/20261127/1172241-nl-newsmlg2_1255245737481.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T12:55:24.577075Z",
+    "date_started_initial_processing": "2026-11-27T12:55:24.582472Z",
+    "date_started_most_recent_processing": "2026-11-27T12:55:24.582472Z",
+    "date_completed_processing": "2026-11-27T12:55:25.093807Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T12:55:25.093807Z",
+    "published_contents": [
+      {
+        "id": "abm_sftppush/20261127/1172241-nl-newsmlg2_125524661256.txt",
+        "headline": "Beursupdate: AEX krijgt 1.100 punten weer in het vizier",
+        "codes": " NL0000000107 NL0000249274 NL0000249142 F/COPYRIGHT=\"ABM\" F/PROVIDER=\"ABM\" N/DJDU O/DJDU P/ABM N/NENG N/DUTC F/SU=\"BEURS_UPDATE\" F/SU=\"NOT_HEADLINE_ONLY\" F/RT=\"2026-11-27T12:55:24.573752Z\" F/PT=\"2026-11-27T12:55:24.640331Z\" F/UN=UCPPABM P/NONP P/UCPI F/UCPPID=\"fd0bd5f6-e466-497d-b538-5b25dfc7405e\"",
+        "file_alpha": "ABM7907",
+        "publisher": "pubs",
+        "routing": "UCPP PUBLISH NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "abm_sftppush/20261127/1172241-nl-newsmlg2_125524651927.txt",
+        "headline": "Beursupdate: AEX krijgt 1.100 punten weer in het vizier",
+        "codes": " NL0000000107 NL0000249274 NL0000249142 F/COPYRIGHT=\"ABM\" F/PROVIDER=\"ABM\" N/DJDU O/DJDU P/ABM N/NENG N/DUTC F/SU=\"BEURS_UPDATE\" F/SU=\"NOT_HEADLINE_ONLY\" F/UEMTIME=\"1795785024.6175387\" F/SU=\"DJDL\" N/DJDL F/RT=\"2026-11-27T12:55:24.573752Z\" F/PT=\"2026-11-27T12:55:24.640098Z\" F/UN=UCPPABM P/NONP P/UCPI F/UCPPID=\"fd0bd5f6-e466-497d-b538-5b25dfc7405e\"",
+        "file_alpha": "ABM7908",
+        "publisher": "pubs",
+        "routing": "UCPP PUBLISH NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "abm_sftppush/20261127/rtns_1172241-nl-newsmlg2_125524645870.txt",
+        "headline": "Beursupdate: AEX krijgt 1.100 punten weer in het vizier",
+        "codes": "",
+        "file_alpha": "ABM7909",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL8",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "abm_sftppush",
+    "manifest_id": "abm_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 66,
+    "saved_as": "1172241-nl-newsmlg2.xml"
+  },
+  {
+    "id": "ucpp-dcca152b-41e6-4cea-9f71-4d2b66cd709f",
+    "file_id": "1172240-fr-newsmlg2.xml",
+    "file_path": "abm_sftppush/20261127/1172240-fr-newsmlg2_1247477110251.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T12:47:47.714524Z",
+    "date_started_initial_processing": "2026-11-27T12:47:47.720228Z",
+    "date_started_most_recent_processing": "2026-11-27T12:47:47.720228Z",
+    "date_completed_processing": "2026-11-27T12:47:47.879594Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T12:47:47.879594Z",
+    "published_contents": [
+      {
+        "id": "abm_sftppush/20261127/1172240-fr-newsmlg2_124747781682.txt",
+        "headline": "ETF GOLD: L'or progresse avec l'am\u00e9lioration de la confiance sur les march\u00e9s",
+        "codes": "N/FRE N/GPC N/NENG I/GLD F/COPYRIGHT=\"AGEFI\" F/PROVIDER=\"AGAB\" O/DJFR N/DJFR P/AGAB E/AGEFI1172240A F/SU=\"NOT_HEADLINE_ONLY\" F/RT=\"2026-11-27T12:47:47.711029Z\" F/PT=\"2026-11-27T12:47:47.769988Z\" F/UN=UCPPABM P/NONP P/UCPI F/UCPPID=\"dcca152b-41e6-4cea-9f71-4d2b66cd709f\"",
+        "file_alpha": "ABM7709",
+        "publisher": "pubs",
+        "routing": "UCPP PUBLISH NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "abm_sftppush/20261127/rtns_1172240-fr-newsmlg2_124747778054.txt",
+        "headline": "ETF GOLD: L'or progresse avec l'am\u00e9lioration de la confiance sur les march\u00e9s",
+        "codes": "",
+        "file_alpha": "ABM7710",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL2",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "abm_sftppush",
+    "manifest_id": "abm_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 58,
+    "saved_as": "1172240-fr-newsmlg2.xml"
+  },
+  {
+    "id": "ucpp-a3345595-956d-4efb-8336-95c5f5a6e28b",
+    "file_id": "1172243-nl-be-newsmlg2.xml",
+    "file_path": "abm_sftppush/20261127/1172243-nl-be-newsmlg2_1246479567242.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T12:46:47.960029Z",
+    "date_started_initial_processing": "2026-11-27T12:46:47.964970Z",
+    "date_started_most_recent_processing": "2026-11-27T12:46:47.964970Z",
+    "date_completed_processing": "2026-11-27T12:46:48.201562Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T12:46:48.201562Z",
+    "published_contents": [
+      {
+        "id": "abm_sftppush/20261127/1172243-nl-be-newsmlg2_124648087642.txt",
+        "headline": "BAE Systems krijgt voor 6 miljard dollar aan orders",
+        "codes": " GB0002634946 F/COPYRIGHT=\"ABM\" F/PROVIDER=\"ABM_F\" N/DJFL O/DJFL N/CBK R/BEL P/ABM N/NENG N/FLEM F/SU=\"EUROPESE_MULTINATIONALS\" F/SU=\"OORLOG\" F/SU=\"NOT_HEADLINE_ONLY\" F/RT=\"2026-11-27T12:46:47.956729Z\" F/PT=\"2026-11-27T12:46:48.031778Z\" F/UN=UCPPABM P/NONP P/UCPI F/UCPPID=\"a3345595-956d-4efb-8336-95c5f5a6e28b\"",
+        "file_alpha": "ABM6744",
+        "publisher": "pubs",
+        "routing": "UCPP PUBLISH NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "abm_sftppush/20261127/rtns_1172243-nl-be-newsmlg2_124648055185.txt",
+        "headline": "BAE Systems krijgt voor 6 miljard dollar aan orders",
+        "codes": "",
+        "file_alpha": "ABM6745",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL3",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "abm_sftppush",
+    "manifest_id": "abm_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 75,
+    "saved_as": "1172243-nl-be-newsmlg2.xml"
+  },
+  {
+    "id": "ucpp-868bf8aa-adb9-4b15-b415-c94b7c2859d4",
+    "file_id": "1172243-nl-newsmlg2.xml",
+    "file_path": "abm_sftppush/20261127/1172243-nl-newsmlg2_1246478591589.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T12:46:47.862244Z",
+    "date_started_initial_processing": "2026-11-27T12:46:47.881157Z",
+    "date_started_most_recent_processing": "2026-11-27T12:46:47.881157Z",
+    "date_completed_processing": "2026-11-27T12:46:48.158656Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T12:46:48.158656Z",
+    "published_contents": [
+      {
+        "id": "abm_sftppush/20261127/1172243-nl-newsmlg2_124648042956.txt",
+        "headline": "BAE Systems krijgt voor 6 miljard dollar aan orders",
+        "codes": " GB0002634946 F/COPYRIGHT=\"ABM\" F/PROVIDER=\"ABM\" N/DJDU O/DJDU P/ABM N/NENG N/DUTC F/SU=\"EUROPESE_MULTINATIONALS\" F/SU=\"OORLOG\" F/SU=\"NOT_HEADLINE_ONLY\" F/RT=\"2026-11-27T12:46:47.859163Z\" F/PT=\"2026-11-27T12:46:47.988842Z\" F/UN=UCPPABM P/NONP P/UCPI F/UCPPID=\"868bf8aa-adb9-4b15-b415-c94b7c2859d4\"",
+        "file_alpha": "ABM6741",
+        "publisher": "pubs",
+        "routing": "UCPP PUBLISH NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "abm_sftppush/20261127/1172243-nl-newsmlg2_124648042960.txt",
+        "headline": "BAE Systems krijgt voor 6 miljard dollar aan orders",
+        "codes": " GB0002634946 F/COPYRIGHT=\"ABM\" F/PROVIDER=\"ABM\" N/DJDU O/DJDU P/ABM N/NENG N/DUTC F/SU=\"EUROPESE_MULTINATIONALS\" F/SU=\"OORLOG\" F/SU=\"NOT_HEADLINE_ONLY\" F/UEMTIME=\"1795784507.9679575\" F/SU=\"DJDL\" N/DJDL F/RT=\"2026-11-27T12:46:47.859163Z\" F/PT=\"2026-11-27T12:46:47.988603Z\" F/UN=UCPPABM P/NONP P/UCPI F/UCPPID=\"868bf8aa-adb9-4b15-b415-c94b7c2859d4\"",
+        "file_alpha": "ABM6742",
+        "publisher": "pubs",
+        "routing": "UCPP PUBLISH NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "abm_sftppush/20261127/rtns_1172243-nl-newsmlg2_124648049747.txt",
+        "headline": "BAE Systems krijgt voor 6 miljard dollar aan orders",
+        "codes": "",
+        "file_alpha": "ABM6743",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL3",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "abm_sftppush",
+    "manifest_id": "abm_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 129,
+    "saved_as": "1172243-nl-newsmlg2.xml"
+  },
+  {
+    "id": "ucpp-8cad6383-8872-40cc-881c-122336cfb1c9",
+    "file_id": "1172242-fr-newsmlg2.xml",
+    "file_path": "abm_sftppush/20261127/1172242-fr-newsmlg2_1241009094863.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T12:41:00.915968Z",
+    "date_started_initial_processing": "2026-11-27T12:41:00.923287Z",
+    "date_started_most_recent_processing": "2026-11-27T12:41:00.923287Z",
+    "date_completed_processing": "2026-11-27T12:41:01.095370Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T12:41:01.095370Z",
+    "published_contents": [
+      {
+        "id": "abm_sftppush/20261127/1172242-fr-newsmlg2_124100986721.txt",
+        "headline": "S&P 500 - Les actions \u00e0 suivre vendredi: Sandisk, Bloom Energy, Marvell, Coherent, Lumentum, Nvidia, Altria",
+        "codes": "N/FRE N/SUM I/XNQ1 N/NENG I/XDJI I/XSP5 N/ENTR R/US N/DJFB N/STK US03703U1079 US1924791031 US24703L2025 US42824C1099 US4581401001 US55024U1097 BMG5876H1051 US5951121038 US67066G1040 US80004C1018 US9170471026 US98138H1014 F/COPYRIGHT=\"AGEFI\" F/PROVIDER=\"AGAB\" O/DJFR N/DJFR P/AGAB E/AGEFI1172242A F/MOM=\"A(US03703U1079,US1924791031,US24703L2025,US42824C1099,US4581401001,US55024U1097,BMG5876H1051,US5951121038,US67066G1040,US80004C1018,US9170471026,US98138H1014)\" F/SU=\"NOT_HEADLINE_ONLY\" F/RT=\"2026-11-27T12:41:00.909491Z\" F/PT=\"2026-11-27T12:41:00.974728Z\" F/UN=UCPPABM P/NONP P/UCPI F/UCPPID=\"8cad6383-8872-40cc-881c-122336cfb1c9\"",
+        "file_alpha": "ABM6739",
+        "publisher": "pubs",
+        "routing": "UCPP PUBLISH NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "abm_sftppush/20261127/rtns_1172242-fr-newsmlg2_124100993960.txt",
+        "headline": "S&P 500 - Les actions \u00e0 suivre vendredi: Sandisk, Bloom Energy, Marvell, Coherent, Lumentum, Nvidia, Altria",
+        "codes": "",
+        "file_alpha": "ABM6740",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL7",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "abm_sftppush",
+    "manifest_id": "abm_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 65,
+    "saved_as": "1172242-fr-newsmlg2.xml"
+  },
+  {
+    "id": "ucpp-aded82c5-fa3e-4086-9bb0-f2d659781b38",
+    "file_id": "1172237-fr-newsmlg2.xml",
+    "file_path": "abm_sftppush/20261127/1172237-fr-newsmlg2_1219212735271.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T12:19:21.277457Z",
+    "date_started_initial_processing": "2026-11-27T12:19:21.282867Z",
+    "date_started_most_recent_processing": "2026-11-27T12:19:21.282867Z",
+    "date_completed_processing": "2026-11-27T12:19:21.446274Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T12:19:21.446274Z",
+    "published_contents": [
+      {
+        "id": "abm_sftppush/20261127/1172237-fr-newsmlg2_121921348063.txt",
+        "headline": "S&P 500 / ETF: Wall Street attendue en forte hausse, port\u00e9e par les technologiques",
+        "codes": "N/FRE N/NDQ N/SIF N/ECO N/NENG N/SMC N/STK N/ALMT N/MSM N/NYS R/US 75088 75089 70785 F/COPYRIGHT=\"AGEFI\" F/PROVIDER=\"AGAB\" O/DJFR N/DJFR P/AGAB E/AGEFI1172237A F/SU=\"NOT_HEADLINE_ONLY\" F/RT=\"2026-11-27T12:19:21.273532Z\" F/PT=\"2026-11-27T12:19:21.332589Z\" F/UN=UCPPABM P/NONP P/UCPI F/UCPPID=\"aded82c5-fa3e-4086-9bb0-f2d659781b38\"",
+        "file_alpha": "ABM7609",
+        "publisher": "pubs",
+        "routing": "UCPP PUBLISH NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "abm_sftppush/20261127/rtns_1172237-fr-newsmlg2_121921340541.txt",
+        "headline": "S&P 500 / ETF: Wall Street attendue en forte hausse, port\u00e9e par les technologiques",
+        "codes": "",
+        "file_alpha": "ABM7610",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL5",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "abm_sftppush",
+    "manifest_id": "abm_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 59,
+    "saved_as": "1172237-fr-newsmlg2.xml"
+  },
+  {
+    "id": "ucpp-af5a4825-d731-4918-ab2a-a53efb765c6e",
+    "file_id": "1172236-nl-be-newsmlg2.xml",
+    "file_path": "abm_sftppush/20261127/1172236-nl-be-newsmlg2_1208094398069.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T12:08:09.442829Z",
+    "date_started_initial_processing": "2026-11-27T12:08:09.448625Z",
+    "date_started_most_recent_processing": "2026-11-27T12:08:09.448625Z",
+    "date_completed_processing": "2026-11-27T12:08:09.654746Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T12:08:09.654746Z",
+    "published_contents": [
+      {
+        "id": "abm_sftppush/20261127/1172236-nl-be-newsmlg2_120809512105.txt",
+        "headline": "Deutsche B\u00f6rse krijgt Europese goedkeuring voor overname Allfunds",
+        "codes": " GB00BNTJ3546 DE0005810055 F/COPYRIGHT=\"ABM\" F/PROVIDER=\"ABM_F\" N/DJFL O/DJFL N/CBK R/BEL P/ABM N/NENG N/FLEM F/SU=\"AMX_FONDS\" F/SU=\"EUROPESE_MULTINATIONALS\" F/SU=\"FUSIES_EN_OVERNAMES\" F/SU=\"TOEZICHTHOUDER\" F/SU=\"NOT_HEADLINE_ONLY\" F/RT=\"2026-11-27T12:08:09.439811Z\" F/PT=\"2026-11-27T12:08:09.500774Z\" F/UN=UCPPABM P/NONP P/UCPI F/UCPPID=\"af5a4825-d731-4918-ab2a-a53efb765c6e\"",
+        "file_alpha": "ABM7807",
+        "publisher": "pubs",
+        "routing": "UCPP PUBLISH NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "abm_sftppush/20261127/rtns_1172236-nl-be-newsmlg2_120809507796.txt",
+        "headline": "Deutsche B\u00f6rse krijgt Europese goedkeuring voor overname Allfunds",
+        "codes": "",
+        "file_alpha": "ABM7808",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL8",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "abm_sftppush",
+    "manifest_id": "abm_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 60,
+    "saved_as": "1172236-nl-be-newsmlg2.xml"
+  },
+  {
+    "id": "ucpp-938c28c7-4a15-47ee-b45e-b211e812846d",
+    "file_id": "1172236-nl-newsmlg2.xml",
+    "file_path": "abm_sftppush/20261127/1172236-nl-newsmlg2_1208094398469.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T12:08:09.442982Z",
+    "date_started_initial_processing": "2026-11-27T12:08:09.448557Z",
+    "date_started_most_recent_processing": "2026-11-27T12:08:09.448557Z",
+    "date_completed_processing": "2026-11-27T12:08:10.028014Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T12:08:10.028014Z",
+    "published_contents": [
+      {
+        "id": "abm_sftppush/20261127/1172236-nl-newsmlg2_120809521418.txt",
+        "headline": "Deutsche B\u00f6rse krijgt Europese goedkeuring voor overname Allfunds",
+        "codes": "GB00BNTJ3546 DE0005810055 F/COPYRIGHT=\"ABM\" F/PROVIDER=\"ABM\" N/DJDU O/DJDU P/ABM N/NENG N/DUTC F/SU=\"AMX_FONDS\" F/SU=\"EUROPESE_MULTINATIONALS\" F/SU=\"FUSIES_EN_OVERNAMES\" F/SU=\"TOEZICHTHOUDER\" F/SU=\"NOT_HEADLINE_ONLY\" N/DJDA F/RT=\"2026-11-27T12:08:09.439849Z\" F/PT=\"2026-11-27T12:08:09.507440Z\" F/UN=UCPPABM P/NONP P/UCPI F/UCPPID=\"938c28c7-4a15-47ee-b45e-b211e812846d\"",
+        "file_alpha": "ABM7809",
+        "publisher": "pubs",
+        "routing": "UCPP PUBLISH NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "abm_sftppush/20261127/1172236-nl-newsmlg2_120809572956.txt",
+        "headline": "Deutsche B\u00f6rse krijgt Europese goedkeuring voor overname Allfunds",
+        "codes": " GB00BNTJ3546 DE0005810055 F/COPYRIGHT=\"ABM\" F/PROVIDER=\"ABM\" N/DJDU O/DJDU P/ABM N/NENG N/DUTC F/SU=\"AMX_FONDS\" F/SU=\"EUROPESE_MULTINATIONALS\" F/SU=\"FUSIES_EN_OVERNAMES\" F/SU=\"TOEZICHTHOUDER\" F/SU=\"NOT_HEADLINE_ONLY\" F/UEMTIME=\"1795782189.4874425\" F/SU=\"DJDL\" N/DJDL F/RT=\"2026-11-27T12:08:09.439849Z\" F/PT=\"2026-11-27T12:08:09.507286Z\" F/UN=UCPPABM P/NONP P/UCPI F/UCPPID=\"938c28c7-4a15-47ee-b45e-b211e812846d\"",
+        "file_alpha": "ABM7810",
+        "publisher": "pubs",
+        "routing": "UCPP PUBLISH NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "abm_sftppush/20261127/rtns_1172236-nl-newsmlg2_120809515465.txt",
+        "headline": "Deutsche B\u00f6rse krijgt Europese goedkeuring voor overname Allfunds",
+        "codes": "",
+        "file_alpha": "ABM7811",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL1",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "abm_sftppush",
+    "manifest_id": "abm_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 67,
+    "saved_as": "1172236-nl-newsmlg2.xml"
+  },
+  {
+    "id": "ucpp-14863371-8938-4db0-a595-5107d0880839",
+    "file_id": "1172233-nl-be-newsmlg2.xml",
+    "file_path": "abm_sftppush/20261127/1172233-nl-be-newsmlg2_1146018291335.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T11:46:01.835765Z",
+    "date_started_initial_processing": "2026-11-27T11:46:01.841349Z",
+    "date_started_most_recent_processing": "2026-11-27T11:46:01.841349Z",
+    "date_completed_processing": "2026-11-27T11:46:02.052124Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T11:46:02.052124Z",
+    "published_contents": [
+      {
+        "id": "abm_sftppush/20261127/1172233-nl-be-newsmlg2_114601959583.txt",
+        "headline": "Les bourses europ\u00e9ennes en hausse vers midi",
+        "codes": " FR0003500008 DE0008469008 GB00MP62WC98 IT0023059923 PTING0200002 EU0009658202 F/COPYRIGHT=\"ABM\" F/PROVIDER=\"ABM_F\" N/DJFL O/DJFL N/CBK R/BEL P/ABM N/NENG N/FLEM F/SU=\"EURO_UPDATE\" F/SU=\"NOT_HEADLINE_ONLY\" F/RT=\"2026-11-27T11:46:01.829139Z\" F/PT=\"2026-11-27T11:46:01.909845Z\" F/UN=UCPPABM P/NONP P/UCPI F/UCPPID=\"14863371-8938-4db0-a595-5107d0880839\"",
+        "file_alpha": "ABM7707",
+        "publisher": "pubs",
+        "routing": "UCPP PUBLISH NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "abm_sftppush/20261127/rtns_1172233-nl-be-newsmlg2_114601921455.txt",
+        "headline": "Les bourses europ\u00e9ennes en hausse vers midi",
+        "codes": "",
+        "file_alpha": "ABM7708",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL6",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "abm_sftppush",
+    "manifest_id": "abm_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 80,
+    "saved_as": "1172233-nl-be-newsmlg2.xml"
+  },
+  {
+    "id": "ucpp-a000e032-4c66-4148-a814-6f094758901f",
+    "file_id": "1172234-nl-newsmlg2.xml",
+    "file_path": "abm_sftppush/20261127/1172234-nl-newsmlg2_1144489193597.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T11:44:48.921908Z",
+    "date_started_initial_processing": "2026-11-27T11:44:48.927667Z",
+    "date_started_most_recent_processing": "2026-11-27T11:44:48.927667Z",
+    "date_completed_processing": "2026-11-27T11:44:49.089218Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T11:44:49.089218Z",
+    "published_contents": [
+      {
+        "id": "abm_sftppush/20261127/1172234-nl-newsmlg2_114449000161.txt",
+        "headline": "Wall Street op weg naar hogere opening",
+        "codes": " F/COPYRIGHT=\"ABM\" F/PROVIDER=\"ABM\" N/DJDU O/DJDU P/ABM N/NENG N/DUTC F/SU=\"FUTURES\" F/SU=\"NOT_HEADLINE_ONLY\" F/RT=\"2026-11-27T11:44:48.919365Z\" F/PT=\"2026-11-27T11:44:48.978289Z\" F/UN=UCPPABM P/NONP P/UCPI F/UCPPID=\"a000e032-4c66-4148-a814-6f094758901f\"",
+        "file_alpha": "ABM6255",
+        "publisher": "pubs",
+        "routing": "UCPP PUBLISH NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "abm_sftppush/20261127/1172234-nl-newsmlg2_114448990655.txt",
+        "headline": "Wall Street op weg naar hogere opening",
+        "codes": " F/COPYRIGHT=\"ABM\" F/PROVIDER=\"ABM\" N/DJDU O/DJDU P/ABM N/NENG N/DUTC F/SU=\"FUTURES\" F/SU=\"NOT_HEADLINE_ONLY\" F/UEMTIME=\"1795780788.963052\" F/SU=\"DJDL\" N/DJDL F/RT=\"2026-11-27T11:44:48.919365Z\" F/PT=\"2026-11-27T11:44:48.978127Z\" F/UN=UCPPABM P/NONP P/UCPI F/UCPPID=\"a000e032-4c66-4148-a814-6f094758901f\"",
+        "file_alpha": "ABM6256",
+        "publisher": "pubs",
+        "routing": "UCPP PUBLISH NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "abm_sftppush/20261127/rtns_1172234-nl-newsmlg2_114448994818.txt",
+        "headline": "Wall Street op weg naar hogere opening",
+        "codes": "",
+        "file_alpha": "ABM6257",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL5",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "abm_sftppush",
+    "manifest_id": "abm_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 58,
+    "saved_as": "1172234-nl-newsmlg2.xml"
+  },
+  {
+    "id": "ucpp-f63360d9-851b-4926-b5f7-72785f58f5a0",
+    "file_id": "1172229-nl-newsmlg2.xml",
+    "file_path": "abm_sftppush/20261127/1172229-nl-newsmlg2_1120511036755.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T11:20:51.107113Z",
+    "date_started_initial_processing": "2026-11-27T11:20:51.112701Z",
+    "date_started_most_recent_processing": "2026-11-27T11:20:51.112701Z",
+    "date_completed_processing": "2026-11-27T11:20:51.708503Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T11:20:51.708503Z",
+    "published_contents": [
+      {
+        "id": "abm_sftppush/20261127/1172229-nl-newsmlg2_112051171612.txt",
+        "headline": "Europese beurzen hoger rond middaguur",
+        "codes": " BE0974293251 FR0003500008 DE0008469008 IT0001415246 GB00MP62WC98 IT0023059923 EU0009658202 F/COPYRIGHT=\"ABM\" F/PROVIDER=\"ABM\" N/DJDU O/DJDU P/ABM N/NENG N/DUTC F/SU=\"EURO_UPDATE\" F/SU=\"NOT_HEADLINE_ONLY\" F/RT=\"2026-11-27T11:20:51.103680Z\" F/PT=\"2026-11-27T11:20:51.159676Z\" F/UN=UCPPABM P/NONP P/UCPI F/UCPPID=\"f63360d9-851b-4926-b5f7-72785f58f5a0\"",
+        "file_alpha": "ABM6252",
+        "publisher": "pubs",
+        "routing": "UCPP PUBLISH NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "abm_sftppush/20261127/1172229-nl-newsmlg2_112051219188.txt",
+        "headline": "Europese beurzen hoger rond middaguur",
+        "codes": " BE0974293251 FR0003500008 DE0008469008 IT0001415246 GB00MP62WC98 IT0023059923 EU0009658202 F/COPYRIGHT=\"ABM\" F/PROVIDER=\"ABM\" N/DJDU O/DJDU P/ABM N/NENG N/DUTC F/SU=\"EURO_UPDATE\" F/SU=\"NOT_HEADLINE_ONLY\" F/UEMTIME=\"1795779351.1436532\" F/SU=\"DJDL\" N/DJDL F/RT=\"2026-11-27T11:20:51.103680Z\" F/PT=\"2026-11-27T11:20:51.159687Z\" F/UN=UCPPABM P/NONP P/UCPI F/UCPPID=\"f63360d9-851b-4926-b5f7-72785f58f5a0\"",
+        "file_alpha": "ABM6253",
+        "publisher": "pubs",
+        "routing": "UCPP PUBLISH NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "abm_sftppush/20261127/rtns_1172229-nl-newsmlg2_112051166523.txt",
+        "headline": "Europese beurzen hoger rond middaguur",
+        "codes": "",
+        "file_alpha": "ABM6254",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL2",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "abm_sftppush",
+    "manifest_id": "abm_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 56,
+    "saved_as": "1172229-nl-newsmlg2.xml"
+  },
+  {
+    "id": "ucpp-2203a0f9-de3e-47da-8bee-4750656d7ae2",
+    "file_id": "1172229-nl-be-newsmlg2.xml",
+    "file_path": "abm_sftppush/20261127/1172229-nl-be-newsmlg2_1120510542630.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T11:20:51.058485Z",
+    "date_started_initial_processing": "2026-11-27T11:20:51.064200Z",
+    "date_started_most_recent_processing": "2026-11-27T11:20:51.064200Z",
+    "date_completed_processing": "2026-11-27T11:20:51.652734Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T11:20:51.652734Z",
+    "published_contents": [
+      {
+        "id": "abm_sftppush/20261127/1172229-nl-be-newsmlg2_112051185545.txt",
+        "headline": "Europese beurzen hoger rond middaguur",
+        "codes": " BE0974293251 FR0003500008 DE0008469008 IT0001415246 GB00MP62WC98 IT0023059923 EU0009658202 F/COPYRIGHT=\"ABM\" F/PROVIDER=\"ABM_F\" N/DJFL O/DJFL N/CBK R/BEL P/ABM N/NENG N/FLEM F/SU=\"EURO_UPDATE\" F/SU=\"NOT_HEADLINE_ONLY\" F/RT=\"2026-11-27T11:20:51.054268Z\" F/PT=\"2026-11-27T11:20:51.149096Z\" F/UN=UCPPABM P/NONP P/UCPI F/UCPPID=\"2203a0f9-de3e-47da-8bee-4750656d7ae2\"",
+        "file_alpha": "ABM7607",
+        "publisher": "pubs",
+        "routing": "UCPP PUBLISH NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "abm_sftppush/20261127/rtns_1172229-nl-be-newsmlg2_112051159813.txt",
+        "headline": "Europese beurzen hoger rond middaguur",
+        "codes": "",
+        "file_alpha": "ABM7608",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL2",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "abm_sftppush",
+    "manifest_id": "abm_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 95,
+    "saved_as": "1172229-nl-be-newsmlg2.xml"
+  },
+  {
+    "id": "ucpp-7b416fdb-d082-4d47-994a-33d66da2835a",
+    "file_id": "1169803-nl-newsmlg2.xml",
+    "file_path": "abm_sftppush/20261115/1169803-nl-newsmlg2_1110544007154.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T11:10:40.584949Z",
+    "date_started_initial_processing": "2026-11-27T11:10:40.590101Z",
+    "date_started_most_recent_processing": "2026-11-27T11:10:40.590101Z",
+    "date_completed_processing": "2026-11-27T11:10:40.742540Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T11:10:40.742540Z",
+    "published_contents": [
+      {
+        "id": "abm_sftppush/20261127/1169803-nl-newsmlg2_111040652368.txt",
+        "headline": "Halfgeleiders houden stand op Damrak ondanks Nvidia-affaire",
+        "codes": " NL0011540547 NL0000888691 NL0000000107 FR001400J770 NL0000249274 NL0000249142 NL0000334118 NL0010273215 NL0015002IE0 NL0000337319 NL0012866412 NL0015073TS8 NL00150006R6 CH1216478797 NL0010801007 NL0000852531 BE0003818359 NL0000379121 NL0000360618 NL0011660485 CY0200751713 NL0000852523 F/COPYRIGHT=\"ABM\" F/PROVIDER=\"ABM\" N/DJDU O/DJDU P/ABM N/NENG N/DUTC F/SU=\"WEEKOVERZICHT\" F/SU=\"NOT_HEADLINE_ONLY\" F/RT=\"2026-11-27T11:10:40.552227Z\" F/PT=\"2026-11-27T11:10:40.640232Z\" F/UN=UCPPABM P/NONP P/UCPI F/UCPPID=\"7b416fdb-d082-4d47-994a-33d66da2835a\"",
+        "file_alpha": "ABM6736",
+        "publisher": "pubs",
+        "routing": "UCPP PUBLISH NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "abm_sftppush/20261127/1169803-nl-newsmlg2_111040678583.txt",
+        "headline": "Halfgeleiders houden stand op Damrak ondanks Nvidia-affaire",
+        "codes": " NL0011540547 NL0000888691 NL0000000107 FR001400J770 NL0000249274 NL0000249142 NL0000334118 NL0010273215 NL0015002IE0 NL0000337319 NL0012866412 NL0015073TS8 NL00150006R6 CH1216478797 NL0010801007 NL0000852531 BE0003818359 NL0000379121 NL0000360618 NL0011660485 CY0200751713 NL0000852523 F/COPYRIGHT=\"ABM\" F/PROVIDER=\"ABM\" N/DJDU O/DJDU P/ABM N/NENG N/DUTC F/SU=\"WEEKOVERZICHT\" F/SU=\"NOT_HEADLINE_ONLY\" F/UEMTIME=\"1795778740.6237965\" F/SU=\"DJDL\" N/DJDL F/RT=\"2026-11-27T11:10:40.552227Z\" F/PT=\"2026-11-27T11:10:40.640582Z\" F/UN=UCPPABM P/NONP P/UCPI F/UCPPID=\"7b416fdb-d082-4d47-994a-33d66da2835a\"",
+        "file_alpha": "ABM6737",
+        "publisher": "pubs",
+        "routing": "UCPP PUBLISH NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "abm_sftppush/20261127/rtns_1169803-nl-newsmlg2_111040650395.txt",
+        "headline": "Halfgeleiders houden stand op Damrak ondanks Nvidia-affaire",
+        "codes": "",
+        "file_alpha": "ABM6738",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL1",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "abm_sftppush",
+    "manifest_id": "abm_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 88,
+    "saved_as": "1169803-nl-newsmlg2.xml"
+  },
+  {
+    "id": "ucpp-a70c5045-e469-4cb5-bf10-631e4364ff24",
+    "file_id": "1160336-nl-newsmlg2.xml",
+    "file_path": "abm_sftppush/20260927/1160336-nl-newsmlg2_0802260210556.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T11:09:23.767231Z",
+    "date_started_initial_processing": "2026-11-27T11:09:23.772471Z",
+    "date_started_most_recent_processing": "2026-11-27T11:09:23.772471Z",
+    "date_completed_processing": "2026-11-27T11:09:23.964090Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T11:09:23.964090Z",
+    "published_contents": [
+      {
+        "id": "abm_sftppush/20261127/1160336-nl-newsmlg2_110923856766.txt",
+        "headline": "Chippers en chemie bieden Damrak steun",
+        "codes": " GB00BQQFX454 NL0012969182 NL0000000107 FR001400J770 NL0000249274 LU0569974404 US03923E1073 LU1598757687 NL0000249142 NL0000334118 NL0010273215 NL0012866412 CH1216478797 NL0015000GX8 NL0012059018 NL0013654809 BMG3602E1084 NL0009269109 NL0000009082 BE0003818359 NL0015000D50 NL0010391025 NL0013654783 NL0011821392 F/COPYRIGHT=\"ABM\" F/PROVIDER=\"ABM\" N/DJDU O/DJDU P/ABM N/NENG N/DUTC F/SU=\"WEEKOVERZICHT\" F/SU=\"NOT_HEADLINE_ONLY\" F/RT=\"2026-11-27T11:09:23.698272Z\" F/PT=\"2026-11-27T11:09:23.843603Z\" F/UN=UCPPABM P/NONP P/UCPI F/UCPPID=\"a70c5045-e469-4cb5-bf10-631e4364ff24\"",
+        "file_alpha": "ABM7507",
+        "publisher": "pubs",
+        "routing": "UCPP PUBLISH NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "abm_sftppush/20261127/1160336-nl-newsmlg2_110923866225.txt",
+        "headline": "Chippers en chemie bieden Damrak steun",
+        "codes": " GB00BQQFX454 NL0012969182 NL0000000107 FR001400J770 NL0000249274 LU0569974404 US03923E1073 LU1598757687 NL0000249142 NL0000334118 NL0010273215 NL0012866412 CH1216478797 NL0015000GX8 NL0012059018 NL0013654809 BMG3602E1084 NL0009269109 NL0000009082 BE0003818359 NL0015000D50 NL0010391025 NL0013654783 NL0011821392 F/COPYRIGHT=\"ABM\" F/PROVIDER=\"ABM\" N/DJDU O/DJDU P/ABM N/NENG N/DUTC F/SU=\"WEEKOVERZICHT\" F/SU=\"NOT_HEADLINE_ONLY\" F/UEMTIME=\"1795778663.8194647\" F/SU=\"DJDL\" N/DJDL F/RT=\"2026-11-27T11:09:23.698272Z\" F/PT=\"2026-11-27T11:09:23.844350Z\" F/UN=UCPPABM P/NONP P/UCPI F/UCPPID=\"a70c5045-e469-4cb5-bf10-631e4364ff24\"",
+        "file_alpha": "ABM7508",
+        "publisher": "pubs",
+        "routing": "UCPP PUBLISH NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "abm_sftppush/20261127/rtns_1160336-nl-newsmlg2_110923855237.txt",
+        "headline": "Chippers en chemie bieden Damrak steun",
+        "codes": "",
+        "file_alpha": "ABM7509",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL5",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "abm_sftppush",
+    "manifest_id": "abm_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 145,
+    "saved_as": "1160336-nl-newsmlg2.xml"
+  },
+  {
+    "id": "ucpp-76ac16db-b7c6-4ae3-b35b-aaf4d8d9356d",
+    "file_id": "1172219-nl-be-newsmlg2.xml",
+    "file_path": "abm_sftppush/20261127/1172219-nl-be-newsmlg2_1049466228354.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T10:49:46.626117Z",
+    "date_started_initial_processing": "2026-11-27T10:49:46.631598Z",
+    "date_started_most_recent_processing": "2026-11-27T10:49:46.631598Z",
+    "date_completed_processing": "2026-11-27T10:49:46.829534Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T10:49:46.829534Z",
+    "published_contents": [
+      {
+        "id": "abm_sftppush/20261127/1172219-nl-be-newsmlg2_104946695742.txt",
+        "headline": "Beursupdate: AB InBev weer onder druk in groene Bel20",
+        "codes": " BE0389555039 BE0389856130 BE0389857146 F/COPYRIGHT=\"ABM\" F/PROVIDER=\"ABM_F\" N/DJFL O/DJFL N/CBK R/BEL P/ABM N/NENG N/FLEM F/SU=\"BEURS_UPDATE\" F/SU=\"NOT_HEADLINE_ONLY\" F/RT=\"2026-11-27T10:49:46.622840Z\" F/PT=\"2026-11-27T10:49:46.683804Z\" F/UN=UCPPABM P/NONP P/UCPI F/UCPPID=\"76ac16db-b7c6-4ae3-b35b-aaf4d8d9356d\"",
+        "file_alpha": "ABM7130",
+        "publisher": "pubs",
+        "routing": "UCPP PUBLISH NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "abm_sftppush/20261127/rtns_1172219-nl-be-newsmlg2_104946692638.txt",
+        "headline": "Beursupdate: AB InBev weer onder druk in groene Bel20",
+        "codes": "",
+        "file_alpha": "ABM7131",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL6",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "abm_sftppush",
+    "manifest_id": "abm_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 61,
+    "saved_as": "1172219-nl-be-newsmlg2.xml"
+  },
+  {
+    "id": "ucpp-11b92a34-9ae3-444e-ae13-fdaaf76d33d6",
+    "file_id": "1172209-nl-newsmlg2.xml",
+    "file_path": "abm_sftppush/20261127/1172209-nl-newsmlg2_1033446769933.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T10:33:44.679931Z",
+    "date_started_initial_processing": "2026-11-27T10:33:44.685447Z",
+    "date_started_most_recent_processing": "2026-11-27T10:33:44.685447Z",
+    "date_completed_processing": "2026-11-27T10:33:44.841289Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T10:33:44.841289Z",
+    "published_contents": [
+      {
+        "id": "abm_sftppush/20261127/1172209-nl-newsmlg2_103344752568.txt",
+        "headline": "Beursupdate: AEX bouwt winsten verder uit",
+        "codes": " NL0000000107 NL0000249274 NL0000249142 F/COPYRIGHT=\"ABM\" F/PROVIDER=\"ABM\" N/DJDU O/DJDU P/ABM N/NENG N/DUTC F/SU=\"BEURS_UPDATE\" F/SU=\"NOT_HEADLINE_ONLY\" F/RT=\"2026-11-27T10:33:44.676997Z\" F/PT=\"2026-11-27T10:33:44.740684Z\" F/UN=UCPPABM P/NONP P/UCPI F/UCPPID=\"11b92a34-9ae3-444e-ae13-fdaaf76d33d6\"",
+        "file_alpha": "ABM6249",
+        "publisher": "pubs",
+        "routing": "UCPP PUBLISH NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "abm_sftppush/20261127/1172209-nl-newsmlg2_103344762079.txt",
+        "headline": "Beursupdate: AEX bouwt winsten verder uit",
+        "codes": " NL0000000107 NL0000249274 NL0000249142 F/COPYRIGHT=\"ABM\" F/PROVIDER=\"ABM\" N/DJDU O/DJDU P/ABM N/NENG N/DUTC F/SU=\"BEURS_UPDATE\" F/SU=\"NOT_HEADLINE_ONLY\" F/UEMTIME=\"1795776524.7248564\" F/SU=\"DJDL\" N/DJDL F/RT=\"2026-11-27T10:33:44.676997Z\" F/PT=\"2026-11-27T10:33:44.741215Z\" F/UN=UCPPABM P/NONP P/UCPI F/UCPPID=\"11b92a34-9ae3-444e-ae13-fdaaf76d33d6\"",
+        "file_alpha": "ABM6250",
+        "publisher": "pubs",
+        "routing": "UCPP PUBLISH NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "abm_sftppush/20261127/rtns_1172209-nl-newsmlg2_103344749161.txt",
+        "headline": "Beursupdate: AEX bouwt winsten verder uit",
+        "codes": "",
+        "file_alpha": "ABM6251",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL6",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "abm_sftppush",
+    "manifest_id": "abm_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 63,
+    "saved_as": "1172209-nl-newsmlg2.xml"
+  },
+  {
+    "id": "ucpp-a6505817-cc95-43de-9cb4-9641e73bac87",
+    "file_id": "1172207-nl-be-newsmlg2.xml",
+    "file_path": "abm_sftppush/20261127/1172207-nl-be-newsmlg2_1030300662370.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T10:30:30.069779Z",
+    "date_started_initial_processing": "2026-11-27T10:30:30.074967Z",
+    "date_started_most_recent_processing": "2026-11-27T10:30:30.074967Z",
+    "date_completed_processing": "2026-11-27T10:30:30.645233Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T10:30:30.645233Z",
+    "published_contents": [
+      {
+        "id": "abm_sftppush/20261127/1172207-nl-be-newsmlg2_103030139753.txt",
+        "headline": "Inflatie licht afgenomen",
+        "codes": " F/COPYRIGHT=\"ABM\" F/PROVIDER=\"ABM_F\" N/DJFL O/DJFL N/CBK R/BEL P/ABM N/NENG N/FLEM F/SU=\"ECONOMIE_VAN_BELGIE\" F/SU=\"RENTE_INFLATIE\" F/SU=\"NOT_HEADLINE_ONLY\" F/RT=\"2026-11-27T10:30:30.066242Z\" F/PT=\"2026-11-27T10:30:30.121171Z\" F/UN=UCPPABM P/NONP P/UCPI F/UCPPID=\"a6505817-cc95-43de-9cb4-9641e73bac87\"",
+        "file_alpha": "ABM6247",
+        "publisher": "pubs",
+        "routing": "UCPP PUBLISH NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "abm_sftppush/20261127/rtns_1172207-nl-be-newsmlg2_103030125881.txt",
+        "headline": "Inflatie licht afgenomen",
+        "codes": "",
+        "file_alpha": "ABM6248",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL8",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "abm_sftppush",
+    "manifest_id": "abm_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 54,
+    "saved_as": "1172207-nl-be-newsmlg2.xml"
+  },
+  {
+    "id": "ucpp-e7e820c7-2afc-4977-846c-4243ad815aa5",
+    "file_id": "1172203-fr-newsmlg2.xml",
+    "file_path": "abm_sftppush/20261127/1172203-fr-newsmlg2_1026343819646.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T10:26:34.387469Z",
+    "date_started_initial_processing": "2026-11-27T10:26:34.394361Z",
+    "date_started_most_recent_processing": "2026-11-27T10:26:34.394361Z",
+    "date_completed_processing": "2026-11-27T10:26:34.584320Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T10:26:34.584320Z",
+    "published_contents": [
+      {
+        "id": "abm_sftppush/20261127/1172203-fr-newsmlg2_102634486885.txt",
+        "headline": "LE POINT CRYPTOS: Le bitcoin profite d'un regain d'app\u00e9tit pour le risque",
+        "codes": "N/FRE N/CRP N/NENG R/US N/PLT F/COPYRIGHT=\"AGEFI\" F/PROVIDER=\"AGAB\" O/DJFR N/DJFR P/AGAB E/AGEFI1172203A F/SU=\"NOT_HEADLINE_ONLY\" F/RT=\"2026-11-27T10:26:34.381969Z\" F/PT=\"2026-11-27T10:26:34.475168Z\" F/UN=UCPPABM P/NONP P/UCPI F/UCPPID=\"e7e820c7-2afc-4977-846c-4243ad815aa5\"",
+        "file_alpha": "ABM7407",
+        "publisher": "pubs",
+        "routing": "UCPP PUBLISH NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "abm_sftppush/20261127/rtns_1172203-fr-newsmlg2_102634493818.txt",
+        "headline": "LE POINT CRYPTOS: Le bitcoin profite d'un regain d'app\u00e9tit pour le risque",
+        "codes": "",
+        "file_alpha": "ABM7408",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL3",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "abm_sftppush",
+    "manifest_id": "abm_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 93,
+    "saved_as": "1172203-fr-newsmlg2.xml"
+  },
+  {
+    "id": "ucpp-b463a70f-48dc-4826-8e1e-146ba52cec73",
+    "file_id": "1172200-nl-be-newsmlg2.xml",
+    "file_path": "abm_sftppush/20261127/1172200-nl-be-newsmlg2_1021520040892.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T10:21:52.007252Z",
+    "date_started_initial_processing": "2026-11-27T10:21:52.012365Z",
+    "date_started_most_recent_processing": "2026-11-27T10:21:52.012365Z",
+    "date_completed_processing": "2026-11-27T10:21:52.617388Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T10:21:52.617388Z",
+    "published_contents": [
+      {
+        "id": "abm_sftppush/20261127/1172200-nl-be-newsmlg2_102152102906.txt",
+        "headline": "Consumentenvertrouwen eurozone inderdaad verbeterd",
+        "codes": " F/COPYRIGHT=\"ABM\" F/PROVIDER=\"ABM_F\" N/DJFL O/DJFL N/CBK R/BEL P/ABM N/NENG N/FLEM F/SU=\"CONSUMENTENVERTROUWEN\" F/SU=\"EUROPA\" F/SU=\"NOT_HEADLINE_ONLY\" F/RT=\"2026-11-27T10:21:52.004093Z\" F/PT=\"2026-11-27T10:21:52.060643Z\" F/UN=UCPPABM P/NONP P/UCPI F/UCPPID=\"b463a70f-48dc-4826-8e1e-146ba52cec73\"",
+        "file_alpha": "ABM7307",
+        "publisher": "pubs",
+        "routing": "UCPP PUBLISH NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "abm_sftppush/20261127/rtns_1172200-nl-be-newsmlg2_102152100653.txt",
+        "headline": "Consumentenvertrouwen eurozone inderdaad verbeterd",
+        "codes": "",
+        "file_alpha": "ABM7308",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL3",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "abm_sftppush",
+    "manifest_id": "abm_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 56,
+    "saved_as": "1172200-nl-be-newsmlg2.xml"
+  }
+]

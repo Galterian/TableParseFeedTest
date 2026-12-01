@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <title>FTC Secures Settlement with Stream Auto Outlet, Advancing Price Transparency for Auto-Buying Consumers</title>
+  <description>&lt;p&gt;The Federal Trade Commission announced an agreement today with Stream Auto Outlet, resolving claims that the Long Island, New York-based dealership group deceived consumers by advertising prices far lower than what consumers ultimately had to pay.&lt;/p&gt;&lt;a href="https://www.ftc.gov/news-events/news/press-releases/2026/11/ftc-secures-settlement-stream-auto-outlet-advancing-price-transparency-auto-buying-consumers"&gt;View Press Release&lt;/a&gt;
+</description>
+  <link>https://www.ftc.gov/news-events/news/press-releases/2026/11/ftc-secures-settlement-stream-auto-outlet-advancing-price-transparency-auto-buying-consumers</link>
+  <pubDate>Mon, 09 Nov 2026 07:00:00 -0500</pubDate>
+  <guid>338934</guid>
+  <creator xmlns="http://purl.org/dc/elements/1.1/">bacree</creator>
+</item>

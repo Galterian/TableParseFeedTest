@@ -1,0 +1,375 @@
+{
+  "sqs": {
+    "Message": "{\"source\":\"pubedit_intlzv\",\"status\":\"Update\",\"republished\":false,\"contentId\":\"WQ-FN-0000011642\",\"correlationId\":\"870d599d-9811-47e9-aff9-7af5edaa3c57\",\"type\":\"Content\",\"datetime\":\"11/27/2026 02:12:00\",\"publishDatetime\":\"11/27/2026 02:12:00\",\"publishDatetimeUtc\":\"11/27/2026 07:12:00\",\"liveDatetime\":\"11/27/2026 02:12:00\",\"liveDatetimeUtc\":\"11/27/2026 07:12:00\",\"datetimeUtc\":\"11/27/2026 07:12:00\",\"sourceUrl\":\"https://www.dev.fnlondon.com/articles/test-test-embargo-publish-f0e7fc8e\",\"user\":\"tts\",\"minorRevision\":true,\"meta\":{\"articleType\":\"Brexit\",\"language\":\"en-gb\",\"product\":\"FN Online\",\"publisher\":\"Financial News\",\"docType\":\"438\",\"rootId\":\"WQ-FN-0000011642\",\"sectionType\":\"Brexit\"}}",
+    "MessageAttributes": {
+      "Codes": {
+        "Type": "String.Array",
+        "Value": "[\"pdjething|articles\",\"djething|articles\",\"djn|N/DJN\",\"fcode|n/eec\",\"djn|N/EEC\",\"fcode|n/gen\",\"djn|N/GEN\",\"fcode|n/plt\",\"djn|N/PLT\",\"djn|N/WER\",\"fcode|p/bllm\",\"djn|P/BLLM\",\"fcode|r/ec\",\"djn|R/EC\",\"fcode|r/eu\",\"djn|R/EU\",\"fcode|r/fr\",\"djn|R/FR\",\"fcode|r/weu\",\"djn|R/WEU\",\"fcode|gcat\",\"nsname|Political/General News\",\"nscode|gcat\",\"fcode|gpir\",\"nsname|Politics/International Relations\",\"nscode|gpir\",\"fcode|gpol\",\"nsname|Domestic Politics\",\"nscode|gpol\",\"fcode|dfeuro\",\"rename|Dragonfly - Europe\",\"recode|dfeuro\",\"fcode|dfworl\",\"rename|Dragonfly - World\",\"recode|dfworl\",\"fcode|eecz\",\"rename|European Union Countries\",\"recode|eecz\",\"fcode|eurz\",\"rename|Europe\",\"recode|eurz\",\"fcode|fra\",\"rename|France\",\"recode|fra\",\"fcode|medz\",\"rename|Mediterranean Countries\",\"recode|medz\",\"fcode|weurz\",\"rename|Western Europe\",\"recode|weurz\",\"relay|SYND\",\"relay|GCAPI\",\"ttstype|full\"]"
+      },
+      "SectionType": {
+        "Type": "String",
+        "Value": "Brexit"
+      },
+      "ContentType": {
+        "Type": "String",
+        "Value": "article"
+      },
+      "EventType": {
+        "Type": "String",
+        "Value": "Update"
+      },
+      "Product": {
+        "Type": "String",
+        "Value": "FN Online"
+      },
+      "SectionName": {
+        "Type": "String",
+        "Value": "Brexit"
+      },
+      "ArticleType": {
+        "Type": "String",
+        "Value": "Brexit"
+      }
+    }
+  },
+  "api": {
+    "jsonapi": {
+      "version": "1.0"
+    },
+    "data": {
+      "id": "WQ-FN-0000011642",
+      "type": "article",
+      "attributes": {
+        "type": "article",
+        "body": [],
+        "headline": {
+          "text": "TEST: Test embargo publish"
+        },
+        "published_datetime": "2026-11-27T02:12:00",
+        "published_datetime_utc": "2026-11-27T07:12:00Z",
+        "seo_id": "test-test-embargo-publish-f0e7fc8e",
+        "snippet": null,
+        "id": "faccefd7-7729-451b-ae95-7c9a9d6ee964",
+        "associations": {
+          "root_id": "WQ-FN-0000011642"
+        },
+        "type_display_name": "Brexit",
+        "date_type": "auto",
+        "copyright": "Dow Jones & Company, Inc.",
+        "first_paragraph": {
+          "type": "paragraph"
+        },
+        "keywords": [],
+        "upstream_origin_id": "WQ-FN-0000011642",
+        "content_status": "live",
+        "ads_allowed": true,
+        "doc_type": 438,
+        "availability_flags": [
+          "DISABLEUSERCOMMENTS"
+        ],
+        "source_url": "https://www.dev.fnlondon.com/articles/test-test-embargo-publish-f0e7fc8e",
+        "text_to_speech": [
+          {
+            "voice_id": "us-female",
+            "type": "full",
+            "clip": {
+              "file_name": "ele-wq-fn-0000011642-full",
+              "encodings": [
+                {
+                  "bitrate": 128,
+                  "format": "mp3"
+                }
+              ],
+              "date_path": "20261127",
+              "revision": 1
+            },
+            "duration": 6,
+            "audio_url": "https://m.dev.shdsvc.dowjones.io/audio/20261127/wq-fn-0000011642/1/ele-wq-fn-0000011642-full.mp3"
+          }
+        ],
+        "language_code": "en-gb",
+        "upstream_origin": "FN Authoring QA",
+        "related_page": [],
+        "section_type": "Brexit",
+        "seo_path": {
+          "value": "articles",
+          "score": "0.1",
+          "code_type": "seo-path",
+          "source": "EXPANDER",
+          "timestamp": "2026-11-27T02:12:36"
+        },
+        "do_not_archive": false,
+        "live_datetime_utc": "2026-11-27T07:12:00Z",
+        "updated_datetime": "2026-11-27T02:12:00",
+        "newscloud_id": "20804575-1464-E2D7-A788-64B824C4E333",
+        "alt_summaries": [
+          {
+            "content": [
+              {
+                "type": "paragraph",
+                "content": [
+                  {
+                    "type": "headline",
+                    "content": [
+                      {
+                        "text": "Test embargo publish"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "paragraph",
+                "content": [
+                  {
+                    "text": "Test embargo publish"
+                  }
+                ]
+              }
+            ],
+            "variant": "|SEO|"
+          },
+          {
+            "content": [
+              {
+                "type": "paragraph",
+                "content": [
+                  {
+                    "type": "headline",
+                    "content": [
+                      {
+                        "text": "Test embargo publish"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "variant": "|Article Card|"
+          }
+        ],
+        "minor_revision": true,
+        "updated_tz_offset": -5,
+        "summary": {
+          "content": [
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "type": "headline",
+                  "content": [
+                    {
+                      "text": "Test embargo publish"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "text": ""
+                }
+              ]
+            }
+          ]
+        },
+        "embargo_type": "embargo",
+        "product": "FN Online",
+        "source_credit": "",
+        "major_revision_date": "2026-11-27T02:12:00",
+        "section_name": "Brexit",
+        "source_publication": "Financial News",
+        "standfirst": {
+          "type": "paragraph"
+        },
+        "updated_datetime_utc": "2026-11-27T07:12:00Z",
+        "canonical_url": "",
+        "sub_headline": [],
+        "version": "1",
+        "relay_codes": [
+          {
+            "type": "relay",
+            "value": "SYND",
+            "item_id": "RELAY|SYND",
+            "properties": {
+              "codeType": "RELAY",
+              "origin": "visualmetadata",
+              "name": "Syndication",
+              "source": "visualmetadata",
+              "_uid": "relay:synd",
+              "value": "SYND",
+              "_timestamp": "2026-11-27 02:03:51",
+              "status": "modified",
+              "Name": "Syndication"
+            }
+          },
+          {
+            "type": "relay",
+            "value": "GCAPI",
+            "item_id": "relay|GCAPI",
+            "properties": {
+              "name": "GCAPI",
+              "seoname": "GCAPI"
+            }
+          }
+        ],
+        "live_datetime": "2026-11-27T02:12:00",
+        "original_headline": {
+          "text": "TEST: Test embargo publish"
+        },
+        "publisher": "Financial News",
+        "page": "Brexit",
+        "authors": []
+      }
+    },
+    "links": {
+      "self": "https://mesh.dsv.int.pib.dowjones.io/onefetch-api/content/WQ-FN-0000011642",
+      "related": []
+    },
+    "meta": {
+      "metrics": {
+        "paragraph_count": 0,
+        "character_count": 26,
+        "word_count": 4,
+        "image_count": 0,
+        "video_count": 0,
+        "chart_count": 0,
+        "audio_count": 0,
+        "chunk_count": 0
+      },
+      "source": null,
+      "codes": {
+        "code": [
+          "pdjething|articles",
+          "djething|articles",
+          "djn|N/DJN",
+          "fcode|n/eec",
+          "djn|N/EEC",
+          "fcode|n/gen",
+          "djn|N/GEN",
+          "fcode|n/plt",
+          "djn|N/PLT",
+          "djn|N/WER",
+          "fcode|p/bllm",
+          "djn|P/BLLM",
+          "fcode|r/ec",
+          "djn|R/EC",
+          "fcode|r/eu",
+          "djn|R/EU",
+          "fcode|r/fr",
+          "djn|R/FR",
+          "fcode|r/weu",
+          "djn|R/WEU",
+          "fcode|gcat",
+          "nsname|Political/General News",
+          "nscode|gcat",
+          "fcode|gpir",
+          "nsname|Politics/International Relations",
+          "nscode|gpir",
+          "fcode|gpol",
+          "nsname|Domestic Politics",
+          "nscode|gpol",
+          "fcode|dfeuro",
+          "rename|Dragonfly - Europe",
+          "recode|dfeuro",
+          "fcode|dfworl",
+          "rename|Dragonfly - World",
+          "recode|dfworl",
+          "fcode|eecz",
+          "rename|European Union Countries",
+          "recode|eecz",
+          "fcode|eurz",
+          "rename|Europe",
+          "recode|eurz",
+          "fcode|fra",
+          "rename|France",
+          "recode|fra",
+          "fcode|medz",
+          "rename|Mediterranean Countries",
+          "recode|medz",
+          "fcode|weurz",
+          "rename|Western Europe",
+          "recode|weurz",
+          "relay|SYND",
+          "relay|GCAPI",
+          "ttstype|full"
+        ],
+        "code_with_significance": [
+          "djething|articles|significant"
+        ]
+      },
+      "parser_version": "1.0.0.0",
+      "type": "article",
+      "properties": [
+        {
+          "type": "code",
+          "symbol": "articles",
+          "codeType": "seo-path",
+          "properties": {
+            "score": "0.1",
+            "codeType": "seo-path",
+            "source": "EXPANDER",
+            "_timestamp": "2026-11-27 02:12:36",
+            "value": "articles"
+          }
+        },
+        {
+          "type": "code",
+          "symbol": "gcat",
+          "codeType": "ns",
+          "properties": {
+            "djnSymbol": "N/GEN",
+            "name": "Political/General News",
+            "why": "lineage",
+            "source": "FACTIVA",
+            "fcode": "gcat"
+          }
+        },
+        {
+          "type": "code",
+          "symbol": "gpir",
+          "codeType": "ns",
+          "properties": {
+            "djnSymbol": "N/PLT",
+            "name": "Politics/International Relations",
+            "why": "lineage",
+            "source": "FACTIVA",
+            "fcode": "gpir"
+          }
+        },
+        {
+          "type": "code",
+          "symbol": "gpol",
+          "codeType": "ns",
+          "properties": {
+            "significance": "prominent",
+            "onlineSignificance": "prominent",
+            "name": "Domestic Politics",
+            "why": "about",
+            "source": "FACTIVA",
+            "fcode": "gpol"
+          }
+        },
+        {
+          "type": "DJII",
+          "dJII": [
+            "DJII-INDUSTRY ",
+            "DJII-REGION dfeuro,dfworl,eecz,eurz,fra,medz,weurz",
+            "DJII-SUBJECT gcat,gpir,gpol"
+          ]
+        },
+        {
+          "type": "DJN",
+          "dJN": [
+            "DJN N/DJN,N/EEC,N/GEN,N/PLT,N/WER,P/BLLM,R/EC,R/EU,R/FR,R/WEU, "
+          ]
+        }
+      ],
+      "problems": []
+    },
+    "binaryRenditions": [],
+    "billingIndex": 0
+  }
+}

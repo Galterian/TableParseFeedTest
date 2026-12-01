@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <title>Ten Additional States Join FTC Lawsuit Alleging Dollar General Charged Consumers More than Advertised for Many Products </title>
+  <description>&lt;p&gt;The Federal Trade Commission filed an amended complaint adding ten states as co-plaintiffs in a lawsuit alleging that Dollar General Corporation engaged in long-running deceptive pricing practices by routinely charging customers more at the register than the prices displayed on shelves, price tags and advertisements, costing consumers millions of dollars.&amp;nbsp;&lt;/p&gt;&lt;a href="https://www.ftc.gov/news-events/news/press-releases/2026/11/ten-additional-states-join-ftc-lawsuit-alleging-dollar-general-charged-consumers-more-advertised"&gt;View Press Release&lt;/a&gt;
+</description>
+  <link>https://www.ftc.gov/news-events/news/press-releases/2026/11/ten-additional-states-join-ftc-lawsuit-alleging-dollar-general-charged-consumers-more-advertised</link>
+  <pubDate>Fri, 20 Nov 2026 07:00:00 -0500</pubDate>
+  <guid>339304</guid>
+  <creator xmlns="http://purl.org/dc/elements/1.1/">eweiner</creator>
+</item>

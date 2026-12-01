@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<!DOCTYPE nitf SYSTEM "nitf-3-0.dtd">
+<nitf>
+    <head>
+        <title type ="main">
+            <![CDATA[ Premarket: Nasdaq futures surge as investors pile back into battered AI stocks ]]>
+        </title>
+
+        <meta name ="subject"   content = ""/>
+        <meta name ="search_id" content = "20261127_composer_BTLG5RI5RBGOHAHVSRY2GDWCOM" />
+        <meta name ="url"       content = "https://www.theglobeandmail.com/investing/markets/inside-the-market/market-news/article-premarket-nasdaq-futures-surge-as-investors-pile-back-into-battered-ai/" />
+
+        <docdata>
+            <doc-id        regsrc    = "Breaking News from globeandmail.com"
+                           id-string = "RTGAM.20261127.composer_BTLG5RI5RBGOHAHVSRY2GDWCOM" />
+
+            <date.release  norm      = "20261127T070944-0500" />
+
+            <doc.copyright year      = "2026"
+                           holder    = "All material Copyright (c) The Globe and Mail Inc. and its licensors. All rights reserved. "/>
+
+            <correction    regsrc    = "Breaking News from globeandmail.com"
+                           id-string = "RTGAM.20261127.composer_BTLG5RI5RBGOHAHVSRY2GDWCOM"
+                           info      = "CREATE" />
+
+            <key-list>
+                <keyword key = "newsletter" />
+                <keyword key = "MarketUpdate" />
+                <keyword key = "tsx" />
+                <keyword key = "stocks" />
+                <keyword key = "equities" />
+                <keyword key = "s&p" />
+                <keyword key = "dow jones" />
+                <keyword key = "oil" />
+                <keyword key = "banks" />
+                <keyword key = "wall street" />
+            </key-list>
+
+            <identified-content>
+                <location> <![CDATA[  ]]> </location>
+                <org> <![CDATA[  ]]> </org>
+            </identified-content>
+        </docdata>
+
+        <pubdata  type              = "web"
+                  name              = "Breaking News from globeandmail.com"
+                  date.publication  = "20261127T070944-0500"
+                  position.section  = "Business"
+                  item-length       = "533"
+                  unit-of-measure   = "word" />
+
+        <revision-history  id       = "revision-history-creation-id"
+                           name     = "Breaking News from globeandmail.com"
+                           comment  = "creation"
+                           norm     = "20261127T052006-0500" />
+
+    </head>
+
+    <body>
+        <body.head>
+            <hedline>
+                <hl1> <![CDATA[ Premarket: Nasdaq futures surge as investors pile back into battered AI stocks ]]> </hl1>
+
+                <hl2><![CDATA[ Chipmakers, AI hyperscalers and neoclouds jump  ]]> </hl2>
+            </hedline>
+
+            <byline> <![CDATA[  ]]> </byline>
+            <dateline> <![CDATA[  ]]> </dateline>
+        </body.head>
+
+        <body.content>
+            <block>
+                <abstract>
+                    <p>
+                        <![CDATA[ Chipmakers, AI hyperscalers and neoclouds jump ]]>
+                    </p>
+                </abstract>
+                <p>
+                    <![CDATA[  <p>U.S. stock futures surged on Friday, led by a more than 2 per cent jump in Nasdaq 100 contracts, as investors returned from the Thanksgiving holiday lull and rushed back into battered AI-linked &#8288;shares.</p><p>Wall Street&#8217;s &#8203;main indexes have swung sharply this week, with Jensen Huang&#8217;s return as Nvidia CEO and Anthropic&#8217;s brief fall below its IPO price adding to volatility across the AI trade.</p><p>Investors have alternated between bargain-hunting after a steep selloff and concerns over soaring costs, heavy borrowing and whether the investments are generating sufficient &#8203;returns.</p><p>&#8220;There have been some signs that the tech selloff &#8204;has stabilized for now, and that risk appetite is returning to markets,&#8221; Deutsche Bank analysts said in a note.</p><p>Despite the turbulence, the S&amp;P 500 and Nasdaq are headed for their best week since April and August, respectively, while the blue-chip Dow is on track for its strongest week since April 2025.</p><p>However, the gains have done little to erase November&#8217;s losses. &#8204;The S&amp;P &#8203;500 and Nasdaq are on &#8204;course for their worst November since 2008, pressured by concerns over tougher AI regulation following the Democrats&#8217; midterm &#8203;election victory and expectations that monetary policy will remain restrictive.</p><p>Investors &#8288;are also assessing the impact of the Trump administration&#8217;s proposed new tariffs, announced on Wednesday, on &#8288;imports from 14 trading partners.</p><p>Traders are almost fully pricing in a Federal Reserve interest rate hike in December after data &#8203;this week showed the US economy grew much faster than initially estimated in the third quarter and inflation accelerated further in October.</p><p>All three major indexes entered a technical correction this month, with the Nasdaq 100 at one point falling nearly 20 per cent from its October peak.</p><p>At 6:42 a.m. ET, Dow E-minis were up 646 points, or 1.29 per cent, and S&amp;P 500 E-minis &#8288;were up 118 points, or 1.64 per cent. Nasdaq 100 E-minis were up 581.25 points, or 2.23 per cent.</p><p>Nvidia, at the centrE of the AI boom, gained 3.6 per cent in premarket trading, though the stock remained more than 37 per cent below its October record high based on its last close.</p><p>Other chipmakers battered this month also rebounded, with AMD climbing 4.4 per cent and Broadcom gaining 3.4 per cent.</p><p>AI hyperscalers Alphabet, Amazon.com, Microsoft, Meta Platforms and Oracle rose between 2.1 per cent &#8288;and 4.4 per cent.</p><p>Neocloud firms CoreWeave and Nebius advanced 6.5 per cent and 7 per cent, respectively. &#8203;Other AI beneficiaries, including data-storage firm Sandisk, optical-products maker Lumentum and server maker Dell, also gained.</p><p>Gold and silver miners &#8288;rallied as precious-metal prices recovered from a bruising few sessions. Newmont gained 5 per cent, while the Global X Silver Miners ETF advanced 5.7 per cent.</p><p>Altria slid &#8204;2 per cent after the Marlboro maker said it was considering a possible all-cash bid for Imperial Brands and was discussing &#8203;a deal involving part of the British tobacco group&#8217;s business with another party.</p><p>Vertex Pharmaceuticals fell 7.5 per cent after the US Food and Drug Administration extended its review of the company&#8217;s kidney-disease drug by up to three months.</p><p>Trading volumes could be light following Thursday&#8217;s Thanksgiving holiday, with U.S. equity markets &#8203;open for only a half day on Friday.</p><p><i>Reuters</i></p><p>Follow this link to view this story on globeandmail.com: <a href="https://www.theglobeandmail.com/investing/markets/inside-the-market/market-news/article-premarket-nasdaq-futures-surge-as-investors-pile-back-into-battered-ai/">Premarket: Nasdaq futures surge as investors pile back into battered AI stocks</a></p>  ]]>
+                </p>
+                <datasource>
+                    The Globe and Mail
+                </datasource>
+            </block>
+        </body.content>
+
+        <body.end>
+            <tagline> <![CDATA[  ]]> </tagline>
+        </body.end>
+    </body>
+</nitf>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <title>FTC Action Results in Court Issuing Temporary Restraining Order  Halting Phantom Debt Collection Operation</title>
+  <description>Complaint alleges scheme operators used false threats to collect over $20 million in often-fictitious debts from consumers
+&lt;p&gt;At the Federal Trade Commission’s request, a &lt;a href="https://www.ftc.gov/system/files/ftc_gov/pdf/FCG-TRO.pdf"&gt;federal court has temporarily halted and frozen the assets of a debt collection&lt;/a&gt; operation that allegedly used deceptive and unlawful tactics to pressure consumers into paying debts that they frequently did not owe.&amp;nbsp;&lt;/p&gt;&lt;a href="https://www.ftc.gov/news-events/news/press-releases/2026/11/ftc-action-results-court-issuing-temporary-restraining-order-halting-phantom-debt-collection"&gt;View Press Release&lt;/a&gt;
+</description>
+  <link>https://www.ftc.gov/news-events/news/press-releases/2026/11/ftc-action-results-court-issuing-temporary-restraining-order-halting-phantom-debt-collection</link>
+  <pubDate>Mon, 09 Nov 2026 07:00:00 -0500</pubDate>
+  <guid>338931</guid>
+  <creator xmlns="http://purl.org/dc/elements/1.1/">ndrayton</creator>
+</item>

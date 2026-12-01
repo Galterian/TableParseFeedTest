@@ -1,0 +1,176 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<NewsML Version="1.2">
+  <Catalog Href="http://www.prnewswire.com/newsml/catalog.xml" />
+  <NewsEnvelope>
+    <TransmissionId>202611270704PR_NEWS_UKDISCLO_0049</TransmissionId>
+    <SentFrom>
+      <Party FormalName="PR Newswire" />
+    </SentFrom>
+    <DateAndTime>20261127T070400-0500</DateAndTime>
+    <Priority FormalName="4" />
+  </NewsEnvelope>
+  <NewsItem xml:lang="en-US">
+    <Identification>
+      <NewsIdentifier>
+        <ProviderId>prnewswire.com</ProviderId>
+        <DateId>20261127</DateId>
+        <NewsItemId>0049</NewsItemId>
+        <RevisionId PreviousRevision="0" Update="N">1</RevisionId>
+        <PublicIdentifier>urn:newsml:prnewswire.com:20261127:0049:1</PublicIdentifier>
+      </NewsIdentifier>
+    </Identification>
+    <NewsManagement>
+      <NewsItemType FormalName="Press Release" />
+      <FirstCreated>20261127T070400-0500</FirstCreated>
+      <ThisRevisionCreated>20261127T070400-0500</ThisRevisionCreated>
+      <Status FormalName="Usable" />
+    </NewsManagement>
+    <NewsComponent Essential="yes" EquivalentsList="yes">
+      <Role FormalName="Main" />
+      <BasisForChoice>MimeType/@FormalName</BasisForChoice>
+      <NewsLines>
+        <HeadLine>Janus Henderson US Short Duration High Yield Active Core UCITS ETF - Net Asset Value(s)</HeadLine>
+        <DateLine>LONDON, United Kingdom, November 27</DateLine>
+        <SlugLine />
+      </NewsLines>
+      <AdministrativeMetadata>
+        <FileName>202611270704PR_NEWS_UKDISCLO_0049.xml</FileName>
+        <Provider>
+          <Party FormalName="PR Newswire" />
+        </Provider>
+        <Creator>
+          <Party FormalName="Name">
+            <Property FormalName="Name" Value="" />
+          </Party>
+          <Contribution FormalName="Supplier" />
+        </Creator>
+        <Contributor>
+          <Party FormalName="Name">
+            <Property FormalName="Name" Value="" />
+          </Party>
+          <Contribution FormalName="Editor" />
+        </Contributor>
+        <Property FormalName="Source" Value="Janus Henderson US Short Duration High Yield Active Core UCITS ETF" />
+      </AdministrativeMetadata>
+      <DescriptiveMetadata>
+        <Language FormalName="en-US" />
+        <Genre FormalName="Press Release" />
+        <SubjectCode>
+          <Subject FormalName="fsa.NAV" Scheme="SubjectCode" />
+        </SubjectCode>
+        <Property FormalName="StockSymbol" Value="LSE:JSHY" />
+        <Property FormalName="StockSymbol" Value="LSE:JSHG" />
+      </DescriptiveMetadata>
+      <ContentItem>
+        <MimeType FormalName="application/xhtml+xml" />
+        <DataContent>
+          <html xmlns:xn="http://www.xmlnews.org/ns/" xmlns="http://www.w3.org/1999/xhtml">
+            <head>
+              <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+              <title>Janus Henderson US Short Duration High Yield Active Core UCITS ETF - Net Asset Value(s)</title>
+            </head>
+            <body><div class="xn-newslines"><h1 class="xn-hedline">Janus Henderson US Short Duration High Yield Active Core UCITS ETF - Net Asset Value(s)</h1><p class="xn-distributor">PR Newswire</p><p class="xn-dateline">LONDON, United Kingdom, November 27</p></div><div class="xn-content">
+  <div>
+    <table cellspacing="0" style="border-collapse:collapse; width:100.0%">
+      <tbody>
+        <tr>
+          <td style="height:56px; padding:0cm 7px 0cm 7px; width:128px"><span><span style="font-family:arial,helvetica,sans-serif"><strong><span style="font-size:8pt"><span style="color:black">Janus Henderson US Short Duration High Yield Active Core UCITS ETF USD AC</span></span></strong></span></span></td>
+          <td style="height:56px; padding:0cm 7px 0cm 7px; width:82px"><span><span style="font-family:arial,helvetica,sans-serif"><strong><span style="font-size:8pt"><span style="color:black">Valuation Date</span></span></strong></span></span></td>
+          <td style="height:56px; padding:0cm 7px; text-align:center; width:100px"><span><span style="font-family:arial,helvetica,sans-serif"><strong><span style="font-size:8pt"><span style="color:black">ISIN Code</span></span></strong></span></span></td>
+          <td style="height:56px; padding:0cm 7px; text-align:center; width:124px"><span><span style="font-family:arial,helvetica,sans-serif"><strong><span style="font-size:8pt"><span style="color:black">Shares in Issue</span></span></strong></span></span></td>
+          <td style="height:56px; padding:0cm 7px; text-align:center; width:70px"><span><span style="font-family:arial,helvetica,sans-serif"><strong><span style="font-size:8pt"><span style="color:black">Currency</span></span></strong></span></span></td>
+          <td style="height:56px; padding:0cm 7px 0cm 7px; width:112px"><span><span style="font-family:arial,helvetica,sans-serif"><strong><span style="font-size:8pt"><span style="color:black">Share Redeemed since Previous Valuation</span></span></strong></span></span></td>
+          <td style="height:56px; padding:0cm 7px; text-align:center; width:112px"><span><span style="font-family:arial,helvetica,sans-serif"><strong><span style="font-size:8pt"><span style="color:black">NET Asset Value</span></span></strong></span></span></td>
+          <td style="height:56px; padding:0cm 7px 0cm 7px; width:89px"><span><span style="font-family:arial,helvetica,sans-serif"><strong><span style="font-size:8pt"><span style="color:black">NAV per Share</span></span></strong></span></span></td>
+          <td style="height:56px; padding:0cm 7px 0cm 7px; width:128px"><span><span style="font-family:arial,helvetica,sans-serif"><strong><span style="font-size:8pt"><span style="color:black"> Ex Dividend Date</span></span></strong></span></span></td>
+        </tr>
+        <tr>
+          <td style="height:13px; padding:0cm 7px 0cm 7px; width:128px"></td>
+          <td style="height:13px; padding:0cm 7px; text-align:center; width:82px"><span><span style="font-family:arial,helvetica,sans-serif"><span style="font-size:8pt"><span style="color:black">26.11.26</span></span></span></span></td>
+          <td style="height:13px; padding:0cm 7px; text-align:center; width:100px"><span><span style="font-family:arial,helvetica,sans-serif"><span style="font-size:8pt"><span style="color:black">IE0007W7MZL0</span></span></span></span></td>
+          <td style="height:13px; padding:0cm 7px; text-align:center; width:124px"><span><span style="font-family:arial,helvetica,sans-serif"><span style="font-size:8pt"><span style="color:black">1,014,872.00</span></span></span></span></td>
+          <td style="height:13px; padding:0cm 7px; text-align:center; width:70px"><span><span style="font-family:arial,helvetica,sans-serif"><span style="font-size:8pt"><span style="color:black">EUR</span></span></span></span></td>
+          <td style="height:13px; padding:0cm 7px; text-align:center; width:112px"><span><span style="font-family:arial,helvetica,sans-serif"><span style="font-size:8pt"><span style="color:black">0</span></span></span></span></td>
+          <td style="height:13px; padding:0cm 7px; text-align:center; width:112px"><span><span style="font-family:arial,helvetica,sans-serif"><span style="font-size:8pt"><span style="color:black">10,272,222.31</span></span></span></span></td>
+          <td style="height:13px; padding:0cm 7px; text-align:center; width:89px"><span><span style="font-family:arial,helvetica,sans-serif"><span style="font-size:8pt"><span style="color:black">10.1217</span></span></span></span></td>
+          <td style="height:13px; padding:0cm 7px 0cm 7px; width:128px"></td>
+        </tr>
+        <tr>
+          <td style="height:56px; padding:0cm 7px 0cm 7px; width:128px"><span><span style="font-family:arial,helvetica,sans-serif"><strong><span style="font-size:8pt"><span style="color:black">Janus Henderson US Short Duration High Yield Active Core UCITS ETF USD AC</span></span></strong></span></span></td>
+          <td style="height:56px; padding:0cm 7px 0cm 7px; width:82px"><span><span style="font-family:arial,helvetica,sans-serif"><strong><span style="font-size:8pt"><span style="color:black">Valuation Date</span></span></strong></span></span></td>
+          <td style="height:56px; padding:0cm 7px; text-align:center; width:100px"><span><span style="font-family:arial,helvetica,sans-serif"><strong><span style="font-size:8pt"><span style="color:black">ISIN Code</span></span></strong></span></span></td>
+          <td style="height:56px; padding:0cm 7px; text-align:center; width:124px"><span><span style="font-family:arial,helvetica,sans-serif"><strong><span style="font-size:8pt"><span style="color:black">Shares in Issue</span></span></strong></span></span></td>
+          <td style="height:56px; padding:0cm 7px; text-align:center; width:70px"><span><span style="font-family:arial,helvetica,sans-serif"><strong><span style="font-size:8pt"><span style="color:black">Currency</span></span></strong></span></span></td>
+          <td style="height:56px; padding:0cm 7px 0cm 7px; width:112px"><span><span style="font-family:arial,helvetica,sans-serif"><strong><span style="font-size:8pt"><span style="color:black">Share Redeemed since Previous Valuation</span></span></strong></span></span></td>
+          <td style="height:56px; padding:0cm 7px; text-align:center; width:112px"><span><span style="font-family:arial,helvetica,sans-serif"><strong><span style="font-size:8pt"><span style="color:black">NET Asset Value</span></span></strong></span></span></td>
+          <td style="height:56px; padding:0cm 7px 0cm 7px; width:89px"><span><span style="font-family:arial,helvetica,sans-serif"><strong><span style="font-size:8pt"><span style="color:black">NAV per Share</span></span></strong></span></span></td>
+          <td style="height:56px; padding:0cm 7px 0cm 7px; width:128px"><span><span style="font-family:arial,helvetica,sans-serif"><strong><span style="font-size:8pt"><span style="color:black"> Ex Dividend Date</span></span></strong></span></span></td>
+        </tr>
+        <tr>
+          <td style="height:13px; padding:0cm 7px 0cm 7px; width:128px"></td>
+          <td style="height:13px; padding:0cm 7px; text-align:center; width:82px"><span><span style="font-family:arial,helvetica,sans-serif"><span style="font-size:8pt"><span style="color:black">26.11.26</span></span></span></span></td>
+          <td style="height:13px; padding:0cm 7px; text-align:center; width:100px"><span><span style="font-family:arial,helvetica,sans-serif"><span style="font-size:8pt"><span style="color:black">IE0008C3G0Y9</span></span></span></span></td>
+          <td style="height:13px; padding:0cm 7px; text-align:center; width:124px"><span><span style="font-family:arial,helvetica,sans-serif"><span style="font-size:8pt"><span style="color:black">9,038.00</span></span></span></span></td>
+          <td style="height:13px; padding:0cm 7px; text-align:center; width:70px"><span><span style="font-family:arial,helvetica,sans-serif"><span style="font-size:8pt"><span style="color:black">GBP</span></span></span></span></td>
+          <td style="height:13px; padding:0cm 7px; text-align:center; width:112px"><span><span style="font-family:arial,helvetica,sans-serif"><span style="font-size:8pt"><span style="color:black">0</span></span></span></span></td>
+          <td style="height:13px; padding:0cm 7px; text-align:center; width:112px"><span><span style="font-family:arial,helvetica,sans-serif"><span style="font-size:8pt"><span style="color:black">88,736.16</span></span></span></span></td>
+          <td style="height:13px; padding:0cm 7px; text-align:center; width:89px"><span><span style="font-family:arial,helvetica,sans-serif"><span style="font-size:8pt"><span style="color:black">9.8181</span></span></span></span></td>
+          <td style="height:13px; padding:0cm 7px 0cm 7px; width:128px"></td>
+        </tr>
+        <tr>
+          <td style="height:70px; padding:0cm 7px 0cm 7px; width:128px"><span><span style="font-family:arial,helvetica,sans-serif"><strong><span style="font-size:8pt"><span style="color:black">Janus Henderson US Short Duration High Yield Active Core UCITS ETF GBP Hedged Acc</span></span></strong></span></span></td>
+          <td style="height:70px; padding:0cm 7px 0cm 7px; width:82px"><span><span style="font-family:arial,helvetica,sans-serif"><strong><span style="font-size:8pt"><span style="color:black">Valuation Date</span></span></strong></span></span></td>
+          <td style="height:70px; padding:0cm 7px; text-align:center; width:100px"><span><span style="font-family:arial,helvetica,sans-serif"><strong><span style="font-size:8pt"><span style="color:black">ISIN Code</span></span></strong></span></span></td>
+          <td style="height:70px; padding:0cm 7px; text-align:center; width:124px"><span><span style="font-family:arial,helvetica,sans-serif"><strong><span style="font-size:8pt"><span style="color:black">Shares in Issue</span></span></strong></span></span></td>
+          <td style="height:70px; padding:0cm 7px; text-align:center; width:70px"><span><span style="font-family:arial,helvetica,sans-serif"><strong><span style="font-size:8pt"><span style="color:black">Currency</span></span></strong></span></span></td>
+          <td style="height:70px; padding:0cm 7px 0cm 7px; width:112px"><span><span style="font-family:arial,helvetica,sans-serif"><strong><span style="font-size:8pt"><span style="color:black">Share Redeemed since Previous Valuation</span></span></strong></span></span></td>
+          <td style="height:70px; padding:0cm 7px; text-align:center; width:112px"><span><span style="font-family:arial,helvetica,sans-serif"><strong><span style="font-size:8pt"><span style="color:black">NET Asset Value</span></span></strong></span></span></td>
+          <td style="height:70px; padding:0cm 7px 0cm 7px; width:89px"><span><span style="font-family:arial,helvetica,sans-serif"><strong><span style="font-size:8pt"><span style="color:black">NAV per Share</span></span></strong></span></span></td>
+          <td style="height:70px; padding:0cm 7px 0cm 7px; width:128px"><span><span style="font-family:arial,helvetica,sans-serif"><strong><span style="font-size:8pt"><span style="color:black"> Ex Dividend Date</span></span></strong></span></span></td>
+        </tr>
+        <tr>
+          <td style="height:13px; padding:0cm 7px 0cm 7px; width:128px"></td>
+          <td style="height:13px; padding:0cm 7px; text-align:center; width:82px"><span><span style="font-family:arial,helvetica,sans-serif"><span style="font-size:8pt"><span style="color:black">26.11.26</span></span></span></span></td>
+          <td style="height:13px; padding:0cm 7px; text-align:center; width:100px"><span><span style="font-family:arial,helvetica,sans-serif"><span style="font-size:8pt"><span style="color:black">IE0008V685H1</span></span></span></span></td>
+          <td style="height:13px; padding:0cm 7px; text-align:center; width:124px"><span><span style="font-family:arial,helvetica,sans-serif"><span style="font-size:8pt"><span style="color:black">59,312.02</span></span></span></span></td>
+          <td style="height:13px; padding:0cm 7px; text-align:center; width:70px"><span><span style="font-family:arial,helvetica,sans-serif"><span style="font-size:8pt"><span style="color:black">GBP</span></span></span></span></td>
+          <td style="height:13px; padding:0cm 7px; text-align:center; width:112px"><span><span style="font-family:arial,helvetica,sans-serif"><span style="font-size:8pt"><span style="color:black">0</span></span></span></span></td>
+          <td style="height:13px; padding:0cm 7px; text-align:center; width:112px"><span><span style="font-family:arial,helvetica,sans-serif"><span style="font-size:8pt"><span style="color:black">586,051.79</span></span></span></span></td>
+          <td style="height:13px; padding:0cm 7px; text-align:center; width:89px"><span><span style="font-family:arial,helvetica,sans-serif"><span style="font-size:8pt"><span style="color:black">9.8808</span></span></span></span></td>
+          <td style="height:13px; padding:0cm 7px 0cm 7px; width:128px"></td>
+        </tr>
+        <tr>
+          <td style="height:70px; padding:0cm 7px 0cm 7px; width:128px"><span><span style="font-family:arial,helvetica,sans-serif"><strong><span style="font-size:8pt"><span style="color:black">Janus Henderson US Short Duration High Yield Active Core UCITS ETF GBP Hedged Dist</span></span></strong></span></span></td>
+          <td style="height:70px; padding:0cm 7px 0cm 7px; width:82px"><span><span style="font-family:arial,helvetica,sans-serif"><strong><span style="font-size:8pt"><span style="color:black">Valuation Date</span></span></strong></span></span></td>
+          <td style="height:70px; padding:0cm 7px; text-align:center; width:100px"><span><span style="font-family:arial,helvetica,sans-serif"><strong><span style="font-size:8pt"><span style="color:black">ISIN Code</span></span></strong></span></span></td>
+          <td style="height:70px; padding:0cm 7px; text-align:center; width:124px"><span><span style="font-family:arial,helvetica,sans-serif"><strong><span style="font-size:8pt"><span style="color:black">Shares in Issue</span></span></strong></span></span></td>
+          <td style="height:70px; padding:0cm 7px; text-align:center; width:70px"><span><span style="font-family:arial,helvetica,sans-serif"><strong><span style="font-size:8pt"><span style="color:black">Currency</span></span></strong></span></span></td>
+          <td style="height:70px; padding:0cm 7px 0cm 7px; width:112px"><span><span style="font-family:arial,helvetica,sans-serif"><strong><span style="font-size:8pt"><span style="color:black">Share Redeemed since Previous Valuation</span></span></strong></span></span></td>
+          <td style="height:70px; padding:0cm 7px; text-align:center; width:112px"><span><span style="font-family:arial,helvetica,sans-serif"><strong><span style="font-size:8pt"><span style="color:black">NET Asset Value</span></span></strong></span></span></td>
+          <td style="height:70px; padding:0cm 7px 0cm 7px; width:89px"><span><span style="font-family:arial,helvetica,sans-serif"><strong><span style="font-size:8pt"><span style="color:black">NAV per Share</span></span></strong></span></span></td>
+          <td style="height:70px; padding:0cm 7px 0cm 7px; width:128px"><span><span style="font-family:arial,helvetica,sans-serif"><strong><span style="font-size:8pt"><span style="color:black"> Ex Dividend Date</span></span></strong></span></span></td>
+        </tr>
+        <tr>
+          <td style="height:13px; padding:0cm 7px 0cm 7px; width:128px"></td>
+          <td style="height:13px; padding:0cm 7px; text-align:center; width:82px"><span><span style="font-family:arial,helvetica,sans-serif"><span style="font-size:8pt"><span style="color:black">26.11.26</span></span></span></span></td>
+          <td style="height:13px; padding:0cm 7px; text-align:center; width:100px"><span><span style="font-family:arial,helvetica,sans-serif"><span style="font-size:8pt"><span style="color:black">IE000BZ8SDZ2</span></span></span></span></td>
+          <td style="height:13px; padding:0cm 7px; text-align:center; width:124px"><span><span style="font-family:arial,helvetica,sans-serif"><span style="font-size:8pt"><span style="color:black">167,486.71</span></span></span></span></td>
+          <td style="height:13px; padding:0cm 7px; text-align:center; width:70px"><span><span style="font-family:arial,helvetica,sans-serif"><span style="font-size:8pt"><span style="color:black">GBP</span></span></span></span></td>
+          <td style="height:13px; padding:0cm 7px; text-align:center; width:112px"><span><span style="font-family:arial,helvetica,sans-serif"><span style="font-size:8pt"><span style="color:black">0</span></span></span></span></td>
+          <td style="height:13px; padding:0cm 7px; text-align:center; width:112px"><span><span style="font-family:arial,helvetica,sans-serif"><span style="font-size:8pt"><span style="color:black">1,670,128.64</span></span></span></span></td>
+          <td style="height:13px; padding:0cm 7px; text-align:center; width:89px"><span><span style="font-family:arial,helvetica,sans-serif"><span style="font-size:8pt"><span style="color:black">9.9717</span></span></span></span></td>
+          <td style="height:13px; padding:0cm 7px 0cm 7px; width:128px"></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  <br />
+  <hr size="1" />
+  <hr size="1" />
+</div><img alt="" src="https://rt.prnewswire.com/rt.gif?NewsItemId=0049&amp;Transmission_Id=202611270704PR_NEWS_UKDISCLO_0049&amp;DateId=20261127" style="border:0px; width:1px; height:1px;" /></body>
+          </html>
+        </DataContent>
+      </ContentItem>
+    </NewsComponent>
+  </NewsItem>
+</NewsML>

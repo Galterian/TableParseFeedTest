@@ -1,0 +1,254 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<newsMessage xmlns="http://iptc.org/std/nar/2006-10-01/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <header>
+    <sent>2026-11-27T10:10:22.735Z</sent>
+    <catalogRef href="http://www.iptc.org/std/catalog/catalog.IPTC-G2-Standards_34.xml"/>
+    <sender>Fitch Ratings</sender>
+    <transmitId>tag:fitchratings.com::20262710:10367764:PR-PKG</transmitId>
+    <priority>1</priority>
+    <destination>DOWJONES_NML</destination>
+    <timestamp role="transmitted">2026-11-27T10:10:22.734Z</timestamp>
+    <signal qcode="nmsig:atomic"/>
+  </header>
+  <itemSet>
+    <packageItem standard="NewsML-G2" standardVersion="2.28" conformance="power" guid="urn:newsml:fitchratings.com:20262710:PR_10367764" version="1">
+      <catalogRef href="http://www.iptc.org/std/catalog/catalog.IPTC-G2-Standards_34.xml"/>
+      <itemMeta>
+        <itemClass qcode="ninat:text"/>
+        <provider uri="https://www.fitchratings.com/site/about/"/>
+        <versionCreated>2026-11-27T10:10:22.734Z</versionCreated>
+        <pubStatus qcode="stat:usable"/>
+        <signal qcode="sig:update"/>
+      </itemMeta>
+      <contentMeta>
+        <contentCreated>2026-11-27T10:10:10.744Z</contentCreated>
+        <creator>
+          <name>Artem Beketov</name>
+        </creator>
+        <located>
+          <name>Dubai</name>
+        </located>
+        <headline>Fitch Affirms SQB Insurance's IFS Rating at 'BB'; Outlook Stable</headline>
+        <infoSource uri="http://www.fitchratings.com"/>
+      </contentMeta>
+      <groupSet root="G1">
+        <group id="G1" role="group:main">
+          <itemRef residref="urn:newsml:fitchratings.com:20262710:PR_10367764_Text" contenttype="application/vnd.iptc.g2.newsitem+xml" size="2345">
+            <itemClass qcode="ninat:text"/>
+            <provider uri="https://www.fitchratings.com/site/about/"/>
+            <pubStatus qcode="stat:usable"/>
+            <title>Fitch Affirms SQB Insurance's IFS Rating at 'BB'; Outlook Stable</title>
+            <description role="drol:summary"> 
+
+
+Fitch Ratings-Dubai-27 November 2026: Fitch Ratings has affirmed Uzbekistan-based SQB Insurance IC JSC's Insurer Financial Strength (IFS) Rating and Long-Term Issuer Default Rating (IDR) at 'BB'. The Outlooks are Stable.The ratings benefit from 100% ownership ...</description>
+          </itemRef>
+        </group>
+      </groupSet>
+    </packageItem>
+    <newsItem guid="urn:newsml:fitchratings.com:20262710:PR_10367764_Text" version="1" standard="NewsML-G2" standardVersion="2.28" conformance="power" xml:lang="en-US">
+      <catalogRef href="http://www.iptc.org/std/catalog/catalog.IPTC-G2-Standards_34.xml"/>
+      <rightsInfo>
+        <copyrightHolder uri="regulatory">
+          <name>Fitch Ratings</name>
+        </copyrightHolder>
+        <copyrightNotice>Copyright 2019 Fitch Ratings</copyrightNotice>
+      </rightsInfo>
+      <itemMeta>
+        <itemClass qcode="ninat:text"/>
+        <provider uri="about/"/>
+        <versionCreated>2026-11-27T10:10:22.734Z</versionCreated>
+        <pubStatus qcode="stat:usable"/>
+        <signal qcode="sig:update"/>
+        <link rel="irel:seeAlso" href="https://www.fitchratings.com/site/pr/10367764"/>
+      </itemMeta>
+      <contentMeta>
+        <contentCreated>2026-11-27T10:10:10.744Z</contentCreated>
+        <creator>
+          <name>Artem Beketov</name>
+        </creator>
+        <located>
+          <name>Dubai</name>
+        </located>
+        <infoSource uri="http://www.fitchratings.com"/>
+        <headline>Fitch Affirms SQB Insurance's IFS Rating at 'BB'; Outlook Stable</headline>
+      </contentMeta>
+      <contentSet>
+        <inlineXML contentType="application/nitf+xml">
+          <nitf xmlns="http://iptc.org/std/NITF/2006-10-18/">
+            <languageCode>EN</languageCode>
+            <body> 
+
+
+Fitch Ratings-Dubai-27 November 2026: <p>Fitch Ratings has affirmed Uzbekistan-based SQB Insurance IC JSC's Insurer Financial Strength (IFS) Rating and Long-Term Issuer Default Rating (IDR) at 'BB'. The Outlooks are Stable.</p><p>The ratings benefit from 100% ownership by state-owned Uzbek Industrial and Construction Bank Joint-Stock Commercial Bank (UICB; Long-Term IDRs: BB/Stable).</p><p>We have also revised SQB Insurance's standalone credit quality to 'b+' from 'b', following the upward revision of the industry profile and operating environment range for Uzbek insurers. The revision reflects an improved sovereign and macroeconomic environment, increased resilience of the domestic banking sector, where insurers hold most of their investments, and improvements in regulatory oversight and sector transparency. We believe these factors have reduced investment risk and improved the risk-absorption capacity of capital at SQB Insurance.</p>
+Key Rating Drivers
+<p><b>Support Drives Ratings: </b>SQB Insurance's ratings are aligned with UICB's Long-Term IDRs, reflecting the importance of SQB Insurance to the parent, the strong integration of its operations within the group and high reputation risk for UICB in case of the subsidiary's default given common branding. The ratings also reflect the low cost of potential support, given the subsidiary's small size (equal to 0.5% of the group's consolidated assets at end-2025). This underpins Fitch's expectation that UICB will continue to develop the insurance business and provide support to SQB Insurance, leading to a two-notch uplift to SQB Insurance's standalone credit quality.</p><p><b>Limited Scale, Integration Within Group: </b>We assess SQB Insurance's company profile as moderate, because access to the parent bank's large client base is counter-balanced by the insurer's small operating scale (9M26: 2% of sector gross written premiums, GWP). Concentrated exposure to financial risk insurance drives generates most claims incurred, while the risks are only partly mitigated by collateralization of the insured loans and reinsurance with local companies. The company's other business lines are diversified across voluntary insurance segments, while less profitable compulsory insurance is limited. Inward reinsurance is capped below 25% of GWP.</p><p><b>Improved Capital Position:</b> SQB Insurance's capital position, as assessed by Fitch's Prism Global model, improved to 'Adequate' at end-2025 (end-2024: Weak). This is due to lower investment risk charges, driven by the strengthened operating environment, as well as the company's robust internal capital generation. The company's regulatory solvency margin is also adequate (end-9M26: 154%; end-2025: 138%).</p><p><b>Strong Investment-Driven Performance: </b>SQB Insurance's return on equity (ROE) has been consistently strong (2025: 22%; 2024: 26%). The company's robust performance is driven by strong investment results from high-yielding local-currency deposits. This income has historically offset poor underwriting results, reflected in a combined ratio of 129% in 2025 (2024: 130%), as high acquisition and operating expenses consumed 84% of earned premiums in 2025 (2024: 85%).</p><p><b>Lower Investment Risks:</b> We believe investment and asset risks have reduced due to Uzbekistan's stronger sovereign rating (BB/Positive), alongside our improved assessment of the domestic banking sector. The company's investment portfolio consists of liquid assets held with local banks rated in the 'BB' and 'B' categories.</p><p><b>Reasonable Reinsurance Panel: </b>The company's retention ratio in terms of net written premiums/GWP is stable (9M26: 61%; 2025: 62%; 2024: 64%). Property risks are ceded on a facultative basis, while the company maintains treaty agreements with local reinsurers for financial risk cover. At end-9M26, 67% of ceded liabilities were placed with high-rated, mainly UK-based, reinsurers (2025: 80%). SQB Insurance is exposed to catastrophe risk, in line with local peers, but it lacks special catastrophe coverage.</p>
+RATING SENSITIVITIES
+Factors that Could, Individually or Collectively, Lead to Negative Rating Action/Downgrade
+<p>-- A downgrade of UICB's Long-Term IDRs</p><p>-- A reduction in UICB's propensity to support SQB Insurance</p>
+Factors that Could, Individually or Collectively, Lead to Positive Rating Action/Upgrade
+<p>-- An upgrade of UICB's Long-Term IDRs</p>
+REFERENCES FOR SUBSTANTIALLY MATERIAL SOURCE CITED AS KEY DRIVER OF RATING
+The principal sources of information used in the analysis are described in the Applicable Criteria.
+Public Ratings with Credit Linkage to other ratings
+<p>SQB Insurance's ratings reflect credit linkage to UICB.</p>
+ESG Considerations
+<p>The highest level of ESG credit relevance is a score of '3', unless otherwise disclosed in this section. A score of '3' means ESG issues are credit neutral or have only a minimal credit impact on the entity, either due to their nature or the way in which they are being managed by the entity. Fitch's ESG Relevance Scores are not inputs in the rating process; they are an observation on the relevance and materiality of ESG factors in the rating decision. For more information on Fitch's ESG Relevance Scores, visit <a href="https://www.fitchratings.com/environmental-social-and-governance-considerations">https://www.fitchratings.com/environmental-social-and-governance-considerations</a>.</p>
+
+<br/>SQB Insurance IC JSC; Long Term Issuer Default Rating; Affirmed; BB; Rating Outlook Stable<br/>; Long Term Insurer Financial Strength; Affirmed; BB; Rating Outlook Stable<br/><br/>Contacts: <br/>Primary Rating Analyst<br/>Artem Beketov, <br/>Director<br/>+971 4 424 1233<br/>artem.beketov@fitchratings.com<br/>Fitch Ratings Ltd<br/>Dubai Branch Maze Tower, 18th Floor Sheikh Zayed Road,  P.O. Box 215584,<br/>Dubai       <br/><br/>Secondary Rating Analyst<br/>Inal Kishmariya, PhD<br/>Director<br/>+44 20 3530 1144<br/>inal.kishmariya@fitchratings.com<br/><br/>Committee Chairperson<br/>Robert Mazzuoli, CFA<br/>Director<br/>+49 69 768076 167<br/>robert.mazzuoli@fitchratings.com<br/> <br/>MEDIA RELATIONS: Athos Larkou, London, Tel: +44 20 3530 1549, Email: athos.larkou@thefitchgroup.com<br/><br/>Additional information is available on www.fitchratings.com<br/><br/><b>APPLICABLE CRITERIA</b> <br/><a href="https://www.fitchratings.com/site/re/10330019">Insurance Rating Criteria (pub. 29 May 2026) (including rating assumption sensitivity)</a><br/><a href="https://www.fitchratings.com/site/re/10343759">Bank Rating Criteria (pub. 08 May 2026) (including rating assumption sensitivity)</a><br/><br/><b>Applicable Model</b><br/>Numbers in parentheses accompanying applicable model(s) contain hyperlinks to criteria providing description of model(s).<br/>Prism Global (ex-U.S.) Model, v1.8.2 (<a href="https://www.fitchratings.com/site/re/1070022">1</a>)<br/><br/><b>ADDITIONAL DISCLOSURES</b><br/><a href="https://www.fitchratings.com/site/dodd-frank-disclosure/10367764">Dodd-Frank Rating Information Disclosure Form</a><br/><a href="https://www.fitchratings.com/site/pr/10367764#solicitation-status">Solicitation Status</a><br/><a href="https://www.fitchratings.com/site/pr/10367764#unsolicited-credit-ratings-disclosures">Additional Disclosures For Unsolicited Credit Ratings</a><br/><a href="https://www.fitchratings.com/site/pr/10367764#endorsement-status">Endorsement Status</a><br/><a href="https://www.fitchratings.com/site/pr/10367764#endorsement-policy">Endorsement Policy</a><br/><br/>ALL FITCH CREDIT RATINGS ARE SUBJECT TO CERTAIN LIMITATIONS AND DISCLAIMERS. PLEASE READ THESE LIMITATIONS AND DISCLAIMERS BY FOLLOWING THIS LINK: <a href="HTTPS://WWW.FITCHRATINGS.COM/UNDERSTANDINGCREDITRATINGS">HTTPS://WWW.FITCHRATINGS.COM/UNDERSTANDINGCREDITRATINGS</a>. IN ADDITION, THE FOLLOWING <a href="https://www.fitchratings.com/rating-definitions-document">HTTPS://WWW.FITCHRATINGS.COM/RATING-DEFINITIONS-DOCUMENT</a> DETAILS FITCH'S RATING DEFINITIONS FOR EACH RATING SCALE AND RATING CATEGORIES, INCLUDING DEFINITIONS RELATING TO DEFAULT. PUBLISHED RATINGS, CRITERIA, AND METHODOLOGIES ARE AVAILABLE FROM THIS SITE AT ALL TIMES. FITCH'S CODE OF CONDUCT, CONFIDENTIALITY, CONFLICTS OF INTEREST, AFFILIATE FIREWALL, COMPLIANCE, AND OTHER RELEVANT POLICIES AND PROCEDURES ARE ALSO AVAILABLE FROM THE CODE OF CONDUCT SECTION OF THIS SITE. DIRECTORS AND SHAREHOLDERS RELEVANT INTERESTS ARE AVAILABLE AT <a href="https://www.fitchratings.com/site/regulatory">HTTPS://WWW.FITCHRATINGS.COM/SITE/REGULATORY</a>. FITCH MAY HAVE PROVIDED ANOTHER PERMISSIBLE SERVICE OR ANCILLARY SERVICE TO THE RATED ENTITY OR ITS RELATED THIRD PARTIES. DETAILS OF PERMISSIBLE SERVICE(S) FOR WHICH THE LEAD ANALYST IS BASED IN AN ESMA- OR FCA-REGISTERED FITCH RATINGS COMPANY (OR BRANCH OF SUCH A COMPANY) OR ANCILLARY SERVICE(S) CAN BE FOUND ON THE ENTITY SUMMARY PAGE FOR THIS ISSUER ON THE FITCH RATINGS WEBSITE.<br/><br/>Copyright &amp;#169; 2022 by Fitch Ratings, Inc., Fitch Ratings Ltd. and its subsidiaries. 33 Whitehall Street, NY, NY 10004. Telephone: 1-800-753-4824, (212) 908-0500. Fax: (212) 480-4435. Reproduction or retransmission in whole or in part is prohibited except by permission. All rights reserved. In issuing and maintaining its ratings and in making other reports (including forecast information), Fitch relies on factual information it receives from issuers and underwriters and from other sources Fitch believes to be credible. Fitch conducts a reasonable investigation of the factual information relied upon by it in accordance with its ratings methodology, and obtains reasonable verification of that information from independent sources, to the extent such sources are available for a given security or in a given jurisdiction. The manner of Fitch’s factual investigation and the scope of the third-party verification it obtains will vary depending on the nature of the rated security and its issuer, the requirements and practices in the jurisdiction in which the rated security is offered and sold and/or the issuer is located, the availability and nature of relevant public information, access to the management of the issuer and its advisers, the availability of pre-existing third-party verifications such as audit reports, agreed-upon procedures letters, appraisals, actuarial reports, engineering reports, legal opinions and other reports provided by third parties, the availability of independent and competent third- party verification sources with respect to the particular security or in the particular jurisdiction of the issuer, and a variety of other factors. Users of Fitch’s ratings and reports should understand that neither an enhanced factual investigation nor any third-party verification can ensure that all of the information Fitch relies on in connection with a rating or a report will be accurate and complete. Ultimately, the issuer and its advisers are responsible for the accuracy of the information they provide to Fitch and to the market in offering documents and other reports. In issuing its ratings and its reports, Fitch must rely on the work of experts, including independent auditors with respect to financial statements and attorneys with respect to legal and tax matters. Further, ratings and forecasts of financial and other information are inherently forward-looking and embody assumptions and predictions about future events that by their nature cannot be verified as facts. As a result, despite any verification of current facts, ratings and forecasts can be affected by future events or conditions that were not anticipated at the time a rating or forecast was issued or affirmed. <br/>The information in this report is provided “as is” without any representation or warranty of any kind, and Fitch does not represent or warrant that the report or any of its contents will meet any of the requirements of a recipient of the report. A Fitch rating is an opinion as to the creditworthiness of a security. This opinion and reports made by Fitch are based on established criteria and methodologies that Fitch is continuously evaluating and updating. Therefore, ratings and reports are the collective work product of Fitch and no individual, or group of individuals, is solely responsible for a rating or   a report. The rating does not address the risk of loss due to risks other than credit risk, unless such risk is specifically mentioned. Fitch is not engaged in the offer or sale of any security. All Fitch reports have shared authorship. Individuals identified in a Fitch report were involved in, but are not solely responsible for, the opinions stated therein. The individuals are named for contact purposes only. A report providing a Fitch rating is neither a prospectus nor a substitute for the information assembled, verified and presented to investors by the issuer and its agents in connection with the sale of the securities. Ratings may be changed or withdrawn at any time for any reason in the sole discretion of Fitch. Fitch does not provide investment advice of any sort. Ratings are not a recommendation to buy, sell, or hold any security. Ratings do not comment on the adequacy of market price, the suitability of any security for a particular investor, or the tax-exempt nature or taxability of payments made in respect to any security. Fitch receives fees from issuers, insurers, guarantors, other obligors, and underwriters for rating securities. Such fees generally vary from US$1,000 to US$750,000 (or the applicable currency equivalent) per issue. In certain cases, Fitch will rate all or a number of issues issued by a particular issuer, or insured or guaranteed by a particular insurer or guarantor, for a single annual fee. Such fees are expected to vary from US$10,000 to US$1,500,000 (or the applicable currency equivalent). The assignment, publication, or dissemination of a rating by Fitch shall not constitute a consent by Fitch to use its name as an expert in connection with any registration statement filed under the United States securities laws, the Financial Services and Markets Act of 2000 of the United Kingdom, or the securities laws of any particular jurisdiction. Due to the relative efficiency of electronic publishing and distribution, Fitch research may be available to electronic subscribers up to three days earlier than to print subscribers. <br/>For Australia, New Zealand, Taiwan and South Korea only: Fitch Australia Pty Ltd holds an Australian financial services license (AFS license no. 337123) which authorizes it to provide credit ratings to wholesale clients only. Credit ratings information published by Fitch is not intended to be used by persons who are retail clients within the meaning of the Corporations Act 2001<br/>Fitch Ratings, Inc. is registered with the U.S. Securities and Exchange Commission as a Nationally Recognized Statistical Rating Organization (the “NRSRO”). While certain of the NRSRO’s credit rating subsidiaries are listed on Item 3 of Form NRSRO and as such are authorized to issue credit ratings on behalf of the NRSRO (see <a href="https://www.fitchratings.com/site/regulatory">https://www.fitchratings.com/site/regulatory</a>), other credit rating subsidiaries are not listed on Form NRSRO (the “non-NRSROs”) and therefore credit ratings issued by those subsidiaries are not issued on behalf of the NRSRO. However, non-NRSRO personnel may participate in determining credit ratings issued by or on behalf of the NRSRO.</body>
+            <disclosure>Additional information is available on www.fitchratings.com</disclosure>
+            <title>Fitch Affirms SQB Insurance's IFS Rating at 'BB'; Outlook Stable</title>
+            <additionalDisclosures>
+              <ridfFormUrl>https://www.fitchratings.com/site/dodd-frank-disclosure/10367764</ridfFormUrl>
+              <solicitationStatus>https://www.fitchratings.com/site/pr/10367764#solicitation-status</solicitationStatus>
+              <unsolicitedCreditRatings>https://www.fitchratings.com/site/pr/10367764#unsolicited-credit-ratings-disclosures</unsolicitedCreditRatings>
+              <endorsementStatus>https://www.fitchratings.com/site/pr/10367764#endorsement-status</endorsementStatus>
+              <endorsementPolicy>https://www.fitchratings.com/site/pr/10367764#endorsement-policy</endorsementPolicy>
+            </additionalDisclosures>
+            <disclaimer>ALL FITCH CREDIT RATINGS ARE SUBJECT TO CERTAIN LIMITATIONS AND DISCLAIMERS. PLEASE READ THESE LIMITATIONS AND DISCLAIMERS BY FOLLOWING THIS LINK: <a href="HTTPS://WWW.FITCHRATINGS.COM/UNDERSTANDINGCREDITRATINGS">HTTPS://WWW.FITCHRATINGS.COM/UNDERSTANDINGCREDITRATINGS</a>. IN ADDITION, THE FOLLOWING <a href="https://www.fitchratings.com/rating-definitions-document">HTTPS://WWW.FITCHRATINGS.COM/RATING-DEFINITIONS-DOCUMENT</a> DETAILS FITCH'S RATING DEFINITIONS FOR EACH RATING SCALE AND RATING CATEGORIES, INCLUDING DEFINITIONS RELATING TO DEFAULT. PUBLISHED RATINGS, CRITERIA, AND METHODOLOGIES ARE AVAILABLE FROM THIS SITE AT ALL TIMES. FITCH'S CODE OF CONDUCT, CONFIDENTIALITY, CONFLICTS OF INTEREST, AFFILIATE FIREWALL, COMPLIANCE, AND OTHER RELEVANT POLICIES AND PROCEDURES ARE ALSO AVAILABLE FROM THE CODE OF CONDUCT SECTION OF THIS SITE. DIRECTORS AND SHAREHOLDERS RELEVANT INTERESTS ARE AVAILABLE AT <a href="https://www.fitchratings.com/site/regulatory">HTTPS://WWW.FITCHRATINGS.COM/SITE/REGULATORY</a>. FITCH MAY HAVE PROVIDED ANOTHER PERMISSIBLE SERVICE OR ANCILLARY SERVICE TO THE RATED ENTITY OR ITS RELATED THIRD PARTIES. DETAILS OF PERMISSIBLE SERVICE(S) FOR WHICH THE LEAD ANALYST IS BASED IN AN ESMA- OR FCA-REGISTERED FITCH RATINGS COMPANY (OR BRANCH OF SUCH A COMPANY) OR ANCILLARY SERVICE(S) CAN BE FOUND ON THE ENTITY SUMMARY PAGE FOR THIS ISSUER ON THE FITCH RATINGS WEBSITE.</disclaimer>
+            <copyRight>Copyright &amp;#169; 2022 by Fitch Ratings, Inc., Fitch Ratings Ltd. and its subsidiaries. 33 Whitehall Street, NY, NY 10004. Telephone: 1-800-753-4824, (212) 908-0500. Fax: (212) 480-4435. Reproduction or retransmission in whole or in part is prohibited except by permission. All rights reserved. In issuing and maintaining its ratings and in making other reports (including forecast information), Fitch relies on factual information it receives from issuers and underwriters and from other sources Fitch believes to be credible. Fitch conducts a reasonable investigation of the factual information relied upon by it in accordance with its ratings methodology, and obtains reasonable verification of that information from independent sources, to the extent such sources are available for a given security or in a given jurisdiction. The manner of Fitch’s factual investigation and the scope of the third-party verification it obtains will vary depending on the nature of the rated security and its issuer, the requirements and practices in the jurisdiction in which the rated security is offered and sold and/or the issuer is located, the availability and nature of relevant public information, access to the management of the issuer and its advisers, the availability of pre-existing third-party verifications such as audit reports, agreed-upon procedures letters, appraisals, actuarial reports, engineering reports, legal opinions and other reports provided by third parties, the availability of independent and competent third- party verification sources with respect to the particular security or in the particular jurisdiction of the issuer, and a variety of other factors. Users of Fitch’s ratings and reports should understand that neither an enhanced factual investigation nor any third-party verification can ensure that all of the information Fitch relies on in connection with a rating or a report will be accurate and complete. Ultimately, the issuer and its advisers are responsible for the accuracy of the information they provide to Fitch and to the market in offering documents and other reports. In issuing its ratings and its reports, Fitch must rely on the work of experts, including independent auditors with respect to financial statements and attorneys with respect to legal and tax matters. Further, ratings and forecasts of financial and other information are inherently forward-looking and embody assumptions and predictions about future events that by their nature cannot be verified as facts. As a result, despite any verification of current facts, ratings and forecasts can be affected by future events or conditions that were not anticipated at the time a rating or forecast was issued or affirmed. <br/>The information in this report is provided “as is” without any representation or warranty of any kind, and Fitch does not represent or warrant that the report or any of its contents will meet any of the requirements of a recipient of the report. A Fitch rating is an opinion as to the creditworthiness of a security. This opinion and reports made by Fitch are based on established criteria and methodologies that Fitch is continuously evaluating and updating. Therefore, ratings and reports are the collective work product of Fitch and no individual, or group of individuals, is solely responsible for a rating or   a report. The rating does not address the risk of loss due to risks other than credit risk, unless such risk is specifically mentioned. Fitch is not engaged in the offer or sale of any security. All Fitch reports have shared authorship. Individuals identified in a Fitch report were involved in, but are not solely responsible for, the opinions stated therein. The individuals are named for contact purposes only. A report providing a Fitch rating is neither a prospectus nor a substitute for the information assembled, verified and presented to investors by the issuer and its agents in connection with the sale of the securities. Ratings may be changed or withdrawn at any time for any reason in the sole discretion of Fitch. Fitch does not provide investment advice of any sort. Ratings are not a recommendation to buy, sell, or hold any security. Ratings do not comment on the adequacy of market price, the suitability of any security for a particular investor, or the tax-exempt nature or taxability of payments made in respect to any security. Fitch receives fees from issuers, insurers, guarantors, other obligors, and underwriters for rating securities. Such fees generally vary from US$1,000 to US$750,000 (or the applicable currency equivalent) per issue. In certain cases, Fitch will rate all or a number of issues issued by a particular issuer, or insured or guaranteed by a particular insurer or guarantor, for a single annual fee. Such fees are expected to vary from US$10,000 to US$1,500,000 (or the applicable currency equivalent). The assignment, publication, or dissemination of a rating by Fitch shall not constitute a consent by Fitch to use its name as an expert in connection with any registration statement filed under the United States securities laws, the Financial Services and Markets Act of 2000 of the United Kingdom, or the securities laws of any particular jurisdiction. Due to the relative efficiency of electronic publishing and distribution, Fitch research may be available to electronic subscribers up to three days earlier than to print subscribers. <br/>For Australia, New Zealand, Taiwan and South Korea only: Fitch Australia Pty Ltd holds an Australian financial services license (AFS license no. 337123) which authorizes it to provide credit ratings to wholesale clients only. Credit ratings information published by Fitch is not intended to be used by persons who are retail clients within the meaning of the Corporations Act 2001<br/>Fitch Ratings, Inc. is registered with the U.S. Securities and Exchange Commission as a Nationally Recognized Statistical Rating Organization (the “NRSRO”). While certain of the NRSRO’s credit rating subsidiaries are listed on Item 3 of Form NRSRO and as such are authorized to issue credit ratings on behalf of the NRSRO (see <a href="https://www.fitchratings.com/site/regulatory">https://www.fitchratings.com/site/regulatory</a>), other credit rating subsidiaries are not listed on Form NRSRO (the “non-NRSROs”) and therefore credit ratings issued by those subsidiaries are not issued on behalf of the NRSRO. However, non-NRSRO personnel may participate in determining credit ratings issued by or on behalf of the NRSRO.</copyRight>
+            <ratingList>
+              <rating>
+                <issuer>SQB Insurance IC JSC</issuer>
+                <ratingType>Long Term Issuer Default Rating</ratingType>
+                <ratingAction>Affirmed</ratingAction>
+                <ratingOutlook>Rating Outlook Stable</ratingOutlook>
+              </rating>
+              <rating>
+                <issuer></issuer>
+                <ratingType>Long Term Insurer Financial Strength</ratingType>
+                <ratingAction>Affirmed</ratingAction>
+                <ratingOutlook>Rating Outlook Stable</ratingOutlook>
+                <ratingEffectiveDate>2026-11-27T00:00:59.000Z</ratingEffectiveDate>
+              </rating>
+            </ratingList>
+            <marketSectorList>
+              <marketSector>
+                <attributeList>
+                  <attribute>
+                    <attributeName>marketSectorName</attributeName>
+                    <attributeValue>Corporate Finance</attributeValue>
+                  </attribute>
+                </attributeList>
+              </marketSector>
+            </marketSectorList>
+            <issuerList>
+              <issuer>
+                <attributeList>
+                  <attribute>
+                    <attributeName>IssuerName</attributeName>
+                    <attributeValue>SQB Insurance IC JSC</attributeValue>
+                  </attribute>
+                </attributeList>
+              </issuer>
+            </issuerList>
+            <countryList>
+              <country>
+                <attributeList>
+                  <attribute>
+                    <attributeName>countryName</attributeName>
+                    <attributeValue>Uzbekistan</attributeValue>
+                  </attribute>
+                  <attribute>
+                    <attributeName>countryCode</attributeName>
+                    <attributeValue>UZB</attributeValue>
+                  </attribute>
+                </attributeList>
+              </country>
+            </countryList>
+            <regionList>
+              <region>
+                <attributeList>
+                  <attribute>
+                    <attributeName>regionName</attributeName>
+                    <attributeValue>Asia</attributeValue>
+                  </attribute>
+                </attributeList>
+              </region>
+            </regionList>
+            <applicableCriteria>
+              <criteriaReport>
+                <attributeList>
+                  <attribute>
+                    <attributeName>criteriaReportTitle</attributeName>
+                    <attributeValue>Insurance Rating Criteria(pub. 29 May 2026)</attributeValue>
+                  </attribute>
+                  <attribute>
+                    <attributeName>criteriaReportURL</attributeName>
+                    <attributeValue>https://www.fitchratings.com/site/re/10330019</attributeValue>
+                  </attribute>
+                </attributeList>
+              </criteriaReport>
+              <criteriaReport>
+                <attributeList>
+                  <attribute>
+                    <attributeName>criteriaReportTitle</attributeName>
+                    <attributeValue>Bank Rating Criteria(pub. 08 May 2026)</attributeValue>
+                  </attribute>
+                  <attribute>
+                    <attributeName>criteriaReportURL</attributeName>
+                    <attributeValue>https://www.fitchratings.com/site/re/10343759</attributeValue>
+                  </attribute>
+                </attributeList>
+              </criteriaReport>
+            </applicableCriteria>
+            <applicableModel>
+              <model>
+                <attributeList>
+                  <attribute>
+                    <attributeName>modelName</attributeName>
+                    <attributeValue>Prism Global (ex-U.S.) Model</attributeValue>
+                  </attribute>
+                  <attribute>
+                    <attributeName>modelVersion</attributeName>
+                    <attributeValue>1.8.2</attributeValue>
+                  </attribute>
+                  <modelReportList>
+                    <modelReport>
+                      <modelAttributeList>
+                        <modelAttribute>
+                          <attributeName>modelReportTitle</attributeName>
+                          <attributeValue>Insurance Rating Criteria</attributeValue>
+                        </modelAttribute>
+                        <modelAttribute>
+                          <attributeName>modelReportURL</attributeName>
+                          <attributeValue>https://www.fitchratings.com/site/re/10330019</attributeValue>
+                        </modelAttribute>
+                      </modelAttributeList>
+                    </modelReport>
+                  </modelReportList>
+                </attributeList>
+              </model>
+            </applicableModel>
+            <mediaContactsList>
+              <mediaContact>
+                <attributeList>
+                  <attribute>
+                    <attributeName>firstName</attributeName>
+                    <attributeValue>Athos</attributeValue>
+                  </attribute>
+                  <attribute>
+                    <attributeName>lastName</attributeName>
+                    <attributeValue>Larkou</attributeValue>
+                  </attribute>
+                  <attribute>
+                    <attributeName>email</attributeName>
+                    <attributeValue>athos.larkou@thefitchgroup.com</attributeValue>
+                  </attribute>
+                  <attribute>
+                    <attributeName>phone</attributeName>
+                    <attributeValue>+44 20 3530 1549</attributeValue>
+                  </attribute>
+                  <attribute>
+                    <attributeName>location</attributeName>
+                    <attributeValue>London</attributeValue>
+                  </attribute>
+                </attributeList>
+              </mediaContact>
+            </mediaContactsList>
+          </nitf>
+        </inlineXML>
+      </contentSet>
+    </newsItem>
+  </itemSet>
+</newsMessage>

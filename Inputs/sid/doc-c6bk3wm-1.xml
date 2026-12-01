@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<isdmeldung>
+  <sidstory>
+    <id>http://doc.afp.com/C6BK3WM</id>
+    <status>usable</status>
+    <version>1</version>
+    <verein1>FSV Mainz 05</verein1>
+    <verein2></verein2>
+    <datetime>20260823171941</datetime>
+    <rubrik>
+      <value id='1'>Top News</value>
+      <value id='2'>Fußball</value>
+    </rubrik>
+    <sportart>Fußball</sportart>
+    <disziplin></disziplin>
+    <kategorie>DFB-Pokal</kategorie>
+    <headline>Schneller Tietz-Hattrick: Mainz ohne Probleme auf dem Dorf</headline>
+    <subteaser>Das Team von Trainer Urs Fischer nimmt die erste Hürde im DFB-Pokal mit Leichtigkeit.</subteaser>
+    <meldung>
+      <p>Ein Hattrick von Phillip Tietz in nur 13 Minuten hat dem FSV Mainz 05 zu einem entspannten Saisonauftakt verholfen. Dank seines treffsicheren Stürmers geriet das Erstrundenspiel des Fußball-Bundesligisten im DFB-Pokal beim Dorfklub VfB Krieschow mit 9:0 (5:0) zu einem Sonntagsspaziergang in der brandenburgischen Provinz.</p>
+      <p>Tietz sorgte mit seinen drei Toren (19./26./32.) schon früh für klare Verhältnisse im Duell mit dem Fünftligisten, in der zweiten Halbzeit legte 29-Jährige seinen vierten Treffer nach (57.). Nadiem Amiri (39./48.), Sheraldo Becker (43.), der eingewechselte Neuzugang Ransford Königsdörffer (73.) und William Böving (88.) erhöhten außerdem für die Gäste, die am Samstag (15.30 Uhr/Sky) daheim gegen Aufsteiger SC Paderborn in die Bundesliga starten.</p>
+      <p>Nach anfänglichen Schwierigkeiten und einer Chance des Außenseiters durch Martin Zurawsky (7.) ging der Favorit durch einen Kopfball von Tietz nach einer Flanke von Philipp Mwene in Führung. Sieben Minuten später erhöhte der Stürmer nach einer Hereingabe von Anthony Caci mit dem rechten Fuß. Wieder mit dem Kopf machte der 29-Jährige seinen Hattrick perfekt. Damit war die Partie entschieden, Mainz spielte aber seriös weiter.</p>
+      <p>Krieschow, 15 Kilometer entfernt von Cottbus, ist mit knapp 500 Einwohnern das kleinste Dorf in der Geschichte des DFB-Pokals. Der 1921 gegründete VfB, der in DDR-Zeiten BSG Traktor Krieschow hieß, spielt seit 2017 in der Südstaffel der Oberliga Nordost. Mit dem Sieg im brandenburgischen Pokalfinale gegen Energie Cottbus gelang dem Team des ehemaligen Zweitligaspielers Robert Koch erstmals der Sprung in die erste Hauptrunde.</p>
+      <p>FSV-Trainer Urs Fischer, der mit dem Ex-Nürnberger Fabio Gruber nur einen Neuzugang in der Startelf aufbot, sprach vor dem Anpfiff auf dem mit mobilen Tribünen auf 4000 Zuschauer aufgestockten VfB-Platz von den &quot;Reizen&quot; des DFB-Pokals. &quot;Die Kleinen ärgern die Großen&quot;, sagte er bei Sky, &quot;für Krieschow ist es ein Fest.&quot; Lange ärgern ließ sich sein Team aber nicht.</p>
+    </meldung>
+    <editor></editor>
+    <geschlecht>M</geschlecht>
+    <ort>Cottbus</ort>
+    <land>Deutschland</land>
+  </sidstory>
+  <timestamp>
+    <datum>2026-08-23</datum>
+    <zeit>17:19</zeit>
+  </timestamp>
+  <copyright>
+    <ctext>© 2026 Sport-Informations-Dienst, Köln</ctext>
+    <clink>https://www.sid.de</clink>
+    <cmail>info@sid.de</cmail>
+  </copyright>
+</isdmeldung>

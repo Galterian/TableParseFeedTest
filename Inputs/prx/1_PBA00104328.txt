@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="utf-8"?>
+<NewsML Version="1.2">
+  <Catalog Href="http://www.prnewswire.com/newsml/catalog.xml" />
+  <NewsEnvelope>
+    <TransmissionId>202611270400PR_NEWS_USPR_____LN06404</TransmissionId>
+    <SentFrom>
+      <Party FormalName="PR Newswire" />
+    </SentFrom>
+    <DateAndTime>20261127T040000-0500</DateAndTime>
+    <NewsProduct FormalName="Public" Scheme="Routing" />
+    <Priority FormalName="4" />
+  </NewsEnvelope>
+  <NewsItem xml:lang="en-US">
+    <Identification>
+      <NewsIdentifier>
+        <ProviderId>prnewswire.com</ProviderId>
+        <DateId>20261127</DateId>
+        <NewsItemId>LN06404</NewsItemId>
+        <RevisionId PreviousRevision="0" Update="N">1</RevisionId>
+        <PublicIdentifier>urn:newsml:prnewswire.com:20261127:LN06404:1</PublicIdentifier>
+      </NewsIdentifier>
+    </Identification>
+    <NewsManagement>
+      <NewsItemType FormalName="Press Release" />
+      <FirstCreated>20261127T040000-0500</FirstCreated>
+      <ThisRevisionCreated>20261127T040000-0500</ThisRevisionCreated>
+      <Status FormalName="Usable" />
+    </NewsManagement>
+    <NewsComponent Essential="yes" EquivalentsList="yes">
+      <Role FormalName="Main" />
+      <BasisForChoice>MimeType/@FormalName</BasisForChoice>
+      <NewsLines>
+        <HeadLine>BBVA Drives its International Growth by Modernizing its Banking Platform with Finastra Universal Banking</HeadLine>
+        <DateLine>MADRID, Nov. 27, 2026</DateLine>
+        <SlugLine>Finastra</SlugLine>
+      </NewsLines>
+      <AdministrativeMetadata>
+        <FileName>202611270400PR_NEWS_USPR_____LN06404.xml</FileName>
+        <Provider>
+          <Party FormalName="PR Newswire" />
+        </Provider>
+        <Creator>
+          <Party FormalName="Name">
+            <Property FormalName="Name" Value="Finastra" />
+          </Party>
+          <Contribution FormalName="Supplier" />
+        </Creator>
+        <Contributor>
+          <Party FormalName="Name">
+            <Property FormalName="Name" Value="PR" />
+          </Party>
+          <Contribution FormalName="Editor" />
+        </Contributor>
+        <Property FormalName="Source" Value="Finastra" />
+      </AdministrativeMetadata>
+      <DescriptiveMetadata>
+        <Language FormalName="en-US" />
+        <Genre FormalName="Press Release" />
+        <SubjectCode>
+          <Subject FormalName="FNT" Scheme="IndustryCode" />
+        </SubjectCode>
+        <SubjectCode>
+          <Subject FormalName="FIN" Scheme="IndustryCode" />
+        </SubjectCode>
+        <SubjectCode>
+          <Subject FormalName="CPR" Scheme="IndustryCode" />
+        </SubjectCode>
+        <SubjectCode>
+          <Subject FormalName="PDT" Scheme="SubjectCode" />
+        </SubjectCode>
+        <SubjectCode>
+          <Subject FormalName="CON" Scheme="SubjectCode" />
+        </SubjectCode>
+        <Property FormalName="CompanyName" Value="Finastra" />
+        <Property FormalName="GeographyCode" Value="Spain" />
+        <Property FormalName="Photo" Value="https://mmx.prnewswire.com/media/MS1384328/FINASTRA-Logo.jpg?id=OA3100946" />
+      </DescriptiveMetadata>
+      <ContentItem>
+        <MimeType FormalName="application/xhtml+xml" />
+        <DataContent>
+          <html xmlns:xn="http://www.xmlnews.org/ns/" xmlns="http://www.w3.org/1999/xhtml">
+            <head>
+              <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+              <title>BBVA Drives its International Growth by Modernizing its Banking Platform with Finastra Universal Banking</title>
+              <style type="text/css">
+/* Style Definitions */
+span.prnews_span
+{
+font-size:8pt;
+font-family:"Arial";
+color:black;
+}
+a.prnews_a
+{
+color:blue;
+}
+li.prnews_li
+{
+font-size:8pt;
+font-family:"Arial";
+color:black;
+}
+p.prnews_p
+{
+font-size:0.62em;
+font-family:"Arial";
+color:black;
+margin:0in;
+}
+
+</style>
+            </head>
+            <body><div class="xn-newslines"><h1 class="xn-hedline">BBVA Drives its International Growth by Modernizing its Banking Platform with Finastra Universal Banking</h1><p class="xn-distributor">PR Newswire</p><p class="xn-dateline">MADRID, Nov. 27, 2026</p></div><div class="xn-content">
+<p><b>The bank will implement Essence, Finastra Universal Banking's core banking solution, based on cloud technology and microservices, to accelerate the rollout of new products and strengthen its technological capabilities. </b></p><p><span class="legendSpanClass">MADRID</span>, <span class="legendSpanClass">Nov. 27, 2026</span> /PRNewswire/ -- The project will cover 13 international offices of BBVA Corporate &amp; Investment Banking (CIB) and is part of the area's investment in technology to support the growth of its businesses, particularly internationally. Essence will replace the central system that currently supports its banking operations.</p>
+    <div class="PRN_ImbeddedAssetReference" id="DivAssetPlaceHolder1">
+                <p>
+                    <img src="https://mmx.prnewswire.com/media/MS1384328/FINASTRA-Logo.jpg?id=OA3100946" title="Finastra" alt="Finastra" />
+                </p>
+    </div>
+<p>Developed by Finastra Universal Banking, the new platform combines banking functionalities with a modern cloud microservices architecture, in line with CIB's technology strategy. Its flexible and interoperable design will facilitate integration with the existing technology ecosystem and enable banking capabilities to evolve with greater agility.</p><p>For corporate and institutional clients, this upgrade will allow CIB to develop and offer more products and services in more markets, and to adapt its offering more quickly to the needs of each geography. Automation and the simplification of workflows will help reduce operational complexity, while system security and resilience will remain priorities.</p><p>"This initiative reflects how we view technology investment at CIB: as a way to build capabilities that evolve with the business and support our international activity over the long term," says Jaime Martín, Head of CIB Engineering. "Modernizing our international platform is not just a technology change. It is about strengthening the foundation from which we serve our clients."</p><p>"BBVA CIB has trusted Finastra for decades, and we are delighted to be working with them on this strategic modernization.  Combining BBVA CIB's deep expertise with the breadth and flexibility of Essence, the Bank is establishing a modern core banking foundation that will enable greater agility, operational efficiency, and innovation across its international business" said Siobhan Byron, EVP, Universal Banking, Finastra.</p><p>Implementation will be phased, allowing the transition to be managed in a controlled manner. With this initiative, BBVA CIB is moving forward with its commitment to a more modern, efficient technology infrastructure that is ready to meet the business's future needs.</p><p>For further information, please contact:<br />James McKenna<br />Senior PR Manager, Americas &amp; Europe<br />T +1 845-546-2745<br />E <a href="mailto:james.mckenna@finastra.com" target="_blank" rel="nofollow">james.mckenna@finastra.com</a><br /><a href="https://www.finastra.com/" target="_blank" rel="nofollow">finastra.com</a></p><p><b>About Finastra</b></p><p>Finastra provides the mission-critical software that powers thousands of financial institutions in more than 100 countries - including many of the world's leading banks. Its technology helps financial institutions move money as well as extend and service loans that financial services businesses and consumers rely on every day. Backed by Vista Equity Partners, Finastra combines deep financial services expertise with secure, reliable and scalable technology to help customers modernize operations, accelerate innovation, and grow their businesses in a rapidly evolving industry. Visit Finastra or follow Finastra on LinkedIn.</p>
+
+
+
+<p id="PURL"><img title="Cision" width="12" height="12" alt="Cision" src="https://edge.prnewswire.com/c/img/favicon.png?sn=LN06404&amp;sd=2026-11-27" /> View original content to download multimedia:<a id="PRNURL" rel="nofollow" href="https://www.prnewswire.com/news-releases/bbva-drives-its-international-growth-by-modernizing-its-banking-platform-with-finastra-universal-banking-302950664.html" target="_blank">https://www.prnewswire.com/news-releases/bbva-drives-its-international-growth-by-modernizing-its-banking-platform-with-finastra-universal-banking-302950664.html</a></p><p>SOURCE Finastra</p></div><img alt="" src="https://rt.prnewswire.com/rt.gif?NewsItemId=LN06404&amp;Transmission_Id=202611270400PR_NEWS_USPR_____LN06404&amp;DateId=20261127" style="border:0px; width:1px; height:1px;" /></body>
+          </html>
+        </DataContent>
+      </ContentItem>
+    </NewsComponent>
+  </NewsItem>
+</NewsML>

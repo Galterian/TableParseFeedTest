@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <title>Student Loan Forgiveness Scammer Permanently Banned from Debt Relief Industry and Telemarketing</title>
+  <description>&lt;p&gt;Dennise Merdjanian, an operator of a student loan debt forgiveness scheme, will be&amp;nbsp;permanently banned from the debt relief industry&amp;nbsp;and telemarketing under a proposed order resolving the Federal Trade Commission’s charges that she and other operators took more than $45.9 million from consumers as part of their illegal student loan debt relief operatio&lt;a href="https://www.ftc.gov/news-events/news/press-releases/2026/07/student-loan-forgiveness-scammer-permanently-banned-debt-relief-industry-telemarketing"&gt;View Press Release&lt;/a&gt;
+&lt;/p&gt;</description>
+  <link>https://www.ftc.gov/news-events/news/press-releases/2026/07/student-loan-forgiveness-scammer-permanently-banned-debt-relief-industry-telemarketing</link>
+  <pubDate>Tue, 21 Jul 2026 08:00:00 -0400</pubDate>
+  <guid>334698</guid>
+  <creator xmlns="http://purl.org/dc/elements/1.1/">ndrayton</creator>
+</item>

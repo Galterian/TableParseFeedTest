@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="utf-8"?>
+<NewsML Version="1.2">
+  <Catalog Href="http://www.prnewswire.com/newsml/catalog.xml" />
+  <NewsEnvelope>
+    <TransmissionId>202611270645PR_NEWS_USPR_____IO07311</TransmissionId>
+    <SentFrom>
+      <Party FormalName="PR Newswire" />
+    </SentFrom>
+    <DateAndTime>20261127T064500-0500</DateAndTime>
+    <NewsProduct FormalName="Public" Scheme="Routing" />
+    <Priority FormalName="4" />
+  </NewsEnvelope>
+  <NewsItem xml:lang="en-US">
+    <Identification>
+      <NewsIdentifier>
+        <ProviderId>prnewswire.com</ProviderId>
+        <DateId>20261127</DateId>
+        <NewsItemId>IO07311</NewsItemId>
+        <RevisionId PreviousRevision="0" Update="N">1</RevisionId>
+        <PublicIdentifier>urn:newsml:prnewswire.com:20261127:IO07311:1</PublicIdentifier>
+      </NewsIdentifier>
+    </Identification>
+    <NewsManagement>
+      <NewsItemType FormalName="Press Release" />
+      <FirstCreated>20261127T064500-0500</FirstCreated>
+      <ThisRevisionCreated>20261127T064500-0500</ThisRevisionCreated>
+      <Status FormalName="Usable" />
+    </NewsManagement>
+    <NewsComponent Essential="yes" EquivalentsList="yes">
+      <Role FormalName="Main" />
+      <BasisForChoice>MimeType/@FormalName</BasisForChoice>
+      <NewsLines>
+        <HeadLine>Fire Prevention Materials Market worth $2.61 billion by 2031 - Exclusive Report by MarketsandMarkets™</HeadLine>
+        <DateLine>DELRAY BEACH, Fla., Nov. 27, 2026</DateLine>
+        <SlugLine>MarketsandMarkets</SlugLine>
+      </NewsLines>
+      <AdministrativeMetadata>
+        <FileName>202611270645PR_NEWS_USPR_____IO07311.xml</FileName>
+        <Provider>
+          <Party FormalName="PR Newswire" />
+        </Provider>
+        <Creator>
+          <Party FormalName="Name">
+            <Property FormalName="Name" Value="MarketsandMarkets Research Private Limited" />
+          </Party>
+          <Contribution FormalName="Supplier" />
+        </Creator>
+        <Contributor>
+          <Party FormalName="Name">
+            <Property FormalName="Name" Value="PR" />
+          </Party>
+          <Contribution FormalName="Editor" />
+        </Contributor>
+        <Property FormalName="Source" Value="MarketsandMarkets" />
+      </AdministrativeMetadata>
+      <DescriptiveMetadata>
+        <Language FormalName="en-US" />
+        <Genre FormalName="Press Release" />
+        <SubjectCode>
+          <Subject FormalName="CST" Scheme="IndustryCode" />
+        </SubjectCode>
+        <SubjectCode>
+          <Subject FormalName="HOU" Scheme="IndustryCode" />
+        </SubjectCode>
+        <SubjectCode>
+          <Subject FormalName="RLT" Scheme="IndustryCode" />
+        </SubjectCode>
+        <SubjectCode>
+          <Subject FormalName="MRR" Scheme="SubjectCode" />
+        </SubjectCode>
+        <Property FormalName="CompanyName" Value="MarketsandMarkets" />
+        <Property FormalName="GeographyCode" Value="United Kingdom" />
+        <Property FormalName="GeographyCode" Value="United States of America" />
+        <Property FormalName="Photo" Value="https://mmx.prnewswire.com/media/MS1173081/MarketsandMarkets-Logo.jpg?id=OA3103057" />
+      </DescriptiveMetadata>
+      <ContentItem>
+        <MimeType FormalName="application/xhtml+xml" />
+        <DataContent>
+          <html xmlns:xn="http://www.xmlnews.org/ns/" xmlns="http://www.w3.org/1999/xhtml">
+            <head>
+              <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+              <title>Fire Prevention Materials Market worth $2.61 billion by 2031 - Exclusive Report by MarketsandMarkets™</title>
+              <style type="text/css">
+/* Style Definitions */
+span.prnews_span
+{
+font-size:8pt;
+font-family:"Arial";
+color:black;
+}
+a.prnews_a
+{
+color:blue;
+}
+li.prnews_li
+{
+font-size:8pt;
+font-family:"Arial";
+color:black;
+}
+p.prnews_p
+{
+font-size:0.62em;
+font-family:"Arial";
+color:black;
+margin:0in;
+}
+
+</style>
+            </head>
+            <body><div class="xn-newslines"><h1 class="xn-hedline">Fire Prevention Materials Market worth $2.61 billion by 2031 - Exclusive Report by MarketsandMarkets™</h1><p class="xn-distributor">PR Newswire</p><p class="xn-dateline">DELRAY BEACH, Fla., Nov. 27, 2026</p></div><div class="xn-content">
+<p><span class="legendSpanClass">DELRAY BEACH, Fla.</span>, <span class="legendSpanClass">Nov. 27, 2026</span> /PRNewswire/ -- <b>According to MarketsandMarkets™, </b>the <a href="https://www.marketsandmarkets.com/Market-Reports/fire-prevention-materials-market-237722285.html?utm_source=prnewswire.com&amp;utm_medium=referral&amp;utm_campaign=firepreventionmaterials" target="_blank" rel="nofollow">Fire Prevention Materials Market</a> is projected to reach USD 2.61 billion by 2031 from USD 1.98 billion in 2026, at a CAGR of 5.7%.</p>
+    <div class="PRN_ImbeddedAssetReference" id="DivAssetPlaceHolder1">
+                <p>
+                    <img src="https://mmx.prnewswire.com/media/MS1173081/MarketsandMarkets-Logo.jpg?id=OA3103057" title="MarketsandMarkets Logo (PRNewsfoto/MarketsandMarkets)" alt="MarketsandMarkets Logo (PRNewsfoto/MarketsandMarkets)" />
+                </p>
+    </div>
+<p><b>Browse 248 market data Tables and 54 Figures spread through 236 Pages and in-depth TOC on "Fire Prevention Materials Market - Global Forecast to 2031"</b></p><p><b>Fire Prevention Materials Market Size &amp; Forecast:</b></p><ul type="disc"><li><b>Market Size Available for Years:</b> 2022-2031</li><li><b>2026 Market Size:</b> USD 1.98 billion</li><li><b>2031 Projected Market Size:</b> USD 2.61 billion</li><li><b>CAGR (2026-2031):</b> 5.7%</li></ul><p><b>Fire Prevention Materials Market Trends &amp; Insights:</b></p><ul type="disc"><li>Demand for fire prevention materials is booming due to increased construction activity, stricter fire safety regulations, and investments in roads, bridges, hospitals, and other infrastructure. With the growing awareness of fire hazards, construction companies are increasingly using fire prevention materials, such as firestop sealants, boards, mortar compounds, coatings, and insulation materials.</li><li>Asia Pacific accounted for the largest share of the fire prevention materials market with a share of 35.6% in terms of value in 2025.</li><li>The putty &amp; putty pads segment is projected to grow at the highest CAGR of 6.2% during the forecast period.</li><li>The electrical segment accounted for the largest share of the fire prevention materials market with a share of 35.3% in terms of value in 2025.</li><li>The commercial segment held the largest share of the fire prevention materials market.</li><li>Hilti Corporation, 3M, Sika AG, Etex Group, and RPM International Inc. are identified as some of the star players in the fire prevention materials market (global), given their strong market share and product footprint.</li><li>Everkem Diversified Products and RWC (Holdrite) have distinguished themselves among startups and SMEs by securing strong footholds in specialized niche areas.</li></ul><p><b>Download PDF Brochure: </b><a href="https://www.marketsandmarkets.com/pdfdownloadNew.asp?id=237722285&amp;utm_source=prnewswire.com&amp;utm_medium=referral&amp;utm_campaign=firepreventionmaterials" target="_blank" rel="nofollow">https://www.marketsandmarkets.com/pdfdownloadNew.asp?id=237722285</a></p><p>The fire prevention materials market is driven by strict fire safety laws, the rise in construction activities, and the increase in awareness regarding the safety of buildings. The increase in investment in the real estate sector, commercial buildings, and industrial facilities leads to an increase in the use of fireproofing materials. The expansion of electrical, mechanical, and plumbing equipment systems creates the demand for sealants, mortars, and collars. Besides, technological innovations, the need for repair of older buildings, and government programs aimed at strengthening fire safety standards are boosting the development of the market.</p><p><b>The putty &amp; putty pads segment is projected to register the highest CAGR in the fire prevention materials market during the forecast period.</b></p><p>The putty &amp; putty pads segment is the fastest-growing type in fire prevention materials owing to their increased usage in the protection of electrical outlets, junction boxes, cable penetrations, and service openings in fire-resistant walls and floors. These materials are easy to use and provide good fire resistance properties, making them suitable for new construction and rehabilitation projects. Putty pads are mainly utilized for electrical back boxes, as they help maintain the walls' fire resistance and prevent fire, smoke, and heat from passing through walls. The rise in the construction of commercial buildings, healthcare centers, data centers, residential buildings, and industrial buildings is encouraging the installation of electrical systems, which leads to an increase in demand for putty-based fire-stopping systems. Besides, their capability to fit irregular openings and retrofit existing electrical installations without making radical changes in the building is supporting the market growth.</p><p><b>The electrical segment is estimated to be the largest application of the fire prevention materials market during the forecast period.</b></p><p>The electrical application segment accounts for the largest share of the fire prevention materials market due to the high volume of firestop products that are used to close all openings caused by electrical cables, trays, conduits, wire systems, and junction boxes that pass through fireproof walls and floors. As commercial buildings, industrial facilities, data centers, hospitals, and residential buildings demand more electrical infrastructure, the density of penetrations increases. All penetrations pose possible ways for fire to travel from one compartment of a building to another, so effective sealing is required. Moreover, the growing number of data centers and the increase in the construction of electricity distribution systems and electrical equipment in buildings fuel the market for sealants, putty, pads, collars, and mortars. Stringent requirements of building codes and fire safety regulations push the market for fire prevention materials.</p><p><b>The commercial segment is projected to be the fastest-growing end-use industry in the fire prevention materials market between 2026 and 2031.</b></p><p>The commercial end-use industry is the fastest-growing segment in the <a href="https://www.marketsandmarkets.com/PressReleases/fire-prevention-materials.asp?utm_source=prnewswire.com&amp;utm_medium=referral&amp;utm_campaign=firepreventionmaterials" target="_blank" rel="nofollow">fire prevention materials industry</a>, driven by increased investments in the construction and expansion of office buildings, shopping centers, hospitals, hotels, educational institutions, and data centers. All these buildings require elaborate electrical, mechanical, and plumbing installations, creating many wall and floor penetrations that require effective fire-stopping solutions. Stringent building fire safety codes and the increasing emphasis on occupant protection encourage developers and facility owners to adopt certified fire-stopping systems. Increasing refurbishment and modernization of commercial properties are also creating a demand for fire prevention materials for upgrading fire protection and meeting contemporary safety standards.</p><p><b>Inquiry Before Buying: </b><a href="https://www.marketsandmarkets.com/Enquiry_Before_BuyingNew.asp?id=237722285&amp;utm_source=prnewswire.com&amp;utm_medium=referral&amp;utm_campaign=firepreventionmaterials" target="_blank" rel="nofollow">https://www.marketsandmarkets.com/Enquiry_Before_BuyingNew.asp?id=237722285</a></p><p><b>North America is estimated to account for the largest share of the global fire prevention materials market during the forecast period.</b></p><p>North America has the largest share in the global fire prevention materials market due to strict fire safety guidelines and high use of passive fire prevention systems in homes, businesses, and industries. The National Fire Protection Association (NFPA), International Code Council (ICC), and Underwriters Laboratories (UL) encourage the use of certified fireproof materials in worksites. The region boasts a highly developed construction sector that is characterized by continued investments in commercial buildings, healthcare structures, data centers, factories, and energy facilities. The renovation of the older buildings, coupled with the growing attention to safety in workplaces, further boosts demand for firestop materials, including sealants, mortars, boards, and coatings. The presence of top manufacturers, combined with developed distribution networks, further enhances the expansion of the market in the region.</p><p><b>Key Players</b></p><p>Leading players in the <a href="https://www.marketsandmarkets.com/ResearchInsight/fire-prevention-materials-companies.asp?utm_source=prnewswire.com&amp;utm_medium=referral&amp;utm_campaign=firepreventionmaterials" target="_blank" rel="nofollow">fire prevention materials companies</a> include Hilti (Liechtenstein), 3M (US), Sika (Switzerland), Etex Group (Belgium), RPM International Inc. (US), Armacell (Luxembourg), Specified Technologies Inc. (US), Quelfire (UK), F.E.R. fischer Edelstahlrohre GmbH (Germany), ROCKWOOL A/S (Denmark), Owens Corning (US), ZAPP-ZIMMERMANN GmbH (Germany), TGroup (Australia), BOSS Passive Fire (Australia), Saverto Holding GmbH (Germany), and TENMAT Ltd. (UK), among others.</p><p><b>Investment Funding</b></p><p>The market is witnessing investments in the production of fire prevention materials and the enhancement of facilities. In 2026, Hindalco Industries set up its greenfield production site in Belagavi, Karnataka, with a starting capacity of 30,000 tonnes of superfine precipitated aluminum trihydrate (PPT ATH). This non-hazardous flame-retardant substance is used in electrical cables, electric vehicles, coatings, and polymer insulators. With an estimated investment of USD 46 million, this project contributes to enhancing domestic manufacturing capabilities along with fulfilling the demand for safe fire-resistant products. In 2025, an aerogel insulation production facility was started by Armacell in Pune, India, for producing its ArmaGel XG product range. With this expansion, the aerogel blanket production capacity doubled.</p><p><b>Revenue Shift</b></p><p>The fire prevention materials industry is changing as the mix of revenues shifts from traditional fire-resistant coatings, sealing materials, and insulation products toward innovative materials that provide higher fire resistance, smoke suppression capabilities, and thermal protection. The growing use of intumescent coatings, fire-resistant sealing materials, aerogel insulation, and halogen-free fire-retardant materials will contribute to increased revenues.</p><p><b>Mergers and Acquisitions</b></p><p>In 2025, Etex Group acquired Drumarkon to expand its marine fire protection portfolio, while Sika AG acquired Marlon Tørmørtel A/S to strengthen its mortar business and Nordic presence. These acquisitions enhance product portfolios, production capacity, and distribution networks, supporting growth across passive fire protection and construction materials markets.</p><p><b>Get 10% Free Customization on this Report: </b> <a href="https://www.marketsandmarkets.com/requestCustomizationNew.asp?id=237722285&amp;utm_source=prnewswire.com&amp;utm_medium=referral&amp;utm_campaign=firepreventionmaterials" target="_blank" rel="nofollow">https://www.marketsandmarkets.com/requestCustomizationNew.asp?id=237722285</a><br /><br /><b>Browse Adjacent Market: </b><a href="https://www.marketsandmarkets.com/building-construction-market-research-187.html?utm_source=prnewswire.com&amp;utm_medium=referral&amp;utm_campaign=category" target="_blank" rel="nofollow">Building &amp; Construction Market</a> Research Reports &amp; Consulting</p><p><b>See Latest Building &amp; Construction Industry Reports:</b></p><p><a href="https://www.marketsandmarkets.com/Market-Reports/fire-stopping-material-market-32514739.html?utm_source=prnewswire.com&amp;utm_medium=referral&amp;utm_campaign=relatedreports" target="_blank" rel="nofollow">Fire Stopping Materials Market</a> by Type (Mortar, Sealant, Cast-in Devices, Boards, Putty &amp; Putty Pads, Collars, Wrap/Strips, Other Types), Application (Mechanical, Plumbing, Electrical, Other Applications), End-use Industry (Commercial, Industrial, Residential), and Region - Global Forecast to 2030</p><p><a href="https://www.marketsandmarkets.com/Market-Reports/concrete-superplasticizers-market-1321.html?utm_source=prnewswire.com&amp;utm_medium=referral&amp;utm_campaign=relatedreports" target="_blank" rel="nofollow">Concrete Superplasticizers Market</a> by Product Form (Liquid, Powder), Product Type (Polycarboxylate Derivatives, Sulfonated Naphthalene Formaldehyde (SNF), Sulfonated Melamine Formaldehyde (SMF), Melamine-Lignosulfonate (MLS), Other Product Types), Application (Ready Mix Concrete, Precast Concrete, High-Performance Concrete, Other Applications), and Region - Global Forecast to 2031</p><p><a href="https://www.marketsandmarkets.com/Market-Reports/modular-flooring-market-245251867.html?utm_source=prnewswire.com&amp;utm_medium=referral&amp;utm_campaign=relatedreports" target="_blank" rel="nofollow">Modular Flooring Market</a> by Product Type (LVT, Ceramic, Rubber, Polyolefin), Installation Technique (Interlocking, Loose Lay), End-use (Household, Workplace, Healthcare, Education, Retail), and Region - Global Forecast to 2031</p><p><a href="https://www.marketsandmarkets.com/Market-Reports/construction-plastics-market-233437057.html?utm_source=prnewswire.com&amp;utm_medium=referral&amp;utm_campaign=relatedreports" target="_blank" rel="nofollow">Construction Plastics Market</a> by Plastic Type (PVC, PE, PP, PS, PC, PU), Application (Pipes, Windows &amp; Doors, Insulation Materials, Roofing, Flooring, Ducts, Walls), End-use Industry (Residential, Non-Residential), and Region - Global Forecast to 2030</p><p><a href="https://www.marketsandmarkets.com/Market-Reports/lvt-flooring-market-105150640.html?utm_source=prnewswire.com&amp;utm_medium=referral&amp;utm_campaign=relatedreports" target="_blank" rel="nofollow">Luxury Vinyl Tiles Market</a> by Type (Rigid, Flexible), Product Type (Click LVT, Glue-down LVT), Distribution Channel (Retail Stores, Online Retail), End-use Sector (Residential, Commercial), &amp; Region - Global Forecast to 2030</p><p><b>About MarketsandMarkets™</b>  </p><p>MarketsandMarkets™ has been recognized as one of America's Best Management Consulting Firms by Forbes, as per their recent report.</p><p>MarketsandMarkets™ is a blue ocean alternative in growth consulting and program management, leveraging a man-machine offering to drive supernormal growth for progressive organizations in the B2B space. With the widest lens on emerging technologies, we are proficient in co-creating supernormal growth for clients across the globe.</p><p>Today, 80% of Fortune 2000 companies rely on MarketsandMarkets, and 90 of the top 100 companies in each sector trust us to accelerate their revenue growth. With a global clientele of over 13,000 organizations, we help businesses thrive in a disruptive ecosystem.</p><p>The B2B economy is witnessing the emergence of $25 trillion in new revenue streams that are replacing existing ones within this decade. We work with clients on growth programs, helping them monetize this $25 trillion opportunity through our service lines – TAM Expansion, Go-to-Market (GTM) Strategy to Execution, Market Share Gain, Account Enablement, and Thought Leadership Marketing.</p><p>Built on the 'GIVE Growth' principle, we collaborate with several Forbes Global 2000 B2B companies to keep them future ready. Our insights and strategies are powered by industry experts, cutting-edge AI, and our Market Intelligence Cloud, KnowledgeStore™, which integrates research and provides ecosystem-wide visibility into revenue shifts.</p><p>MarketsandMarkets™ <a href="https://www.marketsandmarkets.com/AI-sales/" target="_blank" rel="nofollow">SalesPlay</a> is an AI-driven Revenue Intelligence Co-Pilot designed to help revenue teams prioritize the right accounts, identify critical changes early, and surface opportunities ahead of demand, so pipeline builds naturally and deals close with greater consistency.</p><p>To find out more, visit <a href="https://www.marketsandmarkets.com/" target="_blank" rel="nofollow">www.MarketsandMarkets™.com</a> or follow us on <a href="https://twitter.com/marketsmarkets" target="_blank" rel="nofollow">Twitter</a>, <a href="https://www.linkedin.com/company/marketsandmarkets/about/" target="_blank" rel="nofollow">LinkedIn</a> and <a href="https://www.facebook.com/MarketsandMarkets" target="_blank" rel="nofollow">Facebook</a>.</p><p><b>Contact:</b><br /><b>Mr. Rohan Salgarkar</b><br />MarketsandMarkets™ INC.<br />1615 South Congress Ave.<br />Suite 103, Delray Beach, FL 33445<br />USA: +1-888-600-6441<br />Email: <a href="mailto:sales@marketsandmarkets.com" target="_blank" rel="nofollow">sales@marketsandmarkets.com</a><br />Visit Our Website: <a href="https://www.marketsandmarkets.com/" target="_blank" rel="nofollow">https://www.marketsandmarkets.com/</a><br />Research Insight: <a href="https://www.marketsandmarkets.com/ResearchInsight/fire-prevention-materials-companies.asp?utm_source=prnewswire.com&amp;utm_medium=referral&amp;utm_campaign=firepreventionmaterials" target="_blank" rel="nofollow">https://www.marketsandmarkets.com/ResearchInsight/fire-prevention-materials-companies.asp</a><br />Content Source: <a href="https://www.marketsandmarkets.com/PressReleases/fire-prevention-materials.asp?utm_source=prnewswire.com&amp;utm_medium=referral&amp;utm_campaign=firepreventionmaterials" target="_blank" rel="nofollow">https://www.marketsandmarkets.com/PressReleases/fire-prevention-materials.asp</a></p><p> </p>
+
+
+
+<p id="PURL"><img title="Cision" width="12" height="12" alt="Cision" src="https://edge.prnewswire.com/c/img/favicon.png?sn=IO07311&amp;sd=2026-11-27" /> View original content to download multimedia:<a id="PRNURL" rel="nofollow" href="https://www.prnewswire.com/news-releases/fire-prevention-materials-market-worth-2-61-billion-by-2031---exclusive-report-by-marketsandmarkets-302951599.html" target="_blank">https://www.prnewswire.com/news-releases/fire-prevention-materials-market-worth-2-61-billion-by-2031---exclusive-report-by-marketsandmarkets-302951599.html</a></p><p>SOURCE MarketsandMarkets</p></div><img alt="" src="https://rt.prnewswire.com/rt.gif?NewsItemId=IO07311&amp;Transmission_Id=202611270645PR_NEWS_USPR_____IO07311&amp;DateId=20261127" style="border:0px; width:1px; height:1px;" /></body>
+          </html>
+        </DataContent>
+      </ContentItem>
+    </NewsComponent>
+  </NewsItem>
+</NewsML>

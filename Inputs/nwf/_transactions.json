@@ -1,0 +1,1501 @@
+[
+  {
+    "id": "ucpp-b3901112-0245-4a0e-82a8-b17b0ff73ca6",
+    "file_id": "NEWSFILE-325665-457.xml",
+    "file_path": "nwf_sftppush/20261127/NEWSFILE-325665-457_1248194483243.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T12:48:19.451545Z",
+    "date_started_initial_processing": "2026-11-27T12:48:19.457653Z",
+    "date_started_most_recent_processing": "2026-11-27T12:48:19.457653Z",
+    "date_completed_processing": "2026-11-27T12:48:19.731435Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T12:48:19.731435Z",
+    "published_contents": [
+      {
+        "id": "nwf_sftppush/20261127/rtns_NEWSFILE-325665-457_124819604311.txt",
+        "headline": "LULU DEADLINE ALERT: Faruqi & Faruqi, LLP Reminds lululemon (LULU) Investors of Securities Class Action Lawsuit Deadline on January 4, 2027",
+        "codes": "",
+        "file_alpha": "NWF9024",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "nwf_sftppush/20261127/rtns_NEWSFILE-325665-457_124819717351.txt",
+        "headline": "LULU DEADLINE ALERT: Faruqi & Faruqi, LLP Reminds lululemon (LULU) Investors of Securities Class Action Lawsuit Deadline on January 4, 2027",
+        "codes": "",
+        "file_alpha": "NWF9025",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "nwf_sftppush/20261127/rtns_NEWSFILE-325665-457_124819671036.txt",
+        "headline": "LULU DEADLINE ALERT: Faruqi & Faruqi, LLP Reminds lululemon (LULU) Investors of Securities Class Action Lawsuit Deadline on January 4, 2027",
+        "codes": "",
+        "file_alpha": "NWF9026",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "nwf_sftppush/20261127/rtns_NEWSFILE-325665-457_124819577544.txt",
+        "headline": "LULU DEADLINE ALERT: Faruqi & Faruqi, LLP Reminds lululemon (LULU) Investors of Securities Class Action Lawsuit Deadline on January 4, 2027",
+        "codes": "",
+        "file_alpha": "NWF9027",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "nwf_sftppush/20261127/NEWSFILE-325665-457_124819570564.txt",
+        "headline": "LULU DEADLINE ALERT: Faruqi & Faruqi, LLP Reminds lululemon (LULU) Investors of Securities Class Action Lawsuit Deadline on January 4, 2027",
+        "codes": "LULU N/DJNE F/TICKER=\"LULU\" F/MOM=\"A(LULU)\" F/RT=\"2026-11-27T12:48:19.448328Z\" F/PT=\"2026-11-27T12:48:19.547447Z\" F/UN=UCPPNWF P/NONP P/UCPI F/UCPPID=\"b3901112-0245-4a0e-82a8-b17b0ff73ca6\"",
+        "file_alpha": "NWF9028",
+        "publisher": "pubs",
+        "routing": "PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "nwf_sftppush/20261127/rtns_NEWSFILE-325665-457_124819557537.txt",
+        "headline": "LULU DEADLINE ALERT: Faruqi & Faruqi, LLP Reminds lululemon (LULU) Investors of Securities Class Action Lawsuit Deadline on January 4, 2027",
+        "codes": "",
+        "file_alpha": "NWF9029",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL8",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "nwf_sftppush",
+    "manifest_id": "nwf_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 99,
+    "saved_as": "NEWSFILE-325665-457.xml"
+  },
+  {
+    "id": "ucpp-f30151a6-4cfd-49a6-83b3-ab93b31372b1",
+    "file_id": "NEWSFILE-325666-457.xml",
+    "file_path": "nwf_sftppush/20261127/NEWSFILE-325666-457_1243202739757.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T12:43:20.277252Z",
+    "date_started_initial_processing": "2026-11-27T12:43:20.283499Z",
+    "date_started_most_recent_processing": "2026-11-27T12:43:20.283499Z",
+    "date_completed_processing": "2026-11-27T12:43:20.503999Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T12:43:20.503999Z",
+    "published_contents": [
+      {
+        "id": "nwf_sftppush/20261127/rtns_NEWSFILE-325666-457_124320394322.txt",
+        "headline": "MNTN DEADLINE ALERT: Faruqi & Faruqi, LLP Reminds MNTN (MNTN) Investors of Securities Class Action Lawsuit Deadline on January 19, 2027",
+        "codes": "",
+        "file_alpha": "NWF8842",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "nwf_sftppush/20261127/rtns_NEWSFILE-325666-457_124320450901.txt",
+        "headline": "MNTN DEADLINE ALERT: Faruqi & Faruqi, LLP Reminds MNTN (MNTN) Investors of Securities Class Action Lawsuit Deadline on January 19, 2027",
+        "codes": "",
+        "file_alpha": "NWF8843",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "nwf_sftppush/20261127/rtns_NEWSFILE-325666-457_124320438444.txt",
+        "headline": "MNTN DEADLINE ALERT: Faruqi & Faruqi, LLP Reminds MNTN (MNTN) Investors of Securities Class Action Lawsuit Deadline on January 19, 2027",
+        "codes": "",
+        "file_alpha": "NWF8844",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "nwf_sftppush/20261127/rtns_NEWSFILE-325666-457_124320414593.txt",
+        "headline": "MNTN DEADLINE ALERT: Faruqi & Faruqi, LLP Reminds MNTN (MNTN) Investors of Securities Class Action Lawsuit Deadline on January 19, 2027",
+        "codes": "",
+        "file_alpha": "NWF8845",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "nwf_sftppush/20261127/NEWSFILE-325666-457_124320394605.txt",
+        "headline": "MNTN DEADLINE ALERT: Faruqi & Faruqi, LLP Reminds MNTN (MNTN) Investors of Securities Class Action Lawsuit Deadline on January 19, 2027",
+        "codes": "MNTN N/DJNE F/TICKER=\"MNTN\" F/MOM=\"A(MNTN)\" F/RT=\"2026-11-27T12:43:20.273981Z\" F/PT=\"2026-11-27T12:43:20.366433Z\" F/UN=UCPPNWF P/NONP P/UCPI F/UCPPID=\"f30151a6-4cfd-49a6-83b3-ab93b31372b1\"",
+        "file_alpha": "NWF8846",
+        "publisher": "pubs",
+        "routing": "PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "nwf_sftppush/20261127/rtns_NEWSFILE-325666-457_124320372398.txt",
+        "headline": "MNTN DEADLINE ALERT: Faruqi & Faruqi, LLP Reminds MNTN (MNTN) Investors of Securities Class Action Lawsuit Deadline on January 19, 2027",
+        "codes": "",
+        "file_alpha": "NWF8847",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL4",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "nwf_sftppush",
+    "manifest_id": "nwf_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 92,
+    "saved_as": "NEWSFILE-325666-457.xml"
+  },
+  {
+    "id": "ucpp-19e0e58d-b5c9-490d-a06b-90afc5cdb643",
+    "file_id": "NEWSFILE-325667-457.xml",
+    "file_path": "nwf_sftppush/20261127/NEWSFILE-325667-457_1232210376315.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T12:32:21.041035Z",
+    "date_started_initial_processing": "2026-11-27T12:32:21.046478Z",
+    "date_started_most_recent_processing": "2026-11-27T12:32:21.046478Z",
+    "date_completed_processing": "2026-11-27T12:32:21.239910Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T12:32:21.239910Z",
+    "published_contents": [
+      {
+        "id": "nwf_sftppush/20261127/rtns_NEWSFILE-325667-457_123221178968.txt",
+        "headline": "SMR DEADLINE ALERT: Faruqi & Faruqi, LLP Reminds NuScale Power (SMR) Investors of Securities Class Action Lawsuit Deadline on January 11, 2027",
+        "codes": "",
+        "file_alpha": "NWF8002",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "nwf_sftppush/20261127/rtns_NEWSFILE-325667-457_123221184157.txt",
+        "headline": "SMR DEADLINE ALERT: Faruqi & Faruqi, LLP Reminds NuScale Power (SMR) Investors of Securities Class Action Lawsuit Deadline on January 11, 2027",
+        "codes": "",
+        "file_alpha": "NWF8003",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "nwf_sftppush/20261127/rtns_NEWSFILE-325667-457_123221159060.txt",
+        "headline": "SMR DEADLINE ALERT: Faruqi & Faruqi, LLP Reminds NuScale Power (SMR) Investors of Securities Class Action Lawsuit Deadline on January 11, 2027",
+        "codes": "",
+        "file_alpha": "NWF8004",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "nwf_sftppush/20261127/rtns_NEWSFILE-325667-457_123221220476.txt",
+        "headline": "SMR DEADLINE ALERT: Faruqi & Faruqi, LLP Reminds NuScale Power (SMR) Investors of Securities Class Action Lawsuit Deadline on January 11, 2027",
+        "codes": "",
+        "file_alpha": "NWF8005",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "nwf_sftppush/20261127/NEWSFILE-325667-457_123221152574.txt",
+        "headline": "SMR DEADLINE ALERT: Faruqi & Faruqi, LLP Reminds NuScale Power (SMR) Investors of Securities Class Action Lawsuit Deadline on January 11, 2027",
+        "codes": "SMR N/DJNE F/TICKER=\"SMR\" F/MOM=\"A(SMR)\" F/RT=\"2026-11-27T12:32:21.037637Z\" F/PT=\"2026-11-27T12:32:21.130538Z\" F/UN=UCPPNWF P/NONP P/UCPI F/UCPPID=\"19e0e58d-b5c9-490d-a06b-90afc5cdb643\"",
+        "file_alpha": "NWF8006",
+        "publisher": "pubs",
+        "routing": "PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "nwf_sftppush/20261127/rtns_NEWSFILE-325667-457_123221141336.txt",
+        "headline": "SMR DEADLINE ALERT: Faruqi & Faruqi, LLP Reminds NuScale Power (SMR) Investors of Securities Class Action Lawsuit Deadline on January 11, 2027",
+        "codes": "",
+        "file_alpha": "NWF8007",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL3",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "nwf_sftppush",
+    "manifest_id": "nwf_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 92,
+    "saved_as": "NEWSFILE-325667-457.xml"
+  },
+  {
+    "id": "ucpp-b447ec67-444a-4348-aac0-7ac5da43bd74",
+    "file_id": "NEWSFILE-326063-457.xml",
+    "file_path": "nwf_sftppush/20261127/NEWSFILE-326063-457_1230266830139.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T12:30:26.686334Z",
+    "date_started_initial_processing": "2026-11-27T12:30:26.692036Z",
+    "date_started_most_recent_processing": "2026-11-27T12:30:26.692036Z",
+    "date_completed_processing": "2026-11-27T12:30:26.884890Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T12:30:26.884890Z",
+    "published_contents": [
+      {
+        "id": "nwf_sftppush/20261127/rtns_NEWSFILE-326063-457_123026824762.txt",
+        "headline": "Element 29 Resources Receives 3-Year Surface Access Agreement at Its Flor de Cobre Project, Peru",
+        "codes": "",
+        "file_alpha": "NWF8942",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "nwf_sftppush/20261127/rtns_NEWSFILE-326063-457_123026871787.txt",
+        "headline": "Element 29 Resources Receives 3-Year Surface Access Agreement at Its Flor de Cobre Project, Peru",
+        "codes": "",
+        "file_alpha": "NWF8943",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "nwf_sftppush/20261127/rtns_NEWSFILE-326063-457_123026847440.txt",
+        "headline": "Element 29 Resources Receives 3-Year Surface Access Agreement at Its Flor de Cobre Project, Peru",
+        "codes": "",
+        "file_alpha": "NWF8944",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "nwf_sftppush/20261127/rtns_NEWSFILE-326063-457_123026840078.txt",
+        "headline": "Element 29 Resources Receives 3-Year Surface Access Agreement at Its Flor de Cobre Project, Peru",
+        "codes": "",
+        "file_alpha": "NWF8945",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "nwf_sftppush/20261127/NEWSFILE-326063-457_123026818824.txt",
+        "headline": "Element 29 Resources Receives 3-Year Surface Access Agreement at Its Flor de Cobre Project, Peru",
+        "codes": "EMTRF ECU.V CA28619M1059 N/DJNE F/TICKER=\"EMTRF\" F/TICKER=\"ECU.V\" F/MOM=\"A(EMTRF)\" F/RT=\"2026-11-27T12:30:26.683017Z\" F/PT=\"2026-11-27T12:30:26.795359Z\" F/UN=UCPPNWF P/NONP P/UCPI F/UCPPID=\"b447ec67-444a-4348-aac0-7ac5da43bd74\"",
+        "file_alpha": "NWF8946",
+        "publisher": "pubs",
+        "routing": "PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "nwf_sftppush/20261127/rtns_NEWSFILE-326063-457_123026817194.txt",
+        "headline": "Element 29 Resources Receives 3-Year Surface Access Agreement at Its Flor de Cobre Project, Peru",
+        "codes": "",
+        "file_alpha": "NWF8947",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL4",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "nwf_sftppush",
+    "manifest_id": "nwf_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 112,
+    "saved_as": "NEWSFILE-326063-457.xml"
+  },
+  {
+    "id": "ucpp-b938e872-a9ef-47a1-ad93-00e5a5a39df5",
+    "file_id": "NEWSFILE-325673-457.xml",
+    "file_path": "nwf_sftppush/20261127/NEWSFILE-325673-457_1221198657383.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T12:21:19.871008Z",
+    "date_started_initial_processing": "2026-11-27T12:21:19.880462Z",
+    "date_started_most_recent_processing": "2026-11-27T12:21:19.880462Z",
+    "date_completed_processing": "2026-11-27T12:21:25.856386Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T12:21:25.856386Z",
+    "published_contents": [
+      {
+        "headline": "PTLO DEADLINE ALERT: Faruqi & Faruqi, LLP Reminds Portillo's (PTLO) Investors of Securities Class Action Lawsuit Deadline on January 11, 2027",
+        "codes": "",
+        "file_alpha": "NWF8936",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 3
+      },
+      {
+        "headline": "PTLO DEADLINE ALERT: Faruqi & Faruqi, LLP Reminds Portillo's (PTLO) Investors of Securities Class Action Lawsuit Deadline on January 11, 2027",
+        "codes": "",
+        "file_alpha": "NWF8937",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 3
+      },
+      {
+        "id": "nwf_sftppush/20261127/rtns_NEWSFILE-325673-457_122119988989.txt",
+        "headline": "PTLO DEADLINE ALERT: Faruqi & Faruqi, LLP Reminds Portillo's (PTLO) Investors of Securities Class Action Lawsuit Deadline on January 11, 2027",
+        "codes": "",
+        "file_alpha": "NWF8938",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "nwf_sftppush/20261127/rtns_NEWSFILE-325673-457_122120008926.txt",
+        "headline": "PTLO DEADLINE ALERT: Faruqi & Faruqi, LLP Reminds Portillo's (PTLO) Investors of Securities Class Action Lawsuit Deadline on January 11, 2027",
+        "codes": "",
+        "file_alpha": "NWF8939",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "nwf_sftppush/20261127/NEWSFILE-325673-457_122119976297.txt",
+        "headline": "PTLO DEADLINE ALERT: Faruqi & Faruqi, LLP Reminds Portillo's (PTLO) Investors of Securities Class Action Lawsuit Deadline on January 11, 2027",
+        "codes": "PTLO N/DJNE F/TICKER=\"PTLO\" F/MOM=\"A(PTLO)\" F/RT=\"2026-11-27T12:21:19.865742Z\" F/PT=\"2026-11-27T12:21:19.952937Z\" F/UN=UCPPNWF P/NONP P/UCPI F/UCPPID=\"b938e872-a9ef-47a1-ad93-00e5a5a39df5\"",
+        "file_alpha": "NWF8940",
+        "publisher": "pubs",
+        "routing": "PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "nwf_sftppush/20261127/rtns_NEWSFILE-325673-457_122119963132.txt",
+        "headline": "PTLO DEADLINE ALERT: Faruqi & Faruqi, LLP Reminds Portillo's (PTLO) Investors of Securities Class Action Lawsuit Deadline on January 11, 2027",
+        "codes": "",
+        "file_alpha": "NWF8941",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL8",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "nwf_sftppush",
+    "manifest_id": "nwf_generic_manifest",
+    "error": "Generic Story Producer: gRPC communication error Additional information: service 'publisher-copyflow(http://ucpp-publisher-copyflow:5000)'. Transaction: ucpp-b938e872-a9ef-47a1-ad93-00e5a5a39df5;\nGeneric Story Producer: gRPC communication error Additional information: service 'publisher-copyflow(http://ucpp-publisher-copyflow:5000)'. Transaction: ucpp-b938e872-a9ef-47a1-ad93-00e5a5a39df5;",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 87,
+    "saved_as": "NEWSFILE-325673-457.xml"
+  },
+  {
+    "id": "ucpp-4aa55655-2991-486d-99fc-428c6576cc9e",
+    "file_id": "NEWSFILE-326092-457.xml",
+    "file_path": "nwf_sftppush/20261127/NEWSFILE-326092-457_1210196224783.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T12:10:19.625570Z",
+    "date_started_initial_processing": "2026-11-27T12:10:19.631053Z",
+    "date_started_most_recent_processing": "2026-11-27T12:10:19.631053Z",
+    "date_completed_processing": "2026-11-27T12:10:19.851213Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T12:10:19.851213Z",
+    "published_contents": [
+      {
+        "id": "nwf_sftppush/20261127/rtns_NEWSFILE-326092-457_121019749914.txt",
+        "headline": "Kaplan Fox Reminds NuScale Power Corporation (SMR) Investors with Significant Losses to Seek a Leadership Role Before Deadline on January 11, 2027",
+        "codes": "",
+        "file_alpha": "NWF8174",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "nwf_sftppush/20261127/rtns_NEWSFILE-326092-457_121019838707.txt",
+        "headline": "Kaplan Fox Reminds NuScale Power Corporation (SMR) Investors with Significant Losses to Seek a Leadership Role Before Deadline on January 11, 2027",
+        "codes": "",
+        "file_alpha": "NWF8175",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "nwf_sftppush/20261127/rtns_NEWSFILE-326092-457_121019728177.txt",
+        "headline": "Kaplan Fox Reminds NuScale Power Corporation (SMR) Investors with Significant Losses to Seek a Leadership Role Before Deadline on January 11, 2027",
+        "codes": "",
+        "file_alpha": "NWF8176",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "nwf_sftppush/20261127/rtns_NEWSFILE-326092-457_121019749564.txt",
+        "headline": "Kaplan Fox Reminds NuScale Power Corporation (SMR) Investors with Significant Losses to Seek a Leadership Role Before Deadline on January 11, 2027",
+        "codes": "",
+        "file_alpha": "NWF8177",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "nwf_sftppush/20261127/NEWSFILE-326092-457_121019716171.txt",
+        "headline": "Kaplan Fox Reminds NuScale Power Corporation (SMR) Investors with Significant Losses to Seek a Leadership Role Before Deadline on January 11, 2027",
+        "codes": "SMR N/DJNE F/TICKER=\"SMR\" F/MOM=\"A(SMR)\" F/RT=\"2026-11-27T12:10:19.622485Z\" F/PT=\"2026-11-27T12:10:19.703936Z\" F/UN=UCPPNWF P/NONP P/UCPI F/UCPPID=\"4aa55655-2991-486d-99fc-428c6576cc9e\"",
+        "file_alpha": "NWF8178",
+        "publisher": "pubs",
+        "routing": "PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "nwf_sftppush/20261127/rtns_NEWSFILE-326092-457_121019711061.txt",
+        "headline": "Kaplan Fox Reminds NuScale Power Corporation (SMR) Investors with Significant Losses to Seek a Leadership Role Before Deadline on January 11, 2027",
+        "codes": "",
+        "file_alpha": "NWF8179",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL2",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "nwf_sftppush",
+    "manifest_id": "nwf_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 81,
+    "saved_as": "NEWSFILE-326092-457.xml"
+  },
+  {
+    "id": "ucpp-73d41dcc-8618-4df8-ac93-0b4d76919326",
+    "file_id": "NEWSFILE-326075-457.xml",
+    "file_path": "nwf_sftppush/20261127/NEWSFILE-326075-457_1203200417736.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T12:03:20.044988Z",
+    "date_started_initial_processing": "2026-11-27T12:03:20.050932Z",
+    "date_started_most_recent_processing": "2026-11-27T12:03:20.050932Z",
+    "date_completed_processing": "2026-11-27T12:03:20.259380Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T12:03:20.259380Z",
+    "published_contents": [
+      {
+        "id": "nwf_sftppush/20261127/rtns_NEWSFILE-326075-457_120320158329.txt",
+        "headline": "Search Minerals Announces C$1.4 Million Secured Convertible Loan",
+        "codes": "",
+        "file_alpha": "NWF8930",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "nwf_sftppush/20261127/rtns_NEWSFILE-326075-457_120320172288.txt",
+        "headline": "Search Minerals Announces C$1.4 Million Secured Convertible Loan",
+        "codes": "",
+        "file_alpha": "NWF8931",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "nwf_sftppush/20261127/rtns_NEWSFILE-326075-457_120320239320.txt",
+        "headline": "Search Minerals Announces C$1.4 Million Secured Convertible Loan",
+        "codes": "",
+        "file_alpha": "NWF8932",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "nwf_sftppush/20261127/rtns_NEWSFILE-326075-457_120320211772.txt",
+        "headline": "Search Minerals Announces C$1.4 Million Secured Convertible Loan",
+        "codes": "",
+        "file_alpha": "NWF8933",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "nwf_sftppush/20261127/NEWSFILE-326075-457_120320153866.txt",
+        "headline": "Search Minerals Announces C$1.4 Million Secured Convertible Loan",
+        "codes": "SHCMF SMY.V CA8122181057 N/DJNE F/TICKER=\"SHCMF\" F/TICKER=\"SMY.V\" F/MOM=\"A(SHCMF)\" F/RT=\"2026-11-27T12:03:20.041778Z\" F/PT=\"2026-11-27T12:03:20.129478Z\" F/UN=UCPPNWF P/NONP P/UCPI F/UCPPID=\"73d41dcc-8618-4df8-ac93-0b4d76919326\"",
+        "file_alpha": "NWF8934",
+        "publisher": "pubs",
+        "routing": "PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "nwf_sftppush/20261127/rtns_NEWSFILE-326075-457_120320139355.txt",
+        "headline": "Search Minerals Announces C$1.4 Million Secured Convertible Loan",
+        "codes": "",
+        "file_alpha": "NWF8935",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL2",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "nwf_sftppush",
+    "manifest_id": "nwf_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 87,
+    "saved_as": "NEWSFILE-326075-457.xml"
+  },
+  {
+    "id": "ucpp-65ca64ed-7e0f-4cc4-90b1-97d05dd05091",
+    "file_id": "NEWSFILE-326088-457.xml",
+    "file_path": "nwf_sftppush/20261127/NEWSFILE-326088-457_1200258604970.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T12:00:25.863492Z",
+    "date_started_initial_processing": "2026-11-27T12:00:25.870370Z",
+    "date_started_most_recent_processing": "2026-11-27T12:00:25.870370Z",
+    "date_completed_processing": "2026-11-27T12:00:26.020018Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T12:00:26.020018Z",
+    "published_contents": [
+      {
+        "id": "nwf_sftppush/20261127/rtns_NEWSFILE-326088-457_120025979823.txt",
+        "headline": "Railtown AI Introduces Model Evaluation Technology to Help Reduce Inference Costs and Expand Model Choice",
+        "codes": "",
+        "file_alpha": "NWF8168",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "nwf_sftppush/20261127/rtns_NEWSFILE-326088-457_120026005680.txt",
+        "headline": "Railtown AI Introduces Model Evaluation Technology to Help Reduce Inference Costs and Expand Model Choice",
+        "codes": "",
+        "file_alpha": "NWF8169",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "nwf_sftppush/20261127/rtns_NEWSFILE-326088-457_120025964472.txt",
+        "headline": "Railtown AI Introduces Model Evaluation Technology to Help Reduce Inference Costs and Expand Model Choice",
+        "codes": "",
+        "file_alpha": "NWF8170",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "nwf_sftppush/20261127/rtns_NEWSFILE-326088-457_120025960980.txt",
+        "headline": "Railtown AI Introduces Model Evaluation Technology to Help Reduce Inference Costs and Expand Model Choice",
+        "codes": "",
+        "file_alpha": "NWF8171",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "nwf_sftppush/20261127/NEWSFILE-326088-457_120025955896.txt",
+        "headline": "Railtown AI Introduces Model Evaluation Technology to Help Reduce Inference Costs and Expand Model Choice",
+        "codes": "RLAIF RAIL.L CA7507631041 N/DJNE F/TICKER=\"RLAIF\" F/TICKER=\"RAIL.L\" F/MOM=\"A(RLAIF)\" F/RT=\"2026-11-27T12:00:25.860502Z\" F/PT=\"2026-11-27T12:00:25.933776Z\" F/UN=UCPPNWF P/NONP P/UCPI F/UCPPID=\"65ca64ed-7e0f-4cc4-90b1-97d05dd05091\"",
+        "file_alpha": "NWF8172",
+        "publisher": "pubs",
+        "routing": "PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "nwf_sftppush/20261127/rtns_NEWSFILE-326088-457_120025939788.txt",
+        "headline": "Railtown AI Introduces Model Evaluation Technology to Help Reduce Inference Costs and Expand Model Choice",
+        "codes": "",
+        "file_alpha": "NWF8173",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL2",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "nwf_sftppush",
+    "manifest_id": "nwf_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 73,
+    "saved_as": "NEWSFILE-326088-457.xml"
+  },
+  {
+    "id": "ucpp-2324c4a3-b56b-468b-a640-de0da2aa89fe",
+    "file_id": "NEWSFILE-326080-457.xml",
+    "file_path": "nwf_sftppush/20261127/NEWSFILE-326080-457_1200252917081.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T12:00:25.295204Z",
+    "date_started_initial_processing": "2026-11-27T12:00:25.300321Z",
+    "date_started_most_recent_processing": "2026-11-27T12:00:25.300321Z",
+    "date_completed_processing": "2026-11-27T12:00:25.469345Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T12:00:25.469345Z",
+    "published_contents": [
+      {
+        "id": "nwf_sftppush/20261127/rtns_NEWSFILE-326080-457_120025400592.txt",
+        "headline": "Homeland Announces Board of Directors Update",
+        "codes": "",
+        "file_alpha": "NWF8742",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "nwf_sftppush/20261127/rtns_NEWSFILE-326080-457_120025413967.txt",
+        "headline": "Homeland Announces Board of Directors Update",
+        "codes": "",
+        "file_alpha": "NWF8743",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "nwf_sftppush/20261127/rtns_NEWSFILE-326080-457_120025416016.txt",
+        "headline": "Homeland Announces Board of Directors Update",
+        "codes": "",
+        "file_alpha": "NWF8744",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "nwf_sftppush/20261127/rtns_NEWSFILE-326080-457_120025445229.txt",
+        "headline": "Homeland Announces Board of Directors Update",
+        "codes": "",
+        "file_alpha": "NWF8745",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "nwf_sftppush/20261127/NEWSFILE-326080-457_120025424906.txt",
+        "headline": "Homeland Announces Board of Directors Update",
+        "codes": "HLUCF HLU.V CA43741D1050 N/DJNE F/TICKER=\"HLUCF\" F/TICKER=\"HLU.V\" F/MOM=\"A(HLUCF)\" F/RT=\"2026-11-27T12:00:25.291712Z\" F/PT=\"2026-11-27T12:00:25.371627Z\" F/UN=UCPPNWF P/NONP P/UCPI F/UCPPID=\"2324c4a3-b56b-468b-a640-de0da2aa89fe\"",
+        "file_alpha": "NWF8746",
+        "publisher": "pubs",
+        "routing": "PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "nwf_sftppush/20261127/rtns_NEWSFILE-326080-457_120025384284.txt",
+        "headline": "Homeland Announces Board of Directors Update",
+        "codes": "",
+        "file_alpha": "NWF8747",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL5",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "nwf_sftppush",
+    "manifest_id": "nwf_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 79,
+    "saved_as": "NEWSFILE-326080-457.xml"
+  },
+  {
+    "id": "ucpp-1e60054d-59f4-4a3f-a58b-4d1fd75236f1",
+    "file_id": "NEWSFILE-326045-457.xml",
+    "file_path": "nwf_sftppush/20261127/NEWSFILE-326045-457_1200250944251.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T12:00:25.097455Z",
+    "date_started_initial_processing": "2026-11-27T12:00:25.102863Z",
+    "date_started_most_recent_processing": "2026-11-27T12:00:25.102863Z",
+    "date_completed_processing": "2026-11-27T12:00:25.273390Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T12:00:25.273390Z",
+    "published_contents": [
+      {
+        "id": "nwf_sftppush/20261127/rtns_NEWSFILE-326045-457_120025243875.txt",
+        "headline": "TruSilver Metals Opens to U.S. Investors with OTCQB Listing Under \"TAGMF\"",
+        "codes": "",
+        "file_alpha": "NWF7996",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "nwf_sftppush/20261127/rtns_NEWSFILE-326045-457_120025252986.txt",
+        "headline": "TruSilver Metals Opens to U.S. Investors with OTCQB Listing Under \"TAGMF\"",
+        "codes": "",
+        "file_alpha": "NWF7997",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "nwf_sftppush/20261127/rtns_NEWSFILE-326045-457_120025205578.txt",
+        "headline": "TruSilver Metals Opens to U.S. Investors with OTCQB Listing Under \"TAGMF\"",
+        "codes": "",
+        "file_alpha": "NWF7998",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "nwf_sftppush/20261127/rtns_NEWSFILE-326045-457_120025221417.txt",
+        "headline": "TruSilver Metals Opens to U.S. Investors with OTCQB Listing Under \"TAGMF\"",
+        "codes": "",
+        "file_alpha": "NWF7999",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "nwf_sftppush/20261127/NEWSFILE-326045-457_120025208147.txt",
+        "headline": "TruSilver Metals Opens to U.S. Investors with OTCQB Listing Under \"TAGMF\"",
+        "codes": "TAGMF TAG.V CA89825B1013 N/DJNE F/TICKER=\"TAGMF\" F/TICKER=\"TAG.V\" F/MOM=\"A(TAGMF)\" F/RT=\"2026-11-27T12:00:25.094431Z\" F/PT=\"2026-11-27T12:00:25.181962Z\" F/UN=UCPPNWF P/NONP P/UCPI F/UCPPID=\"1e60054d-59f4-4a3f-a58b-4d1fd75236f1\"",
+        "file_alpha": "NWF8000",
+        "publisher": "pubs",
+        "routing": "PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "nwf_sftppush/20261127/rtns_NEWSFILE-326045-457_120025193001.txt",
+        "headline": "TruSilver Metals Opens to U.S. Investors with OTCQB Listing Under \"TAGMF\"",
+        "codes": "",
+        "file_alpha": "NWF8001",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL4",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "nwf_sftppush",
+    "manifest_id": "nwf_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 83,
+    "saved_as": "NEWSFILE-326045-457.xml"
+  },
+  {
+    "id": "ucpp-11ac0e12-0e05-41d1-88da-caa7ff511f3f",
+    "file_id": "NEWSFILE-326050-457.xml",
+    "file_path": "nwf_sftppush/20261127/NEWSFILE-326050-457_1200242842033.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T12:00:24.287749Z",
+    "date_started_initial_processing": "2026-11-27T12:00:24.292818Z",
+    "date_started_most_recent_processing": "2026-11-27T12:00:24.292818Z",
+    "date_completed_processing": "2026-11-27T12:00:24.619615Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T12:00:24.619615Z",
+    "published_contents": [
+      {
+        "id": "nwf_sftppush/20261127/rtns_NEWSFILE-326050-457_120024466396.txt",
+        "headline": "Boardwalktech Reports Financial Results for the First Six Months of Fiscal 2027",
+        "codes": "",
+        "file_alpha": "NWF7990",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "nwf_sftppush/20261127/rtns_NEWSFILE-326050-457_120024540483.txt",
+        "headline": "Boardwalktech Reports Financial Results for the First Six Months of Fiscal 2027",
+        "codes": "",
+        "file_alpha": "NWF7991",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "nwf_sftppush/20261127/rtns_NEWSFILE-326050-457_120024490214.txt",
+        "headline": "Boardwalktech Reports Financial Results for the First Six Months of Fiscal 2027",
+        "codes": "",
+        "file_alpha": "NWF7992",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "nwf_sftppush/20261127/rtns_NEWSFILE-326050-457_120024607472.txt",
+        "headline": "Boardwalktech Reports Financial Results for the First Six Months of Fiscal 2027",
+        "codes": "",
+        "file_alpha": "NWF7993",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "nwf_sftppush/20261127/NEWSFILE-326050-457_120024467710.txt",
+        "headline": "Boardwalktech Reports Financial Results for the First Six Months of Fiscal 2027",
+        "codes": "BWLKF BWLK.V CA0966391090 N/DJNE F/TICKER=\"BWLKF\" F/TICKER=\"BWLK.V\" F/MOM=\"A(BWLKF)\" F/RT=\"2026-11-27T12:00:24.284208Z\" F/PT=\"2026-11-27T12:00:24.439953Z\" F/UN=UCPPNWF P/NONP P/UCPI F/UCPPID=\"11ac0e12-0e05-41d1-88da-caa7ff511f3f\"",
+        "file_alpha": "NWF7994",
+        "publisher": "pubs",
+        "routing": "PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "nwf_sftppush/20261127/rtns_NEWSFILE-326050-457_120024463647.txt",
+        "headline": "Boardwalktech Reports Financial Results for the First Six Months of Fiscal 2027",
+        "codes": "",
+        "file_alpha": "NWF7995",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL3",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "nwf_sftppush",
+    "manifest_id": "nwf_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 160,
+    "saved_as": "NEWSFILE-326050-457.xml"
+  },
+  {
+    "id": "ucpp-334cca54-fac5-421d-80e3-74c9fb3a95f6",
+    "file_id": "NEWSFILE-326084-457.xml",
+    "file_path": "nwf_sftppush/20261127/NEWSFILE-326084-457_1200241981732.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T12:00:24.201346Z",
+    "date_started_initial_processing": "2026-11-27T12:00:24.206543Z",
+    "date_started_most_recent_processing": "2026-11-27T12:00:24.206543Z",
+    "date_completed_processing": "2026-11-27T12:00:24.391506Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T12:00:24.391506Z",
+    "published_contents": [
+      {
+        "id": "nwf_sftppush/20261127/rtns_NEWSFILE-326084-457_120024301003.txt",
+        "headline": "Graphene Manufacturing Group to Hold Fireside Chat on G(R)CELLS Battery Progress and Distribution Agreements in Europe and Mexico",
+        "codes": "",
+        "file_alpha": "NWF8836",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "nwf_sftppush/20261127/rtns_NEWSFILE-326084-457_120024362888.txt",
+        "headline": "Graphene Manufacturing Group to Hold Fireside Chat on G(R)CELLS Battery Progress and Distribution Agreements in Europe and Mexico",
+        "codes": "",
+        "file_alpha": "NWF8837",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "nwf_sftppush/20261127/rtns_NEWSFILE-326084-457_120024323286.txt",
+        "headline": "Graphene Manufacturing Group to Hold Fireside Chat on G(R)CELLS Battery Progress and Distribution Agreements in Europe and Mexico",
+        "codes": "",
+        "file_alpha": "NWF8838",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "nwf_sftppush/20261127/rtns_NEWSFILE-326084-457_120024319594.txt",
+        "headline": "Graphene Manufacturing Group to Hold Fireside Chat on G(R)CELLS Battery Progress and Distribution Agreements in Europe and Mexico",
+        "codes": "",
+        "file_alpha": "NWF8839",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "nwf_sftppush/20261127/NEWSFILE-326084-457_120024332178.txt",
+        "headline": "Graphene Manufacturing Group to Hold Fireside Chat on G(R)CELLS Battery Progress and Distribution Agreements in Europe and Mexico",
+        "codes": "GMGMF GMG.V AU0000139990 N/DJNE F/TICKER=\"GMGMF\" F/TICKER=\"GMG.V\" F/MOM=\"A(GMGMF)\" F/RT=\"2026-11-27T12:00:24.198179Z\" F/PT=\"2026-11-27T12:00:24.276744Z\" F/UN=UCPPNWF P/NONP P/UCPI F/UCPPID=\"334cca54-fac5-421d-80e3-74c9fb3a95f6\"",
+        "file_alpha": "NWF8840",
+        "publisher": "pubs",
+        "routing": "PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "nwf_sftppush/20261127/rtns_NEWSFILE-326084-457_120024339084.txt",
+        "headline": "Graphene Manufacturing Group to Hold Fireside Chat on G(R)CELLS Battery Progress and Distribution Agreements in Europe and Mexico",
+        "codes": "",
+        "file_alpha": "NWF8841",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL7",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "nwf_sftppush",
+    "manifest_id": "nwf_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 78,
+    "saved_as": "NEWSFILE-326084-457.xml"
+  },
+  {
+    "id": "ucpp-286ccc88-e6f4-484e-821d-4dda81a46b15",
+    "file_id": "NEWSFILE-326061-457.xml",
+    "file_path": "nwf_sftppush/20261127/NEWSFILE-326061-457_1200240070521.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T12:00:24.010297Z",
+    "date_started_initial_processing": "2026-11-27T12:00:24.015460Z",
+    "date_started_most_recent_processing": "2026-11-27T12:00:24.015460Z",
+    "date_completed_processing": "2026-11-27T12:00:24.199543Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T12:00:24.199543Z",
+    "published_contents": [
+      {
+        "id": "nwf_sftppush/20261127/rtns_NEWSFILE-326061-457_120024134979.txt",
+        "headline": "West Point Gold Has Re-Engaged Equity Catalyst Partners",
+        "codes": "",
+        "file_alpha": "NWF8736",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "nwf_sftppush/20261127/rtns_NEWSFILE-326061-457_120024148958.txt",
+        "headline": "West Point Gold Has Re-Engaged Equity Catalyst Partners",
+        "codes": "",
+        "file_alpha": "NWF8737",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "nwf_sftppush/20261127/rtns_NEWSFILE-326061-457_120024155822.txt",
+        "headline": "West Point Gold Has Re-Engaged Equity Catalyst Partners",
+        "codes": "",
+        "file_alpha": "NWF8738",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "nwf_sftppush/20261127/rtns_NEWSFILE-326061-457_120024187079.txt",
+        "headline": "West Point Gold Has Re-Engaged Equity Catalyst Partners",
+        "codes": "",
+        "file_alpha": "NWF8739",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "nwf_sftppush/20261127/NEWSFILE-326061-457_120024127439.txt",
+        "headline": "West Point Gold Has Re-Engaged Equity Catalyst Partners",
+        "codes": "WPGCF WPG.V CA95538Q1037 N/DJNE F/TICKER=\"WPGCF\" F/TICKER=\"WPG.V\" F/MOM=\"A(WPGCF)\" F/RT=\"2026-11-27T12:00:24.007057Z\" F/PT=\"2026-11-27T12:00:24.105229Z\" F/UN=UCPPNWF P/NONP P/UCPI F/UCPPID=\"286ccc88-e6f4-484e-821d-4dda81a46b15\"",
+        "file_alpha": "NWF8740",
+        "publisher": "pubs",
+        "routing": "PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "nwf_sftppush/20261127/rtns_NEWSFILE-326061-457_120024139087.txt",
+        "headline": "West Point Gold Has Re-Engaged Equity Catalyst Partners",
+        "codes": "",
+        "file_alpha": "NWF8741",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL1",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "nwf_sftppush",
+    "manifest_id": "nwf_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 97,
+    "saved_as": "NEWSFILE-326061-457.xml"
+  },
+  {
+    "id": "ucpp-a1aabc67-4e69-43f1-acbc-f8042b9008fd",
+    "file_id": "NEWSFILE-326087-457.xml",
+    "file_path": "nwf_sftppush/20261127/NEWSFILE-326087-457_1200227353909.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T12:00:22.738571Z",
+    "date_started_initial_processing": "2026-11-27T12:00:22.749758Z",
+    "date_started_most_recent_processing": "2026-11-27T12:00:22.749758Z",
+    "date_completed_processing": "2026-11-27T12:00:22.889290Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T12:00:22.889290Z",
+    "published_contents": [
+      {
+        "id": "nwf_sftppush/20261127/rtns_NEWSFILE-326087-457_120022846226.txt",
+        "headline": "Good Purpose Investments Reports Strong Third Quarter and Nine-Month 2026 Financial Results",
+        "codes": "",
+        "file_alpha": "NWF8162",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "nwf_sftppush/20261127/rtns_NEWSFILE-326087-457_120022872851.txt",
+        "headline": "Good Purpose Investments Reports Strong Third Quarter and Nine-Month 2026 Financial Results",
+        "codes": "",
+        "file_alpha": "NWF8163",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "nwf_sftppush/20261127/rtns_NEWSFILE-326087-457_120022862576.txt",
+        "headline": "Good Purpose Investments Reports Strong Third Quarter and Nine-Month 2026 Financial Results",
+        "codes": "",
+        "file_alpha": "NWF8164",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "nwf_sftppush/20261127/rtns_NEWSFILE-326087-457_120022845082.txt",
+        "headline": "Good Purpose Investments Reports Strong Third Quarter and Nine-Month 2026 Financial Results",
+        "codes": "",
+        "file_alpha": "NWF8165",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "nwf_sftppush/20261127/NEWSFILE-326087-457_120022838010.txt",
+        "headline": "Good Purpose Investments Reports Strong Third Quarter and Nine-Month 2026 Financial Results",
+        "codes": "GPINF GPIN.L CA38211A1021 N/DJNE F/TICKER=\"GPINF\" F/TICKER=\"GPIN.L\" F/MOM=\"A(GPINF)\" F/RT=\"2026-11-27T12:00:22.735395Z\" F/PT=\"2026-11-27T12:00:22.819396Z\" F/UN=UCPPNWF P/NONP P/UCPI F/UCPPID=\"a1aabc67-4e69-43f1-acbc-f8042b9008fd\"",
+        "file_alpha": "NWF8166",
+        "publisher": "pubs",
+        "routing": "PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "nwf_sftppush/20261127/rtns_NEWSFILE-326087-457_120022824808.txt",
+        "headline": "Good Purpose Investments Reports Strong Third Quarter and Nine-Month 2026 Financial Results",
+        "codes": "",
+        "file_alpha": "NWF8167",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL7",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "nwf_sftppush",
+    "manifest_id": "nwf_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 84,
+    "saved_as": "NEWSFILE-326087-457.xml"
+  },
+  {
+    "id": "ucpp-3d35fbc7-2320-4abe-b032-f8b126484129",
+    "file_id": "NEWSFILE-325999-457.xml",
+    "file_path": "nwf_sftppush/20261127/NEWSFILE-325999-457_1200222165626.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T12:00:22.221142Z",
+    "date_started_initial_processing": "2026-11-27T12:00:22.227184Z",
+    "date_started_most_recent_processing": "2026-11-27T12:00:22.227184Z",
+    "date_completed_processing": "2026-11-27T12:00:22.442792Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T12:00:22.442792Z",
+    "published_contents": [
+      {
+        "id": "nwf_sftppush/20261127/rtns_NEWSFILE-325999-457_120022347170.txt",
+        "headline": "The Precision Peptide Company Sends 40,000 Needle-Free Weight-Management Patches Into U.S. Production as Tirzepatide and GLP3 Clear Testing",
+        "codes": "",
+        "file_alpha": "NWF8156",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "nwf_sftppush/20261127/rtns_NEWSFILE-325999-457_120022431556.txt",
+        "headline": "The Precision Peptide Company Sends 40,000 Needle-Free Weight-Management Patches Into U.S. Production as Tirzepatide and GLP3 Clear Testing",
+        "codes": "",
+        "file_alpha": "NWF8157",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "nwf_sftppush/20261127/rtns_NEWSFILE-325999-457_120022363328.txt",
+        "headline": "The Precision Peptide Company Sends 40,000 Needle-Free Weight-Management Patches Into U.S. Production as Tirzepatide and GLP3 Clear Testing",
+        "codes": "",
+        "file_alpha": "NWF8158",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "nwf_sftppush/20261127/rtns_NEWSFILE-325999-457_120022374068.txt",
+        "headline": "The Precision Peptide Company Sends 40,000 Needle-Free Weight-Management Patches Into U.S. Production as Tirzepatide and GLP3 Clear Testing",
+        "codes": "",
+        "file_alpha": "NWF8159",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "nwf_sftppush/20261127/NEWSFILE-325999-457_120022369917.txt",
+        "headline": "The Precision Peptide Company Sends 40,000 Needle-Free Weight-Management Patches Into U.S. Production as Tirzepatide and GLP3 Clear Testing",
+        "codes": "PNGAF BPC.L CA74031F1045 N/DJNE F/TICKER=\"PNGAF\" F/TICKER=\"BPC.L\" F/MOM=\"A(PNGAF)\" F/RT=\"2026-11-27T12:00:22.216567Z\" F/PT=\"2026-11-27T12:00:22.317624Z\" F/UN=UCPPNWF P/NONP P/UCPI F/UCPPID=\"3d35fbc7-2320-4abe-b032-f8b126484129\"",
+        "file_alpha": "NWF8160",
+        "publisher": "pubs",
+        "routing": "PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "nwf_sftppush/20261127/rtns_NEWSFILE-325999-457_120022325257.txt",
+        "headline": "The Precision Peptide Company Sends 40,000 Needle-Free Weight-Management Patches Into U.S. Production as Tirzepatide and GLP3 Clear Testing",
+        "codes": "",
+        "file_alpha": "NWF8161",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL4",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "nwf_sftppush",
+    "manifest_id": "nwf_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 100,
+    "saved_as": "NEWSFILE-325999-457.xml"
+  },
+  {
+    "id": "ucpp-73c7baec-57d7-481c-a9d5-b89326090795",
+    "file_id": "NEWSFILE-326091-457.xml",
+    "file_path": "nwf_sftppush/20261127/NEWSFILE-326091-457_1150204364851.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T11:50:20.440145Z",
+    "date_started_initial_processing": "2026-11-27T11:50:20.446030Z",
+    "date_started_most_recent_processing": "2026-11-27T11:50:20.446030Z",
+    "date_completed_processing": "2026-11-27T11:50:20.916760Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T11:50:20.916760Z",
+    "published_contents": [
+      {
+        "id": "nwf_sftppush/20261127/rtns_NEWSFILE-326091-457_115020539172.txt",
+        "headline": "Kaplan Fox & Kilsheimer LLP is Investigating LKQ Corporation (LKQ) for Possible Securities Law Violations",
+        "codes": "",
+        "file_alpha": "NWF8830",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "nwf_sftppush/20261127/rtns_NEWSFILE-326091-457_115020563276.txt",
+        "headline": "Kaplan Fox & Kilsheimer LLP is Investigating LKQ Corporation (LKQ) for Possible Securities Law Violations",
+        "codes": "",
+        "file_alpha": "NWF8831",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "nwf_sftppush/20261127/rtns_NEWSFILE-326091-457_115020554992.txt",
+        "headline": "Kaplan Fox & Kilsheimer LLP is Investigating LKQ Corporation (LKQ) for Possible Securities Law Violations",
+        "codes": "",
+        "file_alpha": "NWF8832",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "nwf_sftppush/20261127/rtns_NEWSFILE-326091-457_115020541403.txt",
+        "headline": "Kaplan Fox & Kilsheimer LLP is Investigating LKQ Corporation (LKQ) for Possible Securities Law Violations",
+        "codes": "",
+        "file_alpha": "NWF8833",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "nwf_sftppush/20261127/NEWSFILE-326091-457_115020627767.txt",
+        "headline": "Kaplan Fox & Kilsheimer LLP is Investigating LKQ Corporation (LKQ) for Possible Securities Law Violations",
+        "codes": "LKQ N/DJNE F/TICKER=\"LKQ\" F/MOM=\"A(LKQ)\" F/RT=\"2026-11-27T11:50:20.436489Z\" F/PT=\"2026-11-27T11:50:20.512377Z\" F/UN=UCPPNWF P/NONP P/UCPI F/UCPPID=\"73c7baec-57d7-481c-a9d5-b89326090795\"",
+        "file_alpha": "NWF8834",
+        "publisher": "pubs",
+        "routing": "PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "nwf_sftppush/20261127/rtns_NEWSFILE-326091-457_115020855087.txt",
+        "headline": "Kaplan Fox & Kilsheimer LLP is Investigating LKQ Corporation (LKQ) for Possible Securities Law Violations",
+        "codes": "",
+        "file_alpha": "NWF8835",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL7",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "nwf_sftppush",
+    "manifest_id": "nwf_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 75,
+    "saved_as": "NEWSFILE-326091-457.xml"
+  },
+  {
+    "id": "ucpp-c89da856-a298-4400-8997-6788d8dc33be",
+    "file_id": "NEWSFILE-316199-457.xml",
+    "file_path": "nwf_sftppush/20260927/NEWSFILE-316199-457_0237193938150.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T11:46:14.431066Z",
+    "date_started_initial_processing": "2026-11-27T11:46:14.436697Z",
+    "date_started_most_recent_processing": "2026-11-27T11:46:14.436697Z",
+    "date_completed_processing": "2026-11-27T11:46:14.626688Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T11:46:14.626688Z",
+    "published_contents": [
+      {
+        "id": "nwf_sftppush/20261127/rtns_NEWSFILE-316199-457_114614565158.txt",
+        "headline": "BLOOM ENERGY DEADLINE: ROSEN, NATIONAL INVESTOR RIGHTS COUNSEL, Encourages Bloom Energy Corporation Investors to Secure Counsel Before Important September 28 Deadline in Securities Class Action - BE",
+        "codes": "",
+        "file_alpha": "NWF8924",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "nwf_sftppush/20261127/rtns_NEWSFILE-316199-457_114614578415.txt",
+        "headline": "BLOOM ENERGY DEADLINE: ROSEN, NATIONAL INVESTOR RIGHTS COUNSEL, Encourages Bloom Energy Corporation Investors to Secure Counsel Before Important September 28 Deadline in Securities Class Action - BE",
+        "codes": "",
+        "file_alpha": "NWF8925",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "nwf_sftppush/20261127/rtns_NEWSFILE-316199-457_114614548641.txt",
+        "headline": "BLOOM ENERGY DEADLINE: ROSEN, NATIONAL INVESTOR RIGHTS COUNSEL, Encourages Bloom Energy Corporation Investors to Secure Counsel Before Important September 28 Deadline in Securities Class Action - BE",
+        "codes": "",
+        "file_alpha": "NWF8926",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "nwf_sftppush/20261127/rtns_NEWSFILE-316199-457_114614614241.txt",
+        "headline": "BLOOM ENERGY DEADLINE: ROSEN, NATIONAL INVESTOR RIGHTS COUNSEL, Encourages Bloom Energy Corporation Investors to Secure Counsel Before Important September 28 Deadline in Securities Class Action - BE",
+        "codes": "",
+        "file_alpha": "NWF8927",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "nwf_sftppush/20261127/NEWSFILE-316199-457_114614522193.txt",
+        "headline": "BLOOM ENERGY DEADLINE: ROSEN, NATIONAL INVESTOR RIGHTS COUNSEL, Encourages Bloom Energy Corporation Investors to Secure Counsel Before Important September 28 Deadline in Securities Class Action - BE",
+        "codes": "BE N/DJNE F/TICKER=\"BE\" F/MOM=\"A(BE)\" F/RT=\"2026-11-27T11:46:14.363780Z\" F/PT=\"2026-11-27T11:46:14.509901Z\" F/UN=UCPPNWF P/NONP P/UCPI F/UCPPID=\"c89da856-a298-4400-8997-6788d8dc33be\"",
+        "file_alpha": "NWF8928",
+        "publisher": "pubs",
+        "routing": "PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "nwf_sftppush/20261127/rtns_NEWSFILE-316199-457_114614518521.txt",
+        "headline": "BLOOM ENERGY DEADLINE: ROSEN, NATIONAL INVESTOR RIGHTS COUNSEL, Encourages Bloom Energy Corporation Investors to Secure Counsel Before Important September 28 Deadline in Securities Class Action - BE",
+        "codes": "",
+        "file_alpha": "NWF8929",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL8",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "nwf_sftppush",
+    "manifest_id": "nwf_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 145,
+    "saved_as": "NEWSFILE-316199-457.xml"
+  },
+  {
+    "id": "ucpp-b4810ccf-3bde-4e0f-87ef-fa684243bcdc",
+    "file_id": "NEWSFILE-310021-457.xml",
+    "file_path": "nwf_sftppush/20260906/NEWSFILE-310021-457_1600299129177.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T11:42:57.234229Z",
+    "date_started_initial_processing": "2026-11-27T11:42:57.239506Z",
+    "date_started_most_recent_processing": "2026-11-27T11:42:57.239506Z",
+    "date_completed_processing": "2026-11-27T11:42:57.820210Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T11:42:57.820210Z",
+    "published_contents": [
+      {
+        "id": "nwf_sftppush/20261127/rtns_NEWSFILE-310021-457_114257453979.txt",
+        "headline": "Bronstein, Gewirtz & Grossman LLC Urges Aardvark Therapeutics, Inc. Investors to Act: Class Action Filed Alleging Investor Harm",
+        "codes": "",
+        "file_alpha": "NWF7984",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "nwf_sftppush/20261127/rtns_NEWSFILE-310021-457_114257491448.txt",
+        "headline": "Bronstein, Gewirtz & Grossman LLC Urges Aardvark Therapeutics, Inc. Investors to Act: Class Action Filed Alleging Investor Harm",
+        "codes": "",
+        "file_alpha": "NWF7985",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "nwf_sftppush/20261127/rtns_NEWSFILE-310021-457_114257476157.txt",
+        "headline": "Bronstein, Gewirtz & Grossman LLC Urges Aardvark Therapeutics, Inc. Investors to Act: Class Action Filed Alleging Investor Harm",
+        "codes": "",
+        "file_alpha": "NWF7986",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "nwf_sftppush/20261127/rtns_NEWSFILE-310021-457_114257392616.txt",
+        "headline": "Bronstein, Gewirtz & Grossman LLC Urges Aardvark Therapeutics, Inc. Investors to Act: Class Action Filed Alleging Investor Harm",
+        "codes": "",
+        "file_alpha": "NWF7987",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "nwf_sftppush/20261127/NEWSFILE-310021-457_114257324355.txt",
+        "headline": "Bronstein, Gewirtz & Grossman LLC Urges Aardvark Therapeutics, Inc. Investors to Act: Class Action Filed Alleging Investor Harm",
+        "codes": "AARD N/DJNE F/TICKER=\"AARD\" F/MOM=\"A(AARD)\" F/RT=\"2026-11-27T11:42:57.012229Z\" F/PT=\"2026-11-27T11:42:57.311452Z\" F/UN=UCPPNWF P/NONP P/UCPI F/UCPPID=\"b4810ccf-3bde-4e0f-87ef-fa684243bcdc\"",
+        "file_alpha": "NWF7988",
+        "publisher": "pubs",
+        "routing": "PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "nwf_sftppush/20261127/rtns_NEWSFILE-310021-457_114257317839.txt",
+        "headline": "Bronstein, Gewirtz & Grossman LLC Urges Aardvark Therapeutics, Inc. Investors to Act: Class Action Filed Alleging Investor Harm",
+        "codes": "",
+        "file_alpha": "NWF7989",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL1",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "nwf_sftppush",
+    "manifest_id": "nwf_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 299,
+    "saved_as": "NEWSFILE-310021-457.xml"
+  },
+  {
+    "id": "ucpp-9cd01e2a-0937-4d03-b165-26c608e2a61f",
+    "file_id": "NEWSFILE-326090-457.xml",
+    "file_path": "nwf_sftppush/20261127/NEWSFILE-326090-457_1140199609341.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T11:40:19.964333Z",
+    "date_started_initial_processing": "2026-11-27T11:40:19.970195Z",
+    "date_started_most_recent_processing": "2026-11-27T11:40:19.970195Z",
+    "date_completed_processing": "2026-11-27T11:40:20.152930Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T11:40:20.152930Z",
+    "published_contents": [
+      {
+        "id": "nwf_sftppush/20261127/rtns_NEWSFILE-326090-457_114020074318.txt",
+        "headline": "Kaplan Fox Advises Kinross Gold Corporation (KGC) Investors to Act Before the Lead Plaintiff Deadline on January 5, 2027",
+        "codes": "",
+        "file_alpha": "NWF8730",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "nwf_sftppush/20261127/rtns_NEWSFILE-326090-457_114020092650.txt",
+        "headline": "Kaplan Fox Advises Kinross Gold Corporation (KGC) Investors to Act Before the Lead Plaintiff Deadline on January 5, 2027",
+        "codes": "",
+        "file_alpha": "NWF8731",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "nwf_sftppush/20261127/rtns_NEWSFILE-326090-457_114020118169.txt",
+        "headline": "Kaplan Fox Advises Kinross Gold Corporation (KGC) Investors to Act Before the Lead Plaintiff Deadline on January 5, 2027",
+        "codes": "",
+        "file_alpha": "NWF8732",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "nwf_sftppush/20261127/rtns_NEWSFILE-326090-457_114020128735.txt",
+        "headline": "Kaplan Fox Advises Kinross Gold Corporation (KGC) Investors to Act Before the Lead Plaintiff Deadline on January 5, 2027",
+        "codes": "",
+        "file_alpha": "NWF8733",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "nwf_sftppush/20261127/NEWSFILE-326090-457_114020069854.txt",
+        "headline": "Kaplan Fox Advises Kinross Gold Corporation (KGC) Investors to Act Before the Lead Plaintiff Deadline on January 5, 2027",
+        "codes": "KGC N/DJNE F/TICKER=\"KGC\" F/MOM=\"A(KGC)\" F/RT=\"2026-11-27T11:40:19.960937Z\" F/PT=\"2026-11-27T11:40:20.048733Z\" F/UN=UCPPNWF P/NONP P/UCPI F/UCPPID=\"9cd01e2a-0937-4d03-b165-26c608e2a61f\"",
+        "file_alpha": "NWF8734",
+        "publisher": "pubs",
+        "routing": "PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "nwf_sftppush/20261127/rtns_NEWSFILE-326090-457_114020054117.txt",
+        "headline": "Kaplan Fox Advises Kinross Gold Corporation (KGC) Investors to Act Before the Lead Plaintiff Deadline on January 5, 2027",
+        "codes": "",
+        "file_alpha": "NWF8735",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL2",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "nwf_sftppush",
+    "manifest_id": "nwf_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 87,
+    "saved_as": "NEWSFILE-326090-457.xml"
+  },
+  {
+    "id": "ucpp-37ed0405-5f17-4d8e-9167-db0fdddc5a34",
+    "file_id": "NEWSFILE-305717-457.xml",
+    "file_path": "nwf_sftppush/20260719/NEWSFILE-305717-457_0311194292849.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T11:23:56.441601Z",
+    "date_started_initial_processing": "2026-11-27T11:23:56.446530Z",
+    "date_started_most_recent_processing": "2026-11-27T11:23:56.446530Z",
+    "date_completed_processing": "2026-11-27T11:23:56.638443Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T11:23:56.638443Z",
+    "published_contents": [
+      {
+        "id": "nwf_sftppush/20261127/rtns_NEWSFILE-305717-457_112356553970.txt",
+        "headline": "ROSEN, LEADING INVESTOR COUNSEL, Encourages Planet Fitness, Inc. Investors to Secure Counsel Before Important Deadline in Securities Class Action - PLNT",
+        "codes": "",
+        "file_alpha": "NWF8824",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "nwf_sftppush/20261127/rtns_NEWSFILE-305717-457_112356626792.txt",
+        "headline": "ROSEN, LEADING INVESTOR COUNSEL, Encourages Planet Fitness, Inc. Investors to Secure Counsel Before Important Deadline in Securities Class Action - PLNT",
+        "codes": "",
+        "file_alpha": "NWF8825",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "nwf_sftppush/20261127/rtns_NEWSFILE-305717-457_112356578483.txt",
+        "headline": "ROSEN, LEADING INVESTOR COUNSEL, Encourages Planet Fitness, Inc. Investors to Secure Counsel Before Important Deadline in Securities Class Action - PLNT",
+        "codes": "",
+        "file_alpha": "NWF8826",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "nwf_sftppush/20261127/rtns_NEWSFILE-305717-457_112356603718.txt",
+        "headline": "ROSEN, LEADING INVESTOR COUNSEL, Encourages Planet Fitness, Inc. Investors to Secure Counsel Before Important Deadline in Securities Class Action - PLNT",
+        "codes": "",
+        "file_alpha": "NWF8827",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "nwf_sftppush/20261127/NEWSFILE-305717-457_112356530770.txt",
+        "headline": "ROSEN, LEADING INVESTOR COUNSEL, Encourages Planet Fitness, Inc. Investors to Secure Counsel Before Important Deadline in Securities Class Action - PLNT",
+        "codes": "PLNT N/DJNE F/TICKER=\"PLNT\" F/MOM=\"A(PLNT)\" F/RT=\"2026-11-27T11:23:56.248178Z\" F/PT=\"2026-11-27T11:23:56.518489Z\" F/UN=UCPPNWF P/NONP P/UCPI F/UCPPID=\"37ed0405-5f17-4d8e-9167-db0fdddc5a34\"",
+        "file_alpha": "NWF8828",
+        "publisher": "pubs",
+        "routing": "PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "nwf_sftppush/20261127/rtns_NEWSFILE-305717-457_112356526054.txt",
+        "headline": "ROSEN, LEADING INVESTOR COUNSEL, Encourages Planet Fitness, Inc. Investors to Secure Counsel Before Important Deadline in Securities Class Action - PLNT",
+        "codes": "",
+        "file_alpha": "NWF8829",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL7",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "nwf_sftppush",
+    "manifest_id": "nwf_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 269,
+    "saved_as": "NEWSFILE-305717-457.xml"
+  }
+]

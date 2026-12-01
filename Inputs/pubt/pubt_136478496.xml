@@ -1,0 +1,419 @@
+<?xml version="1.0" encoding="utf-8"?>
+<newsMessage xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://iptc.org/std/nar/2006-10-01/ https://www.iptc.org/std/NewsML-G2/2.24/specification/NewsML-G2_2.24-spec-All-Power.xsd" xmlns="http://iptc.org/std/nar/2006-10-01/">
+	<header>
+		<sent>2026-11-27T10:23:12.16Z</sent>
+		<sender qcode="PBLorg:62840">PubT</sender>
+		<transmitId>urn:newsml:publicnow.com:20261127-217</transmitId>
+		<destination qcode="PBLdist:217" />
+	</header>
+	<itemSet>
+		<newsItem standard="NewsML-G2" standardversion="2.24" conformance="power" guid="urn:newsml:publicnow.com:20261127:136478496" xml:lang="en">
+			<catalogRef href="http://www.iptc.org/std/catalog/catalog.IPTC-G2-Standards_3.xml" />
+			<rightsInfo>
+				<copyrightHolder qcode="PBLorg:75950" literal="SP Group A/S" />
+				<copyrightNotice xml:lang="en">(C) Copyright 2026 - SP Group A/S</copyrightNotice>
+			</rightsInfo>
+			<itemMeta>
+				<itemClass qcode="icls:text" />
+				<provider qcode="PBLorg:62840" />
+				<versionCreated>2026-11-27T10:23:12.16Z</versionCreated>
+				<firstCreated>2026-11-27T10:23:12.16Z</firstCreated>
+				<pubStatus qcode="stat:usable" />
+				<fileName>npbl_nml_20261127_01_136478496_217.xml</fileName>
+				<incomingFeedId qcode="PBLfeedId:CFD000042239003" role="feedIdRole:provFeedId" />
+			</itemMeta>
+			<contentMeta>
+				<contentCreated>2026-11-27T00:00:00.0000000Z</contentCreated>
+				<located>
+					<name>Denmark</name>
+				</located>
+				<infoSource qcode="PBLorg:75950" role="cRole:source" />
+				<creator qcode="PBLorg:75950" role="cRole:source" />
+				<contributor qcode="PBLorg:62840" role="cRole:enhancer" />
+				<altId type="idType:TPCID">136478496</altId>
+				<language tag="en" />
+				<headline>SP Group A/S - Share buy-back program at SP Group A/S</headline>
+				<creditline>SP Group A/S published this content on November 27, 2026, and is solely responsible for the information contained herein. Distributed via Public Technologies (PUBT), unedited and unaltered, on November 27, 2026 at 10:23 UTC.</creditline>
+				<description role="descRole:caption">SP Group A/S:Danish English Published: 2026-11-27 11:22:32 CET SP Group A/S - Changes in company's own shares SP Group A/S Announcement No. 57 / 2026 27 November 2026 CVR No. 15701315 Share buy-back programme at SP Group A/S On 29 April 2026, SP Group initiated a share buy-back programme, cf. company announcement no. [...]</description>
+				<subject qcode="subj:04000000" />
+				<subject qcode="subj:04008026" />
+				<subject qcode="subj:04016000" />
+				<subject qcode="subj:04016009" />
+				<subject qcode="subj:04018000" />
+				<subject qcode="PBLptg:GTG000008" />
+				<subject qcode="PBLptg:GTG000017" />
+				<subject qcode="PBLptg:GTG000018" />
+				<subject qcode="PBLptg:GTG004" />
+				<subject qcode="PBLptg:GTG004010" />
+				<subject qcode="PBLptg:GTG004150" />
+				<subject qcode="PBLptg:GTG004170" />
+				<subject qcode="PBLptg:GTG004180" />
+				<subject qcode="PBLptg:GTG004190" />
+				<subject qcode="PBLptg:GTG004220" />
+				<subject qcode="PBLptg:NTG000100" />
+				<subject qcode="PBLptg:NTG000102" />
+				<subject qcode="PBLptg:NTG000228" />
+				<subject qcode="PBLptg:NTG000243" />
+				<subject qcode="PBLptg:NTG000365" />
+				<subject qcode="PBLptg:NTG000373" />
+				<subject qcode="PBLptg:NTG000595" />
+				<subject qcode="PBLptg:NTG000618" />
+				<subject qcode="PBLptg:NTG000697" />
+				<subject qcode="PBLptg:NTG001020" />
+				<subject qcode="PBLptg:NTG001021" />
+				<subject qcode="PBLptg:NTG001104" />
+				<subject qcode="PBLptg:NTG001318" />
+				<subject qcode="PBLptg:NTG001435" />
+				<subject qcode="PBLptg:NTG001438" />
+				<subject qcode="PBLptg:NTG001477" />
+				<subject qcode="PBLptg:NTG001498" />
+				<subject qcode="PBLptg:NTG001901" />
+				<subject qcode="PBLptg:NTG002188" />
+				<subject qcode="PBLptg:NTG002671" />
+				<subject qcode="PBLptg:NTG005000" />
+				<subject qcode="PBLptg:NTG010110" />
+				<subject qcode="PBLptg:NTG040010" />
+				<subject qcode="PBLptg:NTG049001" />
+				<subject qcode="PBLptg:NTG101030" />
+				<subject qcode="PBLptg:NTG102011" />
+				<subject qcode="PBLptg:NTG102100" />
+				<subject qcode="PBLptg:NTG102102" />
+				<subject qcode="PBLptg:NTG102200" />
+				<subject qcode="PBLptg:NTG102205" />
+				<subject qcode="PBLptg:NTG102302" />
+				<subject qcode="PBLptg:NTG102307" />
+				<subject qcode="PBLptg:NTG060000" />
+				<subject qcode="PBLsch:THE003040140" />
+				<subject qcode="PBLsch:THE003040050" />
+				<subject qcode="PBLsch:THE003020020" />
+				<subject qcode="PBLsch:THE003030" />
+				<subject qcode="PBLsco:GEO004010" />
+				<subject qcode="PBLsgr:AZN001015" />
+				<subject qcode="PBLsgr:AZN001015007" />
+				<subject qcode="PBLsgr:AZN001015030" />
+				<subject qcode="PBLsgr:AZN001015031" />
+				<subject qcode="PBLsgr:AZN001015032" />
+				<subject qcode="PBLsgr:AZN001015058" />
+				<subject qcode="PBLsgr:AZN001015013010" />
+				<subject qcode="PBLsgr:AZN001003011050020" />
+				<subject qcode="PBLsgr:AZN001015190010050" />
+				<subject qcode="PBLsgr:AZN001015190010060" />
+				<subject qcode="PBLsgr:AZN001015190010040" />
+				<subject qcode="PBLsgr:AZN001015550" />
+				<subject qcode="PBLsgr:AZN001015590" />
+				<subject qcode="PBLsgr:AZN001015550010" />
+				<subject qcode="PBLsgr:AZN001015740" />
+				<subject qcode="PBLsgr:AZN001015940" />
+				<subject qcode="PBLsgr:AZN001015950" />
+				<subject qcode="PBLspl:GEO004010" />
+				<subject qcode="PBLspl:GEO000008" />
+				<subject qcode="PBLspl:GEO000017" />
+				<subject qcode="PBLspl:GEO000018" />
+				<subject qcode="PBLspl:GEO004220" />
+				<subject qcode="PBLspl:GEO004190" />
+				<subject qcode="PBLspl:GEO004180" />
+				<subject qcode="PBLspl:GEO004170" />
+				<subject qcode="PBLspl:GEO004150" />
+				<subject qcode="PBLspl:GEO004240" />
+			</contentMeta>
+			<assert qcode="PBLorg:62840" uri="http://www.publicnow.com/">
+				<name>Public Technologies (PUBT)</name>
+				<type qcode="cptType:8" />
+			</assert>
+			<assert qcode="PBLorg:75950" uri="http://www.sp-group.dk">
+				<name>SP Group A/S</name>
+				<organisationDetails>
+					<hasInstrument symbol="1PU2" symbolsrc="symSrc:PBL" market="mic:XFRA" marketlabel="Frankfurt Stock Exchange" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="1PU2" symbolsrc="symSrc:PBL" market="mic:XDUS" marketlabel="Dusseldorf Stock Exchange" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="1PU2" symbolsrc="symSrc:PBL" market="mic:XMUN" marketlabel="Munich Stock Exchange" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="SPGGF" symbolsrc="symSrc:PBL" market="mic:OTCM" marketlabel="OTC Markets" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="SPGc" symbolsrc="symSrc:PBL" market="mic:TRQX" marketlabel="Turquoise" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="DK0061027356" symbolsrc="symSrc:PBL" market="ISIN" marketlabel="ISIN" marketlabelsrc="mktLblSrc:PBL" type="symType:ISIN" rank="0" />
+					<hasInstrument symbol="SPG" symbolsrc="symSrc:PBL" market="mic:XCSE" marketlabel="Nasdaq Copenhagen" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="1" />
+					<hasInstrument symbol="1PU2" symbolsrc="symSrc:PBL" market="mic:XHAM" marketlabel="Hamburg Stock Exchange" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="1PU2" symbolsrc="symSrc:PBL" market="mic:XHAN" marketlabel="Hannover Stock Exchange" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="SPGc" symbolsrc="symSrc:PBL" market="mic:BATE" marketlabel="Cboe BXE Europe" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="SPGc" symbolsrc="symSrc:PBL" market="mic:CHIX" marketlabel="Cboe CXE Europe" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="SPGc" symbolsrc="symSrc:PBL" market="mic:BOTC" marketlabel="Cboe Off Exchange" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="SPGc" symbolsrc="symSrc:PBL" market="mic:AQXE" marketlabel="Aquis Exchange" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="SPGc" symbolsrc="symSrc:PBL" market="mic:SGMX" marketlabel="SIGMA X MTF" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="549300WCUCPUNXAFH710" symbolsrc="symSrc:PBL" market="LEI" marketlabel="Legal Entity Identifier (LEI)" marketlabelsrc="mktLblSrc:PBL" type="symType:Custom" rank="0" />
+					<hasInstrument symbol="SPGc" symbolsrc="symSrc:PBL" market="mic:AQEU" marketlabel="Aquis Exchange Europe" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+				</organisationDetails>
+				<type qcode="cptType:8" />
+				<sameAs qcode="P:4295865957" uri="https://permid.org/1-4295865957" />
+			</assert>
+			<contentSet>
+				<inlineXML contenttype="application/xhtml+html">
+					<html xmlns="http://www.w3.org/1999/xhtml">
+  <head>
+    <meta name="generator" content="HTML Tidy, see www.w3.org" />
+    <meta charset="utf-8" />
+    <title>
+      Share buy-back program at SP Group A/S
+    </title>
+  </head>
+  <body>
+    <div dir="auto">
+      Danish English <span>Published: 2026-11-27 11:22:32 CET</span> <span>SP Group A/S - Changes in company's own shares</span> 
+      <h4>
+        Share buy-back program at SP Group A/S
+      </h4>
+      <div>
+        <p dir="auto">
+          <strong>SP Group A/S</strong>
+        </p>
+        <p dir="auto">
+          Announcement No. 57 / 2026
+        </p>
+        <p dir="auto">
+          27 November 2026
+        </p>
+        <p dir="auto">
+          CVR No. 15701315
+        </p>
+        <p dir="auto">
+          <strong>Share buy-back programme at SP Group A/S</strong>
+        </p>
+        <p dir="auto">
+          On 29 April 2026, SP Group initiated a share buy-back programme, cf. company announcement no. 17/2026 of 29 April 2026. The share buy-back program has been extended according to company announcement no. 54/2026 of 17 November 2026 by 40.0 million.
+        </p>
+        <p dir="auto">
+          According to the programme, in the period from 4 May 2026 to 30 April 2027 (both days inclusive), SP Group will purchase own shares for a maximum amount of DKK 80.0 million.
+        </p>
+        <p dir="auto">
+          The share buy-back programme was initiated and structured in compliance with EU Regulation No. 596/2014 of 16 April 2014 on market abuse (the Market Abuse Regulation), which protects listed companies' board and executive board against violation of insider legislation in connection with share buy-backs.
+        </p>
+        <p dir="auto">
+          The following transactions have been made under the programme:
+        </p>
+        <table>
+          <tbody>
+            <tr>
+              <td>
+              </td>
+              <td>
+                <strong>No. of shares<br />
+                 purchased back</strong> 
+              </td>
+              <td>
+                <strong>Average transaction price</strong> 
+              </td>
+              <td>
+                <strong>Amount (DKK)</strong> 
+              </td>
+            </tr>
+            <tr>
+              <td>
+              </td>
+              <td>
+              </td>
+              <td>
+              </td>
+              <td>
+              </td>
+            </tr>
+            <tr>
+              <td>
+                Accumulated latest announcement
+              </td>
+              <td>
+                89,595
+              </td>
+              <td>
+                438.16
+              </td>
+              <td>
+                39,257,106.00
+              </td>
+            </tr>
+            <tr>
+              <td>
+              </td>
+              <td>
+              </td>
+              <td>
+              </td>
+              <td>
+              </td>
+            </tr>
+            <tr>
+              <td>
+                20-11-2026
+              </td>
+              <td>
+                1,200
+              </td>
+              <td>
+                403.00
+              </td>
+              <td>
+                483,600.00
+              </td>
+            </tr>
+            <tr>
+              <td>
+                23-11-2026
+              </td>
+              <td>
+                1,200
+              </td>
+              <td>
+                408.00
+              </td>
+              <td>
+                489,600.00
+              </td>
+            </tr>
+            <tr>
+              <td>
+                24-11-2026
+              </td>
+              <td>
+                1,200
+              </td>
+              <td>
+                418.00
+              </td>
+              <td>
+                501,600.00
+              </td>
+            </tr>
+            <tr>
+              <td>
+                25-11-2026
+              </td>
+              <td>
+                1,200
+              </td>
+              <td>
+                416.00
+              </td>
+              <td>
+                499,200.00
+              </td>
+            </tr>
+            <tr>
+              <td>
+                26-11-2026
+              </td>
+              <td>
+                1,200
+              </td>
+              <td>
+                413.00
+              </td>
+              <td>
+                495,600.00
+              </td>
+            </tr>
+            <tr>
+              <td>
+              </td>
+              <td>
+              </td>
+              <td>
+              </td>
+              <td>
+              </td>
+            </tr>
+            <tr>
+              <td>
+                Accumulated this week
+              </td>
+              <td>
+                6,000
+              </td>
+              <td>
+                411.60
+              </td>
+              <td>
+                2,469,600.00
+              </td>
+            </tr>
+            <tr>
+              <td>
+              </td>
+              <td>
+              </td>
+              <td>
+              </td>
+              <td>
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <strong>Accumulated under the programme</strong> 
+              </td>
+              <td>
+                <strong>95,595</strong> 
+              </td>
+              <td>
+                <strong>436.49</strong> 
+              </td>
+              <td>
+                <strong>41,726,706.00</strong> 
+              </td>
+            </tr>
+          </tbody>
+        </table>
+        <p dir="auto">
+          As of today, SP Group's total holding of own shares is 377,404 shares of a nominal value of DKK 2, corresponding to 3.12 % of the total number of issued shares of 12,100,000.
+        </p>
+        <p dir="auto">
+          <strong>For further information:</strong>
+        </p>
+        <p dir="auto">
+          CEO Lars Bering
+        </p>
+        <p dir="auto">
+          Phone: +45 70 23 23 79
+        </p>
+        <p dir="auto">
+          <strong><a href="http://www.sp-group.com">www.sp-group.com</a></strong>
+        </p>
+        <p dir="auto">
+          <em>In case of any discrepancies, the Danish version shall prevail.</em>
+        </p>
+      </div>
+      <div>
+        <div>
+          Company News Subscribe European Market Activity Nasdaq Europe
+        </div>
+        <div>
+          <span>© 2026, Nasdaq, Inc. All Rights Reserved.</span>
+        </div>
+      </div>
+    </div>
+    <div id="public_attachments">
+      <p>
+        <strong>Attachments</strong>
+      </p>
+      <ul>
+        <li>
+          <a target="_blank" href="https://view.news.eu.nasdaq.com/view?id=bf747ed1120c919dffb7d7b9096bdb294&amp;lang=en&amp;src=listed" alt="https://view.news.eu.nasdaq.com/view?id=bf747ed1120c919dffb7d7b9096bdb294&amp;lang=en&amp;src=listed">Original document</a>
+        </li>
+        <li>
+          <a target="_blank" href="https://www.publicnow.com/view/D4437730B7EC46EBEA5AE0E6693C4D1CAC582EA0" alt="https://www.publicnow.com/view/D4437730B7EC46EBEA5AE0E6693C4D1CAC582EA0">Permalink</a>
+        </li>
+      </ul>
+    </div>
+    <div id="public_disclaimer">
+      <p>
+        <strong>Disclaimer</strong>
+      </p>
+      <p id="disclaimer_value">
+        SP Group A/S published this content on <strong>November 27, 2026</strong>, and is solely responsible for the information contained herein. Distributed via <a href="https://www.publicnow.com" target="_blank">Public Technologies (PUBT)</a>, unedited and unaltered, on <strong>November 27, 2026</strong> at <strong>10:23 UTC</strong>.
+      </p>
+    </div>
+  </body>
+</html>
+				</inlineXML>
+				<remoteContent href="https://view.news.eu.nasdaq.com/view?id=bf747ed1120c919dffb7d7b9096bdb294&amp;lang=en&amp;src=listed" contenttype="text/html">
+					<altLoc type="locType:http" role="locRole:permalink">https://www.publicnow.com/view/D4437730B7EC46EBEA5AE0E6693C4D1CAC582EA0</altLoc>
+					<remoteContentExtProperty qcode="PBLorg:75950" rel="extCptRel:wasProvidedBy" />
+				</remoteContent>
+			</contentSet>
+		</newsItem>
+	</itemSet>
+</newsMessage>

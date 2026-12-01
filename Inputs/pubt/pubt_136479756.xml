@@ -1,0 +1,205 @@
+<?xml version="1.0" encoding="utf-8"?>
+<newsMessage xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://iptc.org/std/nar/2006-10-01/ https://www.iptc.org/std/NewsML-G2/2.24/specification/NewsML-G2_2.24-spec-All-Power.xsd" xmlns="http://iptc.org/std/nar/2006-10-01/">
+	<header>
+		<sent>2026-11-27T10:56:35.12Z</sent>
+		<sender qcode="PBLorg:62840">PubT</sender>
+		<transmitId>urn:newsml:publicnow.com:20261127-217</transmitId>
+		<destination qcode="PBLdist:217" />
+	</header>
+	<itemSet>
+		<newsItem standard="NewsML-G2" standardversion="2.24" conformance="power" guid="urn:newsml:publicnow.com:20261127:136479756" xml:lang="en">
+			<catalogRef href="http://www.iptc.org/std/catalog/catalog.IPTC-G2-Standards_3.xml" />
+			<rightsInfo>
+				<copyrightHolder qcode="PBLorg:37751" literal="Clarkson plc" />
+				<copyrightNotice xml:lang="en">(C) Copyright 2026 - Clarkson plc</copyrightNotice>
+			</rightsInfo>
+			<itemMeta>
+				<itemClass qcode="icls:text" />
+				<provider qcode="PBLorg:62840" />
+				<versionCreated>2026-11-27T10:56:35.12Z</versionCreated>
+				<firstCreated>2026-11-27T10:56:35.12Z</firstCreated>
+				<pubStatus qcode="stat:usable" />
+				<fileName>npbl_nml_20261127_01_136479756_217.xml</fileName>
+				<incomingFeedId qcode="PBLfeedId:CFD000042239010" role="feedIdRole:provFeedId" />
+			</itemMeta>
+			<contentMeta>
+				<contentCreated>2026-11-26T00:00:00.0000000Z</contentCreated>
+				<located>
+					<name>United Kingdom</name>
+				</located>
+				<infoSource qcode="PBLorg:37751" role="cRole:source" />
+				<creator qcode="PBLorg:37751" role="cRole:source" />
+				<contributor qcode="PBLorg:62840" role="cRole:enhancer" />
+				<altId type="idType:TPCID">136479756</altId>
+				<language tag="en" />
+				<headline>Clarkson plc - Clarksons Welcomes Energy Minister to Lowestoft as Vanguard Offshore Wind Projects Progresses</headline>
+				<creditline>Clarkson plc published this content on November 26, 2026, and is solely responsible for the information contained herein. Distributed via Public Technologies (PUBT), unedited and unaltered, on November 27, 2026 at 10:56 UTC.</creditline>
+				<description role="descRole:caption">Clarkson plc:Clarksons Port Services was delighted to welcome Michael Shanks MP, Minister of State for Energy, to Lowestoft this week, showcasing the infrastructure and operational capabilities that will support one of the UK's largest offshore wind developments.
+ [...]</description>
+				<subject qcode="subj:04000000" />
+				<subject qcode="subj:04008026" />
+				<subject qcode="subj:04016000" />
+				<subject qcode="subj:04018000" />
+				<subject qcode="PBLptg:GTG000004" />
+				<subject qcode="PBLptg:GTG000005" />
+				<subject qcode="PBLptg:GTG000006" />
+				<subject qcode="PBLptg:GTG000008" />
+				<subject qcode="PBLptg:GTG000017" />
+				<subject qcode="PBLptg:GTG000018" />
+				<subject qcode="PBLptg:GTG000067" />
+				<subject qcode="PBLptg:GTG004" />
+				<subject qcode="PBLptg:GTG004037" />
+				<subject qcode="PBLptg:GTG004150" />
+				<subject qcode="PBLptg:GTG004220" />
+				<subject qcode="PBLptg:NTG000100" />
+				<subject qcode="PBLptg:NTG000102" />
+				<subject qcode="PBLptg:NTG000365" />
+				<subject qcode="PBLptg:NTG000697" />
+				<subject qcode="PBLptg:NTG001014" />
+				<subject qcode="PBLptg:NTG001021" />
+				<subject qcode="PBLptg:NTG001087" />
+				<subject qcode="PBLptg:NTG001318" />
+				<subject qcode="PBLptg:NTG001359" />
+				<subject qcode="PBLptg:NTG001409" />
+				<subject qcode="PBLptg:NTG001435" />
+				<subject qcode="PBLptg:NTG001477" />
+				<subject qcode="PBLptg:NTG002024" />
+				<subject qcode="PBLptg:NTG002183" />
+				<subject qcode="PBLptg:NTG002188" />
+				<subject qcode="PBLptg:NTG002671" />
+				<subject qcode="PBLptg:NTG002703" />
+				<subject qcode="PBLptg:NTG005000" />
+				<subject qcode="PBLptg:NTG010110" />
+				<subject qcode="PBLptg:NTG049000" />
+				<subject qcode="PBLptg:NTG101030" />
+				<subject qcode="PBLptg:NTG101040" />
+				<subject qcode="PBLptg:NTG102011" />
+				<subject qcode="PBLptg:NTG102100" />
+				<subject qcode="PBLptg:NTG102102" />
+				<subject qcode="PBLptg:NTG102200" />
+				<subject qcode="PBLptg:NTG102205" />
+				<subject qcode="PBLptg:NTG102301" />
+				<subject qcode="PBLptg:NTG102300" />
+				<subject qcode="PBLptg:NTG060000" />
+				<subject qcode="PBLsch:THE003040200020" />
+				<subject qcode="PBLsch:THE003040200" />
+				<subject qcode="PBLsch:THE003020020" />
+				<subject qcode="PBLsch:THE003030" />
+				<subject qcode="PBLsco:GEO004037" />
+				<subject qcode="PBLsgr:AZN001015" />
+				<subject qcode="PBLsgr:AZN001015002" />
+				<subject qcode="PBLsgr:AZN001015007" />
+				<subject qcode="PBLsgr:AZN001015029" />
+				<subject qcode="PBLsgr:AZN001015030" />
+				<subject qcode="PBLsgr:AZN001015032" />
+				<subject qcode="PBLsgr:AZN001015033" />
+				<subject qcode="PBLsgr:AZN001015058" />
+				<subject qcode="PBLsgr:AZN001008015" />
+				<subject qcode="PBLsgr:AZN001015190010050" />
+				<subject qcode="PBLsgr:AZN001015190010060" />
+				<subject qcode="PBLsgr:AZN001015190010040" />
+				<subject qcode="PBLsgr:AZN001015550" />
+				<subject qcode="PBLsgr:AZN001015590" />
+				<subject qcode="PBLsgr:AZN001015091" />
+				<subject qcode="PBLsgr:AZN001015940" />
+				<subject qcode="PBLsgr:AZN001015950" />
+				<subject qcode="PBLspl:GEO004037" />
+				<subject qcode="PBLspl:GEO000008" />
+				<subject qcode="PBLspl:GEO000004" />
+				<subject qcode="PBLspl:GEO000005" />
+				<subject qcode="PBLspl:GEO000006" />
+				<subject qcode="PBLspl:GEO000017" />
+				<subject qcode="PBLspl:GEO000018" />
+				<subject qcode="PBLspl:GEO000067" />
+				<subject qcode="PBLspl:GEO004220" />
+				<subject qcode="PBLspl:GEO004150" />
+				<subject qcode="PBLspl:GEO004215" />
+				<subject qcode="PBLspl:GEO004240" />
+			</contentMeta>
+			<assert qcode="PBLorg:62840" uri="http://www.publicnow.com/">
+				<name>Public Technologies (PUBT)</name>
+				<type qcode="cptType:8" />
+			</assert>
+			<assert qcode="PBLorg:37751" uri="http://www.clarksons.co.uk">
+				<name>Clarkson plc</name>
+				<organisationDetails>
+					<hasInstrument symbol="1DH" symbolsrc="symSrc:PBL" market="mic:XFRA" marketlabel="Frankfurt Stock Exchange" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="CKN" symbolsrc="symSrc:PBL" market="mic:XLON" marketlabel="London Stock Exchange (LSE)" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="1" />
+					<hasInstrument symbol="1DH" symbolsrc="symSrc:PBL" market="mic:XDUS" marketlabel="Dusseldorf Stock Exchange" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="1DH" symbolsrc="symSrc:PBL" market="mic:XMUN" marketlabel="Munich Stock Exchange" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="1DH" symbolsrc="symSrc:PBL" market="mic:XSTU" marketlabel="Stuttgart Stock Exchange" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="CKNHF" symbolsrc="symSrc:PBL" market="mic:OTCM" marketlabel="OTC Markets" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="CKNHY" symbolsrc="symSrc:PBL" market="mic:OTCM" marketlabel="OTC Markets" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="CKNl" symbolsrc="symSrc:PBL" market="mic:AQXE" marketlabel="Aquis Exchange" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="CKNl" symbolsrc="symSrc:PBL" market="mic:BOTC" marketlabel="Cboe Off Exchange" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="CKNl" symbolsrc="symSrc:PBL" market="mic:BATE" marketlabel="Cboe BXE Europe" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="CKNl" symbolsrc="symSrc:PBL" market="mic:CHIX" marketlabel="Cboe CXE Europe" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="CKNl" symbolsrc="symSrc:PBL" market="mic:XEQT" marketlabel="Equiduct" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="GB0002018363" symbolsrc="symSrc:PBL" market="ISIN" marketlabel="ISIN" marketlabelsrc="mktLblSrc:PBL" type="symType:ISIN" rank="0" />
+					<hasInstrument symbol="2138007G6BGTEHI3OT22" symbolsrc="symSrc:PBL" market="LEI" marketlabel="Legal Entity Identifier (LEI)" marketlabelsrc="mktLblSrc:PBL" type="symType:Custom" rank="0" />
+					<hasInstrument symbol="CKNl" symbolsrc="symSrc:PBL" market="mic:SGMX" marketlabel="SIGMA X MTF" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="CKNl" symbolsrc="symSrc:PBL" market="mic:TRQX" marketlabel="Turquoise" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+				</organisationDetails>
+				<type qcode="cptType:8" />
+				<sameAs qcode="P:4295898196" uri="https://permid.org/1-4295898196" />
+			</assert>
+			<contentSet>
+				<inlineXML contenttype="application/xhtml+html">
+					<html xmlns="http://www.w3.org/1999/xhtml">
+  <head>
+    <meta name="generator" content="HTML Tidy, see www.w3.org" />
+    <meta charset="utf-8" />
+    <title>
+      Clarksons Welcomes Energy Minister to Lowestoft as Vanguard Offshore Wind Projects Progresses
+    </title>
+  </head>
+  <body>
+    <div dir="auto">
+      <p dir="auto">
+        Clarksons <a href="https://www.clarksons.com/port-services/" rel="nofollow">Port Services</a> was delighted to welcome Michael Shanks MP, Minister of State for Energy, to Lowestoft this week, showcasing the infrastructure and operational capabilities that will support one of the UK's largest <a href="https://www.clarksons.com/broking/offshore/" rel="nofollow">offshore</a> wind developments.
+      </p>
+      <p dir="auto">
+        During the visit, representatives from Clarksons hosted a tour of the new 2,000m² warehouse facility at the Port of Lowestoft's Eastern Energy Facility (LEEF), demonstrating how the site will support vessel operations, logistics, crew movements and the long-term operation of the Vanguard East and West offshore wind projects.
+      </p>
+      <p dir="auto">
+        The visit comes at an important milestone for the projects. Earlier this year, RWE appointed Associated British Ports (ABP) and Clarksons Port Services to provide construction and commissioning support for Vanguard East West, establishing Lowestoft as a major logistics hub during project delivery.
+      </p>
+      <p dir="auto">
+        More recently, RWE and KKR completed the formation of their joint venture to develop the projects, representing a £12 billion investment in UK offshore wind. Offshore construction is expected to begin in 2027, with Vanguard East and West scheduled to be fully operational by 2030. Together, the projects will have a generating capacity of 2.8GW, enough to power around three million UK homes.
+      </p>
+      <p dir="auto">
+        Building on its role in supporting construction and commissioning activity, Clarksons will continue to support the projects throughout their operational life. Under an agreement with RWE and ABP, Clarksons Port Services will lease and operate the new warehouse facility, providing the warehousing, logistics, vessel coordination and port agency services that will support the day-to-day operation of the projects throughout their lifecycle.
+      </p>
+    </div>
+    <div id="public_attachments">
+      <p>
+        <strong>Attachments</strong>
+      </p>
+      <ul>
+        <li>
+          <a target="_blank" href="https://www.clarksons.com/home/news-and-insights/2026/clarksons-welcomes-energy-minister-to-lowestoft-as-vanguard-offshore-wind-projects-progresses/" alt="https://www.clarksons.com/home/news-and-insights/2026/clarksons-welcomes-energy-minister-to-lowestoft-as-vanguard-offshore-wind-projects-progresses/">Original document</a>
+        </li>
+        <li>
+          <a target="_blank" href="https://www.publicnow.com/view/C90632063EA5DB2457732B10CD3ACF60D80EEAE9" alt="https://www.publicnow.com/view/C90632063EA5DB2457732B10CD3ACF60D80EEAE9">Permalink</a>
+        </li>
+      </ul>
+    </div>
+    <div id="public_disclaimer">
+      <p>
+        <strong>Disclaimer</strong>
+      </p>
+      <p id="disclaimer_value">
+        Clarkson plc published this content on <strong>November 26, 2026</strong>, and is solely responsible for the information contained herein. Distributed via <a href="https://www.publicnow.com" target="_blank">Public Technologies (PUBT)</a>, unedited and unaltered, on <strong>November 27, 2026</strong> at <strong>10:56 UTC</strong>.
+      </p>
+    </div>
+  </body>
+</html>
+				</inlineXML>
+				<remoteContent href="https://www.clarksons.com/home/news-and-insights/2026/clarksons-welcomes-energy-minister-to-lowestoft-as-vanguard-offshore-wind-projects-progresses/" contenttype="text/html">
+					<altLoc type="locType:http" role="locRole:permalink">https://www.publicnow.com/view/C90632063EA5DB2457732B10CD3ACF60D80EEAE9</altLoc>
+					<remoteContentExtProperty qcode="PBLorg:37751" rel="extCptRel:wasProvidedBy" />
+				</remoteContent>
+			</contentSet>
+		</newsItem>
+	</itemSet>
+</newsMessage>

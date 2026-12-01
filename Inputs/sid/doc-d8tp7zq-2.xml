@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<isdmeldung>
+  <sidstory>
+    <id>http://doc.afp.com/D8TP7ZQ</id>
+    <status>usable</status>
+    <version>2</version>
+    <verein1></verein1>
+    <verein2></verein2>
+    <datetime>20261127135207</datetime>
+    <rubrik>
+      <value id='1'>Wintersport</value>
+      <value id='2'>Top News</value>
+    </rubrik>
+    <sportart>Eiskunstlauf</sportart>
+    <disziplin></disziplin>
+    <kategorie>Grand Prix</kategorie>
+    <headline>&quot;Sehr überrascht&quot;: Malinin mit Weltrekord im Kurzprogramm</headline>
+    <subteaser>Der dreimalige Weltmeister zeigt ein blitzsauberes Programm - und überbietet die vier Jahre alte Bestmarke von Nathan Chen.</subteaser>
+    <meldung>
+      <p>Eiskunstlauf-Superstar Ilia Malinin hat beim Grand Prix in Tokio den Weltrekord im Kurzprogramm gebrochen. Der 21-jährige US-Amerikaner kam am Freitagabend (Ortszeit) auf 114,81 Punkte und überbot damit die Bestmarke seines Landsmanns Nathan Chen (113,97) von den Olympischen Spielen 2022 in Peking.</p>
+      <p>Zu &quot;Cantata Memoria&quot; von Karl Jenkins zeigte Malinin vor einem begeisterten Publikum eine makellose Darbietung. Nach der Ergebnisverkündung machte der Blondschopf große Augen, hielt sich ungläubig die Hände vors Gesicht und formte dann mit diesen ein Herz für die Kamera. &quot;Ich bin sehr überrascht über die Punktzahl&quot;, sagte Malinin. &quot;All die harte Arbeit und all die Jahre haben sich ausgezahlt.&quot;</p>
+      <p>Der zweite Saisonsieg nach dem Triumph bei Skate America ist für den &quot;Vierfach-Gott&quot; und dreimaligen Weltmeister damit Formsache. Vor der Kür am Samstag (11.30 Uhr MEZ/sportschau.de) liegt Malinin deutlich vor dem Japaner Shun Sato (96,78 Punkte) und Kevin Aymoz aus Frankreich (94,15).</p>
+      <p>&quot;In den letzten Saisons&quot;, betonte er, &quot;habe ich immer versucht, mein Bestes zu geben, und darauf geachtet, wie viele Punkte ich erreichen könnte.&quot; Bei den Olympischen Winterspielen im Februar in Mailand war er als großer Goldfavorit ins Rennen gegangen, unter der enormen Erwartungshaltung aber auf Rang acht abgestürzt. In dieser Saison nun habe er &quot;alle Erwartungen und den Druck gewissermaßen beiseite geschoben und möchte einfach jeden Wettkampf genießen&quot;, sagte Malinin.</p>
+    </meldung>
+    <editor></editor>
+    <geschlecht>M</geschlecht>
+    <ort>Tokio</ort>
+    <land>Japan</land>
+  </sidstory>
+  <timestamp>
+    <datum>2026-11-27</datum>
+    <zeit>13:52</zeit>
+  </timestamp>
+  <copyright>
+    <ctext>© 2026 Sport-Informations-Dienst, Köln</ctext>
+    <clink>https://www.sid.de</clink>
+    <cmail>info@sid.de</cmail>
+  </copyright>
+</isdmeldung>

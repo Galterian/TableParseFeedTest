@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<isdmeldung>
+  <sidstory>
+    <id>http://doc.afp.com/D26Y6GD</id>
+    <status>usable</status>
+    <version>1</version>
+    <verein1></verein1>
+    <verein2></verein2>
+    <datetime>20261004074217</datetime>
+    <rubrik>
+      <value id='1'>Tennis</value>
+      <value id='2'>Top News</value>
+    </rubrik>
+    <sportart>Tennis</sportart>
+    <disziplin></disziplin>
+    <kategorie>WTA</kategorie>
+    <headline>WTA-Turnier in Peking: Auch Sabalenka scheitert früh</headline>
+    <subteaser>Die Belarussin kann das frühe Ausscheiden ihrer Rivalin Jelena Rybakina im Kampf um Platz eins nicht nutzen.</subteaser>
+    <meldung>
+      <p>Chance vertan: Aryna Sabalenka hat das Aus von Jelena Rybakina nicht für sich nutzen können und ist beim WTA-Turnier in Peking ebenfalls früh ausgeschieden. Die an Nummer zwei gesetzte Belarussin unterlag in der dritten Runde überraschend der Weltranglisten-34. Nikola Bartunkova aus Tschechien nach 1:35 Stunden mit 4:6, 3:6.</p>
+      <p>Rybakina, die Sabalenka mit ihrem US-Open-Titel kürzlich von Platz eins der Weltrangliste verdrängt hatte, war am Samstag an der Weltranglisten-118. Alina Tscharajewa gescheitert. Sabalenka hätte den Rückstand im Kampf um die Spitze mit einem starken Turnier in Peking verringern können - verlor nun aber gegen die erst 20 Jahre alte Bartunkova.</p>
+      <p>&quot;Ich habe mich auf mich selbst konzentriert, darauf, ruhig zu bleiben&quot;, sagte Bartunkova nach ihrem Erfolg gegen die viermalige Grand-Slam-Siegerin: &quot;Sie ist eine Legende..., deshalb bin ich wirklich glücklich, dass ich das Match gewonnen habe.&quot; Im Achtelfinale trifft die Tschechin auf die Österreicherin Sinja Kraus.</p>
+      <p>Sabalenka ließ im sechsten Spiel des ersten Satzes fünf Breakchancen ungenutzt. Im zweiten Durchgang verlor sie früh ihren Aufschlag und warf frustriert den Schläger. Den ersten Matchball nutzte Bartunkova zum Sieg, als Sabalenkas Return im Netz landete.</p>
+    </meldung>
+    <editor></editor>
+    <geschlecht>W</geschlecht>
+    <ort>Peking</ort>
+    <land>China</land>
+  </sidstory>
+  <timestamp>
+    <datum>2026-10-04</datum>
+    <zeit>07:42</zeit>
+  </timestamp>
+  <copyright>
+    <ctext>© 2026 Sport-Informations-Dienst, Köln</ctext>
+    <clink>https://www.sid.de</clink>
+    <cmail>info@sid.de</cmail>
+  </copyright>
+</isdmeldung>

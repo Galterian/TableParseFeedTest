@@ -1,0 +1,157 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<!DOCTYPE NewsML PUBLIC "urn:newsml:iptc.org:20001006:NewsMLv1.2:1" "http://www.afp.com/dtd/NewsMLv1.2.dtd" [
+<!ENTITY % nitf PUBLIC "-//IPTC//NITF DTD 2.5//EN" "http://www.afp.com/dtd/nitf-2-5.dtd">
+%nitf;
+]>
+
+<NewsML Version="1.2">
+<!--Catalog Href="[link To Catalog: PLACEHOLDER]"/-->
+<NewsEnvelope>
+<TransmissionId>1BKRFDq2K</TransmissionId>
+<SentFrom>
+<Party FormalName="Mithril Silver and Gold Limited"/>
+</SentFrom>
+<DateAndTime>20261126T184000-0600</DateAndTime>
+<Priority FormalName="4"/>
+</NewsEnvelope>
+<NewsItem xml:lang="en-US">
+<Identification>
+<NewsIdentifier>
+<ProviderId>Mithril Silver and Gold Limited</ProviderId>
+<DateId>20261126</DateId>
+<NewsItemId>1A8vFYwM3</NewsItemId>
+<RevisionId PreviousRevision="0" Update="N">1</RevisionId>
+<PublicIdentifier>1A8vFYwM3</PublicIdentifier>
+</NewsIdentifier>
+</Identification>
+
+<NewsManagement>
+<NewsItemType FormalName="News"/>
+<FirstCreated>20261126T184000-0600</FirstCreated>
+<ThisRevisionCreated>20261126T184000-0600</ThisRevisionCreated>
+<Status FormalName="Usable"/>
+</NewsManagement>
+<NewsComponent Essential="yes">
+<Role FormalName="Main"/>
+<TopicSet FormalName="Companies">
+<Topic>
+<TopicType FormalName="Company"/>
+<FormalName Scheme="ISIN">AU000000MTH3</FormalName>
+</Topic>
+</TopicSet>
+<TopicSet FormalName="TNW-Tags">
+<Topic>
+<TopicType FormalName="Tag"/>
+<FormalName Scheme='TNW-Tag'>Mining</FormalName>
+</Topic>
+</TopicSet>
+<NewsLines>
+<HeadLine>Results of Annual General Meeting</HeadLine>
+<DateLine>Nov 26th, 2026</DateLine>
+<CopyrightLine>Copyright (c) 2026 TheNewswire - All rights reserved.</CopyrightLine>
+</NewsLines>
+
+<ContentItem>
+<MediaType FormalName="Text"/>
+<Format FormalName="NITF"/>
+<DataContent>
+<nitf>
+	<head>
+		<docdata>
+			<doc-id id-string='1A8vFYwM3' />
+			<date.issue norm='20261126T184000-0600' />
+		</docdata>
+	</head>
+	<body>
+		<body.head>
+			<hedline>
+				<hl1>Results of Annual General Meeting</hl1>
+			</hedline>
+			<byline>TheNewswire</byline>
+			<distributor>
+				<org idsrc='ASX' value='MTH'>Mithril Silver and Gold Limited</org>
+				<org idsrc='TSX.V' value='MSG'>Mithril Silver and Gold Limited</org>
+				<org idsrc='OTCM' value='MTIRF'>Mithril Silver and Gold Limited</org>
+				<org idsrc='OTCPK' value='MTIRF'>Mithril Silver and Gold Limited</org>
+			</distributor>
+		</body.head>
+		<body.content>
+<p>(TheNewswire)</p>
+<table style='width:fit-content; border: none;'><tr style='background: none;'><td colspan='10' style='padding: 0; margin: 0; border: none; background: none;' valign='bottom'><a target='_blank' href='www.mithrilsilvergold.com'><img src="https://tnw-a.thenewswire.com/api/apps/tnw/t/84b4706f7e6e7589114697e28b8ed920.png?t=1757005307&amp;r=1A8vFYwM3" alt="Mithril Silver and Gold Limited" /></a></td></tr><tr style='background: none;'><td style='padding: 0; margin: 0; border: none; background: none;'></td></tr></table> 
+<p style='text-align:justify; '>
+<span style=''>Melbourne, Australia and Vancouver, Canada – </span><span style=''>TheNewswire – November 26, 2026 - </span><span style=''>In accordance with ASX Listing Rule 3.13.2 &amp; section 251AA of the Corporations Act, the following information is provided to the ASX in relation to the resolutions passed by the shareholders of Mithril Silver and Gold Limited at its Annual General Meeting held on 27 November 2026.  </span>
+</p>
+
+<p style='text-align:justify; '>
+<span style=''>All resolutions were decided by a poll and were passed.</span>
+</p>
+
+<p style='text-align:justify; '>
+<span style=''>A summary of the voting results is set out on the attached page.</span>
+</p>
+
+<p style='text-align:justify; '>
+<span style=''>This announcement has been approved for release by the Company Secretary on 27 November, Melbourne, Australia. </span>
+</p>
+ 
+<p style='text-align:justify; '>
+<span style='font-weight:bold; '>-ENDS- </span>
+</p>
+ 
+<p style='text-align:justify; '>
+<span style=''>For further information contact:</span>
+</p>
+<table style=''><tr style=''><td colspan='1' rowspan='1' style='padding-left:.191cm; padding-right:.191cm; padding-top:0cm; padding-bottom:0cm; border-style:none; '>
+<p style='text-align:justify; '>
+<span style=''><span style='font-weight:bold; '>John Skeet</span></span>
+</p>
+
+<p style='text-align:justify; '>
+<span style=''><span style=''>Managing Director and CEO</span></span>
+</p>
+
+<p style='text-align:justify; '>
+<a href='mailto:jskeet@mithrilsilvergold.com' target='_blank'><span style=''>jskeet@mithrilsilvergold.com</span></a> 
+</p>
+
+<p style='text-align:justify; '>
+<span style=''><span style=''>+61 435 766 809</span></span>
+</p>
+</td>
+<td colspan='1' rowspan='1' style='padding-left:.191cm; padding-right:.191cm; padding-top:0cm; padding-bottom:0cm; border-style:none; '>
+<p style='text-align:justify; '>
+<span style=''><span style='font-weight:bold; '>NIKLI COMMUNICATIONS</span></span>
+</p>
+
+<p style='text-align:justify; '>
+<span style=''><span style=''>Corporate Communications</span></span>
+</p>
+
+<p style='text-align:justify; '>
+<a href='mailto:liz@mithrilsilvergold.com' target='_blank'><span style=''>liz@mithrilsilvergold.com</span></a>
+</p>
+
+<p style='text-align:justify; '>
+<a href='mailto:nicole@mithrilsilvergold.com' target='_blank'><span style=''>nicole@mithrilsilvergold.com</span></a> 
+</p>
+ </td>
+</tr></table> 
+<p style='text-align:left; '>
+
+<p style='text-align:center; '>
+<a href='https://www.thenewswire.com/data/tnw/clients/img/7cdff3b5065fad0155155a82476b3934.png' target='_blank'><img src="https://www.thenewswire.com/data/tnw/clients/img/7cdff3b5065fad0155155a82476b3934_.png" /></a><br />
+Click Image To View Full Size
+</p>
+
+</p>
+ <img src="https://tnw-a.thenewswire.com/api/apps/tnw/t/84b4706f7e6e7589114697e28b8ed920.gif?r=1A8vFYwM3" width="1" height="1" alt="" style="display:none;border:0;width:1px;height:1px;" />
+
+<p>Copyright (c) 2026 TheNewswire - All rights reserved.</p>
+		</body.content>
+	</body>
+</nitf>
+</DataContent>
+</ContentItem>
+</NewsComponent>
+</NewsItem>
+</NewsML>

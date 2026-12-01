@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<isdmeldung>
+  <sidstory>
+    <id>http://doc.afp.com/C7GM9ZQ</id>
+    <status>usable</status>
+    <version>1</version>
+    <verein1></verein1>
+    <verein2></verein2>
+    <datetime>20260906144237</datetime>
+    <rubrik>
+      <value id='1'>Fußball</value>
+    </rubrik>
+    <sportart>Fußball</sportart>
+    <disziplin></disziplin>
+    <kategorie>2.Bundesliga</kategorie>
+    <headline>Essen-Fans beleidigt: DFB ermittelt gegen St. Pauli</headline>
+    <subteaser>Laut NDR hat der DFB-Kontrollausschuss St. Pauli nun zu einer Stellungnahme aufgefordert.</subteaser>
+    <meldung>
+      <p>Der DFB-Kontrollausschuss ermittelt nach Informationen des NDR gegen den Fußball-Zweitligisten FC St. Pauli. Demnach hatte es während der Erstrundenpartie im DFB-Pokal bei Rot-Weiss Essen &quot;Nazi-Schweine&quot;-Rufe der St. Pauli-Fans in Richtung der Essener Anhänger gegeben. Essen erstattete daraufhin Anzeige beim Deutschen Fußball-Bund. Laut NDR hat der DFB-Kontrollausschuss St. Pauli nun zu einer Stellungnahme aufgefordert.</p>
+      <p>&quot;Wir haben kein Problem damit, dass die Vorfälle rund um das Spiel vom DFB-Kontrollausschuss aufgeklärt werden&quot;, wird St. Pauli-Pressesprecher Patrick Gensing vom NDR zitiert. Die Hamburger verloren die Partie beim Drittligisten mit 0:2.</p>
+    </meldung>
+    <editor></editor>
+    <geschlecht>M</geschlecht>
+    <ort>Hamburg</ort>
+    <land>Deutschland</land>
+  </sidstory>
+  <timestamp>
+    <datum>2026-09-06</datum>
+    <zeit>14:42</zeit>
+  </timestamp>
+  <copyright>
+    <ctext>© 2026 Sport-Informations-Dienst, Köln</ctext>
+    <clink>https://www.sid.de</clink>
+    <cmail>info@sid.de</cmail>
+  </copyright>
+</isdmeldung>

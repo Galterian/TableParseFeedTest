@@ -1,0 +1,1683 @@
+[
+  {
+    "id": "ucpp-75a4dfba-9a34-4a1f-acb7-52b5f518e352",
+    "file_id": "rssitem_212601.txt",
+    "file_path": "ftc_rsspull/20261125/rssitem_212601_2126010611600.txt",
+    "feed_type": "collector-rss",
+    "date_created": "2026-11-25T21:26:01.069305Z",
+    "date_started_initial_processing": "2026-11-25T21:26:01.074662Z",
+    "date_started_most_recent_processing": "2026-11-25T21:26:01.074662Z",
+    "date_completed_processing": "2026-11-25T21:26:01.276633Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-25T21:26:01.276633Z",
+    "published_contents": [
+      {
+        "id": "ftc_rsspull/20261125/rtns_rssitem_212601_212601150366.txt",
+        "headline": "FTC Release: FTC Grants In Part and Denies In Part Northrop Grumman Petition to Set Aside Order",
+        "codes": "",
+        "file_alpha": "FTC0701",
+        "publisher": "pubs",
+        "routing": "UCPP_HAP4",
+        "publication_status": 1
+      },
+      {
+        "id": "ftc_rsspull/20261125/rtns_rssitem_212601_212601183512.txt",
+        "headline": "FTC Release: FTC Grants In Part and Denies In Part Northrop Grumman Petition to Set Aside Order",
+        "codes": "",
+        "file_alpha": "FTC0702",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "ftc_rsspull/20261125/rssitem_212601_212601161637.txt",
+        "headline": "FTC Release: FTC Grants In Part and Denies In Part Northrop Grumman Petition to Set Aside Order",
+        "codes": "O/FTC G/FTC N/PREL F/RT=\"2026-11-25T21:26:01.061170Z\" F/PT=\"2026-11-25T21:26:01.143520Z\" F/UN=UCPPFTC P/NONP P/UCPI F/UCPPID=\"75a4dfba-9a34-4a1f-acb7-52b5f518e352\"",
+        "file_alpha": "FTC0703",
+        "publisher": "pubs",
+        "routing": "PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ftc_rsspull/20261125/rtns_rssitem_212601_212601171980.txt",
+        "headline": "FTC Release: FTC Grants In Part and Denies In Part Northrop Grumman Petition to Set Aside Order",
+        "codes": "",
+        "file_alpha": "FTC0704",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "ftc_rsspull/20261125/rssitem_212601_212601170665.txt",
+        "headline": "FTC Release: FTC Grants In Part and Denies In Part Northrop Grumman Petition to Set Aside Order",
+        "codes": "O/DJN N/DJN N/DJG G/FTC P/LLM F/RT=\"2026-11-25T21:26:01.061170Z\" F/PT=\"2026-11-25T21:26:01.143731Z\" F/UN=UCPPFTC P/NONP P/UCPI F/UCPPID=\"75a4dfba-9a34-4a1f-acb7-52b5f518e352\"",
+        "file_alpha": "FTC0705",
+        "publisher": "pubs",
+        "routing": "PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ftc_rsspull/20261125/rtns_rssitem_212601_212601187841.txt",
+        "headline": "FTC Release: FTC Grants In Part and Denies In Part Northrop Grumman Petition to Set Aside Order",
+        "codes": "",
+        "file_alpha": "FTC0706",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "ftc_rsspull/20261125/rtns_rssitem_212601_212601164279.txt",
+        "headline": "FTC Release: FTC Grants In Part and Denies In Part Northrop Grumman Petition to Set Aside Order",
+        "codes": "",
+        "file_alpha": "FTC0707",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "ftc_rsspull",
+    "manifest_id": "ftc_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 82,
+    "saved_as": "rssitem_212601.txt"
+  },
+  {
+    "id": "ucpp-be5f5bad-f057-4087-8b19-6f4598b95e57",
+    "file_id": "rssitem_153500.txt",
+    "file_path": "ftc_rsspull/20261125/rssitem_153500_1535005736632.txt",
+    "feed_type": "collector-rss",
+    "date_created": "2026-11-25T15:35:00.597431Z",
+    "date_started_initial_processing": "2026-11-25T15:35:00.602658Z",
+    "date_started_most_recent_processing": "2026-11-25T15:35:00.602658Z",
+    "date_completed_processing": "2026-11-25T15:35:01.166943Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-25T15:35:01.166943Z",
+    "published_contents": [
+      {
+        "id": "ftc_rsspull/20261125/rtns_rssitem_153500_153500672661.txt",
+        "headline": "FTC Release: FTC Finalizes Order Resolving Antitrust Concerns Stemming from Beretta, Ruger Stock Purchase Deal",
+        "codes": "",
+        "file_alpha": "FTC0601",
+        "publisher": "pubs",
+        "routing": "UCPP_HAP1",
+        "publication_status": 1
+      },
+      {
+        "id": "ftc_rsspull/20261125/rtns_rssitem_153500_153500691246.txt",
+        "headline": "FTC Release: FTC Finalizes Order Resolving Antitrust Concerns Stemming from Beretta, Ruger Stock Purchase Deal",
+        "codes": "",
+        "file_alpha": "FTC0602",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "ftc_rsspull/20261125/rssitem_153500_153500680149.txt",
+        "headline": "FTC Release: FTC Finalizes Order Resolving Antitrust Concerns Stemming from Beretta, Ruger Stock Purchase Deal",
+        "codes": "O/FTC G/FTC N/PREL F/RT=\"2026-11-25T15:35:00.573672Z\" F/PT=\"2026-11-25T15:35:00.668926Z\" F/UN=UCPPFTC P/NONP P/UCPI F/UCPPID=\"be5f5bad-f057-4087-8b19-6f4598b95e57\"",
+        "file_alpha": "FTC0603",
+        "publisher": "pubs",
+        "routing": "PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ftc_rsspull/20261125/rtns_rssitem_153500_153500788188.txt",
+        "headline": "FTC Release: FTC Finalizes Order Resolving Antitrust Concerns Stemming from Beretta, Ruger Stock Purchase Deal",
+        "codes": "",
+        "file_alpha": "FTC0604",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "ftc_rsspull/20261125/rssitem_153500_153500700556.txt",
+        "headline": "FTC Release: FTC Finalizes Order Resolving Antitrust Concerns Stemming from Beretta, Ruger Stock Purchase Deal",
+        "codes": "O/DJN N/DJN N/DJG G/FTC P/LLM F/RT=\"2026-11-25T15:35:00.573672Z\" F/PT=\"2026-11-25T15:35:00.668673Z\" F/UN=UCPPFTC P/NONP P/UCPI F/UCPPID=\"be5f5bad-f057-4087-8b19-6f4598b95e57\"",
+        "file_alpha": "FTC0605",
+        "publisher": "pubs",
+        "routing": "PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ftc_rsspull/20261125/rtns_rssitem_153500_153500696429.txt",
+        "headline": "FTC Release: FTC Finalizes Order Resolving Antitrust Concerns Stemming from Beretta, Ruger Stock Purchase Deal",
+        "codes": "",
+        "file_alpha": "FTC0606",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "ftc_rsspull/20261125/rtns_rssitem_153500_153500718667.txt",
+        "headline": "FTC Release: FTC Finalizes Order Resolving Antitrust Concerns Stemming from Beretta, Ruger Stock Purchase Deal",
+        "codes": "",
+        "file_alpha": "FTC0607",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "ftc_rsspull",
+    "manifest_id": "ftc_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 95,
+    "saved_as": "rssitem_153500.txt"
+  },
+  {
+    "id": "ucpp-0aea403a-ef0e-46ce-9f08-3a9bb8b81268",
+    "file_id": "rssitem_044000.txt",
+    "file_path": "ftc_rsspull/20260723/rssitem_044000_0440007016198.txt",
+    "feed_type": "collector-rss",
+    "date_created": "2026-11-25T03:01:10.188173Z",
+    "date_started_initial_processing": "2026-11-25T03:01:10.193764Z",
+    "date_started_most_recent_processing": "2026-11-25T03:01:10.193764Z",
+    "date_completed_processing": "2026-11-25T03:01:10.500890Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-25T03:01:10.500890Z",
+    "published_contents": [
+      {
+        "id": "ftc_rsspull/20261125/rtns_rssitem_044000_030110298698.txt",
+        "headline": "FTC Release: Student Loan Forgiveness Scammer Permanently Banned from Debt Relief Industry and Telemarketing",
+        "codes": "",
+        "file_alpha": "FTC0501",
+        "publisher": "pubs",
+        "routing": "UCPP_HAP1",
+        "publication_status": 1
+      },
+      {
+        "id": "ftc_rsspull/20261125/rtns_rssitem_044000_030110441152.txt",
+        "headline": "FTC Release: Student Loan Forgiveness Scammer Permanently Banned from Debt Relief Industry and Telemarketing",
+        "codes": "",
+        "file_alpha": "FTC0502",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "ftc_rsspull/20261125/rssitem_044000_030110293925.txt",
+        "headline": "FTC Release: Student Loan Forgiveness Scammer Permanently Banned from Debt Relief Industry and Telemarketing",
+        "codes": "O/FTC G/FTC N/PREL F/RT=\"2026-11-25T03:01:10.108635Z\" F/PT=\"2026-11-25T03:01:10.273994Z\" F/UN=UCPPFTC P/NONP P/UCPI F/UCPPID=\"0aea403a-ef0e-46ce-9f08-3a9bb8b81268\"",
+        "file_alpha": "FTC0503",
+        "publisher": "pubs",
+        "routing": "PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ftc_rsspull/20261125/rtns_rssitem_044000_030110438544.txt",
+        "headline": "FTC Release: Student Loan Forgiveness Scammer Permanently Banned from Debt Relief Industry and Telemarketing",
+        "codes": "",
+        "file_alpha": "FTC0504",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "ftc_rsspull/20261125/rssitem_044000_030110284743.txt",
+        "headline": "FTC Release: Student Loan Forgiveness Scammer Permanently Banned from Debt Relief Industry and Telemarketing",
+        "codes": "O/DJN N/DJN N/DJG G/FTC P/LLM F/RT=\"2026-11-25T03:01:10.108635Z\" F/PT=\"2026-11-25T03:01:10.273311Z\" F/UN=UCPPFTC P/NONP P/UCPI F/UCPPID=\"0aea403a-ef0e-46ce-9f08-3a9bb8b81268\"",
+        "file_alpha": "FTC0505",
+        "publisher": "pubs",
+        "routing": "PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ftc_rsspull/20261125/rtns_rssitem_044000_030110489846.txt",
+        "headline": "FTC Release: Student Loan Forgiveness Scammer Permanently Banned from Debt Relief Industry and Telemarketing",
+        "codes": "",
+        "file_alpha": "FTC0506",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "ftc_rsspull/20261125/rtns_rssitem_044000_030110409580.txt",
+        "headline": "FTC Release: Student Loan Forgiveness Scammer Permanently Banned from Debt Relief Industry and Telemarketing",
+        "codes": "",
+        "file_alpha": "FTC0507",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "ftc_rsspull",
+    "manifest_id": "ftc_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 165,
+    "saved_as": "rssitem_044000.txt"
+  },
+  {
+    "id": "ucpp-f169a03d-ba22-4961-b388-115280cd64e2",
+    "file_id": "rssitem_212801.txt",
+    "file_path": "ftc_rsspull/20261124/rssitem_212801_2128010354030.txt",
+    "feed_type": "collector-rss",
+    "date_created": "2026-11-24T21:28:01.038718Z",
+    "date_started_initial_processing": "2026-11-24T21:28:01.044155Z",
+    "date_started_most_recent_processing": "2026-11-24T21:28:01.044155Z",
+    "date_completed_processing": "2026-11-24T21:28:01.572671Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-24T21:28:01.572671Z",
+    "published_contents": [
+      {
+        "id": "ftc_rsspull/20261124/rtns_rssitem_212801_212801108735.txt",
+        "headline": "FTC Release: Five States Join FTC Lawsuit Alleging Hims and Hers Engaged in Deceptive and Unlawful Privacy Practices",
+        "codes": "",
+        "file_alpha": "FTC0401",
+        "publisher": "pubs",
+        "routing": "UCPP_HAP5",
+        "publication_status": 1
+      },
+      {
+        "id": "ftc_rsspull/20261124/rtns_rssitem_212801_212801140195.txt",
+        "headline": "FTC Release: Five States Join FTC Lawsuit Alleging Hims and Hers Engaged in Deceptive and Unlawful Privacy Practices",
+        "codes": "",
+        "file_alpha": "FTC0402",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "ftc_rsspull/20261124/rssitem_212801_212801114462.txt",
+        "headline": "FTC Release: Five States Join FTC Lawsuit Alleging Hims and Hers Engaged in Deceptive and Unlawful Privacy Practices",
+        "codes": "O/FTC G/FTC N/PREL F/RT=\"2026-11-24T21:28:01.035405Z\" F/PT=\"2026-11-24T21:28:01.102213Z\" F/UN=UCPPFTC P/NONP P/UCPI F/UCPPID=\"f169a03d-ba22-4961-b388-115280cd64e2\"",
+        "file_alpha": "FTC0403",
+        "publisher": "pubs",
+        "routing": "PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ftc_rsspull/20261124/rtns_rssitem_212801_212801166299.txt",
+        "headline": "FTC Release: Five States Join FTC Lawsuit Alleging Hims and Hers Engaged in Deceptive and Unlawful Privacy Practices",
+        "codes": "",
+        "file_alpha": "FTC0404",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "ftc_rsspull/20261124/rssitem_212801_212801122850.txt",
+        "headline": "FTC Release: Five States Join FTC Lawsuit Alleging Hims and Hers Engaged in Deceptive and Unlawful Privacy Practices",
+        "codes": "O/DJN N/DJN N/DJG G/FTC P/LLM F/RT=\"2026-11-24T21:28:01.035405Z\" F/PT=\"2026-11-24T21:28:01.102638Z\" F/UN=UCPPFTC P/NONP P/UCPI F/UCPPID=\"f169a03d-ba22-4961-b388-115280cd64e2\"",
+        "file_alpha": "FTC0405",
+        "publisher": "pubs",
+        "routing": "PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ftc_rsspull/20261124/rtns_rssitem_212801_212801127654.txt",
+        "headline": "FTC Release: Five States Join FTC Lawsuit Alleging Hims and Hers Engaged in Deceptive and Unlawful Privacy Practices",
+        "codes": "",
+        "file_alpha": "FTC0406",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "ftc_rsspull/20261124/rtns_rssitem_212801_212801128000.txt",
+        "headline": "FTC Release: Five States Join FTC Lawsuit Alleging Hims and Hers Engaged in Deceptive and Unlawful Privacy Practices",
+        "codes": "",
+        "file_alpha": "FTC0407",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "ftc_rsspull",
+    "manifest_id": "ftc_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 66,
+    "saved_as": "rssitem_212801.txt"
+  },
+  {
+    "id": "ucpp-b2bf82fa-a371-4a83-815f-0a4ce2c2dd4f",
+    "file_id": "rssitem_191300.txt",
+    "file_path": "ftc_rsspull/20261124/rssitem_191300_1913006855332.txt",
+    "feed_type": "collector-rss",
+    "date_created": "2026-11-24T19:13:00.688921Z",
+    "date_started_initial_processing": "2026-11-24T19:13:00.694107Z",
+    "date_started_most_recent_processing": "2026-11-24T19:13:00.694107Z",
+    "date_completed_processing": "2026-11-24T19:13:00.892850Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-24T19:13:00.892850Z",
+    "published_contents": [
+      {
+        "id": "ftc_rsspull/20261124/rtns_rssitem_191300_191300772105.txt",
+        "headline": "FTC Release: FTC Takes Enforcement Action Against Safety-Harness Manufacturer for Allegedly False Made in the USA Claims",
+        "codes": "",
+        "file_alpha": "FTC0301",
+        "publisher": "pubs",
+        "routing": "UCPP_HAP8",
+        "publication_status": 1
+      },
+      {
+        "id": "ftc_rsspull/20261124/rtns_rssitem_191300_191300787928.txt",
+        "headline": "FTC Release: FTC Takes Enforcement Action Against Safety-Harness Manufacturer for Allegedly False Made in the USA Claims",
+        "codes": "",
+        "file_alpha": "FTC0302",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "ftc_rsspull/20261124/rssitem_191300_191300774591.txt",
+        "headline": "FTC Release: FTC Takes Enforcement Action Against Safety-Harness Manufacturer for Allegedly False Made in the USA Claims",
+        "codes": "O/FTC G/FTC N/PREL F/RT=\"2026-11-24T19:13:00.685536Z\" F/PT=\"2026-11-24T19:13:00.762729Z\" F/UN=UCPPFTC P/NONP P/UCPI F/UCPPID=\"b2bf82fa-a371-4a83-815f-0a4ce2c2dd4f\"",
+        "file_alpha": "FTC0303",
+        "publisher": "pubs",
+        "routing": "PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ftc_rsspull/20261124/rtns_rssitem_191300_191300787939.txt",
+        "headline": "FTC Release: FTC Takes Enforcement Action Against Safety-Harness Manufacturer for Allegedly False Made in the USA Claims",
+        "codes": "",
+        "file_alpha": "FTC0304",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "ftc_rsspull/20261124/rssitem_191300_191300783996.txt",
+        "headline": "FTC Release: FTC Takes Enforcement Action Against Safety-Harness Manufacturer for Allegedly False Made in the USA Claims",
+        "codes": "O/DJN N/DJN N/DJG G/FTC P/LLM F/RT=\"2026-11-24T19:13:00.685536Z\" F/PT=\"2026-11-24T19:13:00.762733Z\" F/UN=UCPPFTC P/NONP P/UCPI F/UCPPID=\"b2bf82fa-a371-4a83-815f-0a4ce2c2dd4f\"",
+        "file_alpha": "FTC0305",
+        "publisher": "pubs",
+        "routing": "PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ftc_rsspull/20261124/rtns_rssitem_191300_191300811316.txt",
+        "headline": "FTC Release: FTC Takes Enforcement Action Against Safety-Harness Manufacturer for Allegedly False Made in the USA Claims",
+        "codes": "",
+        "file_alpha": "FTC0306",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "ftc_rsspull/20261124/rtns_rssitem_191300_191300879843.txt",
+        "headline": "FTC Release: FTC Takes Enforcement Action Against Safety-Harness Manufacturer for Allegedly False Made in the USA Claims",
+        "codes": "",
+        "file_alpha": "FTC0307",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "ftc_rsspull",
+    "manifest_id": "ftc_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 77,
+    "saved_as": "rssitem_191300.txt"
+  },
+  {
+    "id": "ucpp-b94cd4b4-dfee-4fd5-9cac-271541d832ad",
+    "file_id": "rssitem_191000.txt",
+    "file_path": "ftc_rsspull/20261124/rssitem_191000_1910001986313.txt",
+    "feed_type": "collector-rss",
+    "date_created": "2026-11-24T19:10:00.222844Z",
+    "date_started_initial_processing": "2026-11-24T19:10:00.237698Z",
+    "date_started_most_recent_processing": "2026-11-24T19:10:00.237698Z",
+    "date_completed_processing": "2026-11-24T19:10:00.455208Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-24T19:10:00.455208Z",
+    "published_contents": [
+      {
+        "id": "ftc_rsspull/20261124/rtns_rssitem_191000_191000314453.txt",
+        "headline": "FTC Release: SHEIN to Pay $100 Million Over Allegations of Deceptive and Unfair Practices",
+        "codes": "",
+        "file_alpha": "FTC0201",
+        "publisher": "pubs",
+        "routing": "UCPP_HAP7",
+        "publication_status": 1
+      },
+      {
+        "id": "ftc_rsspull/20261124/rtns_rssitem_191000_191000346204.txt",
+        "headline": "FTC Release: SHEIN to Pay $100 Million Over Allegations of Deceptive and Unfair Practices",
+        "codes": "",
+        "file_alpha": "FTC0202",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "ftc_rsspull/20261124/rssitem_191000_191000319916.txt",
+        "headline": "FTC Release: SHEIN to Pay $100 Million Over Allegations of Deceptive and Unfair Practices",
+        "codes": "O/FTC G/FTC N/PREL F/RT=\"2026-11-24T19:10:00.198642Z\" F/PT=\"2026-11-24T19:10:00.307657Z\" F/UN=UCPPFTC P/NONP P/UCPI F/UCPPID=\"b94cd4b4-dfee-4fd5-9cac-271541d832ad\"",
+        "file_alpha": "FTC0203",
+        "publisher": "pubs",
+        "routing": "PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ftc_rsspull/20261124/rtns_rssitem_191000_191000343797.txt",
+        "headline": "FTC Release: SHEIN to Pay $100 Million Over Allegations of Deceptive and Unfair Practices",
+        "codes": "",
+        "file_alpha": "FTC0204",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "ftc_rsspull/20261124/rssitem_191000_191000329114.txt",
+        "headline": "FTC Release: SHEIN to Pay $100 Million Over Allegations of Deceptive and Unfair Practices",
+        "codes": "O/DJN N/DJN N/DJG G/FTC P/LLM F/RT=\"2026-11-24T19:10:00.198642Z\" F/PT=\"2026-11-24T19:10:00.308130Z\" F/UN=UCPPFTC P/NONP P/UCPI F/UCPPID=\"b94cd4b4-dfee-4fd5-9cac-271541d832ad\"",
+        "file_alpha": "FTC0205",
+        "publisher": "pubs",
+        "routing": "PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ftc_rsspull/20261124/rtns_rssitem_191000_191000371764.txt",
+        "headline": "FTC Release: SHEIN to Pay $100 Million Over Allegations of Deceptive and Unfair Practices",
+        "codes": "",
+        "file_alpha": "FTC0206",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "ftc_rsspull/20261124/rtns_rssitem_191000_191000343522.txt",
+        "headline": "FTC Release: SHEIN to Pay $100 Million Over Allegations of Deceptive and Unfair Practices",
+        "codes": "",
+        "file_alpha": "FTC0207",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "ftc_rsspull",
+    "manifest_id": "ftc_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 108,
+    "saved_as": "rssitem_191000.txt"
+  },
+  {
+    "id": "ucpp-11eaf1e5-1b2d-4029-a52f-374147b7d607",
+    "file_id": "rssitem_210601.txt",
+    "file_path": "ftc_rsspull/20261123/rssitem_210601_2106014616098.txt",
+    "feed_type": "collector-rss",
+    "date_created": "2026-11-23T21:06:01.488403Z",
+    "date_started_initial_processing": "2026-11-23T21:06:01.497674Z",
+    "date_started_most_recent_processing": "2026-11-23T21:06:01.497674Z",
+    "date_completed_processing": "2026-11-23T21:06:01.704485Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-23T21:06:01.704485Z",
+    "published_contents": [
+      {
+        "id": "ftc_rsspull/20261123/rtns_rssitem_210601_210601588718.txt",
+        "headline": "FTC Release: FTC Secures Settlement with Stream Auto Outlet, Advancing Price Transparency for Auto-Buying Consumers",
+        "codes": "",
+        "file_alpha": "FTC0101",
+        "publisher": "pubs",
+        "routing": "UCPP_HAP7",
+        "publication_status": 1
+      },
+      {
+        "id": "ftc_rsspull/20261123/rtns_rssitem_210601_210601616409.txt",
+        "headline": "FTC Release: FTC Secures Settlement with Stream Auto Outlet, Advancing Price Transparency for Auto-Buying Consumers",
+        "codes": "",
+        "file_alpha": "FTC0102",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "ftc_rsspull/20261123/rssitem_210601_210601595872.txt",
+        "headline": "FTC Release: FTC Secures Settlement with Stream Auto Outlet, Advancing Price Transparency for Auto-Buying Consumers",
+        "codes": "O/FTC G/FTC N/PREL F/RT=\"2026-11-23T21:06:01.461613Z\" F/PT=\"2026-11-23T21:06:01.584160Z\" F/UN=UCPPFTC P/NONP P/UCPI F/UCPPID=\"11eaf1e5-1b2d-4029-a52f-374147b7d607\"",
+        "file_alpha": "FTC0103",
+        "publisher": "pubs",
+        "routing": "PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ftc_rsspull/20261123/rtns_rssitem_210601_210601649669.txt",
+        "headline": "FTC Release: FTC Secures Settlement with Stream Auto Outlet, Advancing Price Transparency for Auto-Buying Consumers",
+        "codes": "",
+        "file_alpha": "FTC0104",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "ftc_rsspull/20261123/rssitem_210601_210601605189.txt",
+        "headline": "FTC Release: FTC Secures Settlement with Stream Auto Outlet, Advancing Price Transparency for Auto-Buying Consumers",
+        "codes": "O/DJN N/DJN N/DJG G/FTC P/LLM F/RT=\"2026-11-23T21:06:01.461613Z\" F/PT=\"2026-11-23T21:06:01.584703Z\" F/UN=UCPPFTC P/NONP P/UCPI F/UCPPID=\"11eaf1e5-1b2d-4029-a52f-374147b7d607\"",
+        "file_alpha": "FTC0105",
+        "publisher": "pubs",
+        "routing": "PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ftc_rsspull/20261123/rtns_rssitem_210601_210601624858.txt",
+        "headline": "FTC Release: FTC Secures Settlement with Stream Auto Outlet, Advancing Price Transparency for Auto-Buying Consumers",
+        "codes": "",
+        "file_alpha": "FTC0106",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "ftc_rsspull/20261123/rtns_rssitem_210601_210601627496.txt",
+        "headline": "FTC Release: FTC Secures Settlement with Stream Auto Outlet, Advancing Price Transparency for Auto-Buying Consumers",
+        "codes": "",
+        "file_alpha": "FTC0107",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "ftc_rsspull",
+    "manifest_id": "ftc_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 123,
+    "saved_as": "rssitem_210601.txt"
+  },
+  {
+    "id": "ucpp-19547d41-ec83-4989-8e31-5cb490577e29",
+    "file_id": "rssitem_195600.txt",
+    "file_path": "ftc_rsspull/20261123/rssitem_195600_1956009933704.txt",
+    "feed_type": "collector-rss",
+    "date_created": "2026-11-23T19:56:00.996166Z",
+    "date_started_initial_processing": "2026-11-23T19:56:01.001624Z",
+    "date_started_most_recent_processing": "2026-11-23T19:56:01.001624Z",
+    "date_completed_processing": "2026-11-23T19:56:01.201224Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-23T19:56:01.201224Z",
+    "published_contents": [
+      {
+        "id": "ftc_rsspull/20261123/rtns_rssitem_195600_195601084189.txt",
+        "headline": "FTC Release: FTC, Washington Take Action Against Payment Processor for Deceiving Small Businesses About Costs and Cancellation Terms",
+        "codes": "",
+        "file_alpha": "FTC0008",
+        "publisher": "pubs",
+        "routing": "UCPP_HAP2",
+        "publication_status": 1
+      },
+      {
+        "id": "ftc_rsspull/20261123/rtns_rssitem_195600_195601112769.txt",
+        "headline": "FTC Release: FTC, Washington Take Action Against Payment Processor for Deceiving Small Businesses About Costs and Cancellation Terms",
+        "codes": "",
+        "file_alpha": "FTC0009",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "ftc_rsspull/20261123/rssitem_195600_195601087708.txt",
+        "headline": "FTC Release: FTC, Washington Take Action Against Payment Processor for Deceiving Small Businesses About Costs and Cancellation Terms",
+        "codes": "O/FTC G/FTC N/PREL F/RT=\"2026-11-23T19:56:00.993373Z\" F/PT=\"2026-11-23T19:56:01.076073Z\" F/UN=UCPPFTC P/NONP P/UCPI F/UCPPID=\"19547d41-ec83-4989-8e31-5cb490577e29\"",
+        "file_alpha": "FTC0010",
+        "publisher": "pubs",
+        "routing": "PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ftc_rsspull/20261123/rtns_rssitem_195600_195601139537.txt",
+        "headline": "FTC Release: FTC, Washington Take Action Against Payment Processor for Deceiving Small Businesses About Costs and Cancellation Terms",
+        "codes": "",
+        "file_alpha": "FTC0011",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "ftc_rsspull/20261123/rssitem_195600_195601097118.txt",
+        "headline": "FTC Release: FTC, Washington Take Action Against Payment Processor for Deceiving Small Businesses About Costs and Cancellation Terms",
+        "codes": "O/DJN N/DJN N/DJG G/FTC P/LLM F/RT=\"2026-11-23T19:56:00.993373Z\" F/PT=\"2026-11-23T19:56:01.076447Z\" F/UN=UCPPFTC P/NONP P/UCPI F/UCPPID=\"19547d41-ec83-4989-8e31-5cb490577e29\"",
+        "file_alpha": "FTC0012",
+        "publisher": "pubs",
+        "routing": "PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ftc_rsspull/20261123/rtns_rssitem_195600_195601104366.txt",
+        "headline": "FTC Release: FTC, Washington Take Action Against Payment Processor for Deceiving Small Businesses About Costs and Cancellation Terms",
+        "codes": "",
+        "file_alpha": "FTC0013",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "ftc_rsspull/20261123/rtns_rssitem_195600_195601162203.txt",
+        "headline": "FTC Release: FTC, Washington Take Action Against Payment Processor for Deceiving Small Businesses About Costs and Cancellation Terms",
+        "codes": "",
+        "file_alpha": "FTC0014",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "ftc_rsspull",
+    "manifest_id": "ftc_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 83,
+    "saved_as": "rssitem_195600.txt"
+  },
+  {
+    "id": "ucpp-25b74e1a-2888-4cb0-8320-86654affface",
+    "file_id": "rssitem_190301.txt",
+    "file_path": "ftc_rsspull/20261123/rssitem_190301_1903013178339.txt",
+    "feed_type": "collector-rss",
+    "date_created": "2026-11-23T19:03:01.321598Z",
+    "date_started_initial_processing": "2026-11-23T19:03:01.327523Z",
+    "date_started_most_recent_processing": "2026-11-23T19:03:01.327523Z",
+    "date_completed_processing": "2026-11-23T19:03:01.915934Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-23T19:03:01.915934Z",
+    "published_contents": [
+      {
+        "id": "ftc_rsspull/20261123/rtns_rssitem_190301_190301426267.txt",
+        "headline": "FTC Release: FTC Action Results in Court Issuing Temporary Restraining Order Halting Phantom Debt Collection Operation",
+        "codes": "",
+        "file_alpha": "FTC0001",
+        "publisher": "pubs",
+        "routing": "UCPP_HAP7",
+        "publication_status": 1
+      },
+      {
+        "id": "ftc_rsspull/20261123/rtns_rssitem_190301_190301453825.txt",
+        "headline": "FTC Release: FTC Action Results in Court Issuing Temporary Restraining Order Halting Phantom Debt Collection Operation",
+        "codes": "",
+        "file_alpha": "FTC0002",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "ftc_rsspull/20261123/rssitem_190301_190301429917.txt",
+        "headline": "FTC Release: FTC Action Results in Court Issuing Temporary Restraining Order Halting Phantom Debt Collection Operation",
+        "codes": "O/FTC G/FTC N/PREL F/RT=\"2026-11-23T19:03:01.317836Z\" F/PT=\"2026-11-23T19:03:01.418501Z\" F/UN=UCPPFTC P/NONP P/UCPI F/UCPPID=\"25b74e1a-2888-4cb0-8320-86654affface\"",
+        "file_alpha": "FTC0003",
+        "publisher": "pubs",
+        "routing": "PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ftc_rsspull/20261123/rtns_rssitem_190301_190301443383.txt",
+        "headline": "FTC Release: FTC Action Results in Court Issuing Temporary Restraining Order Halting Phantom Debt Collection Operation",
+        "codes": "",
+        "file_alpha": "FTC0004",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "ftc_rsspull/20261123/rssitem_190301_190301439134.txt",
+        "headline": "FTC Release: FTC Action Results in Court Issuing Temporary Restraining Order Halting Phantom Debt Collection Operation",
+        "codes": "O/DJN N/DJN N/DJG G/FTC P/LLM F/RT=\"2026-11-23T19:03:01.317836Z\" F/PT=\"2026-11-23T19:03:01.418863Z\" F/UN=UCPPFTC P/NONP P/UCPI F/UCPPID=\"25b74e1a-2888-4cb0-8320-86654affface\"",
+        "file_alpha": "FTC0005",
+        "publisher": "pubs",
+        "routing": "PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ftc_rsspull/20261123/rtns_rssitem_190301_190301497818.txt",
+        "headline": "FTC Release: FTC Action Results in Court Issuing Temporary Restraining Order Halting Phantom Debt Collection Operation",
+        "codes": "",
+        "file_alpha": "FTC0006",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "ftc_rsspull/20261123/rtns_rssitem_190301_190301472407.txt",
+        "headline": "FTC Release: FTC Action Results in Court Issuing Temporary Restraining Order Halting Phantom Debt Collection Operation",
+        "codes": "",
+        "file_alpha": "FTC0007",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "ftc_rsspull",
+    "manifest_id": "ftc_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 100,
+    "saved_as": "rssitem_190301.txt"
+  },
+  {
+    "id": "ucpp-2d96a357-ca72-46d8-8837-c98e7e631325",
+    "file_id": "rssitem_214900.txt",
+    "file_path": "ftc_rsspull/20261120/rssitem_214900_2149005860861.txt",
+    "feed_type": "collector-rss",
+    "date_created": "2026-11-20T21:49:00.588784Z",
+    "date_started_initial_processing": "2026-11-20T21:49:00.594196Z",
+    "date_started_most_recent_processing": "2026-11-20T21:49:00.594196Z",
+    "date_completed_processing": "2026-11-20T21:49:00.810471Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-20T21:49:00.810471Z",
+    "published_contents": [
+      {
+        "id": "ftc_rsspull/20261120/rtns_rssitem_214900_214900663317.txt",
+        "headline": "FTC Release: Progress Residential and Owner Pretium Partners to Pay $49.75 Million to Settle FTC and States' Charges Over Deceptive Rental Pricing Practices and Other Unlawful Conduct",
+        "codes": "",
+        "file_alpha": "FTC1401",
+        "publisher": "pubs",
+        "routing": "UCPP_HAP5",
+        "publication_status": 1
+      },
+      {
+        "id": "ftc_rsspull/20261120/rtns_rssitem_214900_214900680808.txt",
+        "headline": "FTC Release: Progress Residential and Owner Pretium Partners to Pay $49.75 Million to Settle FTC and States' Charges Over Deceptive Rental Pricing Practices and Other Unlawful Conduct",
+        "codes": "",
+        "file_alpha": "FTC1402",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "ftc_rsspull/20261120/rssitem_214900_214900667737.txt",
+        "headline": "FTC Release: Progress Residential and Owner Pretium Partners to Pay $49.75 Million to Settle FTC and States' Charges Over Deceptive Rental Pricing Practices and Other Unlawful Conduct",
+        "codes": "O/FTC G/FTC N/PREL F/RT=\"2026-11-20T21:49:00.586089Z\" F/PT=\"2026-11-20T21:49:00.655438Z\" F/UN=UCPPFTC P/NONP P/UCPI F/UCPPID=\"2d96a357-ca72-46d8-8837-c98e7e631325\"",
+        "file_alpha": "FTC1403",
+        "publisher": "pubs",
+        "routing": "PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ftc_rsspull/20261120/rtns_rssitem_214900_214900681143.txt",
+        "headline": "FTC Release: Progress Residential and Owner Pretium Partners to Pay $49.75 Million to Settle FTC and States' Charges Over Deceptive Rental Pricing Practices and Other Unlawful Conduct",
+        "codes": "",
+        "file_alpha": "FTC1404",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "ftc_rsspull/20261120/rssitem_214900_214900677302.txt",
+        "headline": "FTC Release: Progress Residential and Owner Pretium Partners to Pay $49.75 Million to Settle FTC and States' Charges Over Deceptive Rental Pricing Practices and Other Unlawful Conduct",
+        "codes": "O/DJN N/DJN N/DJG G/FTC P/LLM F/RT=\"2026-11-20T21:49:00.586089Z\" F/PT=\"2026-11-20T21:49:00.655540Z\" F/UN=UCPPFTC P/NONP P/UCPI F/UCPPID=\"2d96a357-ca72-46d8-8837-c98e7e631325\"",
+        "file_alpha": "FTC1405",
+        "publisher": "pubs",
+        "routing": "PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ftc_rsspull/20261120/rtns_rssitem_214900_214900706576.txt",
+        "headline": "FTC Release: Progress Residential and Owner Pretium Partners to Pay $49.75 Million to Settle FTC and States' Charges Over Deceptive Rental Pricing Practices and Other Unlawful Conduct",
+        "codes": "",
+        "file_alpha": "FTC1406",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "ftc_rsspull/20261120/rtns_rssitem_214900_214900731947.txt",
+        "headline": "FTC Release: Progress Residential and Owner Pretium Partners to Pay $49.75 Million to Settle FTC and States' Charges Over Deceptive Rental Pricing Practices and Other Unlawful Conduct",
+        "codes": "",
+        "file_alpha": "FTC1407",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "ftc_rsspull",
+    "manifest_id": "ftc_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 69,
+    "saved_as": "rssitem_214900.txt"
+  },
+  {
+    "id": "ucpp-f7b0ffe7-a1eb-4714-acfe-61303b14478a",
+    "file_id": "rssitem_193701.txt",
+    "file_path": "ftc_rsspull/20261120/rssitem_193701_1937013458722.txt",
+    "feed_type": "collector-rss",
+    "date_created": "2026-11-20T19:37:01.350420Z",
+    "date_started_initial_processing": "2026-11-20T19:37:01.361803Z",
+    "date_started_most_recent_processing": "2026-11-20T19:37:01.361803Z",
+    "date_completed_processing": "2026-11-20T19:37:01.832539Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-20T19:37:01.832539Z",
+    "published_contents": [
+      {
+        "id": "ftc_rsspull/20261120/rtns_rssitem_193701_193701544968.txt",
+        "headline": "FTC Release: Ten Additional States Join FTC Lawsuit Alleging Dollar General Charged Consumers More than Advertised for Many Products",
+        "codes": "",
+        "file_alpha": "FTC1301",
+        "publisher": "pubs",
+        "routing": "UCPP_HAP3",
+        "publication_status": 1
+      },
+      {
+        "id": "ftc_rsspull/20261120/rtns_rssitem_193701_193701789918.txt",
+        "headline": "FTC Release: Ten Additional States Join FTC Lawsuit Alleging Dollar General Charged Consumers More than Advertised for Many Products",
+        "codes": "",
+        "file_alpha": "FTC1302",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "ftc_rsspull/20261120/rssitem_193701_193701553259.txt",
+        "headline": "FTC Release: Ten Additional States Join FTC Lawsuit Alleging Dollar General Charged Consumers More than Advertised for Many Products",
+        "codes": "O/FTC G/FTC N/PREL F/RT=\"2026-11-20T19:37:01.345883Z\" F/PT=\"2026-11-20T19:37:01.537309Z\" F/UN=UCPPFTC P/NONP P/UCPI F/UCPPID=\"f7b0ffe7-a1eb-4714-acfe-61303b14478a\"",
+        "file_alpha": "FTC1303",
+        "publisher": "pubs",
+        "routing": "PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ftc_rsspull/20261120/rtns_rssitem_193701_193701584583.txt",
+        "headline": "FTC Release: Ten Additional States Join FTC Lawsuit Alleging Dollar General Charged Consumers More than Advertised for Many Products",
+        "codes": "",
+        "file_alpha": "FTC1304",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "ftc_rsspull/20261120/rssitem_193701_193701562593.txt",
+        "headline": "FTC Release: Ten Additional States Join FTC Lawsuit Alleging Dollar General Charged Consumers More than Advertised for Many Products",
+        "codes": "O/DJN N/DJN N/DJG G/FTC P/LLM F/RT=\"2026-11-20T19:37:01.345883Z\" F/PT=\"2026-11-20T19:37:01.537477Z\" F/UN=UCPPFTC P/NONP P/UCPI F/UCPPID=\"f7b0ffe7-a1eb-4714-acfe-61303b14478a\"",
+        "file_alpha": "FTC1305",
+        "publisher": "pubs",
+        "routing": "PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ftc_rsspull/20261120/rtns_rssitem_193701_193701566878.txt",
+        "headline": "FTC Release: Ten Additional States Join FTC Lawsuit Alleging Dollar General Charged Consumers More than Advertised for Many Products",
+        "codes": "",
+        "file_alpha": "FTC1306",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "ftc_rsspull/20261120/rtns_rssitem_193701_193701618193.txt",
+        "headline": "FTC Release: Ten Additional States Join FTC Lawsuit Alleging Dollar General Charged Consumers More than Advertised for Many Products",
+        "codes": "",
+        "file_alpha": "FTC1307",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "ftc_rsspull",
+    "manifest_id": "ftc_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 191,
+    "saved_as": "rssitem_193701.txt"
+  },
+  {
+    "id": "ucpp-a28839df-68eb-4c5b-ae18-fc70e6dfbee1",
+    "file_id": "rssitem_150200.txt",
+    "file_path": "ftc_rsspull/20261120/rssitem_150200_1502003506491.txt",
+    "feed_type": "collector-rss",
+    "date_created": "2026-11-20T15:02:00.353451Z",
+    "date_started_initial_processing": "2026-11-20T15:02:00.358702Z",
+    "date_started_most_recent_processing": "2026-11-20T15:02:00.358702Z",
+    "date_completed_processing": "2026-11-20T15:02:00.568631Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-20T15:02:00.568631Z",
+    "published_contents": [
+      {
+        "id": "ftc_rsspull/20261120/rtns_rssitem_150200_150200440745.txt",
+        "headline": "FTC Release: FTC Sues to Block Veterinary Supplies Distributor Covetrus's $3.5 Billion Acquisition of Rival MWI",
+        "codes": "",
+        "file_alpha": "FTC1201",
+        "publisher": "pubs",
+        "routing": "UCPP_HAP4",
+        "publication_status": 1
+      },
+      {
+        "id": "ftc_rsspull/20261120/rtns_rssitem_150200_150200529129.txt",
+        "headline": "FTC Release: FTC Sues to Block Veterinary Supplies Distributor Covetrus's $3.5 Billion Acquisition of Rival MWI",
+        "codes": "",
+        "file_alpha": "FTC1202",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "ftc_rsspull/20261120/rssitem_150200_150200461579.txt",
+        "headline": "FTC Release: FTC Sues to Block Veterinary Supplies Distributor Covetrus's $3.5 Billion Acquisition of Rival MWI",
+        "codes": "O/FTC G/FTC N/PREL F/RT=\"2026-11-20T15:02:00.350652Z\" F/PT=\"2026-11-20T15:02:00.433630Z\" F/UN=UCPPFTC P/NONP P/UCPI F/UCPPID=\"a28839df-68eb-4c5b-ae18-fc70e6dfbee1\"",
+        "file_alpha": "FTC1203",
+        "publisher": "pubs",
+        "routing": "PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ftc_rsspull/20261120/rtns_rssitem_150200_150200494153.txt",
+        "headline": "FTC Release: FTC Sues to Block Veterinary Supplies Distributor Covetrus's $3.5 Billion Acquisition of Rival MWI",
+        "codes": "",
+        "file_alpha": "FTC1204",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "ftc_rsspull/20261120/rssitem_150200_150200452132.txt",
+        "headline": "FTC Release: FTC Sues to Block Veterinary Supplies Distributor Covetrus's $3.5 Billion Acquisition of Rival MWI",
+        "codes": "O/DJN N/DJN N/DJG G/FTC P/LLM F/RT=\"2026-11-20T15:02:00.350652Z\" F/PT=\"2026-11-20T15:02:00.433727Z\" F/UN=UCPPFTC P/NONP P/UCPI F/UCPPID=\"a28839df-68eb-4c5b-ae18-fc70e6dfbee1\"",
+        "file_alpha": "FTC1205",
+        "publisher": "pubs",
+        "routing": "PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ftc_rsspull/20261120/rtns_rssitem_150200_150200475043.txt",
+        "headline": "FTC Release: FTC Sues to Block Veterinary Supplies Distributor Covetrus's $3.5 Billion Acquisition of Rival MWI",
+        "codes": "",
+        "file_alpha": "FTC1206",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "ftc_rsspull/20261120/rtns_rssitem_150200_150200503643.txt",
+        "headline": "FTC Release: FTC Sues to Block Veterinary Supplies Distributor Covetrus's $3.5 Billion Acquisition of Rival MWI",
+        "codes": "",
+        "file_alpha": "FTC1207",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "ftc_rsspull",
+    "manifest_id": "ftc_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 82,
+    "saved_as": "rssitem_150200.txt"
+  },
+  {
+    "id": "ucpp-1592963a-fad5-4c5b-ad27-5acae354cfd0",
+    "file_id": "rssitem_185000.txt",
+    "file_path": "ftc_rsspull/20261119/rssitem_185000_1850001233244.txt",
+    "feed_type": "collector-rss",
+    "date_created": "2026-11-19T18:50:00.129078Z",
+    "date_started_initial_processing": "2026-11-19T18:50:00.134193Z",
+    "date_started_most_recent_processing": "2026-11-19T18:50:00.134193Z",
+    "date_completed_processing": "2026-11-19T19:20:10.707464Z",
+    "dequeue_count": 3,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-19T19:20:10.707464Z",
+    "published_contents": [
+      {
+        "id": "ftc_rsspull/20261119/rtns_rssitem_185000_185000219864.txt",
+        "headline": "FTC Release: FTC Staff Warn Marketers of Healthcare Plans and Lead Generators Not to Deceive Consumers about the Terms of the Advertised Plans",
+        "codes": "",
+        "file_alpha": "FTC0801",
+        "publisher": "pubs",
+        "routing": "UCPP_HAP2",
+        "publication_status": 1
+      },
+      {
+        "id": "ftc_rsspull/20261119/rssitem_185000_185000225134.txt",
+        "headline": "FTC Release: FTC Staff Warn Marketers of Healthcare Plans and Lead Generators Not to Deceive Consumers about the Terms of the Advertised Plans",
+        "codes": "O/FTC G/FTC N/PREL F/RT=\"2026-11-19T18:50:00.123327Z\" F/PT=\"2026-11-19T18:50:00.213579Z\" F/UN=UCPPFTC P/NONP P/UCPI F/UCPPID=\"1592963a-fad5-4c5b-ad27-5acae354cfd0\"",
+        "file_alpha": "FTC0803",
+        "publisher": "pubs",
+        "routing": "PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ftc_rsspull/20261119/rtns_rssitem_185000_185000246788.txt",
+        "headline": "FTC Release: FTC Staff Warn Marketers of Healthcare Plans and Lead Generators Not to Deceive Consumers about the Terms of the Advertised Plans",
+        "codes": "",
+        "file_alpha": "FTC0804",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "ftc_rsspull/20261119/rssitem_185000_185000234337.txt",
+        "headline": "FTC Release: FTC Staff Warn Marketers of Healthcare Plans and Lead Generators Not to Deceive Consumers about the Terms of the Advertised Plans",
+        "codes": "O/DJN N/DJN N/DJG G/FTC P/LLM F/RT=\"2026-11-19T18:50:00.123327Z\" F/PT=\"2026-11-19T18:50:00.213971Z\" F/UN=UCPPFTC P/NONP P/UCPI F/UCPPID=\"1592963a-fad5-4c5b-ad27-5acae354cfd0\"",
+        "file_alpha": "FTC0805",
+        "publisher": "pubs",
+        "routing": "PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ftc_rsspull/20261119/rtns_rssitem_185000_185000281500.txt",
+        "headline": "FTC Release: FTC Staff Warn Marketers of Healthcare Plans and Lead Generators Not to Deceive Consumers about the Terms of the Advertised Plans",
+        "codes": "",
+        "file_alpha": "FTC0806",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "ftc_rsspull/20261119/rtns_rssitem_185000_192010694768.txt",
+        "headline": "FTC Release: FTC Staff Warn Marketers of Healthcare Plans and Lead Generators Not to Deceive Consumers about the Terms of the Advertised Plans",
+        "codes": "",
+        "file_alpha": "FTC1101",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "ftc_rsspull/20261119/rtns_rssitem_185000_192010640489.txt",
+        "headline": "FTC Release: FTC Staff Warn Marketers of Healthcare Plans and Lead Generators Not to Deceive Consumers about the Terms of the Advertised Plans",
+        "codes": "",
+        "file_alpha": "FTC1102",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "ftc_rsspull",
+    "manifest_id": "ftc_manifest",
+    "error": "PublisherCopyflow: Error '1253504' in service 'PublisherCopyflow' while processing transaction 'ucpp-1592963a-fad5-4c5b-ad27-5acae354cfd0'\nFailed to publish: PUBS response status is 'Failed', 'Success'\n 'Error: Failure To Alert one or more Alert Services. NssId: 9587152:ucpp-1592963a-fad5-4c5b-ad27-5acae354cfd0, Error: CFQ: , BIN: '\nPublisherCopyflow: Error '1253504' in service 'PublisherCopyflow' while processing transaction 'ucpp-1592963a-fad5-4c5b-ad27-5acae354cfd0'\nFailed to publish: PUBS response status is 'Failed', 'Success'",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 90,
+    "saved_as": "rssitem_185000.txt"
+  },
+  {
+    "id": "ucpp-33068fd2-31a6-4f06-8690-85f7538becb8",
+    "file_id": "rssitem_183600.txt",
+    "file_path": "ftc_rsspull/20261119/rssitem_183600_1836005917368.txt",
+    "feed_type": "collector-rss",
+    "date_created": "2026-11-19T18:36:00.617737Z",
+    "date_started_initial_processing": "2026-11-19T18:36:00.622979Z",
+    "date_started_most_recent_processing": "2026-11-19T18:36:00.622979Z",
+    "date_completed_processing": "2026-11-19T18:36:00.826293Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-19T18:36:00.826293Z",
+    "published_contents": [
+      {
+        "id": "ftc_rsspull/20261119/rtns_rssitem_183600_183600715957.txt",
+        "headline": "FTC Release: FTC Highlights Efforts to Combat Imposter Scams and Protect Consumers",
+        "codes": "",
+        "file_alpha": "FTC0701",
+        "publisher": "pubs",
+        "routing": "UCPP_HAP3",
+        "publication_status": 1
+      },
+      {
+        "id": "ftc_rsspull/20261119/rtns_rssitem_183600_183600726581.txt",
+        "headline": "FTC Release: FTC Highlights Efforts to Combat Imposter Scams and Protect Consumers",
+        "codes": "",
+        "file_alpha": "FTC0702",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "ftc_rsspull/20261119/rssitem_183600_183600715965.txt",
+        "headline": "FTC Release: FTC Highlights Efforts to Combat Imposter Scams and Protect Consumers",
+        "codes": "O/FTC G/FTC N/PREL F/RT=\"2026-11-19T18:36:00.591742Z\" F/PT=\"2026-11-19T18:36:00.704736Z\" F/UN=UCPPFTC P/NONP P/UCPI F/UCPPID=\"33068fd2-31a6-4f06-8690-85f7538becb8\"",
+        "file_alpha": "FTC0703",
+        "publisher": "pubs",
+        "routing": "PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ftc_rsspull/20261119/rtns_rssitem_183600_183600736280.txt",
+        "headline": "FTC Release: FTC Highlights Efforts to Combat Imposter Scams and Protect Consumers",
+        "codes": "",
+        "file_alpha": "FTC0704",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "ftc_rsspull/20261119/rssitem_183600_183600725340.txt",
+        "headline": "FTC Release: FTC Highlights Efforts to Combat Imposter Scams and Protect Consumers",
+        "codes": "O/DJN N/DJN N/DJG G/FTC P/LLM F/RT=\"2026-11-19T18:36:00.591742Z\" F/PT=\"2026-11-19T18:36:00.705327Z\" F/UN=UCPPFTC P/NONP P/UCPI F/UCPPID=\"33068fd2-31a6-4f06-8690-85f7538becb8\"",
+        "file_alpha": "FTC0705",
+        "publisher": "pubs",
+        "routing": "PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ftc_rsspull/20261119/rtns_rssitem_183600_183600752325.txt",
+        "headline": "FTC Release: FTC Highlights Efforts to Combat Imposter Scams and Protect Consumers",
+        "codes": "",
+        "file_alpha": "FTC0706",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "ftc_rsspull/20261119/rtns_rssitem_183600_183600758557.txt",
+        "headline": "FTC Release: FTC Highlights Efforts to Combat Imposter Scams and Protect Consumers",
+        "codes": "",
+        "file_alpha": "FTC0707",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "ftc_rsspull",
+    "manifest_id": "ftc_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 113,
+    "saved_as": "rssitem_183600.txt"
+  },
+  {
+    "id": "ucpp-c1901ced-c2c2-4a64-8781-ef74edc71d2c",
+    "file_id": "rssitem_174000.txt",
+    "file_path": "ftc_rsspull/20261119/rssitem_174000_1740008304844.txt",
+    "feed_type": "collector-rss",
+    "date_created": "2026-11-19T17:40:00.833044Z",
+    "date_started_initial_processing": "2026-11-19T17:40:00.837562Z",
+    "date_started_most_recent_processing": "2026-11-19T17:40:00.837562Z",
+    "date_completed_processing": "2026-11-19T17:40:01.377143Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-19T17:40:01.377143Z",
+    "published_contents": [
+      {
+        "id": "ftc_rsspull/20261119/rtns_rssitem_174000_174000924494.txt",
+        "headline": "FTC Release: FTC and 17 States Secure $63 Million Settlement with Family Dollar Stores in Price Transparency Win for Consumers",
+        "codes": "",
+        "file_alpha": "FTC0601",
+        "publisher": "pubs",
+        "routing": "UCPP_HAP8",
+        "publication_status": 1
+      },
+      {
+        "id": "ftc_rsspull/20261119/rtns_rssitem_174000_174000938579.txt",
+        "headline": "FTC Release: FTC and 17 States Secure $63 Million Settlement with Family Dollar Stores in Price Transparency Win for Consumers",
+        "codes": "",
+        "file_alpha": "FTC0602",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "ftc_rsspull/20261119/rssitem_174000_174000937106.txt",
+        "headline": "FTC Release: FTC and 17 States Secure $63 Million Settlement with Family Dollar Stores in Price Transparency Win for Consumers",
+        "codes": "O/FTC G/FTC N/PREL F/RT=\"2026-11-19T17:40:00.830487Z\" F/PT=\"2026-11-19T17:40:00.916725Z\" F/UN=UCPPFTC P/NONP P/UCPI F/UCPPID=\"c1901ced-c2c2-4a64-8781-ef74edc71d2c\"",
+        "file_alpha": "FTC0603",
+        "publisher": "pubs",
+        "routing": "PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ftc_rsspull/20261119/rtns_rssitem_174000_174000963559.txt",
+        "headline": "FTC Release: FTC and 17 States Secure $63 Million Settlement with Family Dollar Stores in Price Transparency Win for Consumers",
+        "codes": "",
+        "file_alpha": "FTC0604",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "ftc_rsspull/20261119/rssitem_174000_174000927971.txt",
+        "headline": "FTC Release: FTC and 17 States Secure $63 Million Settlement with Family Dollar Stores in Price Transparency Win for Consumers",
+        "codes": "O/DJN N/DJN N/DJG G/FTC P/LLM F/RT=\"2026-11-19T17:40:00.830487Z\" F/PT=\"2026-11-19T17:40:00.916784Z\" F/UN=UCPPFTC P/NONP P/UCPI F/UCPPID=\"c1901ced-c2c2-4a64-8781-ef74edc71d2c\"",
+        "file_alpha": "FTC0605",
+        "publisher": "pubs",
+        "routing": "PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ftc_rsspull/20261119/rtns_rssitem_174000_174000945490.txt",
+        "headline": "FTC Release: FTC and 17 States Secure $63 Million Settlement with Family Dollar Stores in Price Transparency Win for Consumers",
+        "codes": "",
+        "file_alpha": "FTC0606",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "ftc_rsspull/20261119/rtns_rssitem_174000_174001119378.txt",
+        "headline": "FTC Release: FTC and 17 States Secure $63 Million Settlement with Family Dollar Stores in Price Transparency Win for Consumers",
+        "codes": "",
+        "file_alpha": "FTC0607",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "ftc_rsspull",
+    "manifest_id": "ftc_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 86,
+    "saved_as": "rssitem_174000.txt"
+  },
+  {
+    "id": "ucpp-a7383cf6-4076-4736-a20a-42cacdd1dfd0",
+    "file_id": "rssitem_161000.txt",
+    "file_path": "ftc_rsspull/20261119/rssitem_161000_1610001746728.txt",
+    "feed_type": "collector-rss",
+    "date_created": "2026-11-19T16:10:00.177658Z",
+    "date_started_initial_processing": "2026-11-19T16:10:00.181995Z",
+    "date_started_most_recent_processing": "2026-11-19T16:10:00.181995Z",
+    "date_completed_processing": "2026-11-19T16:10:00.438693Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-19T16:10:00.438693Z",
+    "published_contents": [
+      {
+        "id": "ftc_rsspull/20261119/rtns_rssitem_161000_161000283307.txt",
+        "headline": "FTC Release: FTC and States Take Action Against Toast Inc. over Hidden and Unauthorized Fees, Deceptive Subscription and Cancellation Practices and Other Unlawful Conduct",
+        "codes": "",
+        "file_alpha": "FTC0501",
+        "publisher": "pubs",
+        "routing": "UCPP_HAP1",
+        "publication_status": 1
+      },
+      {
+        "id": "ftc_rsspull/20261119/rtns_rssitem_161000_161000296568.txt",
+        "headline": "FTC Release: FTC and States Take Action Against Toast Inc. over Hidden and Unauthorized Fees, Deceptive Subscription and Cancellation Practices and Other Unlawful Conduct",
+        "codes": "",
+        "file_alpha": "FTC0502",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "ftc_rsspull/20261119/rssitem_161000_161000298569.txt",
+        "headline": "FTC Release: FTC and States Take Action Against Toast Inc. over Hidden and Unauthorized Fees, Deceptive Subscription and Cancellation Practices and Other Unlawful Conduct",
+        "codes": "O/FTC G/FTC N/PREL F/RT=\"2026-11-19T16:10:00.174675Z\" F/PT=\"2026-11-19T16:10:00.259801Z\" F/UN=UCPPFTC P/NONP P/UCPI F/UCPPID=\"a7383cf6-4076-4736-a20a-42cacdd1dfd0\"",
+        "file_alpha": "FTC0503",
+        "publisher": "pubs",
+        "routing": "PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ftc_rsspull/20261119/rtns_rssitem_161000_161000291644.txt",
+        "headline": "FTC Release: FTC and States Take Action Against Toast Inc. over Hidden and Unauthorized Fees, Deceptive Subscription and Cancellation Practices and Other Unlawful Conduct",
+        "codes": "",
+        "file_alpha": "FTC0504",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "ftc_rsspull/20261119/rssitem_161000_161000277711.txt",
+        "headline": "FTC Release: FTC and States Take Action Against Toast Inc. over Hidden and Unauthorized Fees, Deceptive Subscription and Cancellation Practices and Other Unlawful Conduct",
+        "codes": "O/DJN N/DJN N/DJG G/FTC P/LLM F/RT=\"2026-11-19T16:10:00.174675Z\" F/PT=\"2026-11-19T16:10:00.260393Z\" F/UN=UCPPFTC P/NONP P/UCPI F/UCPPID=\"a7383cf6-4076-4736-a20a-42cacdd1dfd0\"",
+        "file_alpha": "FTC0505",
+        "publisher": "pubs",
+        "routing": "PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ftc_rsspull/20261119/rtns_rssitem_161000_161000319559.txt",
+        "headline": "FTC Release: FTC and States Take Action Against Toast Inc. over Hidden and Unauthorized Fees, Deceptive Subscription and Cancellation Practices and Other Unlawful Conduct",
+        "codes": "",
+        "file_alpha": "FTC0506",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "ftc_rsspull/20261119/rtns_rssitem_161000_161000318871.txt",
+        "headline": "FTC Release: FTC and States Take Action Against Toast Inc. over Hidden and Unauthorized Fees, Deceptive Subscription and Cancellation Practices and Other Unlawful Conduct",
+        "codes": "",
+        "file_alpha": "FTC0507",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "ftc_rsspull",
+    "manifest_id": "ftc_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 85,
+    "saved_as": "rssitem_161000.txt"
+  },
+  {
+    "id": "ucpp-83c65c8b-e857-4095-8e8f-c074dade75b4",
+    "file_id": "rssitem_154900.txt",
+    "file_path": "ftc_rsspull/20261119/rssitem_154900_1549006622055.txt",
+    "feed_type": "collector-rss",
+    "date_created": "2026-11-19T15:49:00.664730Z",
+    "date_started_initial_processing": "2026-11-19T15:49:00.669227Z",
+    "date_started_most_recent_processing": "2026-11-19T15:49:00.669227Z",
+    "date_completed_processing": "2026-11-19T15:49:00.833327Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-19T15:49:00.833327Z",
+    "published_contents": [
+      {
+        "id": "ftc_rsspull/20261119/rtns_rssitem_154900_154900741075.txt",
+        "headline": "FTC Release: New Details Emerge in Amazon Ads Auction-Rigging Case",
+        "codes": "",
+        "file_alpha": "FTC0401",
+        "publisher": "pubs",
+        "routing": "UCPP_HAP5",
+        "publication_status": 1
+      },
+      {
+        "id": "ftc_rsspull/20261119/rtns_rssitem_154900_154900767958.txt",
+        "headline": "FTC Release: New Details Emerge in Amazon Ads Auction-Rigging Case",
+        "codes": "",
+        "file_alpha": "FTC0402",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "ftc_rsspull/20261119/rssitem_154900_154900746086.txt",
+        "headline": "FTC Release: New Details Emerge in Amazon Ads Auction-Rigging Case",
+        "codes": "O/FTC G/FTC N/PREL F/RT=\"2026-11-19T15:49:00.662209Z\" F/PT=\"2026-11-19T15:49:00.734894Z\" F/UN=UCPPFTC P/NONP P/UCPI F/UCPPID=\"83c65c8b-e857-4095-8e8f-c074dade75b4\"",
+        "file_alpha": "FTC0403",
+        "publisher": "pubs",
+        "routing": "PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ftc_rsspull/20261119/rtns_rssitem_154900_154900796335.txt",
+        "headline": "FTC Release: New Details Emerge in Amazon Ads Auction-Rigging Case",
+        "codes": "",
+        "file_alpha": "FTC0404",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "ftc_rsspull/20261119/rssitem_154900_154900758334.txt",
+        "headline": "FTC Release: New Details Emerge in Amazon Ads Auction-Rigging Case",
+        "codes": "O/DJN N/DJN N/DJG G/FTC P/LLM F/RT=\"2026-11-19T15:49:00.662209Z\" F/PT=\"2026-11-19T15:49:00.734955Z\" F/UN=UCPPFTC P/NONP P/UCPI F/UCPPID=\"83c65c8b-e857-4095-8e8f-c074dade75b4\"",
+        "file_alpha": "FTC0405",
+        "publisher": "pubs",
+        "routing": "PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ftc_rsspull/20261119/rtns_rssitem_154900_154900761614.txt",
+        "headline": "FTC Release: New Details Emerge in Amazon Ads Auction-Rigging Case",
+        "codes": "",
+        "file_alpha": "FTC0406",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "ftc_rsspull/20261119/rtns_rssitem_154900_154900818634.txt",
+        "headline": "FTC Release: New Details Emerge in Amazon Ads Auction-Rigging Case",
+        "codes": "",
+        "file_alpha": "FTC0407",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "ftc_rsspull",
+    "manifest_id": "ftc_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 72,
+    "saved_as": "rssitem_154900.txt"
+  },
+  {
+    "id": "ucpp-df6f5638-a60d-43d1-9e74-70200632f90d",
+    "file_id": "rssitem_212701.txt",
+    "file_path": "ftc_rsspull/20261117/rssitem_212701_2127014617139.txt",
+    "feed_type": "collector-rss",
+    "date_created": "2026-11-17T21:27:01.464890Z",
+    "date_started_initial_processing": "2026-11-17T21:27:01.470182Z",
+    "date_started_most_recent_processing": "2026-11-17T21:27:01.470182Z",
+    "date_completed_processing": "2026-11-17T21:27:01.759112Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-17T21:27:01.759112Z",
+    "published_contents": [
+      {
+        "id": "ftc_rsspull/20261117/rtns_rssitem_212701_212701565023.txt",
+        "headline": "FTC Release: Five States Join FTC Lawsuit Alleging Hims and Hers Engaged in Deceptive and Unlawful Privacy Practices",
+        "codes": "",
+        "file_alpha": "FTC0301",
+        "publisher": "pubs",
+        "routing": "UCPP_HAP4",
+        "publication_status": 1
+      },
+      {
+        "id": "ftc_rsspull/20261117/rtns_rssitem_212701_212701606621.txt",
+        "headline": "FTC Release: Five States Join FTC Lawsuit Alleging Hims and Hers Engaged in Deceptive and Unlawful Privacy Practices",
+        "codes": "",
+        "file_alpha": "FTC0302",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "ftc_rsspull/20261117/rssitem_212701_212701565548.txt",
+        "headline": "FTC Release: Five States Join FTC Lawsuit Alleging Hims and Hers Engaged in Deceptive and Unlawful Privacy Practices",
+        "codes": "O/FTC G/FTC N/PREL F/RT=\"2026-11-17T21:27:01.461716Z\" F/PT=\"2026-11-17T21:27:01.554046Z\" F/UN=UCPPFTC P/NONP P/UCPI F/UCPPID=\"df6f5638-a60d-43d1-9e74-70200632f90d\"",
+        "file_alpha": "FTC0303",
+        "publisher": "pubs",
+        "routing": "PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ftc_rsspull/20261117/rtns_rssitem_212701_212701603178.txt",
+        "headline": "FTC Release: Five States Join FTC Lawsuit Alleging Hims and Hers Engaged in Deceptive and Unlawful Privacy Practices",
+        "codes": "",
+        "file_alpha": "FTC0304",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "ftc_rsspull/20261117/rssitem_212701_212701574793.txt",
+        "headline": "FTC Release: Five States Join FTC Lawsuit Alleging Hims and Hers Engaged in Deceptive and Unlawful Privacy Practices",
+        "codes": "O/DJN N/DJN N/DJG G/FTC P/LLM F/RT=\"2026-11-17T21:27:01.461716Z\" F/PT=\"2026-11-17T21:27:01.554365Z\" F/UN=UCPPFTC P/NONP P/UCPI F/UCPPID=\"df6f5638-a60d-43d1-9e74-70200632f90d\"",
+        "file_alpha": "FTC0305",
+        "publisher": "pubs",
+        "routing": "PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ftc_rsspull/20261117/rtns_rssitem_212701_212701579103.txt",
+        "headline": "FTC Release: Five States Join FTC Lawsuit Alleging Hims and Hers Engaged in Deceptive and Unlawful Privacy Practices",
+        "codes": "",
+        "file_alpha": "FTC0306",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "ftc_rsspull/20261117/rtns_rssitem_212701_212701747438.txt",
+        "headline": "FTC Release: Five States Join FTC Lawsuit Alleging Hims and Hers Engaged in Deceptive and Unlawful Privacy Practices",
+        "codes": "",
+        "file_alpha": "FTC0307",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "ftc_rsspull",
+    "manifest_id": "ftc_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 92,
+    "saved_as": "rssitem_212701.txt"
+  },
+  {
+    "id": "ucpp-9459cc15-4a5f-442f-b80e-f7b66608106f",
+    "file_id": "rssitem_191200.txt",
+    "file_path": "ftc_rsspull/20261117/rssitem_191200_1912002744835.txt",
+    "feed_type": "collector-rss",
+    "date_created": "2026-11-17T19:12:00.277179Z",
+    "date_started_initial_processing": "2026-11-17T19:12:00.282126Z",
+    "date_started_most_recent_processing": "2026-11-17T19:12:00.282126Z",
+    "date_completed_processing": "2026-11-17T19:12:00.870514Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-17T19:12:00.870514Z",
+    "published_contents": [
+      {
+        "id": "ftc_rsspull/20261117/rtns_rssitem_191200_191200369007.txt",
+        "headline": "FTC Release: FTC Takes Enforcement Action Against Safety-Harness Manufacturer for Allegedly False Made in the USA Claims",
+        "codes": "",
+        "file_alpha": "FTC0201",
+        "publisher": "pubs",
+        "routing": "UCPP_HAP1",
+        "publication_status": 1
+      },
+      {
+        "id": "ftc_rsspull/20261117/rtns_rssitem_191200_191200383578.txt",
+        "headline": "FTC Release: FTC Takes Enforcement Action Against Safety-Harness Manufacturer for Allegedly False Made in the USA Claims",
+        "codes": "",
+        "file_alpha": "FTC0202",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "ftc_rsspull/20261117/rssitem_191200_191200374478.txt",
+        "headline": "FTC Release: FTC Takes Enforcement Action Against Safety-Harness Manufacturer for Allegedly False Made in the USA Claims",
+        "codes": "O/FTC G/FTC N/PREL F/RT=\"2026-11-17T19:12:00.274493Z\" F/PT=\"2026-11-17T19:12:00.363110Z\" F/UN=UCPPFTC P/NONP P/UCPI F/UCPPID=\"9459cc15-4a5f-442f-b80e-f7b66608106f\"",
+        "file_alpha": "FTC0203",
+        "publisher": "pubs",
+        "routing": "PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ftc_rsspull/20261117/rtns_rssitem_191200_191200412519.txt",
+        "headline": "FTC Release: FTC Takes Enforcement Action Against Safety-Harness Manufacturer for Allegedly False Made in the USA Claims",
+        "codes": "",
+        "file_alpha": "FTC0204",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "ftc_rsspull/20261117/rssitem_191200_191200383555.txt",
+        "headline": "FTC Release: FTC Takes Enforcement Action Against Safety-Harness Manufacturer for Allegedly False Made in the USA Claims",
+        "codes": "O/DJN N/DJN N/DJG G/FTC P/LLM F/RT=\"2026-11-17T19:12:00.274493Z\" F/PT=\"2026-11-17T19:12:00.363099Z\" F/UN=UCPPFTC P/NONP P/UCPI F/UCPPID=\"9459cc15-4a5f-442f-b80e-f7b66608106f\"",
+        "file_alpha": "FTC0205",
+        "publisher": "pubs",
+        "routing": "PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ftc_rsspull/20261117/rtns_rssitem_191200_191200390887.txt",
+        "headline": "FTC Release: FTC Takes Enforcement Action Against Safety-Harness Manufacturer for Allegedly False Made in the USA Claims",
+        "codes": "",
+        "file_alpha": "FTC0206",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "ftc_rsspull/20261117/rtns_rssitem_191200_191200395924.txt",
+        "headline": "FTC Release: FTC Takes Enforcement Action Against Safety-Harness Manufacturer for Allegedly False Made in the USA Claims",
+        "codes": "",
+        "file_alpha": "FTC0207",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "ftc_rsspull",
+    "manifest_id": "ftc_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 88,
+    "saved_as": "rssitem_191200.txt"
+  },
+  {
+    "id": "ucpp-fcb026c3-c58f-46b5-8379-c60075bf2a2a",
+    "file_id": "rssitem_210501.txt",
+    "file_path": "ftc_rsspull/20261116/rssitem_210501_2105015424219.txt",
+    "feed_type": "collector-rss",
+    "date_created": "2026-11-16T21:05:01.546780Z",
+    "date_started_initial_processing": "2026-11-16T21:05:01.554499Z",
+    "date_started_most_recent_processing": "2026-11-16T21:05:01.554499Z",
+    "date_completed_processing": "2026-11-16T21:05:01.742560Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-16T21:05:01.742560Z",
+    "published_contents": [
+      {
+        "id": "ftc_rsspull/20261116/rtns_rssitem_210501_210501651897.txt",
+        "headline": "FTC Release: FTC Secures Settlement with Stream Auto Outlet, Advancing Price Transparency for Auto-Buying Consumers",
+        "codes": "",
+        "file_alpha": "FTC0008",
+        "publisher": "pubs",
+        "routing": "UCPP_HAP5",
+        "publication_status": 1
+      },
+      {
+        "id": "ftc_rsspull/20261116/rtns_rssitem_210501_210501705401.txt",
+        "headline": "FTC Release: FTC Secures Settlement with Stream Auto Outlet, Advancing Price Transparency for Auto-Buying Consumers",
+        "codes": "",
+        "file_alpha": "FTC0009",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "ftc_rsspull/20261116/rssitem_210501_210501672774.txt",
+        "headline": "FTC Release: FTC Secures Settlement with Stream Auto Outlet, Advancing Price Transparency for Auto-Buying Consumers",
+        "codes": "O/FTC G/FTC N/PREL F/RT=\"2026-11-16T21:05:01.542426Z\" F/PT=\"2026-11-16T21:05:01.644783Z\" F/UN=UCPPFTC P/NONP P/UCPI F/UCPPID=\"fcb026c3-c58f-46b5-8379-c60075bf2a2a\"",
+        "file_alpha": "FTC0010",
+        "publisher": "pubs",
+        "routing": "PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ftc_rsspull/20261116/rtns_rssitem_210501_210501688257.txt",
+        "headline": "FTC Release: FTC Secures Settlement with Stream Auto Outlet, Advancing Price Transparency for Auto-Buying Consumers",
+        "codes": "",
+        "file_alpha": "FTC0011",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "ftc_rsspull/20261116/rssitem_210501_210501660575.txt",
+        "headline": "FTC Release: FTC Secures Settlement with Stream Auto Outlet, Advancing Price Transparency for Auto-Buying Consumers",
+        "codes": "O/DJN N/DJN N/DJG G/FTC P/LLM F/RT=\"2026-11-16T21:05:01.542426Z\" F/PT=\"2026-11-16T21:05:01.645288Z\" F/UN=UCPPFTC P/NONP P/UCPI F/UCPPID=\"fcb026c3-c58f-46b5-8379-c60075bf2a2a\"",
+        "file_alpha": "FTC0012",
+        "publisher": "pubs",
+        "routing": "PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ftc_rsspull/20261116/rtns_rssitem_210501_210501729423.txt",
+        "headline": "FTC Release: FTC Secures Settlement with Stream Auto Outlet, Advancing Price Transparency for Auto-Buying Consumers",
+        "codes": "",
+        "file_alpha": "FTC0013",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "ftc_rsspull/20261116/rtns_rssitem_210501_210501691633.txt",
+        "headline": "FTC Release: FTC Secures Settlement with Stream Auto Outlet, Advancing Price Transparency for Auto-Buying Consumers",
+        "codes": "",
+        "file_alpha": "FTC0014",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "ftc_rsspull",
+    "manifest_id": "ftc_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 103,
+    "saved_as": "rssitem_210501.txt"
+  }
+]

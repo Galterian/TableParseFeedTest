@@ -1,6 +1,9 @@
+using Microsoft.Extensions.DependencyInjection;
 using Com.Dowjones.Ucpp.Mesh.TableParser.Managed;
 using Com.Dowjones.Ucpp.Mesh.TableParserWrapper;
 using Com.Dowjones.Ucpp.Mesh.TableParserWrapper.Models;
+using Com.Dowjones.Ucpp.TableParse.Managed;
+using Com.Dowjones.Ucpp.TableParse.Managed.Comparison;
 using TableParseFeedTest.Native;
 
 namespace TableParseFeedTest.Pipeline;
@@ -29,11 +32,41 @@ public class LocalParserTableParse : IParserTableParse
     private bool _reportedResetFallback;
 
     public LocalParserTableParse(string databasePath, bool managed = false)
+        : this(databasePath, managed, managed ? new ManagedParserTableParse() : new ParserTableParse())
+    {
+    }
+
+    private LocalParserTableParse(string databasePath, bool managed, IParserTableParse inner)
     {
         _databasePath = databasePath.TrimEnd('/') + "/";
         _managed = managed;
-        _inner = managed ? new ManagedParserTableParse() : new ParserTableParse();
+        _inner = inner;
     }
+
+    /// <summary>
+    /// --engine compare: the native wrapper behind ucpp-tableparse's <see cref="ComparingParserTableParse"/>, as
+    /// TableParser:Mode=Compare registers it. It sits below the query-set mapping, so it records the local paths.
+    /// </summary>
+    public static LocalParserTableParse Comparing(string databasePath, string configPath)
+    {
+        var options = Microsoft.Extensions.Options.Options.Create(new TableParserOptions { Mode = TableParserMode.Compare, ConfigPath = configPath });
+        var comparing = new ComparingParserTableParse(new ParserTableParse(), new ManagedTableParser(options), options);
+        // A queue that never drops: every transaction of the input is compared, then drained by FeedPipeline.
+        var queueOptions = Microsoft.Extensions.Options.Options.Create(new TableParserOptions { CompareQueueCapacity = 100_000 });
+        var logging = new ServiceCollection()
+            .AddScoped(_ => LogProxy.Create<Com.Dowjones.Ucpp.Logging.IScopedLogging<TableParseComparisonQueue>>())
+            .BuildServiceProvider();
+        var queue = new TableParseComparisonQueue(comparing, logging.GetRequiredService<IServiceScopeFactory>(), queueOptions);
+        return new LocalParserTableParse(databasePath, false, comparing) { Comparison = queue };
+    }
+
+    /// <summary>--engine service-managed: ucpp-tableparse's managed engine, as TableParser:Mode=Managed registers it.</summary>
+    public static LocalParserTableParse ServiceManaged(string databasePath, string configPath) =>
+        new(databasePath, true, new ManagedEngineParserTableParse(new ManagedTableParser(
+            Microsoft.Extensions.Options.Options.Create(new TableParserOptions { Mode = TableParserMode.Managed, ConfigPath = configPath }))));
+
+    /// <summary>Set by <see cref="Comparing"/>: what HtmlParser gets in TableParser:Mode=Compare.</summary>
+    public TableParseComparisonQueue? Comparison { get; private init; }
 
     public List<string> Calls { get; } = new();
 

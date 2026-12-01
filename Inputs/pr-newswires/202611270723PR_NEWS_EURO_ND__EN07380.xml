@@ -1,0 +1,127 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<NewsML Version="1.2">
+  <Catalog Href="http://www.prnewswire.com/newsml/catalog.xml" />
+  <NewsEnvelope>
+    <TransmissionId>202611270723PR_NEWS_EURO_ND__EN07380</TransmissionId>
+    <SentFrom>
+      <Party FormalName="PR Newswire" />
+    </SentFrom>
+    <DateAndTime>20261127T072300-0500</DateAndTime>
+    <Priority FormalName="4" />
+  </NewsEnvelope>
+  <NewsItem xml:lang="en-US">
+    <Identification>
+      <NewsIdentifier>
+        <ProviderId>prnewswire.com</ProviderId>
+        <DateId>20261127</DateId>
+        <NewsItemId>EN07380</NewsItemId>
+        <RevisionId PreviousRevision="0" Update="N">1</RevisionId>
+        <PublicIdentifier>urn:newsml:prnewswire.com:20261127:EN07380:1</PublicIdentifier>
+      </NewsIdentifier>
+    </Identification>
+    <NewsManagement>
+      <NewsItemType FormalName="Press Release" />
+      <FirstCreated>20261127T072300-0500</FirstCreated>
+      <ThisRevisionCreated>20261127T072300-0500</ThisRevisionCreated>
+      <Status FormalName="Usable" />
+    </NewsManagement>
+    <NewsComponent Essential="yes" EquivalentsList="yes">
+      <Role FormalName="Main" />
+      <BasisForChoice>MimeType/@FormalName</BasisForChoice>
+      <NewsLines>
+        <HeadLine>Business of Design Week 2026 Concludes</HeadLine>
+        <DateLine>HONG KONG, Nov. 27, 2026</DateLine>
+        <SlugLine>HongKongDesign-BODW</SlugLine>
+      </NewsLines>
+      <AdministrativeMetadata>
+        <FileName>202611270723PR_NEWS_EURO_ND__EN07380.xml</FileName>
+        <Provider>
+          <Party FormalName="PRN-International Desk" />
+        </Provider>
+        <Creator>
+          <Party FormalName="Name">
+            <Property FormalName="Name" Value="OCCASIONS PR &amp; MARKETING LTD" />
+          </Party>
+          <Contribution FormalName="Supplier" />
+        </Creator>
+        <Contributor>
+          <Party FormalName="Name">
+            <Property FormalName="Name" Value="PR" />
+          </Party>
+          <Contribution FormalName="Editor" />
+        </Contributor>
+        <Property FormalName="Source" Value="Hong Kong Design Centre" />
+      </AdministrativeMetadata>
+      <DescriptiveMetadata>
+        <Language FormalName="en-US" />
+        <Genre FormalName="Press Release" />
+        <SubjectCode>
+          <Subject FormalName="ART" Scheme="IndustryCode" />
+        </SubjectCode>
+        <SubjectCode>
+          <Subject FormalName="TDS" Scheme="SubjectCode" />
+        </SubjectCode>
+        <Property FormalName="CompanyName" Value="Hong Kong Design Centre" />
+        <Property FormalName="GeographyCode" Value="Hong Kong" />
+        <Property FormalName="Contact" Value="Occasions PR &amp; Marketing Ltd., Eddie Ng|Candice Kot, Email: eddie@occasionspr.com|Email: candice@occasionspr.com , Tel.: +852 3678 0120|Tel.: +852 3678 0117; Media Kit, Event Photos: https://drive.google.com/drive/folders/1FfXbZQkZvNaflfIzB4zJ7TDl9-hZ-Wxi; Speaker Bio: https://2026.bodw.com/en/speakers" />
+        <Property FormalName="Photo" Value="https://mmx.prnewswire.com/media/MS2043810/20261127050912EST_image_1.jpg?id=OA3103396" />
+      </DescriptiveMetadata>
+      <ContentItem>
+        <MimeType FormalName="application/xhtml+xml" />
+        <DataContent>
+          <html xmlns:xn="http://www.xmlnews.org/ns/" xmlns="http://www.w3.org/1999/xhtml">
+            <head>
+              <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+              <title>Business of Design Week 2026 Concludes</title>
+              <style type="text/css">
+/* Style Definitions */
+span.prnews_span
+{
+font-size:8pt;
+font-family:"Arial";
+color:black;
+}
+a.prnews_a
+{
+color:blue;
+}
+li.prnews_li
+{
+font-size:8pt;
+font-family:"Arial";
+color:black;
+}
+p.prnews_p
+{
+font-size:0.62em;
+font-family:"Arial";
+color:black;
+margin:0in;
+}
+.prntal{
+TEXT-ALIGN: LEFT
+}
+.prntac{
+TEXT-ALIGN: CENTER
+}
+
+</style>
+            </head>
+            <body><div class="xn-newslines"><h1 class="xn-hedline">Business of Design Week 2026 Concludes</h1><p class="xn-distributor">PR Newswire</p><p class="xn-dateline">HONG KONG, Nov. 27, 2026</p></div><div class="xn-content">
+<p class="prntac"><b>3-Day Summit Draws an Attendance of Over 16,000</b></p><p class="prntac"><b>Connecting Diverse Perspectives Through Cross-disciplinary Dialogue to Inspire New Opportunities for Transformation</b></p><p id="temp_ReleaseStart"><span class="legendSpanClass">HONG KONG</span>, <span class="legendSpanClass">Nov. 27, 2026</span> /PRNewswire/ -- <b>Business of Design Week (BODW) Summit 2026</b>, Asia's premier annual event dedicated to design, innovation and brands, concluded successfully on 20 November at the Hong Kong Convention and Exhibition Centre. As the flagship programme of <b>Business of Design Week</b>, organised by the Hong Kong Design Centre, with the Cultural and Creative Industries Development Agency under the Culture, Sports and Tourism Bureau of the Government of the Hong Kong Special Administrative Region as Lead Sponsor, and the Hong Kong Trade Development Council as Co-organiser, this year's Summit was held under the theme <b>'Design in Dialogue: Connect + Transform'</b>. The three-day Summit attracted an on-site attendance of over 16,000, alongside online participants from across the world, demonstrating Hong Kong's role as a 'Super Connector' and 'Super Value-adder' that leverages design and creativity to bridge East and West, while fostering international collaboration and cultural exchange.</p>
+    <div class="PRN_ImbeddedAssetReference" id="DivAssetPlaceHolder1">
+                <p>
+                    <img src="https://mmx.prnewswire.com/media/MS2043810/20261127050912EST_image_1.jpg?id=OA3103396" title="Business of Design Week 2026 Concludes" alt="Business of Design Week 2026 Concludes" />
+                </p>
+    </div>
+<p class="prntal">This year's Summit featured more than 40 keynote speeches, panel discussions and fireside chats. Centred on six key topic pillars, namely <b>Reimagining Spaces</b>, <b>Regenerative Culture &amp; Curation</b>, <b>Brand Transformation</b>, <b>The New Luxury &amp; Artisanal Innovation</b>, <b>Designing for Longevity &amp; Vitality</b>, and <b>Future-Ready Transmedia &amp; Education</b>, the participating speakers engaged in profound dialogues and shared forward-thinking insights. Beyond the rich programme on the main stage, the Summit featured specially curated <b>'Meet-the-Speakers'</b> sessions, while three concurrent <b>bodw Future Lab</b> sessions dedicated to experimentation, collaboration, and creative exchange further extended the Summit's discussions.</p><p class="prntal">Representing Switzerland as the Partner Country of Business of Design Week 2026, <b>Mr Daniel Freihofer, Consul General of Switzerland in Hong Kong and Macao</b>, said, 'I would like to take this opportunity to thank the Swiss delegation of outstanding speakers who made their way here. As an official Swiss representative, it has been truly inspiring to listen to you and see what you do. It is also our hope that the connections made over the past three days between our Swiss visitors and Hong Kong designers will translate into lasting partnerships in the future, and we are certainly here to support that.'</p><p class="prntal">Looking ahead to 2027, Business of Design Week will celebrate its 25<sup>th</sup> anniversary. <b>Mr Steve Leung, BBS, Chairman of Hong Kong Design Centre</b>, said: 'Since 2002, BODW has brought us inspiring ideas, meaningful conversations, and more importantly, lasting friendship. So, after all these years, I'm very excited to announce that Business of Design Week 2027 will be hosted as "The Grand Edition". Rather than spotlighting a single partner country or city, we will bring together our previous partner countries and cities to celebrate with us. We look forward to welcoming back familiar faces and past speakers alongside creative leaders and rising stars from around the world.'</p>
+
+
+
+<p id="PURL"><img title="Cision" width="12" height="12" alt="Cision" src="https://edge.prnewswire.com/c/img/favicon.png?sn=EN07380&amp;sd=2026-11-27" /> View original content to download multimedia:<a id="PRNURL" rel="nofollow" href="https://www.prnewswire.co.uk/news-releases/business-of-design-week-2026-concludes-302951727.html" target="_blank">https://www.prnewswire.co.uk/news-releases/business-of-design-week-2026-concludes-302951727.html</a></p></div><img alt="" src="https://rt.prnewswire.com/rt.gif?NewsItemId=EN07380&amp;Transmission_Id=202611270723PR_NEWS_EURO_ND__EN07380&amp;DateId=20261127" style="border:0px; width:1px; height:1px;" /></body>
+          </html>
+        </DataContent>
+      </ContentItem>
+    </NewsComponent>
+  </NewsItem>
+</NewsML>

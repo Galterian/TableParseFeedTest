@@ -1,0 +1,150 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<NewsML Version="1.2">
+  <Catalog Href="http://www.prnewswire.com/newsml/catalog.xml" />
+  <NewsEnvelope>
+    <TransmissionId>202611270756PR_NEWS_EURO_ND__EN07411</TransmissionId>
+    <SentFrom>
+      <Party FormalName="PR Newswire" />
+    </SentFrom>
+    <DateAndTime>20261127T075600-0500</DateAndTime>
+    <Priority FormalName="4" />
+  </NewsEnvelope>
+  <NewsItem xml:lang="en-US">
+    <Identification>
+      <NewsIdentifier>
+        <ProviderId>prnewswire.com</ProviderId>
+        <DateId>20261127</DateId>
+        <NewsItemId>EN07411</NewsItemId>
+        <RevisionId PreviousRevision="0" Update="N">1</RevisionId>
+        <PublicIdentifier>urn:newsml:prnewswire.com:20261127:EN07411:1</PublicIdentifier>
+      </NewsIdentifier>
+    </Identification>
+    <NewsManagement>
+      <NewsItemType FormalName="Press Release" />
+      <FirstCreated>20261127T075600-0500</FirstCreated>
+      <ThisRevisionCreated>20261127T075600-0500</ThisRevisionCreated>
+      <Status FormalName="Usable" />
+    </NewsManagement>
+    <NewsComponent Essential="yes" EquivalentsList="yes">
+      <Role FormalName="Main" />
+      <BasisForChoice>MimeType/@FormalName</BasisForChoice>
+      <NewsLines>
+        <HeadLine>Zoomlion Showcases Advanced Electric Equipment and Integrated Energy Solutions at bauma CHINA 2026</HeadLine>
+        <DateLine>SHANGHAI, Nov. 27, 2026</DateLine>
+        <SlugLine>Zoomlion</SlugLine>
+      </NewsLines>
+      <AdministrativeMetadata>
+        <FileName>202611270756PR_NEWS_EURO_ND__EN07411.xml</FileName>
+        <Provider>
+          <Party FormalName="PRN-International Desk" />
+        </Provider>
+        <Creator>
+          <Party FormalName="Name">
+            <Property FormalName="Name" Value="Zoomlion Heavy Industry Science and Technology Co.,Ltd." />
+          </Party>
+          <Contribution FormalName="Supplier" />
+        </Creator>
+        <Contributor>
+          <Party FormalName="Name">
+            <Property FormalName="Name" Value="PR" />
+          </Party>
+          <Contribution FormalName="Editor" />
+        </Contributor>
+        <Property FormalName="Source" Value="Zoomlion" />
+      </AdministrativeMetadata>
+      <DescriptiveMetadata>
+        <Language FormalName="en-US" />
+        <Genre FormalName="Press Release" />
+        <SubjectCode>
+          <Subject FormalName="MCT" Scheme="IndustryCode" />
+        </SubjectCode>
+        <SubjectCode>
+          <Subject FormalName="MAC" Scheme="IndustryCode" />
+        </SubjectCode>
+        <SubjectCode>
+          <Subject FormalName="TRN" Scheme="IndustryCode" />
+        </SubjectCode>
+        <SubjectCode>
+          <Subject FormalName="MNG" Scheme="IndustryCode" />
+        </SubjectCode>
+        <SubjectCode>
+          <Subject FormalName="MFG" Scheme="IndustryCode" />
+        </SubjectCode>
+        <SubjectCode>
+          <Subject FormalName="TRT" Scheme="IndustryCode" />
+        </SubjectCode>
+        <SubjectCode>
+          <Subject FormalName="CPR" Scheme="IndustryCode" />
+        </SubjectCode>
+        <SubjectCode>
+          <Subject FormalName="GRE" Scheme="IndustryCode" />
+        </SubjectCode>
+        <SubjectCode>
+          <Subject FormalName="ENV" Scheme="IndustryCode" />
+        </SubjectCode>
+        <SubjectCode>
+          <Subject FormalName="MIN" Scheme="IndustryCode" />
+        </SubjectCode>
+        <SubjectCode>
+          <Subject FormalName="TDS" Scheme="SubjectCode" />
+        </SubjectCode>
+        <Property FormalName="StockSymbol" Value="HongKong:1157" />
+        <Property FormalName="CompanyName" Value="Zoomlion" />
+        <Property FormalName="GeographyCode" Value="New York" />
+        <Property FormalName="GeographyCode" Value="China" />
+        <Property FormalName="Contact" Value="Chengkun Liu, 349022990@qq.com" />
+        <Property FormalName="Photo" Value="https://mmx.prnewswire.com/media/MS2043851/20261127070925EST_image_1.jpg?id=OA3103419" />
+      </DescriptiveMetadata>
+      <ContentItem>
+        <MimeType FormalName="application/xhtml+xml" />
+        <DataContent>
+          <html xmlns:xn="http://www.xmlnews.org/ns/" xmlns="http://www.w3.org/1999/xhtml">
+            <head>
+              <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+              <title>Zoomlion Showcases Advanced Electric Equipment and Integrated Energy Solutions at bauma CHINA 2026</title>
+              <style type="text/css">
+/* Style Definitions */
+span.prnews_span
+{
+font-size:8pt;
+font-family:"Arial";
+color:black;
+}
+a.prnews_a
+{
+color:blue;
+}
+li.prnews_li
+{
+font-size:8pt;
+font-family:"Arial";
+color:black;
+}
+p.prnews_p
+{
+font-size:0.62em;
+font-family:"Arial";
+color:black;
+margin:0in;
+}
+
+</style>
+            </head>
+            <body><div class="xn-newslines"><h1 class="xn-hedline">Zoomlion Showcases Advanced Electric Equipment and Integrated Energy Solutions at bauma CHINA 2026</h1><p class="xn-distributor">PR Newswire</p><p class="xn-dateline">SHANGHAI, Nov. 27, 2026</p></div><div class="xn-content">
+<p><span class="legendSpanClass">SHANGHAI</span>, <span class="legendSpanClass">Nov. 27, 2026</span> /PRNewswire/ -- Zoomlion Heavy Industry Science &amp; Technology Co., Ltd. ("Zoomlion" or "the Company") unveiled a series of electric equipment innovations at bauma CHINA 2026, including the world's largest 300-ton distributed electric-drive crawler crane and the world's first 55-ton-class all-electric rubber-tired port crane. The Company is also showcasing electric equipment for concrete construction, transportation, and mining operations, with new-energy products making up half of the more than 60 products and systems on display.</p>
+    <div class="PRN_ImbeddedAssetReference" id="DivAssetPlaceHolder1">
+                <p>
+                    <img src="https://mmx.prnewswire.com/media/MS2043851/20261127070925EST_image_1.jpg?id=OA3103419" title="Zoomlion showcases the world’s largest 300-ton distributed electric-drive crawler crane at bauma CHINA 2026 " alt="Zoomlion showcases the world’s largest 300-ton distributed electric-drive crawler crane at bauma CHINA 2026 " />
+                </p>
+    </div>
+<p><b>How is Zoomlion advancing equipment electrification?</b></p><p>Zoomlion's new-energy equipment portfolio now covers its three core industrial segments of construction, agricultural, and mining machinery. The Company is developing multiple power and energy supply technologies, including battery-electric, grid-powered, hybrid, and hydrogen fuel solutions. This diversified approach means that Zoomlion can provide customers with equipment and solutions that are suited to specific applications, operating conditions, and power supply infrastructure.</p><p><b>How can electric cranes meet demanding lifting requirements?</b></p><p>Zoomlion's ZCC3000AEV 300-ton distributed electric-drive crawler crane features a 400 kWh battery pack that can support at least 24 hours of operation on a single charge. Its dual-connector DC fast-charging system delivers up to 240 kW of charging power that enables a full charge in two hours. The crane can also charge and operate simultaneously through its AC charging system, helping to minimize downtime during extended construction projects. Developed specifically for port operations, Zoomlion's 55-ton-class all-electric rubber-tired port crane features a multi-motor drive system and supports more than 24 hours of operation. The crane, compatible with various attachments, including those for pulp handling and electromagnetic lifting, addresses diverse cargo handling requirements while delivering zero exhaust emissions and low-noise operation.</p><p>Su Min, general manager of Zoomlion's Mobile Crane Division, said: "Demand for electrification across global markets encompasses carbon emissions reduction, noise reduction, environmental protection, road access, operating efficiency, and control precision. Our products are developed around these specific requirements in order to balance the broader societal benefits of greener equipment with actual operating performance."</p><p><b>How does electrification support concrete construction and transportation?</b></p><p>Zoomlion's world-first 73-meter all-electric concrete pump truck features independent drive systems for the chassis and pumping equipment that reduce overall energy consumption by over 46%. Its 352 kWh lithium iron phosphate battery provides a driving range that exceeds 200 kilometers, while a 120 kW plug-in system enables operation using a 380 V industrial power supply. For concrete transportation, Zoomlion is also showcasing an electric mixer truck that can gain 50 kilometers of driving range with just nine minutes of charging. These innovations offer customers greater flexibility through battery power, direct grid connection, and rapid charging by addressing both transportation and on-site operating requirements.</p><p><b>How can electric equipment and microgrids support mining operations?</b></p><p>Zoomlion's ZE4000GEL 400-ton-class cable-powered electric excavator, designed for demanding mining environments, features a 1,500 kW electric motor. Its automatic cable reel system enables continuous grid-powered operation while allowing the excavator to move freely within a 300-meter operating range. In addition to individual electric machines, Zoomlion is integrating power generation, distribution, consumption, energy storage, and charging infrastructure into mining microgrid solutions. These microgrid solutions are designed to coordinate power supply and equipment operations through the Company's smart mining platform.</p><p>Zoomlion will continue expanding the application of electric equipment and supporting energy solutions to address the diverse operating cycles, power supply conditions, and construction environments of its global customers.</p>
+
+
+
+<p id="PURL"><img title="Cision" width="12" height="12" alt="Cision" src="https://edge.prnewswire.com/c/img/favicon.png?sn=EN07411&amp;sd=2026-11-27" /> View original content to download multimedia:<a id="PRNURL" rel="nofollow" href="https://www.prnewswire.co.uk/news-releases/zoomlion-showcases-advanced-electric-equipment-and-integrated-energy-solutions-at-bauma-china-2026-302951741.html" target="_blank">https://www.prnewswire.co.uk/news-releases/zoomlion-showcases-advanced-electric-equipment-and-integrated-energy-solutions-at-bauma-china-2026-302951741.html</a></p></div><img alt="" src="https://rt.prnewswire.com/rt.gif?NewsItemId=EN07411&amp;Transmission_Id=202611270756PR_NEWS_EURO_ND__EN07411&amp;DateId=20261127" style="border:0px; width:1px; height:1px;" /></body>
+          </html>
+        </DataContent>
+      </ContentItem>
+    </NewsComponent>
+  </NewsItem>
+</NewsML>

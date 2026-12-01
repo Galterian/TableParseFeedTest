@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?> 
+<NewsML Version="1.2"><Catalog Href="https://www.businesswire.com/schema/newsml/BusinesswireNewsMLCatalog.xml" /><NewsEnvelope><SentFrom><Party FormalName="Business Wire"><Property FormalName="ProviderProfile" Value="BusinessWireProfile" /><Property FormalName="ProviderProfileVersion" Value="1.18" /></Party></SentFrom><DateAndTime>20261127T092800+0000</DateAndTime><NewsService FormalName="Business Wire" /><NewsProduct FormalName="BUSINESS WIRE" /></NewsEnvelope><NewsItem><Identification><NewsIdentifier><ProviderId>businesswire.com</ProviderId><DateId>20010714</DateId><NewsItemId>20261126682435</NewsItemId><RevisionId PreviousRevision="0" Update="N">1</RevisionId><PublicIdentifier>urn:newsml:businesswire.com:20010714:20261126682435:1</PublicIdentifier></NewsIdentifier></Identification><NewsManagement><NewsItemType FormalName="News" /><FirstCreated>20261127T092800+0000</FirstCreated><ThisRevisionCreated>20261127T092800+0000</ThisRevisionCreated><Status FormalName="Usable" /><AssociatedWith NewsItem="businesswire.com:20010714:6228554" /></NewsManagement><NewsComponent><BasisForChoice Rank="1">./NewsComponent/DescriptiveMetadata/Language</BasisForChoice><NewsLines><CopyrightLine>Copyright Business Wire 2026</CopyrightLine></NewsLines><AdministrativeMetadata><Source><Party FormalName="Hetero" /></Source><Contributor><Comment FormalName="BWoffices">W</Comment><Party FormalName="MT" Scheme="BWEditor" /></Contributor></AdministrativeMetadata><DescriptiveMetadata><Language FormalName="en" /><Genre FormalName="Release" /></DescriptiveMetadata><Metadata><MetadataType FormalName="BWKeywords" /><Property FormalName="BWCategoryKeywords" Value="Photo/Multimedia" /><Property FormalName="BWIndustryKeywords" Value="AIDS" /><Property FormalName="BWIndustryKeywords" Value="Health" /><Property FormalName="BWIndustryKeywords" Value="Foundation" /><Property FormalName="BWIndustryKeywords" Value="Philanthropy" /><Property FormalName="BWIndustryKeywords" Value="Pharmaceutical" /><Property FormalName="BWRegionKeywords" Value="Africa" /><Property FormalName="BWCountryKeywords" Value="Zimbabwe" /><Property FormalName="BWCountryKeywords" Value="Zambia" /><Property FormalName="BWCountryKeywords" Value="India" /><Property FormalName="BWCountryKeywords" Value="Uganda" /><Property FormalName="BWRegionKeywords" Value="Asia Pacific" /><Property FormalName="BWCategoryKeywords" Value="Product/Service" /></Metadata><Metadata>
+  <MetadataType FormalName="BWTags" />
+    <Property FormalName="BWHashTag" Value="#Biosimilars" />
+    <Property FormalName="BWHashTag" Value="#CustomPharmaceuticalServices" />
+    <Property FormalName="BWHashTag" Value="#GatesFoundation" />
+    <Property FormalName="BWHashTag" Value="#Gilead" />
+    <Property FormalName="BWHashTag" Value="#GileadSciences" />
+    <Property FormalName="BWHashTag" Value="#GlobalFund" />
+    <Property FormalName="BWHashTag" Value="#HIVPrevention" />
+    <Property FormalName="BWHashTag" Value="#HIVacquisition" />
+    <Property FormalName="BWHashTag" Value="#HIVprogramme" />
+    <Property FormalName="BWHashTag" Value="#HealthForAll" />
+    <Property FormalName="BWHashTag" Value="#Hetero" />
+    <Property FormalName="BWHashTag" Value="#Lenacapavir" />
+    <Property FormalName="BWHashTag" Value="#UnitedNationsDevelopmentProgramme" />
+    <Property FormalName="BWHashTag" Value="#WorldHealthOrganization" />
+    <Property FormalName="BWHashTag" Value="#activepharmaceuticalingredients" />
+    <Property FormalName="BWHashTag" Value="#criticalmedicines" />
+    <Property FormalName="BWHashTag" Value="#injectableformulation" />
+    <Property FormalName="BWHashTag" Value="#licensingagreements" />
+    <Property FormalName="BWHashTag" Value="#medicines" />
+    <Property FormalName="BWHashTag" Value="#multidrugresistantHIV" />
+    <Property FormalName="BWHashTag" Value="#pharmaceutical" />
+    <Property FormalName="BWHashTag" Value="#pharmaceuticalindustry" />
+    <Property FormalName="BWHashTag" Value="#pharmaceuticalmanufacturer" />
+    <Property FormalName="BWHashTag" Value="#preexposureprophylaxis" />
+</Metadata><Metadata>
+  <MetadataType FormalName="BWSocialMediaProfile" />
+    <Property Scheme="BWSocialMediaProfileType" FormalName="Organization" Value="Hetero Official on YouTube" />
+    <Property Scheme="BWSocialMediaProfile" FormalName="Profile" Value="YouTube" ValueRef="https://www.youtube.com/channel/UCTvsR0a-IavUR-biF5Lx3kg" />
+</Metadata><Metadata>
+  <MetadataType FormalName="BWSocialMediaProfile" />
+    <Property Scheme="BWSocialMediaProfileType" FormalName="Organization" Value="Hetero on X" />
+    <Property Scheme="BWSocialMediaProfile" FormalName="Profile" Value="Twitter" ValueRef="https://x.com/heteroofficial" />
+</Metadata><Metadata>
+  <MetadataType FormalName="BWSocialMediaProfile" />
+    <Property Scheme="BWSocialMediaProfileType" FormalName="Organization" Value="Hetero on LinkedIn" />
+    <Property Scheme="BWSocialMediaProfile" FormalName="Profile" Value="LinkedIn" ValueRef="https://www.linkedin.com/company/hetero/home/" />
+</Metadata><Metadata>
+  <MetadataType FormalName="BWSocialMediaProfile" />
+    <Property Scheme="BWSocialMediaProfileType" FormalName="Organization" Value="Hetero on Instagram" />
+    <Property Scheme="BWSocialMediaProfile" FormalName="Profile" Value="Instagram" ValueRef="https://www.instagram.com/hetero_pharma/" />
+</Metadata><Metadata>
+  <MetadataType FormalName="BWSocialMediaProfile" />
+    <Property Scheme="BWSocialMediaProfileType" FormalName="Organization" Value="Hetero on Facebook" />
+    <Property Scheme="BWSocialMediaProfile" FormalName="Profile" Value="Facebook" ValueRef="https://www.facebook.com/heteroworld/" />
+</Metadata><NewsComponent><BasisForChoice Rank="1">./NewsComponent/Role</BasisForChoice><NewsLines><HeadLine>Hetero Among the First to Launch Generic Lenacapavir Globally for HIV Prevention, Begins Deliveries to Africa</HeadLine><DateLine>HYDERABAD, India</DateLine><SlugLine>HETERO</SlugLine></NewsLines><DescriptiveMetadata><Language FormalName="en" /></DescriptiveMetadata><NewsComponent><Role FormalName="Abstract" /><DescriptiveMetadata><Language FormalName="en" /></DescriptiveMetadata><ContentItem Duid="bw50"><Format FormalName="BW-Text" /><MimeType FormalName="text/plain" /><DataContent>Hetero today announced the commencement of phased shipments of generic injectable lenacapavir for HIV prevention to Africa.</DataContent></ContentItem></NewsComponent><NewsComponent><Role FormalName="StyleSheet" /><BasisForChoice Rank="1">./ContentItem/Format</BasisForChoice><DescriptiveMetadata><Language FormalName="en" /></DescriptiveMetadata><ContentItem Duid="bw63"><Format FormalName="CSS" /><MimeType FormalName="text/css" /><DataContent>.bwlistdisc { list-style-type: disc }</DataContent></ContentItem></NewsComponent><NewsComponent><Role FormalName="SubHeadLine" /><BasisForChoice Rank="1">./ContentItem/Format</BasisForChoice><DescriptiveMetadata><Language FormalName="en" /></DescriptiveMetadata><ContentItem Duid="bw76"><Format FormalName="XHTML" /><MimeType FormalName="text/xhtml" /><DataContent><html xmlns="http://www.w3.org/1999/xhtml" lang="en"><head><title /></head><body><ul class="bwlistdisc">
+<li>
+<b>Hetero begins phased shipments of generic lenacapavir to Africa, with 300,000 vials planned for Zambia, Uganda and Zimbabwe, and wider supply across low- and middle-income countries in 2027</b>
+
+</li>
+<li>
+<b>Hetero introduces its generic lenacapavir under the brand names <i>Lexapir and Capvic</i></b>
+
+</li>
+<li>
+<b>Gilead’s non-exclusive license enables generic lenacapavir for HIV prevention and treatment of heavily treatment-experienced adults with multidrug-resistant HIV</b>
+
+</li>
+</ul></body></html></DataContent></ContentItem></NewsComponent><NewsComponent><Role FormalName="HeadLine" /><BasisForChoice Rank="1">./ContentItem/Format</BasisForChoice><DescriptiveMetadata><Language FormalName="en" /></DescriptiveMetadata><ContentItem Duid="bw89"><Format FormalName="XHTML" /><MimeType FormalName="text/xhtml" /><DataContent><html xmlns="http://www.w3.org/1999/xhtml" lang="en"><head><title /></head><body><p>
+<b>Hetero Among the First to Launch Generic Lenacapavir Globally for HIV Prevention, Begins Deliveries to Africa</b>
+
+</p></body></html></DataContent></ContentItem></NewsComponent><NewsComponent><Role FormalName="Photo" /><BasisForChoice Rank="1">./ContentItem/Format</BasisForChoice><BasisForChoice Rank="2">./ContentItem/MimeType</BasisForChoice><BasisForChoice Rank="3">./ContentItem/Characteristics/Property</BasisForChoice><NewsLines><HeadLine>Hetero launches generic lenacapavir in Africa with brand names Lexapir and Capvic</HeadLine></NewsLines><DescriptiveMetadata><Language FormalName="en" /><Property FormalName="Rank" Value="1" /></DescriptiveMetadata><ContentItem Duid="bw102" Href="https://mms.businesswire.com/media/20261126682435/en/2983141/2/026A3705.jpg"><Format FormalName="JPEG Baseline" /><MimeType FormalName="image/jpeg" /><Characteristics><SizeInBytes>29120</SizeInBytes><Property FormalName="ImageUse" Value="Thumbnail" /><Property FormalName="PixelWidth" Value="72" /><Property FormalName="PixelHeight" Value="48" /></Characteristics></ContentItem><ContentItem Duid="bw115" Href="https://mms.businesswire.com/media/20261126682435/en/2983141/3/026A3705.jpg"><Format FormalName="JPEG Baseline" /><MimeType FormalName="image/jpeg" /><Characteristics><SizeInBytes>33070</SizeInBytes><Property FormalName="ImageUse" Value="Viewimage" /><Property FormalName="PixelWidth" Value="144" /><Property FormalName="PixelHeight" Value="96" /></Characteristics></ContentItem><ContentItem Duid="bw128" Href="https://mms.businesswire.com/media/20261126682435/en/2983141/4/026A3705.jpg"><Format FormalName="JPEG Baseline" /><MimeType FormalName="image/jpeg" /><Characteristics><SizeInBytes>72325</SizeInBytes><Property FormalName="ImageUse" Value="Lowres" /><Property FormalName="PixelWidth" Value="480" /><Property FormalName="PixelHeight" Value="320" /></Characteristics></ContentItem><ContentItem Duid="bw141" Href="https://mms.businesswire.com/media/20261126682435/en/2983141/5/026A3705.jpg"><Format FormalName="JPEG Baseline" /><MimeType FormalName="image/jpeg" /><Characteristics><SizeInBytes>1014944</SizeInBytes><Property FormalName="ImageUse" Value="Highres" /><Property FormalName="PixelWidth" Value="2667" /><Property FormalName="PixelHeight" Value="1779" /></Characteristics></ContentItem><ContentItem Duid="bw154" Href="https://mms.businesswire.com/media/20261126682435/en/2983141/21/026A3705.jpg"><Format FormalName="JPEG Baseline" /><MimeType FormalName="image/jpeg" /><Characteristics><SizeInBytes>33566</SizeInBytes><Property FormalName="ImageUse" Value="Square" /><Property FormalName="PixelWidth" Value="150" /><Property FormalName="PixelHeight" Value="150" /></Characteristics></ContentItem><ContentItem Duid="bw167" Href="https://mms.businesswire.com/media/20261126682435/en/2983141/22/026A3705.jpg"><Format FormalName="JPEG Baseline" /><MimeType FormalName="image/jpeg" /><Characteristics><SizeInBytes>132135</SizeInBytes><Property FormalName="ImageUse" Value="Twitter" /><Property FormalName="PixelWidth" Value="1024" /><Property FormalName="PixelHeight" Value="512" /></Characteristics></ContentItem></NewsComponent><NewsComponent><Role FormalName="Logo" /><BasisForChoice Rank="1">./ContentItem/Format</BasisForChoice><BasisForChoice Rank="2">./ContentItem/MimeType</BasisForChoice><BasisForChoice Rank="3">./ContentItem/Characteristics/Property</BasisForChoice><NewsLines><NewsLine><NewsLineType FormalName="ClickThru URL" /><NewsLineText>https://www.hetero.com/</NewsLineText></NewsLine></NewsLines><DescriptiveMetadata><Language FormalName="en" /><Property FormalName="Rank" Value="2" /></DescriptiveMetadata><ContentItem Duid="bw180" Href="https://mms.businesswire.com/media/20261126682435/en/2983138/2/Logo.jpg"><Format FormalName="JPEG Baseline" /><MimeType FormalName="image/jpeg" /><Characteristics><SizeInBytes>1663</SizeInBytes><Property FormalName="ImageUse" Value="Thumbnail" /><Property FormalName="PixelWidth" Value="70" /><Property FormalName="PixelHeight" Value="70" /></Characteristics></ContentItem><ContentItem Duid="bw193" Href="https://mms.businesswire.com/media/20261126682435/en/2983138/3/Logo.jpg"><Format FormalName="JPEG Baseline" /><MimeType FormalName="image/jpeg" /><Characteristics><SizeInBytes>3916</SizeInBytes><Property FormalName="ImageUse" Value="Viewimage" /><Property FormalName="PixelWidth" Value="144" /><Property FormalName="PixelHeight" Value="144" /></Characteristics></ContentItem><ContentItem Duid="bw206" Href="https://mms.businesswire.com/media/20261126682435/en/2983138/4/Logo.jpg"><Format FormalName="JPEG Baseline" /><MimeType FormalName="image/jpeg" /><Characteristics><SizeInBytes>16107</SizeInBytes><Property FormalName="ImageUse" Value="Lowres" /><Property FormalName="PixelWidth" Value="480" /><Property FormalName="PixelHeight" Value="480" /></Characteristics></ContentItem><ContentItem Duid="bw219" Href="https://mms.businesswire.com/media/20261126682435/en/2983138/5/Logo.jpg"><Format FormalName="JPEG Baseline" /><MimeType FormalName="image/jpeg" /><Characteristics><SizeInBytes>41953</SizeInBytes><Property FormalName="ImageUse" Value="Highres" /><Property FormalName="PixelWidth" Value="1080" /><Property FormalName="PixelHeight" Value="1080" /></Characteristics></ContentItem><ContentItem Duid="bw232" Href="https://mms.businesswire.com/media/20261126682435/en/2983138/21/Logo.jpg"><Format FormalName="JPEG Baseline" /><MimeType FormalName="image/jpeg" /><Characteristics><SizeInBytes>3728</SizeInBytes><Property FormalName="ImageUse" Value="Square" /><Property FormalName="PixelWidth" Value="150" /><Property FormalName="PixelHeight" Value="150" /></Characteristics></ContentItem><ContentItem Duid="bw245" Href="https://mms.businesswire.com/media/20261126682435/en/2983138/22/Logo.jpg"><Format FormalName="JPEG Baseline" /><MimeType FormalName="image/jpeg" /><Characteristics><SizeInBytes>18826</SizeInBytes><Property FormalName="ImageUse" Value="Twitter" /><Property FormalName="PixelWidth" Value="1024" /><Property FormalName="PixelHeight" Value="512" /></Characteristics></ContentItem></NewsComponent><NewsComponent><Role FormalName="Contact" /><BasisForChoice Rank="1">./ContentItem/Format</BasisForChoice><DescriptiveMetadata><Language FormalName="en" /></DescriptiveMetadata><ContentItem Duid="bw258"><Format FormalName="XHTML" /><MimeType FormalName="text/xhtml" /><DataContent><html xmlns="http://www.w3.org/1999/xhtml" lang="en"><head><title /></head><body><p>
+<b>Media Contact: 
+</b><br />SreeRam Banda
+<br />Corporate Communications
+<br /><a rel="nofollow" href="mailto:Sreeram.banda@hetero.com" shape="rect">Sreeram.banda@hetero.com 
+</a><br />+91-9703620166
+
+</p></body></html></DataContent></ContentItem></NewsComponent><NewsComponent><Role FormalName="Body" /><BasisForChoice Rank="1">./ContentItem/Format</BasisForChoice><DescriptiveMetadata><Language FormalName="en" /></DescriptiveMetadata><ContentItem Duid="bw271"><Format FormalName="XHTML" /><MimeType FormalName="text/xhtml" /><DataContent><html xmlns="http://www.w3.org/1999/xhtml" lang="en"><head><title /></head><body><p>
+Hetero, a global, vertically integrated pharmaceutical manufacturer, today announced the commencement of phased shipments of generic injectable lenacapavir for HIV prevention to Africa, with a planned initial supply of <b>300,000 vials across Zambia, Uganda and Zimbabwe</b>, placing Hetero among the first globally to launch a generic version of this breakthrough HIV prevention medicine.
+
+</p><p id="news-body-cta">This press release features multimedia. View the full release here: <a href="https://www.businesswire.com/news/home/20261126682435/en/" rel="nofollow">https://www.businesswire.com/news/home/20261126682435/en/</a></p><div id="bwbodyimg" style="width: 480px; float:left; padding-left:0px; padding-right:20px; padding-top:0px; padding-bottom:0px;"><img src="https://mms.businesswire.com/media/20261126682435/en/2983141/4/026A3705.jpg" alt="Hetero launches generic lenacapavir in Africa with brand names Lexapir and Capvic" /><p style="font-size:85%;">Hetero launches generic lenacapavir in Africa with brand names Lexapir and Capvic</p></div><p>
+Hetero expects to introduce its generic oral initiation tablets by January 2027, supporting the complete lenacapavir pre-exposure prophylaxis (PrEP) regimen alongside the injectable formulation. In the interim, oral initiation tablets will continue to be supplied by Gilead, supporting the availability of the oral component required for PrEP initiation, subject to applicable country-level requirements.
+
+</p><p>
+Arriving in Africa a year after the original lenacapavir product's introduction, Hetero's generic supplies demonstrate the impact of Gilead Sciences' voluntary licensing, coordinated investment and manufacturing readiness in accelerating affordable access to critical medicines.
+
+</p><p>
+Administered twice yearly, injectable lenacapavir is recommended by the World Health Organization (WHO) as an additional PrEP option and has been shown in clinical trials to be highly effective at reducing the risk of HIV acquisition. Access to affordable generic supply offers an opportunity to expand HIV prevention programmes and reach more people at risk of infection.
+
+</p><p>
+<b>Championing the Cause of African and Global Health for three decades</b>
+
+</p><p>
+<b>Dr. Vamsi Krishna Bandi, Managing Director, Hetero Group of Companies, said:</b>
+
+</p><p>
+“The launch of generic lenacapavir in Africa is a moment of immense pride for Hetero, as we prepare to mark 30 years of championing the cause of expanding access to critical, life-saving medicines across the continent. With lenacapavir, the next decade presents an extraordinary opportunity to avert new HIV infections on a scale that could reshape Africa's public-health future.
+
+</p><p>
+"With an annual production capacity of 15 million vials of generic lenacapavir and the ability to expand further, we are ready to support wider access to HIV prevention across Africa.
+
+</p><p>
+"I extend my appreciation and congratulations to Gilead, the Gates Foundation, the Global Fund, African governments and other global health partners for their commitment and invaluable contributions to this milestone.”
+
+</p><p>
+<b>Global Partnerships Accelerating Access</b>
+
+</p><p>
+The launch follows Gilead Sciences' non-exclusive voluntary licensing agreements with six generic manufacturers, enabling the manufacture and supply of generic lenacapavir across 120 eligible countries.
+
+</p><p>
+In September 2025, Hetero entered a partnership with the Gates Foundation, supported by upfront funding and volume guarantees, to accelerate the development, manufacturing and affordable supply of generic lenacapavir. The partnership provides for affordable supply of active pharmaceutical ingredients (APIs) to other generic manufacturers, helping strengthen the broader generic supply ecosystem.
+
+</p><p>
+The Global Fund is supporting accelerated access to generic lenacapavir through its Expert Review Panel (ERP) mechanism, which provides a pathway for eligible products to be procured on a time-limited basis while full regulatory approval or WHO prequalification processes continue.
+
+</p><p>
+Hetero’s generic injectable lenacapavir and oral initiation tablets have received an ERP recommendation, enabling eligible procurement through applicable Global Fund channels, subject to country-level regulatory and procurement requirements.
+
+</p><p>
+In Zimbabwe, Hetero's generic lenacapavir is being procured through the United Nations Development Programme (UNDP), using Global Fund financing. UNDP serves as the Principal Recipient of the Global Fund-supported HIV programme in the country.
+
+</p><p>
+Across Africa, national governments, the Global Fund, PEPFAR and other global health partners are supporting country-led planning and introduction of new HIV prevention options. Their efforts, alongside early licensing, investment and manufacturing readiness, are helping accelerate the availability of affordable generic lenacapavir.
+
+</p><p>
+<b>The Next Chapter: Built to Expand Access</b>
+
+</p><p>
+Following these initial shipments, Hetero plans to supply generic lenacapavir to <b>10 additional African countries in early 2027</b>. The company is also prepared to supply <b>all other countries covered by its voluntary license</b> as approvals from national drug regulatory authorities are obtained, subject to procurement arrangements and national introduction plans.
+
+</p><p>
+The milestone reinforces Hetero's commitment to <b>#HealthForAll</b> and its purpose of <b>Inspiring Human Belief in a Healthier World</b>.
+
+</p><p>
+<b>About Hetero</b>
+
+</p><p>
+Hetero is a globally renowned vertically integrated pharmaceutical organization engaged in research and development, manufacturing, and marketing of high-quality chemical and biologic medicines across diverse therapeutic areas. Backed by 30 years of expertise in the pharmaceutical industry, Hetero’s strategic business areas spread across APIs, Global Generics, Biosimilars and Custom Pharmaceutical Services. The company is among the largest producers of Active Pharmaceutical Ingredients (APIs) in the world. For more information on Hetero, please visit <a rel="nofollow" href="https://cts.businesswire.com/ct/CT?id=smartlink&amp;url=https%3A%2F%2Fwww.hetero.com%2F&amp;esheet=54646736&amp;newsitemid=20261126682435&amp;lan=en-US&amp;anchor=www.hetero.com&amp;index=1&amp;md5=f8196d8859db657a68541a43a38e48c7" shape="rect">www.hetero.com</a>.
+
+</p><p><img alt="" src="https://cts.businesswire.com/ct/CT?id=bwnews&amp;sty=20261126682435r1&amp;sid=djsed5&amp;distro=nx&amp;lang=en" style="width:0;height:0" /><span class="bwct31415" /></p><p id="mmgallerylink"><span id="mmgallerylink-phrase">View source version on businesswire.com: </span><span id="mmgallerylink-link"><a href="https://www.businesswire.com/news/home/20261126682435/en/" rel="nofollow">https://www.businesswire.com/news/home/20261126682435/en/</a></span></p></body></html></DataContent></ContentItem></NewsComponent></NewsComponent></NewsComponent></NewsItem></NewsML>

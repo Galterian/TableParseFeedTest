@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <title>Dow Jones Futures Rise; Look For This Bullish Market Signal On Black Friday</title>
+  <description>Futures rose on Thanksgiving after a wild market session, with the Nasdaq rallying off lows and Anthropic reversing higher.</description>
+  <link>https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-market-wild-ride-nasdaq-nvidia-slash-losses-anthropic-higher/</link>
+  <pubDate>Wed, 25 Nov 2026 21:55:28 GMT</pubDate>
+  <category>Stock Market Today</category>
+  <guid>Investors.com Post - 10986527</guid>
+  <content url="https://www.investors.com/wp-content/uploads/2020/11/Stock-TurkeyCarThanksgiving-adobe.jpg" type="image/jpeg" xmlns="http://search.yahoo.com/mrss/" />
+  <revision>23</revision>
+  <creator xmlns="http://purl.org/dc/elements/1.1/">ED CARSON</creator>
+  <description xmlns="http://search.yahoo.com/mrss/">(2mmedia - stock.adobe.com)
+</description>
+  <encoded xmlns="http://purl.org/rss/1.0/modules/content/">&lt;p&gt;Dow Jones futures rose Thursday night, along with S&amp;P 500 futures and Nasdaq futures. The stock market is closed for the Thanksgiving holiday.&lt;/p&gt;
+&lt;p&gt;The stock market rally attempt had a wild Wednesday, with Nasdaq diving more than 4% intraday before slashing losses. The Dow Jones and Russell 2000 rose for a third straight session.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://www.investors.com/ibd-videos/videos/market-goes-on-wild-ride-before-thanksgiving-chime-financial-caredx-jfrog-in-focus"&gt;Please watch the video at Investors.com - Market Goes On Wild Ride Before Thanksgiving; Chime Financial, CareDx, JFrog In Focus&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Anthropic&lt;/strong&gt; staged an upside reversal from record lows, back above its IPO price. &lt;strong&gt;Nvidia&lt;/strong&gt; came well off lows, but still fell solidly, with memory plays such as &lt;strong&gt;Micron&lt;/strong&gt; and other AI hardware plays struggling.&lt;/p&gt;
+&lt;p&gt;The stock market rally attempt continues, so investors should be prepared. The video embedded in the article reviews Wednesday's market action and analyzes three watchlist stocks: &lt;strong&gt;CareDx&lt;/strong&gt;, &lt;strong&gt;Chime Financial&lt;/strong&gt; and &lt;strong&gt;JFrog&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Late Friday, &lt;strong&gt;Palo Alto Networks&lt;/strong&gt;, an S&amp;P 500 and Nasdaq-100 component, fell solidly after a &lt;a href="https://www.investors.com/news/technology/palo-alto-networks-stock-falls-former-executive-claims-accounting-fraud/"&gt;former executive sued the cybersecurity giant&lt;/a&gt;, alleging accounting fraud.&lt;/p&gt;
+&lt;h2&gt;Dow Jones Futures Today&lt;/h2&gt;
+&lt;p&gt;Dow Jones futures rose 0.7%. S&amp;P 500 futures climbed 1.05%. Nasdaq-100 futures advanced 1.4%.&lt;/p&gt;
+&lt;p&gt;Crude oil futures rose more than 1%.&lt;/p&gt;
+&lt;p&gt;The 10-year Treasury yield climbed slightly to 4.9%.&lt;/p&gt;
+&lt;p&gt;U.S. bond and stock &lt;a href="https://www.investors.com/news/stock-market-hours-thanksgiving-black-friday-sp-500-nasdaq-dow-jones-nvidia/"&gt;markets were closed for Thanksgiving&lt;/a&gt;, but other exchanges around the world were open.&lt;/p&gt;
+&lt;p&gt;Remember that overnight action in &lt;a href="http://www.investors.com/market-trend/stock-market-today/stock-futures-premarket-dow-futures-sp-futures-nasdaq-futures/"&gt;Dow futures&lt;/a&gt; and elsewhere doesn't necessarily translate into actual trading in the next regular &lt;a href="https://www.investors.com/research/stock-market-data-dow-jones-sp-500-nasdaq-spdr-etfs/"&gt;stock market&lt;/a&gt; session.&lt;/p&gt;
+&lt;hr /&gt;
+&lt;p style="text-align: center;"&gt;&lt;a href="https://shop.investors.com/offer/splashresponsive.aspx?id=IBD-Live&amp;intcode=invstcntnartcls%7Ccms%7Cibdlive%7C2020%7C07%7Cibdlive%7Cna%7C%7C727112&amp;src=A00433A"&gt;&lt;strong&gt;Join IBD experts as they analyze leading stocks and the market on IBD Live&lt;/strong&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;hr /&gt;
+&lt;h2&gt;Stock Market Rally&lt;/h2&gt;
+&lt;p&gt;The stock market rally attempt had a whipsaw session heading into Thanksgiving. The Nasdaq nearly undercut last Friday's lows before slashing losses.&lt;/p&gt;
+&lt;p&gt;The Dow Jones Industrial Average rose 0.3% in Wednesday's &lt;a href="https://www.investors.com/market-trend/stock-market-today/stock-market-today-market-trends-best-stocks-buy-watch/"&gt;stock market trading&lt;/a&gt;, while the Russell 2000 climbed 0.7%, both staging outside, upside reversals. The S&amp;P 500 index fell 0.25% and the Nasdaq composite gave up 0.6%.&lt;/p&gt;
+&lt;p&gt;Wednesday was day three of a stock market rally attempt, which remains valid as long the major indexes stay above last Friday's lows. That means a &lt;a href="https://www.investors.com/how-to-invest/investors-corner/follow-through-signals-market-uptrend/"&gt;follow-through day&lt;/a&gt; could come as soon as Friday, even on the Nasdaq.&lt;/p&gt;
+&lt;p&gt;The Invesco S&amp;P 500 Equal Weight ETF gained 0.8%, back above its 50-day line, buoyed by energy, financial and housing-related stocks.&lt;/p&gt;
+&lt;p&gt;Chips fell, though they came well off session lows. Nvidia stock still lost 3.9%, after sliding 5.9% on Tuesday. Shares are up 18.9% for the week after Jensen Huang's return as CEO. Micron stock lost 4.5% on Wednesday, undercutting Friday's lows.&lt;/p&gt;
+&lt;p&gt;On the upside, Anthropic stock rose 1.1% to 82.79, reversing higher from a record low of 73.85. ANT is back above its $83 IPO price.&lt;/p&gt;
+&lt;p&gt;U.S. crude oil prices rose 2% to $83.68 a barrel.&lt;/p&gt;
+&lt;p&gt;The 10-year Treasury yield declined nearly six basis points to 4.845%.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://www.investors.com/kindle"&gt;Get IBD's Daily Newsletter At Investors.com&lt;/a&gt;&lt;/p&gt;
+&lt;h2&gt;ETFs&lt;/h2&gt;
+&lt;p&gt;Among growth ETFs, the iShares Expanded Tech-Software Sector ETF fell 0.35%. The VanEck Vectors Semiconductor ETF sank 1%, with Nvidia and Micron major positions. ARK Innovation ETF dipped 0.15% and ARK Genomics ETF lost 2%.&lt;/p&gt;
+&lt;p&gt;SPDR S&amp;P Metals &amp; Mining ETF bounced 1.8%. SPDR S&amp;P Homebuilders ETF popped 2.4%. The Energy Select SPDR ETF advanced 0.7% and the Health Care Select Sector SPDR Fund sank 0.6%&lt;/p&gt;
+&lt;p&gt;The Industrial Select Sector SPDR Fund climbed 0.8%. The Financial Select SPDR ETF gained 0.7%.&lt;/p&gt;
+&lt;hr /&gt;
+&lt;p style="text-align: center;"&gt;&lt;strong&gt;&lt;a href="https://www.investors.com/stock-lists/best-growth-stocks-buy-watch-ibd-stock-lists/"&gt;Best Growth Stocks To Buy And Watch&lt;/a&gt;&lt;/strong&gt;&lt;/p&gt;
+&lt;hr /&gt;
+&lt;h2&gt;What To Do Now&lt;/h2&gt;
+&lt;p&gt;Clearly, the market looks better at Wednesday's close than at morning lows. But stepping back, the picture hasn't changed that much. A market rally attempt is underway but hasn't been confirmed. The indexes are all trading within last week's trading. Volatility is very high.&lt;/p&gt;
+&lt;p&gt;If there is a follow-through day in the near future, it's a good idea to participate in some fashion, but investors will have plenty of reason to be skeptical initially.&lt;/p&gt;
+&lt;p&gt;Focus on sectors that are holding up well, including medicals, retailers and many financial groups outside of banks.  Even here, stocks with decent &lt;a href="https://www.investors.com/how-to-invest/investors-corner/how-to-research-growth-stocks/"&gt;relative strength&lt;/a&gt; have often struggled to make headway in recent weeks and have experienced some volatile action.&lt;/p&gt;
+&lt;p&gt;CareDx, &lt;strong&gt;Exelixis&lt;/strong&gt;, &lt;strong&gt;Eli Lilly&lt;/strong&gt;, &lt;strong&gt;Welltower&lt;/strong&gt; are medical-related stocks to watch. &lt;strong&gt;Apple&lt;/strong&gt;, &lt;strong&gt;Target&lt;/strong&gt;, Chime Financial, &lt;strong&gt;Travelers&lt;/strong&gt;, &lt;strong&gt;Duke Energy&lt;/strong&gt;, &lt;strong&gt;Viking Holdings&lt;/strong&gt;, &lt;strong&gt;Paycom Software&lt;/strong&gt;, &lt;strong&gt;Netskope&lt;/strong&gt; and JFrog are other resilient names.&lt;/p&gt;
+&lt;p&gt;Chime Financial stock is on the &lt;a href="https://leaderboard.investors.com/#/leaders/leadersnearabuypoint"&gt;Leaderboard&lt;/a&gt; watchlist. CareDx stock, Exelixis, Paycom, Eli Lilly, JFrog are all on the &lt;a href="https://research.investors.com/stock-lists/ibd-50/"&gt;IBD 50&lt;/a&gt;. Exelixis and Travelers stock are on the &lt;a href="https://research.investors.com/stock-lists/big-cap-20/"&gt;IBD Big Cap 20&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Read &lt;a href="https://www.investors.com/category/market-trend/the-big-picture/"&gt;The Big Picture&lt;/a&gt; every day to stay in sync with the market direction and leading stocks and sectors.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Please follow Ed Carson on Threads at &lt;a href="https://www.threads.net/@edcarson1971"&gt;@edcarson1971&lt;/a&gt; and X/Twitter at &lt;a href="https://twitter.com/IBD_ECarson"&gt;@IBD_ECarson&lt;/a&gt; for stock market updates and more.&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;YOU MAY ALSO LIKE:&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://marketsurge.investors.com/"&gt;Catch The Next Big Winning Stock With MarketSurge&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://www.investors.com/product/ibd-digital/?artProdLink=IBD_Digital"&gt;IBD Digital: Unlock IBD's Premium Stock Lists, Tools And Analysis Today&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://www.investors.com/market-trend/ibds-etf-market-strategy/ibds-etf-market-strategy/"&gt;Time The Market With IBD's ETF Market Strategy&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://www.investors.com/how-to-invest/how-to-invest-rules-for-when-buy-and-sell-stocks-in-bull-and-bear-markets/"&gt;How To Invest: Rules For When To Buy And Sell Stocks In Bull And Bear Markets&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://www.investors.com/how-to-invest/investors-corner/average-true-range-growth-stocks-analysis/"&gt;Average True Range: Your New Tool To Avoid Excessive Swings In Growth Stocks&lt;/a&gt;&lt;/p&gt;
+</encoded>
+  <meta>
+    <Metadata>
+      <MetaDataType FormalName="Securities Identifier" />
+      <Property FormalName="Ticker Symbol" Value="ANT" />
+      <Property FormalName="Exchange" Value="NASDAQ" />
+    </Metadata>
+    <Metadata>
+      <MetaDataType FormalName="Securities Identifier" />
+      <Property FormalName="Ticker Symbol" Value="CDNA" />
+      <Property FormalName="Exchange" Value="NASDAQ" />
+    </Metadata>
+    <Metadata>
+      <MetaDataType FormalName="Securities Identifier" />
+      <Property FormalName="Ticker Symbol" Value="MU" />
+      <Property FormalName="Exchange" Value="NASDAQ" />
+    </Metadata>
+    <Metadata>
+      <MetaDataType FormalName="Securities Identifier" />
+      <Property FormalName="Ticker Symbol" Value="NVDA" />
+      <Property FormalName="Exchange" Value="NASDAQ" />
+    </Metadata>
+  </meta>
+  <tags>
+    <tag>All News And Stock Ideas</tag>
+    <tag>Earnings</tag>
+    <tag>Economy</tag>
+    <tag>Editor's Picks</tag>
+    <tag>ETF News</tag>
+    <tag>Stock Futures</tag>
+    <tag>Tech Earnings</tag>
+  </tags>
+</item>

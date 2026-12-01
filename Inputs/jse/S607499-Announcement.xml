@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8"?>
+<newsItem xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:sens="http://JSE/Schemas/SENS/NewsML/Extensions/" xmlns="http://iptc.org/std/nar/2006-10-01/" guid="urn:newsml:jse.co.za:2026-11-27:SENS:S607499:ITNI" version="1" standard="NewsML-G2" standardversion="2.9" conformance="power" xml:lang="en">
+    <catalogRef href="http://www.jse.co.za/is/sens/newsml/catalog/JSE_NewsML_Catalog_1.xml" />
+    <catalogRef href="http://www.iptc.org/std/catalog/catalog.IPTC-G2-Standards_17.xml" />
+    <rightsInfo>
+        <usageTerms>Produced by the JSE SENS Department. The SENS service is an information dissemination service administered by the JSE Limited ('JSE'). 
+The JSE does not, whether expressly, tacitly or implicitly, represent, warrant or in any way guarantee the truth, accuracy or completeness of
+the information published on SENS. The JSE, their officers, employees and agents accept no liability for (or in respect of) any direct, 
+indirect, incidental or consequential loss or damage of any kind or nature, howsoever arising, from the use of SENS or the use of, or reliance on,
+information disseminated through SENS.</usageTerms>
+    </rightsInfo>
+    <itemMeta>
+        <itemClass qcode="ninat:composite" />
+        <provider literal="JSE Ltd" />
+        <versionCreated>2026-11-27T12:26:00.371Z</versionCreated>
+        <firstCreated>2026-11-27T12:26:00.371Z</firstCreated>
+        <embargoed>2026-11-27T12:26:00.000Z</embargoed>
+        <pubStatus qcode="stat:usable" />
+        <fileName>SENS_20261127_S607499_ITNI.XML</fileName>
+        <generator versioninfo="1.0.0.0">JSE.IS.Sens.NewsML</generator>
+        <service qcode="SrvTyp:SENS" />
+    </itemMeta>
+    <contentMeta>
+        <urgency>4</urgency>
+        <contentCreated>2026-11-27T12:16:37.925Z</contentCreated>
+        <located literal="Johannesburg" />
+        <infoSource qcode="OrgId:2610" />
+        <creator qcode="OrgId:2610" />
+        <audience qcode="PrdCde:ITNI" />
+        <altId type="AltIdTyp:AnnNo">202611270060A</altId>
+        <altId type="AltIdTyp:AnnRefNo">S607499</altId>
+        <language tag="en" />
+        <genre qcode="RelTyp:101" />
+        <headline>Withdrawal of consent to nomination of proposed director</headline>
+        <subject qcode="AnnTyp:147">
+            <name>General Meeting</name>
+            <narrower qcode="AnnSubTyp:518">
+                <name>Updates to Notice of General Meeting</name>
+            </narrower>
+        </subject>
+        <subject qcode="OrgId:2610" />
+        <subject qcode="InsNumCde:12926" />
+        <sens:AnnouncementRegulatoryCode qcode="AnnRegCde:N" />
+        <sens:PriceSensitivityIndicator qcode="PrcSenInd:N" />
+    </contentMeta>
+    <assert qcode="OrgId:2610">
+        <related rel="RelNat:hasRelSeq" literal="1" />
+        <related rel="RelNat:hasRole" qcode="AnnRol:ISSE" />
+        <related rel="RelNat:hasRoleOn" qcode="MIC:XJSE" />
+        <related rel="RelNat:isRegisteredIn" qcode="iso3166-1a2:ZA" />
+        <sameAs qcode="OrgAlphaCde:TTO" />
+        <name role="nrol:short">TRUSTCO</name>
+        <name role="nrol:full">TRUSTCO GROUP HOLDINGS LIMITED</name>
+    </assert>
+    <assert qcode="InsNumCde:12926">
+        <related rel="RelNat:hasRelSeq" literal="1" />
+        <related rel="RelNat:isIssuedBy" qcode="OrgId:2610" />
+        <related rel="RelNat:isIssuedIn" qcode="iso3166-1a2:ZA" />
+        <related rel="RelNat:hasListingType" qcode="LstTyp:Primary" />
+        <related rel="RelNat:isListedOn" qcode="MIC:XJSE" />
+        <related rel="RelNat:isListedOn" qcode="MktTyp:EM" />
+        <related rel="RelNat:isListedOn" qcode="BrdTyp:Main" />
+        <related rel="RelNat:hasSubSector" qcode="ICBSubSec:30202000" />
+        <sameAs qcode="isin:NA000A0RF067" />
+        <sameAs qcode="TIDM:null" />
+        <sameAs qcode="InsAlphaCde:TTO" />
+        <name role="nrol:short">TRUSTCO</name>
+        <name role="nrol:full">Trustco Group Hldgs Ltd</name>
+    </assert>
+    <contentSet>
+        <remoteContent contenttype="application/pdf" size="119224" href="file/jse/regulatory/news/standard/pdf/2026/202611/20261127/v1/S607499/S607499-Announcement.pdf" />
+        <inlineData contenttype="text/plain" xml:space="preserve">Withdrawal of consent to nomination of proposed director
+
+  Trustco Group Holdings Limited
+  Incorporated in the Republic of Namibia
+  (Registration number 2003/058)
+  Registered as an external company in South Africa
+  (External registration number 2009/002634/10)
+  JSE Share code: TTO
+  NSX share code: TUC
+  ISIN: NA000A0RF067
+  (“Trustco” or “the Company”)
+
+________________________________________________________________________________________________
+WITHDRAWAL OF CONSENT TO NOMINATION OF PROPOSED DIRECTOR
+________________________________________________________________________
+
+
+Shareholders are referred to the SENS announcement of 24 November 2026 and to the
+nominations of directors by Riskowitz Value Fund LP ("RVF") for consideration at the
+Company's general meeting scheduled to be held on Wednesday, 2 December 2026.
+
+
+The Company hereby advises shareholders that it received written communication on 27
+November 2026 from Mr Chuka Obinna Okafor ("Mr Okafor"), one of the individuals
+nominated by Riskowitz Value Fund LP for election to the Board of Directors of the Company.
+
+
+In his communication, Mr Okafor expressly confirmed that he would not be taking up the
+nomination and did not wish to participate in the formal nomination and appointment process
+on 2 December 2026.
+
+
+The Company accordingly confirms that Mr Okafor has withdrawn his consent to his
+nomination and will not be eligible for election as a director of the Company.
+All other matters relating to the general meeting remain subject to the applicable notices,
+announcements and the Company's continuing statutory obligations.
+
+
+By order of the Board.
+27 November 2026
+________________________________________________________________________
+JSE Sponsor
+DEA-RU
+
+NSX Sponsor
+Simonis Storm Securities Proprietary Limited – Windhoek
+Date: 27/11/2026 02:26:00
+Produced by the JSE SENS Department. The SENS service is an information dissemination service administered by the JSE Limited ('JSE'). 
+The JSE does not, whether expressly, tacitly or implicitly, represent, warrant or in any way guarantee the truth, accuracy or completeness of
+the information published on SENS. The JSE, their officers, employees and agents accept no liability for (or in respect of) any direct, 
+indirect, incidental or consequential loss or damage of any kind or nature, howsoever arising, from the use of SENS or the use of, or reliance on,
+information disseminated through SENS.</inlineData>
+    </contentSet>
+</newsItem>

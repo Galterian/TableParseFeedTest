@@ -45,12 +45,17 @@
     <ProjectReference Include="..\ucpp-parser-table-parse\Com.Dowjones.Ucpp.Mesh.TableParserWrapper\Com.Dowjones.Ucpp.Mesh.TableParserWrapper.csproj" />
     <!-- "engine managed": the C# port of libTableParser.so -->
     <ProjectReference Include="../ucpp-parser-table-parse/Com.Dowjones.Ucpp.Mesh.TableParser.Managed/Com.Dowjones.Ucpp.Mesh.TableParser.Managed.csproj" />
+    <!-- The normalizer's normalize-xml / normalize-json call-outs, answered by the real services. -->
+    <ProjectReference Include="..\ucpp-xmlprocessor\Com.Dowjones.Ucpp.Processors.Xml\Com.Dowjones.Ucpp.Processors.Xml.csproj" />
+    <ProjectReference Include="..\ucpp-jsonprocessor\Com.Dowjones.Ucpp.Processors.Json\Com.Dowjones.Ucpp.Processors.Json.csproj" />
   </ItemGroup>
 
   <ItemGroup>
     <!-- HtmlParser reads this relative to the working directory in a static initializer. -->
     <None Include="..\ucpp-tableparse\Com.Dowjones.Ucpp.TableParse\utf8-character-mappings" Link="utf8-character-mappings" CopyToOutputDirectory="PreserveNewest" />
     <None Include="Fixtures\**" CopyToOutputDirectory="PreserveNewest" />
+    <!-- XslTemplateService loads Xsl/Templates/*.xsl relative to the working directory (the output directory, see Program). -->
+    <None Include="..\ucpp-xmlprocessor\Com.Dowjones.Ucpp.Processors.Xml\Xsl\Templates\**" Link="Xsl\Templates\%(RecursiveDir)%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" />
   </ItemGroup>
 
 </Project>

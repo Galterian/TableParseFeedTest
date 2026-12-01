@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <title>FTC Takes Enforcement Action Against Safety-Harness Manufacturer for Allegedly False Made in the USA Claims</title>
+  <description>FTC’s proposed order requires the company to stop making deceptive claims and pay a monetary judgment
+&lt;p&gt;The Federal Trade Commission is taking action against Elk River Inc., an Alabama-based manufacturer of safety harnesses and other fall protection equipment for workers, for falsely claiming that its harnesses are “Made in USA.”&lt;/p&gt;&lt;a href="https://www.ftc.gov/news-events/news/press-releases/2026/11/ftc-takes-enforcement-action-against-safety-harness-manufacturer-allegedly-false-made-usa-claims"&gt;View Press Release&lt;/a&gt;
+</description>
+  <link>https://www.ftc.gov/news-events/news/press-releases/2026/11/ftc-takes-enforcement-action-against-safety-harness-manufacturer-allegedly-false-made-usa-claims</link>
+  <pubDate>Tue, 17 Nov 2026 07:00:00 -0500</pubDate>
+  <guid>339223</guid>
+  <creator xmlns="http://purl.org/dc/elements/1.1/">jhenderson2</creator>
+</item>

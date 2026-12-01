@@ -1,0 +1,600 @@
+[
+  {
+    "id": "ucpp-f9cf617f-5b39-42d2-975c-ee9412758fb6",
+    "file_id": "doc-d8tt8ke-1.xml",
+    "file_path": "sid_sftppush/20261127/doc-d8tt8ke-1_1257075308304.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T12:57:07.535043Z",
+    "date_started_initial_processing": "2026-11-27T12:57:07.540382Z",
+    "date_started_most_recent_processing": "2026-11-27T12:57:07.540382Z",
+    "date_completed_processing": "2026-11-27T12:57:08.217435Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T12:57:08.217435Z",
+    "published_contents": [
+      {
+        "id": "sid_sftppush/20261127/doc-d8tt8ke-1_125707593577.txt",
+        "headline": "SID/Fu\u00dfball/Gesperrter Baum als \"Fan\" nach Sinsheim",
+        "codes": "O/DJGE N/DJGE N/DJWI N/GERM N/GNW N/NENG N/SPO N/SPT N/TPCT M/NND M/TPX P/SPF F/RT=\"2026-11-27T12:57:07.530834Z\" F/PT=\"2026-11-27T12:57:07.578795Z\" F/UN=UCPPSID P/NONP P/UCPI F/UCPPID=\"f9cf617f-5b39-42d2-975c-ee9412758fb6\"",
+        "file_alpha": "SID9014",
+        "publisher": "uk",
+        "routing": "PRPRODUCTPUB NDF",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "sid_sftppush",
+    "manifest_id": "sid_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 47,
+    "saved_as": "doc-d8tt8ke-1.xml"
+  },
+  {
+    "id": "ucpp-9add87f3-87e8-4a82-90ea-d6068b891be9",
+    "file_id": "doc-d8tp7zq-2.xml",
+    "file_path": "sid_sftppush/20261127/doc-d8tp7zq-2_1252111610366.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T12:52:11.165404Z",
+    "date_started_initial_processing": "2026-11-27T12:52:11.169891Z",
+    "date_started_most_recent_processing": "2026-11-27T12:52:11.169891Z",
+    "date_completed_processing": "2026-11-27T12:52:11.311321Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T12:52:11.311321Z",
+    "published_contents": [
+      {
+        "id": "sid_sftppush/20261127/doc-d8tp7zq-2_125211267660.txt",
+        "headline": "SID/Eiskunstlauf/\"Sehr \u00fcberrascht\": Malinin mit Weltrekord im Kurzprogramm",
+        "codes": "O/DJGE N/DJGE N/DJWI N/GERM N/GNW N/NENG N/SPO N/SPT N/TPCT M/NND M/TPX P/SPF F/RT=\"2026-11-27T12:52:11.161042Z\" F/PT=\"2026-11-27T12:52:11.203168Z\" F/UN=UCPPSID P/NONP P/UCPI F/UCPPID=\"9add87f3-87e8-4a82-90ea-d6068b891be9\"",
+        "file_alpha": "SID8023",
+        "publisher": "uk",
+        "routing": "PRPRODUCTPUB NDF",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "sid_sftppush",
+    "manifest_id": "sid_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 42,
+    "saved_as": "doc-d8tp7zq-2.xml"
+  },
+  {
+    "id": "ucpp-fcacc049-2f87-4554-a700-ff419b933fa8",
+    "file_id": "doc-d8tn9we-2.xml",
+    "file_path": "sid_sftppush/20261127/doc-d8tn9we-2_1241314518877.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T12:41:31.456727Z",
+    "date_started_initial_processing": "2026-11-27T12:41:31.463995Z",
+    "date_started_most_recent_processing": "2026-11-27T12:41:31.463995Z",
+    "date_completed_processing": "2026-11-27T12:41:31.502165Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T12:41:31.502165Z",
+    "published_contents": [
+      {
+        "headline": "SID/Fu\u00dfball/Nutznie\u00dfer Dortmund? Kovac deutlich: \"Das ist ja Wahnsinn\"",
+        "codes": "O/DJGE N/DJGE N/DJWI N/GERM N/GNW N/NENG N/SPO N/SPT N/TPCT M/NND M/TPX P/SPF F/RT=\"###RECEIVED_TIME###\" F/PT=\"###PUBLISH_TIME###\" F/UN=UCPP###PROVIDER_SYMBOL### P/NONP P/UCPI F/UCPPID=\"###OUTERTRANSACTION###\"",
+        "publisher": "uk",
+        "routing": "PRPRODUCTPUB NDF",
+        "publication_status": 2
+      }
+    ],
+    "provider_id": "sid_sftppush",
+    "manifest_id": "sid_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 50,
+    "saved_as": "doc-d8tn9we-2.xml"
+  },
+  {
+    "id": "ucpp-c029fb38-8ea1-45f9-bda5-0b5a41e98443",
+    "file_id": "doc-d8tf4cq-2.xml",
+    "file_path": "sid_sftppush/20261127/doc-d8tf4cq-2_1240255643340.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T12:40:25.568251Z",
+    "date_started_initial_processing": "2026-11-27T12:40:25.573236Z",
+    "date_started_most_recent_processing": "2026-11-27T12:40:25.573236Z",
+    "date_completed_processing": "2026-11-27T12:40:25.721312Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T12:40:25.721312Z",
+    "published_contents": [
+      {
+        "id": "sid_sftppush/20261127/doc-d8tf4cq-2_124025621349.txt",
+        "headline": "SID/Skilanglauf/Nach Dopingsperre: Carl startet Comeback mit klarem Sieg",
+        "codes": "O/DJGE N/DJGE N/DJWI N/GERM N/GNW N/NENG N/SPO N/SPT N/TPCT M/NND M/TPX P/SPF F/RT=\"2026-11-27T12:40:25.564338Z\" F/PT=\"2026-11-27T12:40:25.609600Z\" F/UN=UCPPSID P/NONP P/UCPI F/UCPPID=\"c029fb38-8ea1-45f9-bda5-0b5a41e98443\"",
+        "file_alpha": "SID9807",
+        "publisher": "uk",
+        "routing": "PRPRODUCTPUB NDF",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "sid_sftppush",
+    "manifest_id": "sid_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 45,
+    "saved_as": "doc-d8tf4cq-2.xml"
+  },
+  {
+    "id": "ucpp-376dff4f-4a14-44d0-88e2-6fc66d224692",
+    "file_id": "doc-d8tp7zq-1.xml",
+    "file_path": "sid_sftppush/20261127/doc-d8tp7zq-1_1221011005844.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T12:21:01.105853Z",
+    "date_started_initial_processing": "2026-11-27T12:21:01.111008Z",
+    "date_started_most_recent_processing": "2026-11-27T12:21:01.111008Z",
+    "date_completed_processing": "2026-11-27T12:21:01.262742Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T12:21:01.262742Z",
+    "published_contents": [
+      {
+        "id": "sid_sftppush/20261127/doc-d8tp7zq-1_122101155168.txt",
+        "headline": "SID/Eiskunstlauf/Eiskunstlauf: Malinin mit Weltrekord im Kurzprogramm",
+        "codes": "O/DJGE N/DJGE N/DJWI N/GERM N/GNW N/NENG N/SPO N/SPT N/TPCT M/NND M/TPX P/SPF F/RT=\"2026-11-27T12:21:01.100589Z\" F/PT=\"2026-11-27T12:21:01.144078Z\" F/UN=UCPPSID P/NONP P/UCPI F/UCPPID=\"376dff4f-4a14-44d0-88e2-6fc66d224692\"",
+        "file_alpha": "SID9806",
+        "publisher": "uk",
+        "routing": "PRPRODUCTPUB NDF",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "sid_sftppush",
+    "manifest_id": "sid_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 43,
+    "saved_as": "doc-d8tp7zq-1.xml"
+  },
+  {
+    "id": "ucpp-2676e2fe-7679-4914-b6c1-8dda6b853bbb",
+    "file_id": "doc-d8tn9we-1.xml",
+    "file_path": "sid_sftppush/20261127/doc-d8tn9we-1_1217579644644.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T12:17:57.969568Z",
+    "date_started_initial_processing": "2026-11-27T12:17:57.974630Z",
+    "date_started_most_recent_processing": "2026-11-27T12:17:57.974630Z",
+    "date_completed_processing": "2026-11-27T12:17:58.131299Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T12:17:58.131299Z",
+    "published_contents": [
+      {
+        "id": "sid_sftppush/20261127/doc-d8tn9we-1_121758026390.txt",
+        "headline": "SID/Fu\u00dfball/Nutznie\u00dfer Dortmund? Kovac deutlich: \"Das ist ja Wahnsinn\"",
+        "codes": "O/DJGE N/DJGE N/DJWI N/GERM N/GNW N/NENG N/SPO N/SPT N/TPCT M/NND M/TPX P/SPF F/RT=\"2026-11-27T12:17:57.964468Z\" F/PT=\"2026-11-27T12:17:58.014499Z\" F/UN=UCPPSID P/NONP P/UCPI F/UCPPID=\"2676e2fe-7679-4914-b6c1-8dda6b853bbb\"",
+        "file_alpha": "SID9710",
+        "publisher": "uk",
+        "routing": "PRPRODUCTPUB NDF",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "sid_sftppush",
+    "manifest_id": "sid_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 50,
+    "saved_as": "doc-d8tn9we-1.xml"
+  },
+  {
+    "id": "ucpp-219609a6-101b-4946-89b7-06fafa79db53",
+    "file_id": "doc-d8rn3t3-2.xml",
+    "file_path": "sid_sftppush/20261127/doc-d8rn3t3-2_1206001672515.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T12:06:00.171897Z",
+    "date_started_initial_processing": "2026-11-27T12:06:00.182592Z",
+    "date_started_most_recent_processing": "2026-11-27T12:06:00.182592Z",
+    "date_completed_processing": "2026-11-27T12:06:00.342044Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T12:06:00.342044Z",
+    "published_contents": [
+      {
+        "id": "sid_sftppush/20261127/doc-d8rn3t3-2_120600239104.txt",
+        "headline": "SID/Fu\u00dfball/Krawalle in Marseille: F\u00fcnf Lewski-Fans im Krankenhaus",
+        "codes": "O/DJGE N/DJGE N/DJWI N/GERM N/GNW N/NENG N/SPO N/SPT N/TPCT M/NND M/TPX P/SPF F/RT=\"2026-11-27T12:06:00.167256Z\" F/PT=\"2026-11-27T12:06:00.224324Z\" F/UN=UCPPSID P/NONP P/UCPI F/UCPPID=\"219609a6-101b-4946-89b7-06fafa79db53\"",
+        "file_alpha": "SID9609",
+        "publisher": "uk",
+        "routing": "PRPRODUCTPUB NDF",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "sid_sftppush",
+    "manifest_id": "sid_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 57,
+    "saved_as": "doc-d8rn3t3-2.xml"
+  },
+  {
+    "id": "ucpp-fee8a498-09f7-4216-b6f9-d9419b9a2d6c",
+    "file_id": "doc-d8t66kj-3.xml",
+    "file_path": "sid_sftppush/20261127/doc-d8t66kj-3_1158535015878.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T11:58:53.506751Z",
+    "date_started_initial_processing": "2026-11-27T11:58:53.512029Z",
+    "date_started_most_recent_processing": "2026-11-27T11:58:53.512029Z",
+    "date_completed_processing": "2026-11-27T11:58:53.966893Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T11:58:53.966893Z",
+    "published_contents": [
+      {
+        "id": "sid_sftppush/20261127/doc-d8t66kj-3_115853587835.txt",
+        "headline": "SID/Motorrad/\"Mein letztes Rennen\": M\u00e1rquez beendet \u00fcberraschend Karriere",
+        "codes": "O/DJGE N/DJGE N/DJWI N/GERM N/GNW N/NENG N/SPO N/SPT N/TPCT M/NND M/TPX P/SPF F/RT=\"2026-11-27T11:58:53.501593Z\" F/PT=\"2026-11-27T11:58:53.552837Z\" F/UN=UCPPSID P/NONP P/UCPI F/UCPPID=\"fee8a498-09f7-4216-b6f9-d9419b9a2d6c\"",
+        "file_alpha": "SID9608",
+        "publisher": "uk",
+        "routing": "PRPRODUCTPUB NDF",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "sid_sftppush",
+    "manifest_id": "sid_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 51,
+    "saved_as": "doc-d8t66kj-3.xml"
+  },
+  {
+    "id": "ucpp-81beca01-3012-44a5-8843-af129d15c1fc",
+    "file_id": "doc-d26y6gd-1.xml",
+    "file_path": "sid_sftppush/20261004/doc-d26y6gd-1_0542222114073.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T11:55:30.259232Z",
+    "date_started_initial_processing": "2026-11-27T11:55:30.264233Z",
+    "date_started_most_recent_processing": "2026-11-27T11:55:30.264233Z",
+    "date_completed_processing": "2026-11-27T11:55:31.986288Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T11:55:31.986288Z",
+    "published_contents": [
+      {
+        "id": "sid_sftppush/20261127/doc-d26y6gd-1_115531608800.txt",
+        "headline": "SID/Tennis/WTA-Turnier in Peking: Auch Sabalenka scheitert fr\u00fch",
+        "codes": "O/DJGE N/DJGE N/DJWI N/GERM N/GNW N/NENG N/SPO N/SPT N/TPCT M/NND M/TPX P/SPF F/RT=\"2026-11-27T11:55:30.187442Z\" F/PT=\"2026-11-27T11:55:31.597159Z\" F/UN=UCPPSID P/NONP P/UCPI F/UCPPID=\"81beca01-3012-44a5-8843-af129d15c1fc\"",
+        "file_alpha": "SID9013",
+        "publisher": "uk",
+        "routing": "PRPRODUCTPUB NDF",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "sid_sftppush",
+    "manifest_id": "sid_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 1409,
+    "saved_as": "doc-d26y6gd-1.xml"
+  },
+  {
+    "id": "ucpp-79a9ced3-3dbb-4160-8718-e46b9bfeca30",
+    "file_id": "doc-c6bk3wm-1.xml",
+    "file_path": "sid_sftppush/20260823/doc-c6bk3wm-1_1519442610991.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T11:53:11.084688Z",
+    "date_started_initial_processing": "2026-11-27T11:53:11.089598Z",
+    "date_started_most_recent_processing": "2026-11-27T11:53:11.089598Z",
+    "date_completed_processing": "2026-11-27T11:53:11.653647Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T11:53:11.653647Z",
+    "published_contents": [
+      {
+        "id": "sid_sftppush/20261127/doc-c6bk3wm-1_115311552623.txt",
+        "headline": "SID/Fu\u00dfball/Schneller Tietz-Hattrick: Mainz ohne Probleme auf dem Dorf",
+        "codes": "O/DJGE N/DJGE N/DJWI N/GERM N/GNW N/NENG N/SPO N/SPT N/TPCT M/NND M/TPX P/SPF F/RT=\"2026-11-27T11:53:11.049545Z\" F/PT=\"2026-11-27T11:53:11.122201Z\" F/UN=UCPPSID P/NONP P/UCPI F/UCPPID=\"79a9ced3-3dbb-4160-8718-e46b9bfeca30\"",
+        "file_alpha": "SID9709",
+        "publisher": "uk",
+        "routing": "PRPRODUCTPUB NDF",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "sid_sftppush",
+    "manifest_id": "sid_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 72,
+    "saved_as": "doc-c6bk3wm-1.xml"
+  },
+  {
+    "id": "ucpp-3dacb989-1723-42fb-85ab-ca29862953cd",
+    "file_id": "doc-c9gw4t3-1.xml",
+    "file_path": "sid_sftppush/20260927/doc-c9gw4t3-1_1508313293151.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T11:33:25.902128Z",
+    "date_started_initial_processing": "2026-11-27T11:33:25.907399Z",
+    "date_started_most_recent_processing": "2026-11-27T11:33:25.907399Z",
+    "date_completed_processing": "2026-11-27T11:33:26.067360Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T11:33:26.067360Z",
+    "published_contents": [
+      {
+        "id": "sid_sftppush/20261127/doc-c9gw4t3-1_113325958208.txt",
+        "headline": "SID/Fu\u00dfball/DFB-Pokal: Bayern-Frauen nach Zitterpartie weiter",
+        "codes": "O/DJGE N/DJGE N/DJWI N/GERM N/GNW N/NENG N/SPO N/SPT N/TPCT M/NND M/TPX P/SPF F/RT=\"2026-11-27T11:33:25.857369Z\" F/PT=\"2026-11-27T11:33:25.946583Z\" F/UN=UCPPSID P/NONP P/UCPI F/UCPPID=\"3dacb989-1723-42fb-85ab-ca29862953cd\"",
+        "file_alpha": "SID9012",
+        "publisher": "uk",
+        "routing": "PRPRODUCTPUB NDF",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "sid_sftppush",
+    "manifest_id": "sid_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 89,
+    "saved_as": "doc-c9gw4t3-1.xml"
+  },
+  {
+    "id": "ucpp-23082a9c-4ef7-452e-9534-2cfcfd51be1e",
+    "file_id": "doc-d8td9t3-2.xml",
+    "file_path": "sid_sftppush/20261127/doc-d8td9t3-2_1130584044607.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T11:30:58.408489Z",
+    "date_started_initial_processing": "2026-11-27T11:30:58.423165Z",
+    "date_started_most_recent_processing": "2026-11-27T11:30:58.423165Z",
+    "date_completed_processing": "2026-11-27T11:30:58.570352Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T11:30:58.570352Z",
+    "published_contents": [
+      {
+        "id": "sid_sftppush/20261127/doc-d8td9t3-2_113058474211.txt",
+        "headline": "SID/Bob/Perfekter Weltcupstart im Monobob: Nolte gewinnt in Altenberg",
+        "codes": "O/DJGE N/DJGE N/DJWI N/GERM N/GNW N/NENG N/SPO N/SPT N/TPCT M/NND M/TPX P/SPF F/RT=\"2026-11-27T11:30:58.404465Z\" F/PT=\"2026-11-27T11:30:58.459804Z\" F/UN=UCPPSID P/NONP P/UCPI F/UCPPID=\"23082a9c-4ef7-452e-9534-2cfcfd51be1e\"",
+        "file_alpha": "SID9708",
+        "publisher": "uk",
+        "routing": "PRPRODUCTPUB NDF",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "sid_sftppush",
+    "manifest_id": "sid_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 55,
+    "saved_as": "doc-d8td9t3-2.xml"
+  },
+  {
+    "id": "ucpp-ecbf5f1e-e576-464d-a104-c86757771473",
+    "file_id": "doc-d8tf4cq-1.xml",
+    "file_path": "sid_sftppush/20261127/doc-d8tf4cq-1_1130256599938.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T11:30:25.663849Z",
+    "date_started_initial_processing": "2026-11-27T11:30:25.668756Z",
+    "date_started_most_recent_processing": "2026-11-27T11:30:25.668756Z",
+    "date_completed_processing": "2026-11-27T11:30:25.753603Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T11:30:25.753603Z",
+    "published_contents": [
+      {
+        "id": "sid_sftppush/20261127/doc-d8tf4cq-1_113025714855.txt",
+        "headline": "SID/Skilanglauf/Nach Dopingsperre: Carl startet Comeback mit klarem Sieg",
+        "codes": "O/DJGE N/DJGE N/DJWI N/GERM N/GNW N/NENG N/SPO N/SPT N/TPCT M/NND M/TPX P/SPF F/RT=\"2026-11-27T11:30:25.659997Z\" F/PT=\"2026-11-27T11:30:25.702325Z\" F/UN=UCPPSID P/NONP P/UCPI F/UCPPID=\"ecbf5f1e-e576-464d-a104-c86757771473\"",
+        "file_alpha": "SID9011",
+        "publisher": "uk",
+        "routing": "PRPRODUCTPUB NDF",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "sid_sftppush",
+    "manifest_id": "sid_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 42,
+    "saved_as": "doc-d8tf4cq-1.xml"
+  },
+  {
+    "id": "ucpp-6a43e80c-b1f7-47ac-b254-e17ff39a428f",
+    "file_id": "doc-d2792cq-1.xml",
+    "file_path": "sid_sftppush/20261004/doc-d2792cq-1_0855163125450.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T11:26:31.079372Z",
+    "date_started_initial_processing": "2026-11-27T11:26:31.084408Z",
+    "date_started_most_recent_processing": "2026-11-27T11:26:31.084408Z",
+    "date_completed_processing": "2026-11-27T11:26:31.204490Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T11:26:31.204490Z",
+    "published_contents": [
+      {
+        "id": "sid_sftppush/20261127/doc-d2792cq-1_112631164069.txt",
+        "headline": "SID/Ski alpin/Ski-Olympiasiegerin Goggia k\u00e4mpft gegen zwei Virusinfektionen",
+        "codes": "O/DJGE N/DJGE N/DJWI N/GERM N/GNW N/NENG N/SPO N/SPT N/TPCT M/NND M/TPX P/SPF F/RT=\"2026-11-27T11:26:31.029837Z\" F/PT=\"2026-11-27T11:26:31.112946Z\" F/UN=UCPPSID P/NONP P/UCPI F/UCPPID=\"6a43e80c-b1f7-47ac-b254-e17ff39a428f\"",
+        "file_alpha": "SID9707",
+        "publisher": "uk",
+        "routing": "PRPRODUCTPUB NDF",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "sid_sftppush",
+    "manifest_id": "sid_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 83,
+    "saved_as": "doc-d2792cq-1.xml"
+  },
+  {
+    "id": "ucpp-7755c5db-a452-4067-a509-501e08e19e79",
+    "file_id": "doc-c86a99e-2.xml",
+    "file_path": "sid_sftppush/20260912/doc-c86a99e-2_2043177774155.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T11:24:59.370807Z",
+    "date_started_initial_processing": "2026-11-27T11:24:59.375543Z",
+    "date_started_most_recent_processing": "2026-11-27T11:24:59.375543Z",
+    "date_completed_processing": "2026-11-27T11:24:59.827491Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T11:24:59.827491Z",
+    "published_contents": [
+      {
+        "id": "sid_sftppush/20261127/doc-c86a99e-2_112459426603.txt",
+        "headline": "SID/Fu\u00dfball/Wolfsburg kassiert bei St. Pauli erste Zweitliga-Niederlage",
+        "codes": "O/DJGE N/DJGE N/DJWI N/GERM N/GNW N/NENG N/SPO N/SPT N/TPCT M/NND M/TPX P/SPF F/RT=\"2026-11-27T11:24:59.307289Z\" F/PT=\"2026-11-27T11:24:59.414658Z\" F/UN=UCPPSID P/NONP P/UCPI F/UCPPID=\"7755c5db-a452-4067-a509-501e08e19e79\"",
+        "file_alpha": "SID9706",
+        "publisher": "uk",
+        "routing": "PRPRODUCTPUB NDF",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "sid_sftppush",
+    "manifest_id": "sid_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 107,
+    "saved_as": "doc-c86a99e-2.xml"
+  },
+  {
+    "id": "ucpp-7a0fe61c-bba6-4898-ba6d-8e74d1d23755",
+    "file_id": "doc-c9gt367-1.xml",
+    "file_path": "sid_sftppush/20260927/doc-c9gt367-1_1338545227279.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T11:24:43.666467Z",
+    "date_started_initial_processing": "2026-11-27T11:24:43.676530Z",
+    "date_started_most_recent_processing": "2026-11-27T11:24:43.676530Z",
+    "date_completed_processing": "2026-11-27T11:24:43.830046Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T11:24:43.830046Z",
+    "published_contents": [
+      {
+        "id": "sid_sftppush/20261127/doc-c9gt367-1_112443721777.txt",
+        "headline": "SID/Fu\u00dfball/\"Betrug\": Kritik an Manchester City wird immer lauter",
+        "codes": "O/DJGE N/DJGE N/DJWI N/GERM N/GNW N/NENG N/SPO N/SPT N/TPCT M/NND M/TPX P/SPF F/RT=\"2026-11-27T11:24:43.604657Z\" F/PT=\"2026-11-27T11:24:43.710038Z\" F/UN=UCPPSID P/NONP P/UCPI F/UCPPID=\"7a0fe61c-bba6-4898-ba6d-8e74d1d23755\"",
+        "file_alpha": "SID9607",
+        "publisher": "uk",
+        "routing": "PRPRODUCTPUB NDF",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "sid_sftppush",
+    "manifest_id": "sid_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 105,
+    "saved_as": "doc-c9gt367-1.xml"
+  },
+  {
+    "id": "ucpp-031789fc-6c7d-41ea-abfe-8699d93ccca7",
+    "file_id": "doc-d8b3863-1.xml",
+    "file_path": "sid_sftppush/20261122/doc-d8b3863-1_1706371715891.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T11:14:00.600163Z",
+    "date_started_initial_processing": "2026-11-27T11:14:00.605415Z",
+    "date_started_most_recent_processing": "2026-11-27T11:14:00.605415Z",
+    "date_completed_processing": "2026-11-27T11:14:00.754066Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T11:14:00.754066Z",
+    "published_contents": [
+      {
+        "id": "sid_sftppush/20261127/doc-d8b3863-1_111400656585.txt",
+        "headline": "SID/Skispringen/Nur Raimund solide: DSV-Adler entt\u00e4uschen in Lillehammer",
+        "codes": "O/DJGE N/DJGE N/DJWI N/GERM N/GNW N/NENG N/SPO N/SPT N/TPCT M/NND M/TPX P/SPF F/RT=\"2026-11-27T11:14:00.500347Z\" F/PT=\"2026-11-27T11:14:00.644945Z\" F/UN=UCPPSID P/NONP P/UCPI F/UCPPID=\"031789fc-6c7d-41ea-abfe-8699d93ccca7\"",
+        "file_alpha": "SID9606",
+        "publisher": "uk",
+        "routing": "PRPRODUCTPUB NDF",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "sid_sftppush",
+    "manifest_id": "sid_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 144,
+    "saved_as": "doc-d8b3863-1.xml"
+  },
+  {
+    "id": "ucpp-86ad6514-56ab-4a79-b494-a4bb74695fc4",
+    "file_id": "doc-d8td9t3-1.xml",
+    "file_path": "sid_sftppush/20261127/doc-d8td9t3-1_1113316954771.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T11:13:31.699180Z",
+    "date_started_initial_processing": "2026-11-27T11:13:31.704065Z",
+    "date_started_most_recent_processing": "2026-11-27T11:13:31.704065Z",
+    "date_completed_processing": "2026-11-27T11:13:31.847400Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T11:13:31.847400Z",
+    "published_contents": [
+      {
+        "id": "sid_sftppush/20261127/doc-d8td9t3-1_111331749104.txt",
+        "headline": "SID/Bob/Perfekter Weltcupstart im Monobob: Nolte gewinnt in Altenberg",
+        "codes": "O/DJGE N/DJGE N/DJWI N/GERM N/GNW N/NENG N/SPO N/SPT N/TPCT M/NND M/TPX P/SPF F/RT=\"2026-11-27T11:13:31.695481Z\" F/PT=\"2026-11-27T11:13:31.737357Z\" F/UN=UCPPSID P/NONP P/UCPI F/UCPPID=\"86ad6514-56ab-4a79-b494-a4bb74695fc4\"",
+        "file_alpha": "SID8022",
+        "publisher": "uk",
+        "routing": "PRPRODUCTPUB NDF",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "sid_sftppush",
+    "manifest_id": "sid_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 41,
+    "saved_as": "doc-d8td9t3-1.xml"
+  },
+  {
+    "id": "ucpp-4b1cedf0-fe03-4b9d-ade1-052acca533a0",
+    "file_id": "doc-c7gm9zq-1.xml",
+    "file_path": "sid_sftppush/20260906/doc-c7gm9zq-1_1242414127251.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T11:09:07.033168Z",
+    "date_started_initial_processing": "2026-11-27T11:09:07.038854Z",
+    "date_started_most_recent_processing": "2026-11-27T11:09:07.038854Z",
+    "date_completed_processing": "2026-11-27T11:09:07.170794Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T11:09:07.170794Z",
+    "published_contents": [
+      {
+        "id": "sid_sftppush/20261127/doc-c7gm9zq-1_110907086228.txt",
+        "headline": "SID/Fu\u00dfball/Essen-Fans beleidigt: DFB ermittelt gegen St. Pauli",
+        "codes": "O/DJGE N/DJGE N/DJWI N/GERM N/GNW N/NENG N/SPO N/SPT N/TPCT M/NND M/TPX P/SPF F/RT=\"2026-11-27T11:09:06.997524Z\" F/PT=\"2026-11-27T11:09:07.074389Z\" F/UN=UCPPSID P/NONP P/UCPI F/UCPPID=\"4b1cedf0-fe03-4b9d-ade1-052acca533a0\"",
+        "file_alpha": "SID8021",
+        "publisher": "uk",
+        "routing": "PRPRODUCTPUB NDF",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "sid_sftppush",
+    "manifest_id": "sid_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 76,
+    "saved_as": "doc-c7gm9zq-1.xml"
+  },
+  {
+    "id": "ucpp-32768d5c-202b-4c53-b3cd-c475d2f0261f",
+    "file_id": "doc-d8t68ke-1.xml",
+    "file_path": "sid_sftppush/20261127/doc-d8t68ke-1_1104274730234.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T11:04:27.476676Z",
+    "date_started_initial_processing": "2026-11-27T11:04:27.481801Z",
+    "date_started_most_recent_processing": "2026-11-27T11:04:27.481801Z",
+    "date_completed_processing": "2026-11-27T11:04:27.691042Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T11:04:27.691042Z",
+    "published_contents": [
+      {
+        "id": "sid_sftppush/20261127/doc-d8t68ke-1_110427584128.txt",
+        "headline": "SID/Tischtennis/Fulda-Maberzell holt Ex-Vizeweltmeister Fang Bo",
+        "codes": "O/DJGE N/DJGE N/DJWI N/GERM N/GNW N/NENG N/SPO N/SPT N/TPCT M/NND M/TPX P/SPF F/RT=\"2026-11-27T11:04:27.473028Z\" F/PT=\"2026-11-27T11:04:27.567736Z\" F/UN=UCPPSID P/NONP P/UCPI F/UCPPID=\"32768d5c-202b-4c53-b3cd-c475d2f0261f\"",
+        "file_alpha": "SID9509",
+        "publisher": "uk",
+        "routing": "PRPRODUCTPUB NDF",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "sid_sftppush",
+    "manifest_id": "sid_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 94,
+    "saved_as": "doc-d8t68ke-1.xml"
+  }
+]

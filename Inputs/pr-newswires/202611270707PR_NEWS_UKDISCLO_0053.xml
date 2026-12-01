@@ -1,0 +1,176 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<NewsML Version="1.2">
+  <Catalog Href="http://www.prnewswire.com/newsml/catalog.xml" />
+  <NewsEnvelope>
+    <TransmissionId>202611270707PR_NEWS_UKDISCLO_0053</TransmissionId>
+    <SentFrom>
+      <Party FormalName="PR Newswire" />
+    </SentFrom>
+    <DateAndTime>20261127T070700-0500</DateAndTime>
+    <Priority FormalName="4" />
+  </NewsEnvelope>
+  <NewsItem xml:lang="en-US">
+    <Identification>
+      <NewsIdentifier>
+        <ProviderId>prnewswire.com</ProviderId>
+        <DateId>20261127</DateId>
+        <NewsItemId>0053</NewsItemId>
+        <RevisionId PreviousRevision="0" Update="N">1</RevisionId>
+        <PublicIdentifier>urn:newsml:prnewswire.com:20261127:0053:1</PublicIdentifier>
+      </NewsIdentifier>
+    </Identification>
+    <NewsManagement>
+      <NewsItemType FormalName="Press Release" />
+      <FirstCreated>20261127T070700-0500</FirstCreated>
+      <ThisRevisionCreated>20261127T070700-0500</ThisRevisionCreated>
+      <Status FormalName="Usable" />
+    </NewsManagement>
+    <NewsComponent Essential="yes" EquivalentsList="yes">
+      <Role FormalName="Main" />
+      <BasisForChoice>MimeType/@FormalName</BasisForChoice>
+      <NewsLines>
+        <HeadLine>Janus Henderson Global HYFA Paris-aligned Climate Core UCITS ETF - Net Asset Value(s)</HeadLine>
+        <DateLine>LONDON, United Kingdom, November 27</DateLine>
+        <SlugLine />
+      </NewsLines>
+      <AdministrativeMetadata>
+        <FileName>202611270707PR_NEWS_UKDISCLO_0053.xml</FileName>
+        <Provider>
+          <Party FormalName="PR Newswire" />
+        </Provider>
+        <Creator>
+          <Party FormalName="Name">
+            <Property FormalName="Name" Value="" />
+          </Party>
+          <Contribution FormalName="Supplier" />
+        </Creator>
+        <Contributor>
+          <Party FormalName="Name">
+            <Property FormalName="Name" Value="" />
+          </Party>
+          <Contribution FormalName="Editor" />
+        </Contributor>
+        <Property FormalName="Source" Value="Janus Henderson Global HYFA Paris-aligned Climate Core UCITS ETF" />
+      </AdministrativeMetadata>
+      <DescriptiveMetadata>
+        <Language FormalName="en-US" />
+        <Genre FormalName="Press Release" />
+        <SubjectCode>
+          <Subject FormalName="fsa.NAV" Scheme="SubjectCode" />
+        </SubjectCode>
+        <Property FormalName="StockSymbol" Value="LSE:TFGD" />
+        <Property FormalName="StockSymbol" Value="LSE:THFA" />
+      </DescriptiveMetadata>
+      <ContentItem>
+        <MimeType FormalName="application/xhtml+xml" />
+        <DataContent>
+          <html xmlns:xn="http://www.xmlnews.org/ns/" xmlns="http://www.w3.org/1999/xhtml">
+            <head>
+              <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+              <title>Janus Henderson Global HYFA Paris-aligned Climate Core UCITS ETF - Net Asset Value(s)</title>
+            </head>
+            <body><div class="xn-newslines"><h1 class="xn-hedline">Janus Henderson Global HYFA Paris-aligned Climate Core UCITS ETF - Net Asset Value(s)</h1><p class="xn-distributor">PR Newswire</p><p class="xn-dateline">LONDON, United Kingdom, November 27</p></div><div class="xn-content">
+  <div>
+    <table cellspacing="0" style="border-collapse:collapse; width:100.0%">
+      <tbody>
+        <tr>
+          <td style="height:70px; padding:0cm 7px 0cm 7px; width:128px"><span><span style="font-family:arial,helvetica,sans-serif"><strong><span style="font-size:8pt"><span style="color:black">Janus Henderson Global High Yield Fallen Angels Paris-aligned Climate Core UCITS ETF</span></span></strong></span></span></td>
+          <td style="height:70px; padding:0cm 7px 0cm 7px; width:82px"><span><span style="font-family:arial,helvetica,sans-serif"><strong><span style="font-size:8pt"><span style="color:black">Valuation Date</span></span></strong></span></span></td>
+          <td style="height:70px; padding:0cm 7px; text-align:center; width:100px"><span><span style="font-family:arial,helvetica,sans-serif"><strong><span style="font-size:8pt"><span style="color:black">ISIN Code</span></span></strong></span></span></td>
+          <td style="height:70px; padding:0cm 7px; text-align:center; width:124px"><span><span style="font-family:arial,helvetica,sans-serif"><strong><span style="font-size:8pt"><span style="color:black">Shares in Issue</span></span></strong></span></span></td>
+          <td style="height:70px; padding:0cm 7px; text-align:center; width:70px"><span><span style="font-family:arial,helvetica,sans-serif"><strong><span style="font-size:8pt"><span style="color:black">Currency</span></span></strong></span></span></td>
+          <td style="height:70px; padding:0cm 7px 0cm 7px; width:112px"><span><span style="font-family:arial,helvetica,sans-serif"><strong><span style="font-size:8pt"><span style="color:black">Share Redeemed since Previous Valuation</span></span></strong></span></span></td>
+          <td style="height:70px; padding:0cm 7px; text-align:center; width:112px"><span><span style="font-family:arial,helvetica,sans-serif"><strong><span style="font-size:8pt"><span style="color:black">NET Asset Value</span></span></strong></span></span></td>
+          <td style="height:70px; padding:0cm 7px 0cm 7px; width:89px"><span><span style="font-family:arial,helvetica,sans-serif"><strong><span style="font-size:8pt"><span style="color:black">NAV per Share</span></span></strong></span></span></td>
+          <td style="height:70px; padding:0cm 7px 0cm 7px; width:128px"><span><span style="font-family:arial,helvetica,sans-serif"><strong><span style="font-size:8pt"><span style="color:black"> Ex Dividend Date</span></span></strong></span></span></td>
+        </tr>
+        <tr>
+          <td style="height:13px; padding:0cm 7px 0cm 7px; width:128px"></td>
+          <td style="height:13px; padding:0cm 7px; text-align:center; width:82px"><span><span style="font-family:arial,helvetica,sans-serif"><span style="font-size:8pt"><span style="color:black">26.11.26</span></span></span></span></td>
+          <td style="height:13px; padding:0cm 7px; text-align:center; width:100px"><span><span style="font-family:arial,helvetica,sans-serif"><span style="font-size:8pt"><span style="color:black">IE000JL9SV51</span></span></span></span></td>
+          <td style="height:13px; padding:0cm 7px; text-align:center; width:124px"><span><span style="font-family:arial,helvetica,sans-serif"><span style="font-size:8pt"><span style="color:black">162,810.00</span></span></span></span></td>
+          <td style="height:13px; padding:0cm 7px; text-align:center; width:70px"><span><span style="font-family:arial,helvetica,sans-serif"><span style="font-size:8pt"><span style="color:black">USD</span></span></span></span></td>
+          <td style="height:13px; padding:0cm 7px; text-align:center; width:112px"><span><span style="font-family:arial,helvetica,sans-serif"><span style="font-size:8pt"><span style="color:black">0</span></span></span></span></td>
+          <td style="height:13px; padding:0cm 7px; text-align:center; width:112px"><span><span style="font-family:arial,helvetica,sans-serif"><span style="font-size:8pt"><span style="color:black">1,905,904.59</span></span></span></span></td>
+          <td style="height:13px; padding:0cm 7px; text-align:center; width:89px"><span><span style="font-family:arial,helvetica,sans-serif"><span style="font-size:8pt"><span style="color:black">11.7063</span></span></span></span></td>
+          <td style="height:13px; padding:0cm 7px 0cm 7px; width:128px"></td>
+        </tr>
+        <tr>
+          <td style="height:70px; padding:0cm 7px 0cm 7px; width:128px"><span><span style="font-family:arial,helvetica,sans-serif"><strong><span style="font-size:8pt"><span style="color:black">Janus Henderson Global High Yield Fallen Angels Paris-aligned Climate Core UCITS ETF</span></span></strong></span></span></td>
+          <td style="height:70px; padding:0cm 7px 0cm 7px; width:82px"><span><span style="font-family:arial,helvetica,sans-serif"><strong><span style="font-size:8pt"><span style="color:black">Valuation Date</span></span></strong></span></span></td>
+          <td style="height:70px; padding:0cm 7px; text-align:center; width:100px"><span><span style="font-family:arial,helvetica,sans-serif"><strong><span style="font-size:8pt"><span style="color:black">ISIN Code</span></span></strong></span></span></td>
+          <td style="height:70px; padding:0cm 7px; text-align:center; width:124px"><span><span style="font-family:arial,helvetica,sans-serif"><strong><span style="font-size:8pt"><span style="color:black">Shares in Issue</span></span></strong></span></span></td>
+          <td style="height:70px; padding:0cm 7px; text-align:center; width:70px"><span><span style="font-family:arial,helvetica,sans-serif"><strong><span style="font-size:8pt"><span style="color:black">Currency</span></span></strong></span></span></td>
+          <td style="height:70px; padding:0cm 7px 0cm 7px; width:112px"><span><span style="font-family:arial,helvetica,sans-serif"><strong><span style="font-size:8pt"><span style="color:black">Share Redeemed since Previous Valuation</span></span></strong></span></span></td>
+          <td style="height:70px; padding:0cm 7px; text-align:center; width:112px"><span><span style="font-family:arial,helvetica,sans-serif"><strong><span style="font-size:8pt"><span style="color:black">NET Asset Value</span></span></strong></span></span></td>
+          <td style="height:70px; padding:0cm 7px 0cm 7px; width:89px"><span><span style="font-family:arial,helvetica,sans-serif"><strong><span style="font-size:8pt"><span style="color:black">NAV per Share</span></span></strong></span></span></td>
+          <td style="height:70px; padding:0cm 7px 0cm 7px; width:128px"><span><span style="font-family:arial,helvetica,sans-serif"><strong><span style="font-size:8pt"><span style="color:black"> Ex Dividend Date</span></span></strong></span></span></td>
+        </tr>
+        <tr>
+          <td style="height:13px; padding:0cm 7px 0cm 7px; width:128px"></td>
+          <td style="height:13px; padding:0cm 7px; text-align:center; width:82px"><span><span style="font-family:arial,helvetica,sans-serif"><span style="font-size:8pt"><span style="color:black">26.11.26</span></span></span></span></td>
+          <td style="height:13px; padding:0cm 7px; text-align:center; width:100px"><span><span style="font-family:arial,helvetica,sans-serif"><span style="font-size:8pt"><span style="color:black">IE000BQ3SE47</span></span></span></span></td>
+          <td style="height:13px; padding:0cm 7px; text-align:center; width:124px"><span><span style="font-family:arial,helvetica,sans-serif"><span style="font-size:8pt"><span style="color:black">7,070,485.00</span></span></span></span></td>
+          <td style="height:13px; padding:0cm 7px; text-align:center; width:70px"><span><span style="font-family:arial,helvetica,sans-serif"><span style="font-size:8pt"><span style="color:black">SEK</span></span></span></span></td>
+          <td style="height:13px; padding:0cm 7px; text-align:center; width:112px"><span><span style="font-family:arial,helvetica,sans-serif"><span style="font-size:8pt"><span style="color:black">0</span></span></span></span></td>
+          <td style="height:13px; padding:0cm 7px; text-align:center; width:112px"><span><span style="font-family:arial,helvetica,sans-serif"><span style="font-size:8pt"><span style="color:black">779,386,449.97</span></span></span></span></td>
+          <td style="height:13px; padding:0cm 7px; text-align:center; width:89px"><span><span style="font-family:arial,helvetica,sans-serif"><span style="font-size:8pt"><span style="color:black">110.231</span></span></span></span></td>
+          <td style="height:13px; padding:0cm 7px 0cm 7px; width:128px"></td>
+        </tr>
+        <tr>
+          <td style="height:70px; padding:0cm 7px 0cm 7px; width:128px"><span><span style="font-family:arial,helvetica,sans-serif"><strong><span style="font-size:8pt"><span style="color:black">Janus Henderson Global High Yield Fallen Angels Paris-aligned Climate Core UCITS ETF</span></span></strong></span></span></td>
+          <td style="height:70px; padding:0cm 7px 0cm 7px; width:82px"><span><span style="font-family:arial,helvetica,sans-serif"><strong><span style="font-size:8pt"><span style="color:black">Valuation Date</span></span></strong></span></span></td>
+          <td style="height:70px; padding:0cm 7px; text-align:center; width:100px"><span><span style="font-family:arial,helvetica,sans-serif"><strong><span style="font-size:8pt"><span style="color:black">ISIN Code</span></span></strong></span></span></td>
+          <td style="height:70px; padding:0cm 7px; text-align:center; width:124px"><span><span style="font-family:arial,helvetica,sans-serif"><strong><span style="font-size:8pt"><span style="color:black">Shares in Issue</span></span></strong></span></span></td>
+          <td style="height:70px; padding:0cm 7px; text-align:center; width:70px"><span><span style="font-family:arial,helvetica,sans-serif"><strong><span style="font-size:8pt"><span style="color:black">Currency</span></span></strong></span></span></td>
+          <td style="height:70px; padding:0cm 7px 0cm 7px; width:112px"><span><span style="font-family:arial,helvetica,sans-serif"><strong><span style="font-size:8pt"><span style="color:black">Share Redeemed since Previous Valuation</span></span></strong></span></span></td>
+          <td style="height:70px; padding:0cm 7px; text-align:center; width:112px"><span><span style="font-family:arial,helvetica,sans-serif"><strong><span style="font-size:8pt"><span style="color:black">NET Asset Value</span></span></strong></span></span></td>
+          <td style="height:70px; padding:0cm 7px 0cm 7px; width:89px"><span><span style="font-family:arial,helvetica,sans-serif"><strong><span style="font-size:8pt"><span style="color:black">NAV per Share</span></span></strong></span></span></td>
+          <td style="height:70px; padding:0cm 7px 0cm 7px; width:128px"><span><span style="font-family:arial,helvetica,sans-serif"><strong><span style="font-size:8pt"><span style="color:black"> Ex Dividend Date</span></span></strong></span></span></td>
+        </tr>
+        <tr>
+          <td nowrap="nowrap" style="height:13px; padding:0cm 7px 0cm 7px; vertical-align:bottom; width:128px"></td>
+          <td style="height:13px; padding:0cm 7px; text-align:center; width:82px"><span><span style="font-family:arial,helvetica,sans-serif"><span style="font-size:8pt"><span style="color:black">26.11.26</span></span></span></span></td>
+          <td style="height:13px; padding:0cm 7px; text-align:center; width:100px"><span><span style="font-family:arial,helvetica,sans-serif"><span style="font-size:8pt"><span style="color:black">IE000LSFKN16</span></span></span></span></td>
+          <td style="height:13px; padding:0cm 7px; text-align:center; width:124px"><span><span style="font-family:arial,helvetica,sans-serif"><span style="font-size:8pt"><span style="color:black">714,508.00</span></span></span></span></td>
+          <td style="height:13px; padding:0cm 7px; text-align:center; width:70px"><span><span style="font-family:arial,helvetica,sans-serif"><span style="font-size:8pt"><span style="color:black">GBP</span></span></span></span></td>
+          <td style="height:13px; padding:0cm 7px; text-align:center; width:112px"><span><span style="font-family:arial,helvetica,sans-serif"><span style="font-size:8pt"><span style="color:black">0</span></span></span></span></td>
+          <td style="height:13px; padding:0cm 7px; text-align:center; width:112px"><span><span style="font-family:arial,helvetica,sans-serif"><span style="font-size:8pt"><span style="color:black">6,995,080.95</span></span></span></span></td>
+          <td style="height:13px; padding:0cm 7px; text-align:center; width:89px"><span><span style="font-family:arial,helvetica,sans-serif"><span style="font-size:8pt"><span style="color:black">9.79</span></span></span></span></td>
+          <td style="height:13px; padding:0cm 7px 0cm 7px; width:128px"></td>
+        </tr>
+        <tr>
+          <td style="height:70px; padding:0cm 7px 0cm 7px; width:128px"><span><span style="font-family:arial,helvetica,sans-serif"><strong><span style="font-size:8pt"><span style="color:black">Janus Henderson Global High Yield Fallen Angels Paris-aligned Climate Core UCITS ETF</span></span></strong></span></span></td>
+          <td style="height:70px; padding:0cm 7px 0cm 7px; width:82px"><span><span style="font-family:arial,helvetica,sans-serif"><strong><span style="font-size:8pt"><span style="color:black">Valuation Date</span></span></strong></span></span></td>
+          <td style="height:70px; padding:0cm 7px; text-align:center; width:100px"><span><span style="font-family:arial,helvetica,sans-serif"><strong><span style="font-size:8pt"><span style="color:black">ISIN Code</span></span></strong></span></span></td>
+          <td style="height:70px; padding:0cm 7px; text-align:center; width:124px"><span><span style="font-family:arial,helvetica,sans-serif"><strong><span style="font-size:8pt"><span style="color:black">Shares in Issue</span></span></strong></span></span></td>
+          <td style="height:70px; padding:0cm 7px; text-align:center; width:70px"><span><span style="font-family:arial,helvetica,sans-serif"><strong><span style="font-size:8pt"><span style="color:black">Currency</span></span></strong></span></span></td>
+          <td style="height:70px; padding:0cm 7px 0cm 7px; width:112px"><span><span style="font-family:arial,helvetica,sans-serif"><strong><span style="font-size:8pt"><span style="color:black">Share Redeemed since Previous Valuation</span></span></strong></span></span></td>
+          <td style="height:70px; padding:0cm 7px; text-align:center; width:112px"><span><span style="font-family:arial,helvetica,sans-serif"><strong><span style="font-size:8pt"><span style="color:black">NET Asset Value</span></span></strong></span></span></td>
+          <td style="height:70px; padding:0cm 7px 0cm 7px; width:89px"><span><span style="font-family:arial,helvetica,sans-serif"><strong><span style="font-size:8pt"><span style="color:black">NAV per Share</span></span></strong></span></span></td>
+          <td style="height:70px; padding:0cm 7px 0cm 7px; width:128px"><span><span style="font-family:arial,helvetica,sans-serif"><strong><span style="font-size:8pt"><span style="color:black"> Ex Dividend Date</span></span></strong></span></span></td>
+        </tr>
+        <tr>
+          <td nowrap="nowrap" style="height:13px; padding:0cm 7px 0cm 7px; vertical-align:bottom; width:128px"></td>
+          <td style="height:13px; padding:0cm 7px; text-align:center; width:82px"><span><span style="font-family:arial,helvetica,sans-serif"><span style="font-size:8pt"><span style="color:black">26.11.26</span></span></span></span></td>
+          <td style="height:13px; padding:0cm 7px; text-align:center; width:100px"><span><span style="font-family:arial,helvetica,sans-serif"><span style="font-size:8pt"><span style="color:black">IE000LH4DDC2</span></span></span></span></td>
+          <td style="height:13px; padding:0cm 7px; text-align:center; width:124px"><span><span style="font-family:arial,helvetica,sans-serif"><span style="font-size:8pt"><span style="color:black">6,395,431.00</span></span></span></span></td>
+          <td style="height:13px; padding:0cm 7px; text-align:center; width:70px"><span><span style="font-family:arial,helvetica,sans-serif"><span style="font-size:8pt"><span style="color:black">EUR</span></span></span></span></td>
+          <td style="height:13px; padding:0cm 7px; text-align:center; width:112px"><span><span style="font-family:arial,helvetica,sans-serif"><span style="font-size:8pt"><span style="color:black">0</span></span></span></span></td>
+          <td style="height:13px; padding:0cm 7px; text-align:center; width:112px"><span><span style="font-family:arial,helvetica,sans-serif"><span style="font-size:8pt"><span style="color:black">70,589,772.60</span></span></span></span></td>
+          <td style="height:13px; padding:0cm 7px; text-align:center; width:89px"><span><span style="font-family:arial,helvetica,sans-serif"><span style="font-size:8pt"><span style="color:black">11.0375</span></span></span></span></td>
+          <td style="height:13px; padding:0cm 7px 0cm 7px; width:128px"></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  <br />
+  <hr size="1" />
+  <hr size="1" />
+</div><img alt="" src="https://rt.prnewswire.com/rt.gif?NewsItemId=0053&amp;Transmission_Id=202611270707PR_NEWS_UKDISCLO_0053&amp;DateId=20261127" style="border:0px; width:1px; height:1px;" /></body>
+          </html>
+        </DataContent>
+      </ContentItem>
+    </NewsComponent>
+  </NewsItem>
+</NewsML>

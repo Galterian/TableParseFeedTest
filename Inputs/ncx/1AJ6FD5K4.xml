@@ -1,0 +1,175 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<!DOCTYPE NewsML PUBLIC "urn:newsml:iptc.org:20001006:NewsMLv1.2:1" "http://www.afp.com/dtd/NewsMLv1.2.dtd" [
+<!ENTITY % nitf PUBLIC "-//IPTC//NITF DTD 2.5//EN" "http://www.afp.com/dtd/nitf-2-5.dtd">
+%nitf;
+]>
+
+<NewsML Version="1.2">
+<!--Catalog Href="[link To Catalog: PLACEHOLDER]"/-->
+<NewsEnvelope>
+<TransmissionId>1AJ6FD5Kn</TransmissionId>
+<SentFrom>
+<Party FormalName="Canadian Uranium Corp."/>
+</SentFrom>
+<DateAndTime>20261126T165000-0600</DateAndTime>
+<Priority FormalName="4"/>
+</NewsEnvelope>
+<NewsItem xml:lang="en-US">
+<Identification>
+<NewsIdentifier>
+<ProviderId>Canadian Uranium Corp.</ProviderId>
+<DateId>20261126</DateId>
+<NewsItemId>1AJ6FD5K4</NewsItemId>
+<RevisionId PreviousRevision="0" Update="N">1</RevisionId>
+<PublicIdentifier>1AJ6FD5K4</PublicIdentifier>
+</NewsIdentifier>
+</Identification>
+
+<NewsManagement>
+<NewsItemType FormalName="News"/>
+<FirstCreated>20261126T165000-0600</FirstCreated>
+<ThisRevisionCreated>20261126T165000-0600</ThisRevisionCreated>
+<Status FormalName="Usable"/>
+</NewsManagement>
+<NewsComponent Essential="yes">
+<Role FormalName="Main"/>
+<TopicSet FormalName="Companies">
+<Topic>
+<TopicType FormalName="Company"/>
+<FormalName Scheme="ISIN">CA1369511003</FormalName>
+</Topic>
+</TopicSet>
+<TopicSet FormalName="TNW-Tags">
+<Topic>
+<TopicType FormalName="Tag"/>
+<FormalName Scheme='TNW-Tag'>Mining</FormalName>
+</Topic>
+</TopicSet>
+<NewsLines>
+<HeadLine>Canadian Uranium Corp. Announces $3,000,000 Flow-Through Private Placement</HeadLine>
+<DateLine>Nov 26th, 2026</DateLine>
+<CopyrightLine>Copyright (c) 2026 TheNewswire - All rights reserved.</CopyrightLine>
+</NewsLines>
+
+<ContentItem>
+<MediaType FormalName="Text"/>
+<Format FormalName="NITF"/>
+<DataContent>
+<nitf>
+	<head>
+		<docdata>
+			<doc-id id-string='1AJ6FD5K4' />
+			<date.issue norm='20261126T165000-0600' />
+		</docdata>
+	</head>
+	<body>
+		<body.head>
+			<hedline>
+				<hl1>Canadian Uranium Corp. Announces $3,000,000 Flow-Through Private Placement</hl1>
+			</hedline>
+			<byline>TheNewswire</byline>
+			<distributor>
+				<org idsrc='CNSX' value='CANU'>Canadian Uranium Corp.</org>
+			</distributor>
+		</body.head>
+		<body.content>
+<p>(TheNewswire)</p>
+<table style='width:fit-content; border: none;'><tr style='background: none;'><td style='padding: 0; margin: 0; border: none; background: none;'></td></tr></table>
+
+
+<p style='text-align:justify; '>
+Vancouver, British Columbia – November 26, 2026 – <span style=''>TheNewswire - </span>Canadian Uranium Corp. (CSE: CANU; OTCQB: CANUF; FWB: A41WE6) (the “Company” or “Canadian Uranium”) is pleased to announce a non-brokered private placement of up to 3,000,000 flow-through common shares of the Company (the “FT Shares”) at a price of $1.00 per FT Share for aggregate gross proceeds of up to $3,000,000 (the “Offering”).
+</p>
+
+ 
+
+<p style='text-align:justify; '>
+The Company has engaged Interward Asset Management Ltd. (dba Bunt Markets) (“Bunt”) to act as finder on a “best efforts” basis and, together with ECM Capital Advisors (“ECM”), as financial advisor to the Company in connection with the Offering.
+</p>
+
+ 
+
+<p style='text-align:justify; '>
+The FT Shares will each be issued as a “flow-through share” within the meaning of subsection 66(15) of the <span style='font-style:italic; '>Income Tax Act</span> (Canada) (the “Tax Act”). The FT Shares will be offered by way of the “accredited investor” exemption under National Instrument 45-106 – Prospectus Exemptions in all provinces of Canada. The Offering may close in one or more tranches.
+</p>
+
+ 
+
+<p style='text-align:justify; '>
+The gross proceeds from the Offering will be used to incur eligible<span style=''> “</span>Canadian exploration expenses” that qualify as “flow-through critical mineral mining expenditures” (as such terms are defined in the Tax Act) on the Company’s Saskatchewan uranium portfolio, which will be renounced to subscribers in accordance with the Tax Act.
+</p>
+
+ 
+
+<p style='text-align:justify; '>
+“<span style='font-style:italic; '>We</span> <span style='font-style:italic; '>are</span> <span style='font-style:italic; '>very</span> <span style='font-style:italic; '>happy</span> <span style='font-style:italic; '>to</span> <span style='font-style:italic; '>be</span> <span style='font-style:italic; '>engaging</span> <span style='font-style:italic; '>and</span> <span style='font-style:italic; '>working</span> <span style='font-style:italic; '>with</span> <span style='font-style:italic; '>Bunt</span> <span style='font-style:italic; '>and</span> <span style='font-style:italic; '>ECM</span> <span style='font-style:italic; '>on</span> <span style='font-style:italic; '>this</span> <span style='font-style:italic; '>financing,”</span> <span style='font-style:italic; '>said</span> <span style='font-style:italic; '>Geoff Balderson, Chief Financial Officer of Canadian Uranium. “The use of proceeds will be deployed into our very exciting Saskatchewan portfolio of top-tier uranium assets</span>.”
+</p>
+
+ 
+
+<p style='text-align:justify; '>
+In connection with the Offering, the Company has agreed to pay Bunt a cash commission of up to 8.0% of the gross proceeds from the sale of FT Shares to purchasers introduced by Bunt, and to issue to Bunt finder’s warrants (the “Finder’s Warrants”) equal to up to 8.0% of the number of FT Shares sold to such purchasers. Each Finder’s Warrant will be exercisable for a period of two years from the date of issue at an exercise price of $1.50.
+</p>
+
+ 
+
+<p style='text-align:justify; '>
+All securities issued under the Offering will be subject to a statutory hold period of four months and one day from the date of issuance. Completion of the Offering is subject to certain conditions, including the receipt of all necessary regulatory approvals and acceptance by the Canadian Securities Exchange (“CSE”).
+</p>
+
+ 
+
+<p style='text-align:justify; '>
+This news release does not constitute an offer to sell or a solicitation of an offer to buy any securities in the United States. The securities have not been and will not be registered under the United States Securities Act of 1933, as amended, and may not be offered or sold in the United States absent registration or an applicable exemption from such registration requirements.
+</p>
+
+ 
+<p style='text-align:justify; font-weight:bold; '>
+<a href='' target='_blank'></a><span style=''>About</span> <span style=''>Canadian Uranium</span> <span style=''>Corp.</span>
+</p>
+
+ 
+
+<p style='text-align:justify; '>
+Born in Canada. Built for the World. Unlocking tomorrow’s clean energy. The Company’s strategy centers on assembling highly skilled technical teams with expertise in uranium geology, advanced geophysics, and northern exploration logistics. Through disciplined acquisitions, innovative exploration methodologies, and strategic partnerships, the Company aims to accelerate project advancement and unlock value across its exploration portfolio.
+</p>
+
+ 
+<p style='text-align:justify; font-weight:bold; '>
+<a href='' target='_blank'></a><span style=''>Contact</span> <span style=''>Information</span>
+</p>
+
+ 
+
+<p style='text-align:left; '>
+Canadian Uranium Corp., Eduardo Buritica, Director of Shareholder Communications <a href='mailto:Eduardo@Canadian-Uranium.com' target='_blank'><span style=''>Eduardo@Canadian-Uranium.com</span></a> 1-480-725-2582
+</p>
+
+ 
+<p style='font-weight:bold; text-align:justify; '>
+<a href='' target='_blank'></a><span style=''>Forward-</span> <span style=''>Looking</span> <span style=''>Information</span>
+</p>
+
+ 
+
+<p style='text-align:justify; '>
+This news release contains certain forward-looking statements that are “forward looking information” within the meaning of applicable securities laws. All statements that are not historical facts, including without limitation, statements regarding future estimates, plans, programs, forecasts, projections, objectives, assumptions, expectations or beliefs of future performance, contain “forward- looking information”. Forward-looking information in this news release can be found in statements relating to, among other things: the Company’s future exploration plans, the completion and timing of the Offering, the receipt of regulatory approvals and acceptance of the Offering by the CSE, the use of proceeds of the Offering and other statements regarding the Company’s strategy, plans, strategies or future operations. These forward-looking statements reflect the expectations or beliefs of management of the Company based on information currently available to it and upon a number of assumptions, including but not limited to: (i) the changes and trends in our industry and the global economy; and (ii) transaction opportunities, exploration potential and uranium prices. The forward-looking statements herein are subject to a number of risks and uncertainties, including but not limited to those detailed from time to time in filings made by the Company with securities regulatory authorities (which may be viewed under the Company’s profile at <a href='http://www.sedarplus.ca/' target='_blank'>www.sedarplus.ca),</a> which may cause actual outcomes to differ materially from those discussed in the forward-looking statements. These factors should be considered carefully and readers are cautioned not to place undue reliance on such forward- looking statements. The forward-looking statements and information contained in this news release are made as of the date hereof and the Company undertakes no obligation to update publicly or revise any forward-looking statements or information, whether as a result of new information, future events or otherwise, unless so required by applicable securities laws.
+</p>
+
+ 
+
+<p style='font-weight:bold; text-align:center; '>
+<span style='font-style:italic; font-weight:normal; '>NOT FOR DISTRIBUTION TO UNITED STATES NEWSWIRE SERVICES OR FOR DISSEMINATION IN THE UNITED STATES</span>
+</p>
+
+<img src="https://tnw-a.thenewswire.com/api/apps/tnw/t/43ece583c3cdaec88986fd18ff5b5fd5.gif?r=1AJ6FD5K4" width="1" height="1" alt="" style="display:none;border:0;width:1px;height:1px;" />
+
+<p>Copyright (c) 2026 TheNewswire - All rights reserved.</p>
+		</body.content>
+	</body>
+</nitf>
+</DataContent>
+</ContentItem>
+</NewsComponent>
+</NewsItem>
+</NewsML>

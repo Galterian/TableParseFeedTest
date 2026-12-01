@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?><doc>
+<articolo>
+<titolazione>
+<titolo>
+<p>India: crescita luglio-settembre attesa al 7,7%, secondo un sondaggio del WSJ -- Market Talk<chain/>
+</p>
+</titolo>
+</titolazione>
+<testo>
+<p> (Il Sole 24 Ore Radiocor) - Milano, <data>27 nov</data> -  L'economia indiana dovrebbe aver registrato una crescita del 7,7% nel periodo luglio-settembre rispetto a un anno fa, in leggero calo rispetto all'espansione del 7,8% registrata nel trimestre precedente.</p>
+<p> L’economia indiana ha tenuto relativamente bene nonostante le continue difficoltà, afferma CareEdge in una nota. </p>
+<p>La crescita economica è stata probabilmente sostenuta da un'attività incoraggiante nei settori manifatturiero, delle costruzioni e dei servizi di pubblica utilità, aggiunge.</p>
+<p> La domanda interna è rimasta forte e le esportazioni nette reali hanno probabilmente contribuito in misura maggiore alla crescita, sebbene i fattori trainanti all’interno di ciascuna componente siano disomogenei, afferma Dhiraj Nim di ANZ.</p>
+<p>"Sebbene i prezzi del petrolio abbiano subito un calo di recente, il contesto geopolitico rimane incerto e, se i prezzi del petrolio dovessero rimanere elevati fino al 2027, i rischi al ribasso per la crescita potrebbero ricominciare ad aumentare", affermano gli economisti di BofA. I dati saranno pubblicati lunedì. (kimberley.kao@wsj.com) </p>
+</testo>
+</articolo>
+<dbMetadata>
+<sys>
+<dbid>33</dbid>
+<loid>9.0.2134285479</loid>
+<uuid>84454436-ea47-11f1-99c3-e877c42de325</uuid>
+<path>/Radiocor/2026/11/27/Testi/DN20261127001692.xml/DN20261127001692@Radiocor-Agenzie-TRL.xml</path>
+<name>DN20261127001692@Radiocor-Agenzie-TRL.xml</name>
+<description/>
+<type>EOM::CompoundStory</type>
+<owner>SCHYAE99</owner>
+<creator>SCHYAE99</creator>
+<timeCreated>1795772830</timeCreated>
+<lastModifier>WEBPHI99</lastModifier>
+<timeModified>1795774211</timeModified>
+<locker>WEBPHI99</locker>
+<timeLocked>1795774179</timeLocked>
+<statusName>RCO-Articoli/Redazione_DJ</statusName>
+<statusIdentifier>RGB(255,0,0)</statusIdentifier>
+<size>2216</size>
+<updateCounter>54</updateCounter>
+<props>
+	<workFolder>/Radiocor-Agenzie/Dow Jones Radiocor</workFolder>
+	<productInfo>
+		<name>Radiocor-Agenzie</name>
+		<edition>TRL</edition>
+		<issueDate>20261127</issueDate>
+		<section/>
+	</productInfo>
+	<process>
+		<type>spelling</type>
+		<user>SCHYAE99</user>
+	</process>
+	<inherit>Radiocor-Agenzie</inherit>
+	
+	
+	
+	
+	
+<charsCount>1144</charsCount>
+<wordCount>165</wordCount>
+<summary>(Il Sole 24 Ore Radiocor) - , 27 nov -  L'economia indiana dovrebbe aver registrato una crescita del 7,7% nel periodo luglio-settembre rispetto a un anno fa, in leggero calo rispetto all'espansione del 7,8% registrata nel trimestre precedente.</summary>
+<templateName>/SysConfig/Radiocor/Templates/Standard/Articolo.xml</templateName>
+<title>(DJR) India: crescita luglio-settembre attesa al 7,7%, secondo un sondaggio del WSJ -- Market Talk</title>
+</props>
+</sys>
+<Metadata>    <DowJonesMetadata>      <djn-mdata accession-number="20261127001692" brand="DJ" display-date="20261127T0944Z" hot="N" original-source="FW" page-citation="" retention="N" temp-perm="P">        <djn-coding>          <djn-industry>            <c>I/AMG</c>            <c>I/BKS</c>            <c>I/BNK</c>            <c>I/CEF</c>            <c>I/CFN</c>            <c>I/EXT</c>            <c>I/FDS</c>            <c>I/FIS</c>            <c>I/IAV</c>            <c>I/INS</c>            <c>I/MFN</c>            <c>I/SCR</c>            <c>I/ZFU</c>          </djn-industry>          <djn-page>            <c>1012</c>            <c>1085</c>            <c>1164</c>            <c>62506</c>            <c>75112</c>          </djn-page>          <djn-subject>            <c>N/BKG</c>            <c>N/CMDI</c>            <c>N/CMR</c>            <c>N/DJAE</c>            <c>N/DJG</c>            <c>N/DJI</c>            <c>N/DJIR</c>            <c>N/DJMS</c>            <c>N/DJQB</c>            <c>N/DJRT</c>            <c>N/DN</c>            <c>N/EMR</c>            <c>N/EWR</c>            <c>N/FXW</c>            <c>N/MADN</c>            <c>N/OSOV</c>            <c>N/ALMT</c>            <c>N/ANL</c>            <c>N/DJMT</c>            <c>N/DJWI</c>            <c>N/ENTR</c>            <c>N/FXTR</c>            <c>N/GENI</c>            <c>N/IEI</c>            <c>N/IEN</c>            <c>N/MKT</c>            <c>N/STK</c>          </djn-subject>          <djn-market>            <c>M/FCL</c>            <c>M/NND</c>          </djn-market>          <djn-product>            <c>P/FXTR</c>            <c>P/ACTW</c>            <c>P/AEI</c>            <c>P/AFXB</c>            <c>P/AFXI</c>            <c>P/AFXP</c>            <c>P/ASIA</c>            <c>P/BOND</c>            <c>P/E2LL</c>            <c>P/EMG</c>            <c>P/EQA</c>            <c>P/LLM</c>            <c>P/MAAD</c>            <c>P/MC1</c>            <c>P/MTFN</c>            <c>P/MTFS</c>            <c>P/MTSN</c>            <c>P/PACT</c>            <c>P/PSH</c>            <c>P/RCC</c>          </djn-product>          <djn-geo>            <c>R/ASI</c>            <c>R/FEO</c>            <c>R/II</c>          </djn-geo>          <djn-stat>            <c>S/ALL</c>            <c>S/IIGP</c>          </djn-stat>        </djn-coding>      </djn-mdata>    </DowJonesMetadata>    <General>      <DocCategory>Dow Jones Radiocor</DocCategory>      <DocKeywords>        <DocKeyword/>      </DocKeywords>      <DocDesk>Milano</DocDesk>      <DocTitle>India: crescita luglio-settembre attesa al 7,7%, secondo un sondaggio del WSJ -- Market Talk</DocTitle>      <DocAuthor/>      <Custom_Source>RCO</Custom_Source>      <DocType>Take</DocType>      <fromMail/>      <Swing_Footer>PROD- 10:49 27/11</Swing_Footer>      <Publish>TRUE</Publish>      <Note/>      <ConvertToDigital/>    </General>    <PubInfo>      <PubData>        <BusinessUnit>Radiocor-Agenzie</BusinessUnit>        <DocTypology>Notiziario</DocTypology>        <Product>RCO</Product>        <ProgressiveNumber/>        <DateTimePublication/>        <DocDateEmbargo/>        <ClearEmbargo/>        <AlertInterval/>      </PubData>    </PubInfo>    <CogitoManagement>      <SendCogito>Si</SendCogito>      <ResetClassify>No</ResetClassify>      <IsClassified>Si</IsClassified>      <ArticleCreationDate/>      <ClassificationReviewed>false</ClassificationReviewed>    </CogitoManagement>    <TechnicalData>      <ReferenceDate>20261127</ReferenceDate>      <DocCreator>SCHYAE99</DocCreator>      <CreationDate>1795772830</CreationDate>      <DocLastModifier>SCHYAE99</DocLastModifier>      <LastModifiedDate>1795772993</LastModifiedDate>      <DocAbbreviation>DJR</DocAbbreviation>      <SwingModified>20261127</SwingModified>    </TechnicalData>    <ClassificationData>      <GlobalPrimaryArgument/>      <PrimaryArgument RANK="100">Imprese e attività produttive/Prezzi e tariffe</PrimaryArgument>      <DocPeople/>      <DocCompanies cogito="OK" ranking="100">The Wall Street Journal</DocCompanies>      <DocArgument cogito="APPROX" id="-1" ranking="38">domanda interna</DocArgument>      <DocArgument cogito="APPROX" id="-1" ranking="45">costo</DocArgument>      <DocArgument cogito="OK" id="-1" ranking="51">riduzione</DocArgument>      <DocArgument cogito="OK" id="-1" ranking="54">settembre</DocArgument>      <DocArgument cogito="OK" id="-1" ranking="55">luglio</DocArgument>      <DocArgument cogito="OK" id="-1" ranking="56">crescita</DocArgument>      <DocArgument cogito="OK" id="-1" ranking="85">sviluppo</DocArgument>      <DocBrand/>      <DocProduct/>      <GeographicalPlaces cogito="OK" ranking="80">Asia/India</GeographicalPlaces>      <ClassificationTypology/>      <Typologies/>      <IndustrialSectors/>      <Authors>        <Author>          <AuthorName/>          <AuthorFirstName/>          <AuthorLastName/>          <Signature/>          <Twitter/>          <Gender/>          <Known/>        </Author>      </Authors>      <ClassificationTag RANK="15" TYPE="CONCEPTS" URL="ribasso.html" WIKIID="" cogito="OK" ranking="65">ribasso</ClassificationTag>      <ClassificationTag RANK="14" TYPE="CONCEPTS" URL="massaio.html" WIKIID="" cogito="OK" ranking="66">massaio</ClassificationTag>      <ClassificationTag RANK="13" TYPE="CONCEPTS" URL="contesto.html" WIKIID="" cogito="OK" ranking="75">contesto</ClassificationTag>      <ClassificationTag RANK="12" TYPE="CONCEPTS" URL="economista.html" WIKIID="" cogito="OK" ranking="79">economista</ClassificationTag>      <ClassificationTag RANK="11" TYPE="CONCEPTS" URL="esportazione.html" WIKIID="" cogito="OK" ranking="85">esportazione</ClassificationTag>      <ClassificationTag RANK="10" TYPE="CONCEPTS" URL="petrolio.html" WIKIID="" cogito="OK" ranking="89">petrolio</ClassificationTag>      <ClassificationTag RANK="9" TYPE="ORGANIZATIONS" URL="the-wall-street-journal.html" WIKIID="Q164746" cogito="OK" ranking="135">The Wall Street Journal</ClassificationTag>      <ClassificationTag RANK="8" TYPE="CONCEPTS" URL="domanda-interna.html" WIKIID="" cogito="OK" ranking="177">domanda interna</ClassificationTag>      <ClassificationTag RANK="7" TYPE="PLACES" URL="india.html" WIKIID="Q668" cogito="OK" ranking="178">India</ClassificationTag>      <ClassificationTag RANK="6" TYPE="CONCEPTS" URL="costo.html" WIKIID="" cogito="OK" ranking="209">costo</ClassificationTag>      <ClassificationTag RANK="5" TYPE="CONCEPTS" URL="riduzione.html" WIKIID="" cogito="OK" ranking="239">riduzione</ClassificationTag>      <ClassificationTag RANK="4" TYPE="CONCEPTS" URL="settembre.html" WIKIID="" cogito="OK" ranking="250">settembre</ClassificationTag>      <ClassificationTag RANK="3" TYPE="CONCEPTS" URL="luglio.html" WIKIID="" cogito="OK" ranking="256">luglio</ClassificationTag>      <ClassificationTag RANK="2" TYPE="CONCEPTS" URL="crescita.html" WIKIID="" cogito="OK" ranking="258">crescita</ClassificationTag>      <ClassificationTag RANK="1" TYPE="CONCEPTS" URL="sviluppo.html" WIKIID="" cogito="OK" ranking="395">sviluppo</ClassificationTag>      <Topic/>      <StrumentiFinanziari>        <Societa>          <descrizione/>          <codice/>          <strumento>            <descrizioneStrumento/>            <codice/>          </strumento>        </Societa>      </StrumentiFinanziari>    </ClassificationData>    <DescriptiveMetadata>      <IndustrialSectors/>      <DocPeople/>      <DocCompanies/>      <GeographicalPlaces>Asia</GeographicalPlaces>      <GeographicalPlaces>India</GeographicalPlaces>      <Concept>sviluppo</Concept>      <Concept>crescita</Concept>      <Concept>luglio</Concept>      <Concept>settembre</Concept>      <Concept>riduzione</Concept>      <Concept>costo</Concept>      <Concept>domanda_interna</Concept>      <Concept>petrolio</Concept>      <Concept>esportazione</Concept>      <Concept>economista</Concept>      <Concept>contesto</Concept>      <Concept>massaio</Concept>      <Concept>ribasso</Concept>      <Category>ECONOMIA</Category>      <Category>INDICATORI_ECONOMICI</Category>      <Category>PREZZI</Category>    </DescriptiveMetadata>  <DateTimeSent>20261127111012</DateTimeSent>
+</Metadata>
+</dbMetadata>
+</doc>

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<isdmeldung>
+  <sidstory>
+    <id>http://doc.afp.com/D8TF4CQ</id>
+    <status>usable</status>
+    <version>1</version>
+    <verein1></verein1>
+    <verein2></verein2>
+    <datetime>20261127123022</datetime>
+    <rubrik>
+      <value id='1'>Wintersport</value>
+    </rubrik>
+    <sportart>Skilanglauf</sportart>
+    <disziplin></disziplin>
+    <kategorie>International</kategorie>
+    <headline>Nach Dopingsperre: Carl startet Comeback mit klarem Sieg</headline>
+    <subteaser>614 Tage nach ihrem letzten offiziellen Rennen gewinnt die 31-Jährige im zweitklassigen FIS-Cup über zehn Kilometer deutlich.</subteaser>
+    <meldung>
+      <p>Skilanglauf-Olympiasiegerin Victoria Carl hat sich nach ihrer langen Dopingsperre mit einem überzeugenden Sieg zurückgemeldet. 614 Tage nach ihrem letzten offiziellen Rennen gewann die 31-Jährige im zweitklassigen FIS-Cup über zehn Kilometer deutlich. Carl lag im norwegischen Gaalaa im Kampf gegen die Uhr nach 24:35,00 Minuten klar vor der zweitplatzierten Norwegerin Anna Heggen (+1:14,90).</p>
+      <p>Carl musste in dem nur 100 Einwohner zählenden Dorf in Zentralnorwegen an den Start gehen, da sie nach ihrer Sperre nicht über die nötigen FIS-Punkte für einen Einsatz im Weltcup verfügt. Ihr Weltcup-Comeback am kommenden Wochenende in Trondheim dürfte nach dem starken Auftakt in Gaalaa, wo bis Sonntag zwei weitere Rennen anstehen, aber nur noch Formsache sein.</p>
+      <p>&quot;Es fühlt sich an wie eine zweite Chance - und ich möchte sie nutzen&quot;, hatte die Olympiasiegerin von 2022 vor der Reise nach Gaalaa gesagt: &quot;Auf diese zweite Chance habe ich anderthalb Jahre hingearbeitet.&quot; Am Start waren am Freitag im klassischen Stil 90 Athletinnen, davon 82 aus Norwegen, fünf aus Japan und zwei aus Argentinien.</p>
+      <p>Carl darf seit Ende September wieder mit der Mannschaft trainieren, ihre Wettkampfsperre ist erst seit Mittwoch abgelaufen. Die Thüringerin war nach einem positiven Dopingtest aus dem März 2025 für 18 Monate gesperrt worden und verpasste unter anderem die Winterspiele 2026. Carl war nach eigener Angabe bei der Militär-WM durch einen Bundeswehrarzt das Hustenmittel Spasmo Mucosolvan verabreicht worden, das den verbotenen Wirkstoff Clenbuterol enthält.</p>
+    </meldung>
+    <editor></editor>
+    <geschlecht>W</geschlecht>
+    <ort>Köln</ort>
+    <land>Deutschland</land>
+  </sidstory>
+  <timestamp>
+    <datum>2026-11-27</datum>
+    <zeit>12:30</zeit>
+  </timestamp>
+  <copyright>
+    <ctext>© 2026 Sport-Informations-Dienst, Köln</ctext>
+    <clink>https://www.sid.de</clink>
+    <cmail>info@sid.de</cmail>
+  </copyright>
+</isdmeldung>

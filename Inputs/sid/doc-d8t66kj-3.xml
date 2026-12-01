@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<isdmeldung>
+  <sidstory>
+    <id>http://doc.afp.com/D8T66KJ</id>
+    <status>usable</status>
+    <version>3</version>
+    <verein1></verein1>
+    <verein2></verein2>
+    <datetime>20261127125849</datetime>
+    <rubrik>
+      <value id='1'>Top News</value>
+      <value id='2'>Motorsport</value>
+    </rubrik>
+    <sportart>Motorrad</sportart>
+    <disziplin></disziplin>
+    <kategorie>WM</kategorie>
+    <headline>&quot;Mein letztes Rennen&quot;: Márquez beendet überraschend Karriere</headline>
+    <subteaser>Der alte und neue MotoGP-Weltmeister macht nach diesem Rennwochenende in Valencia überraschend Schluss.</subteaser>
+    <meldung>
+      <p>Marc Márquez saß in der Box, atmete tief durch und hielt ein Pappschild hoch. &quot;Das wird mein letztes Rennen in der MotoGP&quot;, stand darauf: Der alte und neue Weltmeister beendet an diesem Wochenende überraschend seine Karriere. Fünf Tage nach dem Titelgewinn im portugiesischen Portimao gab der Spanier vor dem Saisonfinale in Valencia die Entscheidung bekannt, auf der Tribüne schauten die Fans ungläubig.</p>
+      <p>Er habe die Entscheidung bereits beim Grand Prix in Japan Anfang Oktober getroffen, sie damals aber nur seinem jüngeren Bruder Àlex mitgeteilt, der ebenfalls in der MotoGP fährt, erzählte Márquez am Freitagmittag in einer eigens einberufenen Pressekonferenz. &quot;Mein Vater weiß es seit Mittwoch, meine Mutter seit heute&quot;, so Márquez, auch sein Ducati-Team habe er erst am Vortag informiert.</p>
+      <p>&quot;Der Grund ist das Risiko&quot;, sagte Márquez, er habe &quot;Angst gespürt&quot;, allerdings &quot;nicht wegen der Motorräder, nicht wegen der Geschwindigkeit&quot;. Körperliche Probleme gaben den Ausschlag. Nach den Rennen in Indonesien und Le Mans plagte ihn nach eigenen Angaben wie schon früher in seiner Karriere Doppelsichtigkeit. &quot;Es ist der richtige Zeitpunkt&quot;, betonte Márquez voller Überzeugung. Die MotoGP sei aber &quot;ein Teil meines Lebens und wird Teil meines Lebens bleiben&quot;.</p>
+      <p>Márquez hatte am vergangenen Wochenende seinen achten MotoGP-Titel gewonnen, es war der insgesamt zehnte in der Motorrad-WM. Nur Giacomo Agostini (Italien/15 Titel) und Ángel Nieto (Spanien/13) waren erfolgreicher. Damit verliert die Königsklasse den dominierenden Piloten der vergangenen Jahre. 2010 hatte Márquez bei den 125ern, 2012 in der Moto2 triumphiert, seither fährt der Überflieger aus Cervera in der MotoGP.</p>
+      <p>&quot;Wir sprechen später, aber zuerst: Danke an alle, die Teil dieser Reise waren. Ich hoffe, ihr habt es so genossen wie ich. Das wird mein letztes Rennen in der MotoGP. Wir haben Geschichte geschrieben&quot;, stand auf mehreren Pappschildern, die Márquez in die Kamera hielt.</p>
+      <p>&quot;Es ist offiziell. Marc Márquez hat beschlossen, sich aus der MotoGP zurückzuziehen, und der Große Preis von Valencia 2026 wird sein letztes Rennen als professioneller Rennfahrer sein&quot;, teilte das Ducati-Werksteam mit. Im Sommer hatte der 33-Jährige seinen Vertrag noch bis zum Ende der Saison 2028 verlängert.</p>
+    </meldung>
+    <editor></editor>
+    <geschlecht>M</geschlecht>
+    <ort>Valencia</ort>
+    <land>Spanien</land>
+  </sidstory>
+  <timestamp>
+    <datum>2026-11-27</datum>
+    <zeit>12:58</zeit>
+  </timestamp>
+  <copyright>
+    <ctext>© 2026 Sport-Informations-Dienst, Köln</ctext>
+    <clink>https://www.sid.de</clink>
+    <cmail>info@sid.de</cmail>
+  </copyright>
+</isdmeldung>

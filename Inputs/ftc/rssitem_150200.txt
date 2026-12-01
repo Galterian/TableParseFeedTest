@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <title>FTC Sues to Block Veterinary Supplies Distributor Covetrus’s $3.5 Billion Acquisition of Rival MWI </title>
+  <description>FTC alleges that combining the two biggest distributors of veterinary products and services will drive up costs and lead to higher prices for veterinary clinics and pet owners
+&lt;p&gt;The Federal Trade Commission sued today to block Covetrus Inc. and its owners, Clayton, Dubilier &amp;amp; Rice LLC and TPG Inc., from acquiring its closest competitor, MWI Veterinary Supply Inc., for $3.5 billion from MWI’s parent, Cencora Inc.&lt;/p&gt;&lt;a href="https://www.ftc.gov/news-events/news/press-releases/2026/11/ftc-sues-block-veterinary-supplies-distributor-covetruss-35-billion-acquisition-rival-mwi"&gt;View Press Release&lt;/a&gt;
+</description>
+  <link>https://www.ftc.gov/news-events/news/press-releases/2026/11/ftc-sues-block-veterinary-supplies-distributor-covetruss-35-billion-acquisition-rival-mwi</link>
+  <pubDate>Fri, 13 Nov 2026 07:00:00 -0500</pubDate>
+  <guid>339056</guid>
+  <creator xmlns="http://purl.org/dc/elements/1.1/">jhenderson2</creator>
+</item>

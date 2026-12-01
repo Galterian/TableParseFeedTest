@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<isdmeldung>
+  <sidstory>
+    <id>http://doc.afp.com/C9GT367</id>
+    <status>usable</status>
+    <version>1</version>
+    <verein1></verein1>
+    <verein2></verein2>
+    <datetime>20260927153847</datetime>
+    <rubrik>
+      <value id='1'>Fußball</value>
+    </rubrik>
+    <sportart>Fußball</sportart>
+    <disziplin></disziplin>
+    <kategorie>England</kategorie>
+    <headline>&quot;Betrug&quot;: Kritik an Manchester City wird immer lauter</headline>
+    <subteaser>Der Druck auf den aus Abu Dhabi alimentierten Klub wächst. Ehemalige Rivalen fordern Konsequenzen.</subteaser>
+    <meldung>
+      <p>Der englische Fußball befindet sich angesichts der schwerwiegenden Vorwürfe gegen Manchester City weiter in Aufruhr. Während andere Vereine der Premier League laut Medienberichten ihre rechtlichen Möglichkeiten hinsichtlich möglicher Entschädigungen prüfen, äußerten frühere Gegner der Skyblues teils scharfe Kritik am Geschäftsgebaren der milliardenschweren Klubbesitzer aus Abu Dhabi. Am Freitag hatten Medien berichtet, dass ManCity wegen mutmaßlicher Verstöße gegen die Finanzregeln in fast allen der 115 Anklagepunkte schuldig gesprochen worden sei.</p>
+      <p>Tony Pulis, 2011 Trainer von Stoke City bei der Finalniederlage gegen Manchester im FA Cup (0:1), betonte, dass er sich um den Titel &quot;betrogen&quot; fühle. &quot;Ich erwarte nicht, dass Manchester City mich oder den Verein anrufen und den FA Cup von 2011 sowie die Siegermedaillen zurückgeben wird&quot;, schrieb er am Sonntag in einer BBC-Kolumne: &quot;Ich glaube auch nicht ernsthaft, dass andere Trophäen und Titel zurückgegeben werden. Ein Punktabzug und eine massive Geldstrafe erscheinen mir weitaus wahrscheinlicher. Aber ich fühle mich trotzdem betrogen.&quot; Für City war es damals der erste große Erfolg unter den Eigentümern aus Abu Dhabi.</p>
+      <p>Roy Keane, früherer irischer Nationalspieler und Ikone des Rivalen Manchester United, sprach ganz unverhohlen von &quot;Betrug&quot;. Es sei die Entscheidung des Vereins gewesen, &quot;sie haben sich für Betrug entschieden, und was auch immer sie in den letzten Jahren gewonnen haben, sie verdienen die Strafe&quot;, sagte Keane bei ITV: &quot;Sie wurden für schuldig befunden, jetzt müssen sie die Konsequenzen tragen.&quot;</p>
+      <p>ManCity werden 80 Verstöße gegen Finanzvorschriften zwischen 2009 und 2018 vorgeworfen, außerdem 35 Verstöße wegen mangelnder Kooperation bei einer Untersuchung der Premier League. Eine Mitteilung der englischen Liga liegt noch nicht vor. City hat die Vorwürfe entschieden zurückgewiesen. Klubchef Khaldoon Al Mubarak sagte am Samstag, er sei zuversichtlich, die Unschuld des Vereins beweisen zu können. Im Falle einer Verurteilung nach einem möglichen Berufungsverfahren drohen empfindliche Sanktionen, die von hohen Punktabzügen über die Aberkennung von Titeln bis hin zum Ausschluss aus der Premier League reichen könnten.</p>
+    </meldung>
+    <editor></editor>
+    <geschlecht>M</geschlecht>
+    <ort>Köln</ort>
+    <land>Deutschland</land>
+  </sidstory>
+  <timestamp>
+    <datum>2026-09-27</datum>
+    <zeit>15:38</zeit>
+  </timestamp>
+  <copyright>
+    <ctext>© 2026 Sport-Informations-Dienst, Köln</ctext>
+    <clink>https://www.sid.de</clink>
+    <cmail>info@sid.de</cmail>
+  </copyright>
+</isdmeldung>

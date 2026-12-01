@@ -1,0 +1,1845 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<!DOCTYPE NewsML PUBLIC "urn:newsml:iptc.org:20001006:NewsMLv1.2:1" "http://www.afp.com/dtd/NewsMLv1.2.dtd" [
+<!ENTITY % nitf PUBLIC "-//IPTC//NITF DTD 2.5//EN" "http://www.afp.com/dtd/nitf-2-5.dtd">
+%nitf;
+]>
+
+<NewsML Version="1.2">
+<!--Catalog Href="[link To Catalog: PLACEHOLDER]"/-->
+<NewsEnvelope>
+<TransmissionId>1LpMFoDMj</TransmissionId>
+<SentFrom>
+<Party FormalName="Decimus Oil Corp."/>
+</SentFrom>
+<DateAndTime>20261127T060000-0600</DateAndTime>
+<Priority FormalName="4"/>
+</NewsEnvelope>
+<NewsItem xml:lang="en-US">
+<Identification>
+<NewsIdentifier>
+<ProviderId>Decimus Oil Corp.</ProviderId>
+<DateId>20261127</DateId>
+<NewsItemId>1LymFKlWR</NewsItemId>
+<RevisionId PreviousRevision="0" Update="N">1</RevisionId>
+<PublicIdentifier>1LymFKlWR</PublicIdentifier>
+</NewsIdentifier>
+</Identification>
+
+<NewsManagement>
+<NewsItemType FormalName="News"/>
+<FirstCreated>20261127T060000-0600</FirstCreated>
+<ThisRevisionCreated>20261127T060000-0600</ThisRevisionCreated>
+<Status FormalName="Usable"/>
+</NewsManagement>
+<NewsComponent Essential="yes">
+<Role FormalName="Main"/>
+<TopicSet FormalName="Companies">
+<Topic>
+<TopicType FormalName="Company"/>
+<FormalName Scheme="ISIN">CA24344U1084</FormalName>
+</Topic>
+</TopicSet>
+<TopicSet FormalName="TNW-Tags">
+<Topic>
+<TopicType FormalName="Tag"/>
+<FormalName Scheme='TNW-Tag'>Mining</FormalName>
+</Topic>
+<Topic>
+<TopicType FormalName="Tag"/>
+<FormalName Scheme='TNW-Tag'>Oil</FormalName>
+</Topic>
+</TopicSet>
+<NewsLines>
+<HeadLine>Decimus Oil Announces Third Quarter 2026 Financial &amp; Operating Results</HeadLine>
+<DateLine>Nov 27th, 2026</DateLine>
+<CopyrightLine>Copyright (c) 2026 TheNewswire - All rights reserved.</CopyrightLine>
+</NewsLines>
+
+<ContentItem>
+<MediaType FormalName="Text"/>
+<Format FormalName="NITF"/>
+<DataContent>
+<nitf>
+	<head>
+		<docdata>
+			<doc-id id-string='1LymFKlWR' />
+			<date.issue norm='20261127T060000-0600' />
+		</docdata>
+	</head>
+	<body>
+		<body.head>
+			<hedline>
+				<hl1>Decimus Oil Announces Third Quarter 2026 Financial &amp; Operating Results</hl1>
+			</hedline>
+			<byline>TheNewswire</byline>
+			<distributor>
+				<org idsrc='TSX.V' value='WCSB'>Decimus Oil Corp.</org>
+			</distributor>
+		</body.head>
+		<body.content>
+<p>(TheNewswire)</p>
+<table style='width:fit-content; border: none;'><tr style='background: none;'><td style='width: 34px; padding: 0; margin: 0; border: none; background: none;' valign='bottom'><a target='_blank' href='https://thenewswire.com/api/apps/tnw/r?i=1AqRF4mmK&amp;m=twi'><img src="https://tnw-a.thenewswire.com/data/tnw/img/twi.png" /></a></td><td style='width: 34px; padding: 0; margin: 0; border: none; background: none;' valign='bottom'><a target='_blank' href='https://thenewswire.com/api/apps/tnw/r?i=1AqRF4mmK&amp;m=lin'><img src="https://tnw-a.thenewswire.com/data/tnw/img/lin.png" /></a></td><td style='width: 34px; padding: 0; margin: 0; border: none; background: none;' valign='bottom'><a target='_blank' href='https://thenewswire.com/api/apps/tnw/r?i=1AqRF4mmK&amp;m=ins'><img src="https://tnw-a.thenewswire.com/data/tnw/img/ins.png" /></a></td><td style='padding: 0; margin: 0; border: none; background: none;'></td></tr></table>
+
+
+<p style=''>
+<span style=''>Calgary, Alberta (November 27, 2026) – </span><span style=''>TheNewswire - </span><span style=''>Decimus Oil Corp. (“WCSB” </span><span style=''>or the </span><span style=''>“Company”) (TSXV:WCSB) </span><span style=''>is pleased to announce its financial and operating results for the three and nine months ended September 30, 2026. The associated management’s </span><span style=''>discussion and analysis (“</span><span style=''>MD&amp;A</span><span style=''>”) and unaudited interim financial statements for the three and nine months ended September 30, 2026, </span><span style=''>can be found at </span><a href='http://www.sedarplus.ca' target='_blank'><span style=''>www.sedarplus.ca</span></a><span style=''> and </span><span style=''>www.decimusoil.com</span>
+</p>
+
+
+
+<p style=''>
+<span style=''>THIRD QUARTER 2026 HIGHLIGHTS</span>
+</p>
+
+
+<ul>
+<li>
+<p style=''>
+<span style=''>Production averaged 164 boe/d (46% Oil  NGLs) in Q3/26, an </span><span style=''>increase of</span><span style=''> 6% from 154 boe/d in Q2/26, driven by higher oil production at Murray Lake and Swan Hills, and a decrease of 6% from 175 boe/d in Q3/25.</span> 
+</p>
+</li><li>
+<p style=''>
+<span style=''>Oil  gas sales increased to $738,029 in Q3/26, a 25% increase from Q3/25 revenue of $588,231 and a 15% increase from Q2/26 revenue of $643,546, due to higher realized oil and natural gas prices and a higher oil weighting.</span> 
+</p>
+</li><li>
+<p style=''>
+<span style=''>Cash flow from operating activities of $14,316 in Q3/26, a 66% decrease from $42,006 compared to Q3/25 and an improvement from a deficit of $103,928 when comparing to Q2/26.</span> 
+</p>
+</li><li>
+<p style=''>
+<span style=''>Adjusted funds flow was a deficit of $25,377 in Q3/26, an 81% improvement from a deficit of $133,936 compared to Q3/25 and a 92% improvement from a deficit of $336,892 when comparing to Q2/26.</span> 
+</p>
+</li><li>
+<p style=''>
+<span style=''>Operating netback, before derivatives, averaged $14.08/boe ($12.06/boe after derivatives) in Q3/26, up 278% from $3.72/boe in Q3/25, driven by higher realized prices and lower net production expenses, which averaged $26.82/boe during the quarter.</span> 
+</p>
+</li><li>
+<p style=''>
+<a href='' target='_blank'></a><span style=''>Total capital expenditures were $47,174 in Q3/26 compared to $6,254 in Q3/25, primarily related to the non-operated Swan Hills property.</span> 
+</p>
+</li>
+</ul>
+ 
+
+<p style=''>
+<span style=''>Selected Quarterly Information </span>
+</p>
+
+
+
+<p style=''>
+<span style=''>The following table summarizes the Company’s selected financial and operating highlights for the three and nine months ended September 30, 2026, and September 30, 2025:</span>
+</p>
+
+
+
+<table style=''><tr style=''><td colspan='1' rowspan='1' style=''> </td>
+<td colspan='3' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>Three months ended </span>
+</p>
+
+
+
+<p style=''>
+<span style=''>September 30</span>
+</p>
+
+</td>
+<td colspan='3' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>Nine months ended </span>
+</p>
+
+
+
+<p style=''>
+<span style=''>September 30</span>
+</p>
+
+</td>
+</tr><tr style=''><td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>($)</span>
+</p>
+
+</td>
+<td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>2026</span>
+</p>
+
+</td>
+<td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>2025</span>
+</p>
+
+</td>
+<td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>% change</span>
+</p>
+
+</td>
+<td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>2026</span>
+</p>
+
+</td>
+<td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>2025</span>
+</p>
+
+</td>
+<td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>% change</span>
+</p>
+
+</td>
+</tr><tr style=''><td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>Total oil, natural gas and processing revenue</span>
+</p>
+
+</td>
+<td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>744,263</span>
+</p>
+
+</td>
+<td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>621,769</span>
+</p>
+
+</td>
+<td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>20</span>
+</p>
+
+</td>
+<td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>1,993,558</span>
+</p>
+
+</td>
+<td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>2,115,197</span>
+</p>
+
+</td>
+<td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>(6)</span>
+</p>
+
+</td>
+</tr><tr style=''><td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>Cash flow from operating activities</span>
+</p>
+
+</td>
+<td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>14,316</span>
+</p>
+
+</td>
+<td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>42,006</span>
+</p>
+
+</td>
+<td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>(66)</span>
+</p>
+
+</td>
+<td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>(5,758)</span>
+</p>
+
+</td>
+<td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>172,607</span>
+</p>
+
+</td>
+<td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>(103)</span>
+</p>
+
+</td>
+</tr><tr style=''><td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>   Per share – basic</span>
+</p>
+
+</td>
+<td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>-</span>
+</p>
+
+</td>
+<td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>-</span>
+</p>
+
+</td>
+<td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>-</span>
+</p>
+
+</td>
+<td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>-</span>
+</p>
+
+</td>
+<td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>-</span>
+</p>
+
+</td>
+<td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>-</span>
+</p>
+
+</td>
+</tr><tr style=''><td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>   Per share – diluted</span>
+</p>
+
+</td>
+<td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>-</span>
+</p>
+
+</td>
+<td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>-</span>
+</p>
+
+</td>
+<td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>-</span>
+</p>
+
+</td>
+<td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>-</span>
+</p>
+
+</td>
+<td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>-</span>
+</p>
+
+</td>
+<td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>-</span>
+</p>
+
+</td>
+</tr><tr style=''><td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>Adjusted funds flow </span><span style=''>(1)</span>
+</p>
+
+</td>
+<td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>(25,377)</span>
+</p>
+
+</td>
+<td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>(133,936)</span>
+</p>
+
+</td>
+<td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>(81)</span>
+</p>
+
+</td>
+<td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>(446,595)</span>
+</p>
+
+</td>
+<td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>(278,395)</span>
+</p>
+
+</td>
+<td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>60</span>
+</p>
+
+</td>
+</tr><tr style=''><td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>   Per share – basic </span><span style=''>(2)</span>
+</p>
+
+</td>
+<td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>-</span>
+</p>
+
+</td>
+<td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>-</span>
+</p>
+
+</td>
+<td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>-</span>
+</p>
+
+</td>
+<td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>(0.01)</span>
+</p>
+
+</td>
+<td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>(0.01)</span>
+</p>
+
+</td>
+<td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>-</span>
+</p>
+
+</td>
+</tr><tr style=''><td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>   Per share – diluted </span><span style=''>(2)</span>
+</p>
+
+</td>
+<td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>-</span>
+</p>
+
+</td>
+<td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>-</span>
+</p>
+
+</td>
+<td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>-</span>
+</p>
+
+</td>
+<td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>(0.01)</span>
+</p>
+
+</td>
+<td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>(0.01)</span>
+</p>
+
+</td>
+<td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>-</span>
+</p>
+
+</td>
+</tr><tr style=''><td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>Net income (loss)</span>
+</p>
+
+</td>
+<td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>(202,608)</span>
+</p>
+
+</td>
+<td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>(377,973)</span>
+</p>
+
+</td>
+<td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>(46)</span>
+</p>
+
+</td>
+<td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>(982,690)</span>
+</p>
+
+</td>
+<td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>(1,041,258)</span>
+</p>
+
+</td>
+<td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>(6)</span>
+</p>
+
+</td>
+</tr><tr style=''><td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>   Per share – basic</span>
+</p>
+
+</td>
+<td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>-</span>
+</p>
+
+</td>
+<td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>(0.01)</span>
+</p>
+
+</td>
+<td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>-</span>
+</p>
+
+</td>
+<td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>(0.02)</span>
+</p>
+
+</td>
+<td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>(0.02)</span>
+</p>
+
+</td>
+<td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>-</span>
+</p>
+
+</td>
+</tr><tr style=''><td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>   Per share – diluted</span>
+</p>
+
+</td>
+<td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>-</span>
+</p>
+
+</td>
+<td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>(0.01)</span>
+</p>
+
+</td>
+<td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>-</span>
+</p>
+
+</td>
+<td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>(0.02)</span>
+</p>
+
+</td>
+<td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>(0.02)</span>
+</p>
+
+</td>
+<td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>-</span>
+</p>
+
+</td>
+</tr><tr style=''><td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>Working capital deficit</span><span style=''>(1)  </span>
+</p>
+
+</td>
+<td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>2,083,665</span>
+</p>
+
+</td>
+<td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>1,188,922</span>
+</p>
+
+</td>
+<td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>75</span>
+</p>
+
+</td>
+<td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>2,083,665</span>
+</p>
+
+</td>
+<td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>1,188,922</span>
+</p>
+
+</td>
+<td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>75</span>
+</p>
+
+</td>
+</tr><tr style=''><td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>Capital expenditures</span>
+</p>
+
+</td>
+<td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>47,174</span>
+</p>
+
+</td>
+<td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>6,254</span>
+</p>
+
+</td>
+<td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>654</span>
+</p>
+
+</td>
+<td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>113,488</span>
+</p>
+
+</td>
+<td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>48,010</span>
+</p>
+
+</td>
+<td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>136</span>
+</p>
+
+</td>
+</tr><tr style=''><td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>Weighted average shares outstanding </span>
+</p>
+
+</td>
+<td colspan='1' rowspan='1' style=''> </td>
+<td colspan='1' rowspan='1' style=''> </td>
+<td colspan='1' rowspan='1' style=''> </td>
+<td colspan='1' rowspan='1' style=''> </td>
+<td colspan='1' rowspan='1' style=''> </td>
+<td colspan='1' rowspan='1' style=''> </td>
+</tr><tr style=''><td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>   Basic</span>
+</p>
+
+</td>
+<td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>44,825,533</span>
+</p>
+
+</td>
+<td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>44,614,100</span>
+</p>
+
+</td>
+<td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>-</span>
+</p>
+
+</td>
+<td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>44,685,352</span>
+</p>
+
+</td>
+<td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>44,614,100</span>
+</p>
+
+</td>
+<td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>-</span>
+</p>
+
+</td>
+</tr><tr style=''><td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>   Diluted</span>
+</p>
+
+</td>
+<td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>44,825,533</span>
+</p>
+
+</td>
+<td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>44,614,100</span>
+</p>
+
+</td>
+<td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>-</span>
+</p>
+
+</td>
+<td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>44,685,352</span>
+</p>
+
+</td>
+<td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>44,614,100</span>
+</p>
+
+</td>
+<td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>-</span>
+</p>
+
+</td>
+</tr><tr style=''><td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>Share Trading </span>
+</p>
+
+</td>
+<td colspan='1' rowspan='1' style=''> </td>
+<td colspan='1' rowspan='1' style=''> </td>
+<td colspan='1' rowspan='1' style=''> </td>
+<td colspan='1' rowspan='1' style=''> </td>
+<td colspan='1' rowspan='1' style=''> </td>
+<td colspan='1' rowspan='1' style=''> </td>
+</tr><tr style=''><td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>High</span>
+</p>
+
+</td>
+<td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>$0.15</span>
+</p>
+
+</td>
+<td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>$0.11</span>
+</p>
+
+</td>
+<td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>36</span>
+</p>
+
+</td>
+<td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>$0.15</span>
+</p>
+
+</td>
+<td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>$0.11</span>
+</p>
+
+</td>
+<td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>36</span>
+</p>
+
+</td>
+</tr><tr style=''><td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>Low </span>
+</p>
+
+</td>
+<td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>$0.10</span>
+</p>
+
+</td>
+<td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>$0.09</span>
+</p>
+
+</td>
+<td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>11</span>
+</p>
+
+</td>
+<td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>$0.06</span>
+</p>
+
+</td>
+<td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>$0.06</span>
+</p>
+
+</td>
+<td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>-</span>
+</p>
+
+</td>
+</tr><tr style=''><td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>Trading volume</span>
+</p>
+
+</td>
+<td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>946,259</span>
+</p>
+
+</td>
+<td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>2,186,085</span>
+</p>
+
+</td>
+<td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>(57)</span>
+</p>
+
+</td>
+<td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>3,872,341</span>
+</p>
+
+</td>
+<td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>4,575,194</span>
+</p>
+
+</td>
+<td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>(15)</span>
+</p>
+
+</td>
+</tr><tr style=''><td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>Average daily production</span>
+</p>
+
+</td>
+<td colspan='1' rowspan='1' style=''> </td>
+<td colspan='1' rowspan='1' style=''> </td>
+<td colspan='1' rowspan='1' style=''> </td>
+<td colspan='1' rowspan='1' style=''> </td>
+<td colspan='1' rowspan='1' style=''> </td>
+<td colspan='1' rowspan='1' style=''> </td>
+</tr><tr style=''><td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>   Oil (bbls/d)</span>
+</p>
+
+</td>
+<td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>72</span>
+</p>
+
+</td>
+<td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>79</span>
+</p>
+
+</td>
+<td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>(9)</span>
+</p>
+
+</td>
+<td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>66</span>
+</p>
+
+</td>
+<td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>83</span>
+</p>
+
+</td>
+<td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>(20)</span>
+</p>
+
+</td>
+</tr><tr style=''><td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>   NGL (bbls/d)</span>
+</p>
+
+</td>
+<td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>3</span>
+</p>
+
+</td>
+<td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>2</span>
+</p>
+
+</td>
+<td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>50</span>
+</p>
+
+</td>
+<td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>2</span>
+</p>
+
+</td>
+<td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>2</span>
+</p>
+
+</td>
+<td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>-</span>
+</p>
+
+</td>
+</tr><tr style=''><td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>   Natural Gas (mcf/d)</span>
+</p>
+
+</td>
+<td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>537</span>
+</p>
+
+</td>
+<td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>570</span>
+</p>
+
+</td>
+<td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>(6)</span>
+</p>
+
+</td>
+<td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>561</span>
+</p>
+
+</td>
+<td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>564</span>
+</p>
+
+</td>
+<td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>(1)</span>
+</p>
+
+</td>
+</tr><tr style=''><td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>   Total (boe/d)</span>
+</p>
+
+</td>
+<td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>164</span>
+</p>
+
+</td>
+<td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>175</span>
+</p>
+
+</td>
+<td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>(6)</span>
+</p>
+
+</td>
+<td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>161</span>
+</p>
+
+</td>
+<td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>179</span>
+</p>
+
+</td>
+<td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>(10)</span>
+</p>
+
+</td>
+</tr><tr style=''><td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>Average realized sale prices, before financial instruments</span>
+</p>
+
+</td>
+<td colspan='1' rowspan='1' style=''> </td>
+<td colspan='1' rowspan='1' style=''> </td>
+<td colspan='1' rowspan='1' style=''> </td>
+<td colspan='1' rowspan='1' style=''> </td>
+<td colspan='1' rowspan='1' style=''> </td>
+<td colspan='1' rowspan='1' style=''> </td>
+</tr><tr style=''><td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>   Oil ($/bbls)</span>
+</p>
+
+</td>
+<td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>99.56</span>
+</p>
+
+</td>
+<td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>76.50</span>
+</p>
+
+</td>
+<td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>30</span>
+</p>
+
+</td>
+<td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>95.35</span>
+</p>
+
+</td>
+<td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>78.63</span>
+</p>
+
+</td>
+<td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>21</span>
+</p>
+
+</td>
+</tr><tr style=''><td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>   Natural gas liquids ($/bbls)</span>
+</p>
+
+</td>
+<td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>19.83</span>
+</p>
+
+</td>
+<td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>22.83</span>
+</p>
+
+</td>
+<td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>(13)</span>
+</p>
+
+</td>
+<td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>27.78</span>
+</p>
+
+</td>
+<td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>27.72</span>
+</p>
+
+</td>
+<td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>-</span>
+</p>
+
+</td>
+</tr><tr style=''><td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>   Natural Gas ($/mcf)</span>
+</p>
+
+</td>
+<td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>1.51</span>
+</p>
+
+</td>
+<td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>0.60</span>
+</p>
+
+</td>
+<td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>152</span>
+</p>
+
+</td>
+<td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>1.64</span>
+</p>
+
+</td>
+<td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>1.43</span>
+</p>
+
+</td>
+<td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>15</span>
+</p>
+
+</td>
+</tr><tr style=''><td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>Operating netback, after derivatives ($/boe)</span>
+</p>
+
+</td>
+<td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>12.06</span>
+</p>
+
+</td>
+<td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>3.72</span>
+</p>
+
+</td>
+<td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>224</span>
+</p>
+
+</td>
+<td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>3.02</span>
+</p>
+
+</td>
+<td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>5.62</span>
+</p>
+
+</td>
+<td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>(46)</span>
+</p>
+
+</td>
+</tr><tr style=''><td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>Adjusted funds flow ($/boe)</span>
+</p>
+
+</td>
+<td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>(1.68)</span>
+</p>
+
+</td>
+<td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>(8.31)</span>
+</p>
+
+</td>
+<td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>(80)</span>
+</p>
+
+</td>
+<td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>(10.15)</span>
+</p>
+
+</td>
+<td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>(5.68)</span>
+</p>
+
+</td>
+<td colspan='1' rowspan='1' style=''>
+
+<p style=''>
+<span style=''>79</span>
+</p>
+
+</td>
+</tr></table>
+
+ 
+<ol>
+<li>
+<p style=''>
+<span style=''>Capital Management Measure; See “Non-IFRS Financial Measures, Non-IFRS Financial Ratios and Capital Management Measures” Section of the MDA.</span> 
+</p>
+</li><li>
+<p style=''>
+<span style=''>Non-IFRS Financial Ratio; See “Non-IFRS Financial Measures, Non-IFRS Financial Ratios and Capital Management Measures” Section of the MDA.</span> 
+</p>
+</li>
+</ol>
+ 
+
+<p style=''>
+<span style=''>Shares for Debt Settlement</span>
+</p>
+
+
+
+<p style=''>
+<span style=''>The Company further announces that it has entered into definitive agreements with certain arm’s-length creditors to settle certain outstanding indebtedness through the issuance of common shares of the Company (the “</span><span style=''>Shares for Debt Transaction</span><span style=''>”). As a result, and pursuant to the Shares for Debt Transaction, the Company will settle an aggregate of $88,070 of outstanding indebtedness through the issuance of 550,442 common shares of the Company at a deemed price of $0.12 per common share, subject to approval by the TSX Venture Exchange (“</span><span style=''>TSXV</span><span style=''>”), with the creditors accepting shares with a deemed value equal to 75% of the amounts owing. The indebtedness being settled represents bona fide accrued compensation owing to arm’s length parties of the Company. The Shares for Debt Transaction will be structured in accordance with the policies of the TSXV. The common shares issued pursuant to the Shares for Debt Transaction will be subject to a statutory hold period of four months and one day from the date of issuance, in accordance with applicable securities laws and the policies of the TSXV. Completion of the Shares for Debt Transaction remains subject to final acceptance of the TSXV and the Company believes that the Shares for Debt Transaction will help strengthen its financial position by reducing outstanding liabilities while preserving cash resources.</span>
+</p>
+
+
+
+
+
+<p style=''>
+<span style=''>Additional Information on Decimus can be found on the website and updated Corporate Presentation</span><br />
+<span style=''>Interested investors and other market participants can learn more about the Decimus opportunity by visiting its new website and reviewing the Company’s corporate presentation, available at </span><a href='http://www.decimusoil.com/' target='_blank'><span style=''><span style=''>www.decimusoil.com</span></span></a>
+</p>
+
+ 
+
+<p style=''>
+<span style=''>For further information, please contact:</span>
+</p>
+
+
+
+<p style=''>
+<span style=''>Cameron MacDonald</span><span style=''><br />
+</span><span style=''>President &amp; CEO</span><br />
+<span style=''>Phone: (403) 585-9875</span>
+</p>
+
+ 
+
+<p style=''>
+<span style=''>ABOUT DECIMUS OIL CORP.</span><span style=''><br />
+</span>
+</p>
+
+
+
+<p style=''>
+<span style=''>Decimus Oil Corp. is engaged in the acquisition, development and production of oil and gas in the Western Canadian Sedimentary Basin. The Company is focused on Mannville development in Southern Alberta where it’s advancing its low-risk acquisition strategy, paired with deploying modern completion techniques to expose its underexploited drilling opportunities to unlock significant resource in place.</span>
+</p>
+
+ 
+
+<p style=''>
+<span style=''>READER ADVISORIES <br />
+</span>
+</p>
+
+
+
+<p style=''>
+<span style=''>Non-GAAP Measures and Ratios</span>
+</p>
+
+ 
+
+<p style=''>
+<span style=''>This press release contains certain financial measures and ratios which do not have standardized meanings prescribed by International Financial Reporting Standards as issued by the International Accounting Standards Board (&quot;IFRS Accounting Standards&quot;), also known as Canadian Generally Accepted Accounting Principles (&quot;GAAP&quot;). As these non-GAAP financial measures and ratios are commonly used in the oil and gas industry, Logan believes that their inclusion is useful to investors. The reader is cautioned that these amounts may not be directly comparable to measures for other companies where similar terminology is used.  </span>
+</p>
+
+ 
+
+<p style=''>
+<span style=''>The non-GAAP measures and ratios used in this press release, represented by the capitalized and defined terms outlined below, are used by Decimus as key measures of financial performance and are not intended to represent operating profits nor should they be viewed as an alternative to cash provided by operating activities, net income or other measures of financial performance calculated in accordance with IFRS.  </span>
+</p>
+
+ 
+
+<p style=''>
+<span style=''>The definitions below should be read in conjunction with the “Non-GAAP and Other Financial Measures” section of the Company’s MD&amp;A dated November 25, 2026, which includes discussion of the purpose and composition of the specified financial measures and detailed reconciliations to the most directly comparable GAAP financial measures. </span>
+</p>
+
+ 
+
+<p style=''>
+<span style=''>Operating Income and Operating Netback </span>
+</p>
+
+ 
+
+<p style=''>
+<span style=''>Operating Income, a non-GAAP financial measure, is a useful supplemental measure that provides an indication of the Company's ability to generate cash from field operations, prior to administrative </span><span style=''>overhead, financing and other business expenses. &quot;</span><span style=''>Operating Income, before hedging</span><span style=''>&quot; is calculated by Logan as oil and gas sales, net of royalties, plus processing and other revenue, less operating and transportation expenses. “</span><span style=''>Operating Income, after hedging</span><span style=''>” is calculated by adjusting Operating Income, before hedging for realized gains or losses on derivative financial instruments. </span>
+</p>
+
+ 
+
+<p style=''>
+<span style=''>The Company refers to Operating Income expressed per unit of production as an &quot;Operating Netback&quot; and reports the Operating Netback before and after hedging, both of which are non-GAAP financial ratios. Logan considers Operating Netback an important measure to evaluate its operational performance as it demonstrates its field level profitability relative to current commodity prices.  </span>
+</p>
+
+ 
+
+<p style=''>
+<span style=''>Adjusted Funds Flow <br />
+</span>
+</p>
+
+
+
+<p style=''>
+<span style=''>Cash provided by operating activities is the most directly comparable measure to Adjusted Funds Flow. &quot;</span><span style=''>Adjusted Funds Flow</span><span style=''>&quot; is reconciled to cash provided by operating activities by excluding changes in noncash working capital, adding back transaction costs on acquisitions (if applicable). Decimus utilizes Adjusted Funds Flow as a key performance measure in the Company's annual financial forecasts and public guidance.  </span>
+</p>
+
+ 
+
+<p style=''>
+<span style=''>The Company refers to Adjusted Funds Flow expressed per unit of production as an &quot;Adjusted Funds Flow Netback&quot;.  </span>
+</p>
+
+ 
+
+<p style=''>
+<span style=''>Adjusted Funds Flow per share (&quot;AFF per share&quot;) <br />
+</span>
+</p>
+
+
+
+<p style=''>
+<span style=''>AFF per share is a non-GAAP financial ratio used by Decimus as a key performance indicator. The basic and/or diluted weighted average common shares outstanding used in the calculation of AFF per share is calculated using the same methodology as net income per share. </span>
+</p>
+
+ 
+
+<p style=''>
+<span style=''>Capital Expenditures before A&amp;D</span><span style=''>  <br />
+<br />
+&quot;Capital Expenditures before A&amp;D&quot; is used by Decimus to measure its capital investment level compared to the Company's annual budgeted capital expenditures for its organic drilling program. It includes capital expenditures on exploration and evaluation assets and property, plant and equipment, before acquisitions and dispositions. The directly comparable GAAP measure to capital expenditures is cash used in investing activities.  </span>
+</p>
+
+ 
+
+<p style=''>
+<span style=''>Net Debt </span>
+</p>
+
+ 
+
+<p style=''>
+<span style=''>Throughout this press release, references to “Net Debt” includes bank debt, net of “Adjusted Working Capital”. Net Debt and Adjusted Working Capital are both non-GAAP financial measures. Adjusted Working Capital is calculated as current assets less current liabilities, excluding derivative financial instrument assets and liabilities and provisions and other liabilities. As at September 30, 2026, Adjusted Working Capital includes cash and cash equivalents, accounts receivable, prepaids and deposits, and accounts payable and accrued liabilities. </span>
+</p>
+
+ 
+
+<p style=''>
+<span style=''>Supplementary Financial Measures </span>
+</p>
+
+ 
+
+<p style=''>
+<span style=''>The supplementary financial measures used in this press release (primarily average sales price per product type and certain per BOE and per share figures) are either a per unit disclosure of a </span><span style=''>corresponding GAAP measure, or a component of a corresponding GAAP measure, presented in the financial statements. Supplementary financial measures that are disclosed on a per unit basis are calculated by dividing the aggregate GAAP measure (or component thereof) by the applicable unit for the period. Supplementary financial measures that are disclosed on a component basis of a corresponding GAAP measure are a granular representation of a financial statement line item and are determined in accordance with GAAP. </span>
+</p>
+
+ 
+
+<p style=''>
+<span style=''>Other Measurements  </span>
+</p>
+
+ 
+
+<p style=''>
+<span style=''>All dollar figures included herein are presented in Canadian dollars, unless otherwise noted. This press release contains various references to the abbreviation &quot;BOE&quot; which means barrels of oil equivalent. Where amounts are expressed on a BOE basis, natural gas volumes have been converted to oil equivalence at six thousand cubic feet (mcf) per barrel (bbl). The term BOE may be misleading, particularly if used in isolation. A BOE conversion ratio of six thousand cubic feet per barrel is based on an energy equivalency conversion method primarily applicable at the burner tip and does not represent a value equivalency at the wellhead and is significantly different than the value ratio based on the current price of crude oil and natural gas. This conversion factor is an industry accepted norm and is not based on either energy content or current prices.  </span>
+</p>
+
+ 
+
+<p style=''>
+<span style=''>References to &quot;oil&quot; or “crude oil” in this press release include light crude oil, medium crude oil, heavy oil and tight oil combined. NI 51-101 includes condensate within the product type of &quot;natural gas liquids&quot;. - 6 - References to &quot;natural gas liquids&quot; or &quot;NGLs&quot; include pentane, butane, propane and ethane. References to &quot;gas&quot; or &quot;natural gas&quot; relates to conventional natural gas. References to &quot;liquids&quot; includes crude oil, condensate and NGLs. The Company has disclosed &quot;condensate&quot; separately from other natural gas liquids in this press release since the price of condensate as compared to other natural gas liquids is currently significantly higher and the Company believes that this presentation provides a more accurate description of its operations and results. </span>
+</p>
+
+ 
+
+<p style=''>
+<span style=''>Share Capital </span>
+</p>
+
+ 
+
+<p style=''>
+<span style=''>Common shares of Decimus trade on the TSX Venture Exchange (“TSXV”) under the symbol &quot;WCSB&quot;. </span>
+</p>
+
+ 
+
+<p style=''>
+<span style=''>As of September 30, 2026, there were 45.2 million common shares outstanding. As of the date hereof, there are 45.2 million common shares outstanding, which does not include 0.6 million common shares to be issued pursuant to the Shares for Debt Transaction, which remains subject to acceptance by the TSXV. There are no preferred shares or special shares outstanding. </span>
+</p>
+
+ 
+
+<p style=''>
+<span style=''>Decimus’s convertible securities outstanding as of the date of this press release include: no common share purchase warrants; and 3.0 million stock options with a weighted average exercise price of $0.16 per share.  </span>
+</p>
+
+ 
+
+<p style=''>
+<span style=''>Forward-Looking and Cautionary Statements  </span>
+</p>
+
+ 
+
+<p style=''>
+<span style=''>Certain statements contained within this press release constitute forward-looking statements within the meaning of applicable Canadian securities legislation. All statements other than statements of historical fact may be forward-looking statements. Forward-looking statements are often, but not always, identified by the use of words such as &quot;outlook&quot;, &quot;anticipate&quot;, &quot;budget&quot;, &quot;plan&quot;, &quot;endeavor&quot;, &quot;continue&quot;, &quot;estimate&quot;, &quot;evaluate&quot;, &quot;expect&quot;, &quot;forecast&quot;, &quot;monitor&quot;, &quot;may&quot;, &quot;will&quot;, &quot;can&quot;, &quot;able&quot;, &quot;potential&quot;, </span><span style=''>&quot;target&quot;, &quot;intend&quot;, &quot;consider&quot;, &quot;focus&quot;, &quot;identify&quot;, &quot;use&quot;, &quot;utilize&quot;, &quot;manage&quot;, &quot;maintain&quot;, &quot;remain&quot;, &quot;result&quot;, &quot;cultivate&quot;, &quot;could&quot;, &quot;should&quot;, &quot;believe&quot; and similar expressions (or grammatical variations or negatives thereof). Decimus believes that the expectations reflected in such forward-looking statements are reasonable as of the date hereof, but no assurance can be given that such expectations will prove to be correct and such forward-looking statements should not be unduly relied upon.</span>
+</p>
+
+ 
+
+<p style=''>
+<span style=''>The forward-looking statements and information are based on certain key expectations and assumptions made by Decimus, including, but not limited to, expectations and assumptions concerning the business plan of Decimus, the timing and success of future drilling, development and completion activities and infrastructure projects, the performance of existing wells, the performance of new wells, the availability and performance of facilities and pipelines, the geological characteristics of Decimus 's properties, the successful integration of the recently acquired assets into Logan's operations, the successful application of drilling, completion and seismic technology, the Company’s ability to secure sufficient amounts of water, prevailing weather conditions, prevailing legislation affecting the oil and gas industry, prevailing commodity prices, price volatility, future commodity prices, price differentials and the actual prices received for the Company’s products, anticipated fluctuations in foreign exchange and interest rates, impact of inflation on costs, royalty regimes and exchange rates, the application of regulatory and licensing requirements, the availability of capital, labour and services, the creditworthiness of industry partners, general economic conditions, the ability to source and complete acquisitions, and the satisfaction of the conditions to the completion of the Decimus Sale Transaction, including the receipt of all required securityholder, court and regulatory approvals, within the anticipated timeframes. </span>
+</p>
+
+ 
+
+<p style=''>
+<span style=''>Although Decimus believes that the expectations and assumptions on which such forward-looking statements and information are based are reasonable, undue reliance should not be placed on the forward-looking statements and information because Decimus can give no assurance that they will prove to be correct. By its nature, such forward-looking information is subject to various risks and uncertainties, which could cause the actual results and expectations to differ materially from the anticipated results or expectations expressed. These risks and uncertainties include, but are not limited to, fluctuations and volatility in commodity prices (including pursuant to determinations by the Organization of Petroleum Exporting Countries and other countries (collectively referred to as OPEC+) regarding production levels), changes in industry regulations and legislation (including, but not limited to: tax laws, royalties, and environmental regulations), the imposition or expansion of tariffs imposed by domestic and foreign governments or the imposition of other restrictive trade measures, retaliatory or countermeasures implemented by such governments, including the introduction of regulatory barriers to trade and the potential material adverse effect on the Canadian, U.S. and global economies, and by extension the Canadian oil and natural gas industry and demand and/or market price for the Company’s products and/or otherwise adversely affects the Company; changes in the political landscape both domestically and abroad (including potential changes to U.S. economic, energy, regulatory and trade policies following the U.S. midterm elections), wars (including ongoing military actions in the Middle East and Russia’s invasion of Ukraine), hostilities, civil insurrections, foreign exchange or interest rates, increased operating and capital costs due to inflationary pressures (actual and anticipated), risks associated with the oil and gas industry in general, stock market and financial system volatility, impacts of pandemics, the retention of key management and employees, risks with respect to unplanned third-party pipeline outages and risks relating to inclement weather and severe weather events and natural disasters, such as fire, drought, flooding and extreme hot or cold temperatures, including in respect of safety, asset integrity and shutting-in production; and risks. Readers are cautioned not to place undue reliance on this forward-looking information, which is given as of the date hereof, and to not use such </span><span style=''>forward-looking information for anything other than its intended purpose. Decimus undertakes no obligation to update publicly or revise any forward-looking information, whether as a result of new information, future events or otherwise, except as required by law.</span>
+</p>
+
+ 
+
+<p style=''>
+<span style=''>Neither TSX Venture Exchange nor its regulation services provider (as that term is defined in the policies of the TSX Venture Exchange) accepts responsibility for the adequacy or accuracy of this news release.  </span>
+</p>
+
+ 
+
+<p style=''>
+<span style=''>Abbreviations</span>
+</p>
+
+ 
+
+<p style=''>
+<span style=''>A&amp;D                        acquisitions and dispositions<br />
+AECO                        Alberta Energy Company &quot;C&quot; Meter Station of the NOVA Pipeline System<br />
+bbl                        barrel<br />
+bbls/d                        barrels per day<br />
+bcf                        one billion cubic feet<br />
+BOE                        barrels of oil equivalent<br />
+BOE/d                        barrels of oil equivalent per day</span>
+</p>
+
+
+
+<p style=''>
+<span style=''>CA$ or CAD                 Canadian dollar </span>
+</p>
+
+
+
+<p style=''>
+<span style=''>GJ                         gigajoule <br />
+Mbbl                         one thousand barrels<br />
+MBOE                        one thousand barrels of oil equivalent                <br />
+mcf                        one thousand cubic feet<br />
+mcf/d                        one thousand cubic feet per day<br />
+mmcf                        one million cubic feet<br />
+mmcf/d                        one million cubic feet per day<br />
+MM                        millions                <br />
+$MM                        millions of dollars<br />
+MPa                        megapascal unit of pressure<br />
+NGL(s)                        natural gas liquids  <br />
+NI 51-101 nm                National Instrument 51-101 – Standards of Disclosure for Oil and Gas Activities          “not meaningful”, generally with reference to a percentage change<br />
+NYMEX                        New York Mercantile Exchange, with reference to the U.S. dollar “Henry Hub” natural gas price index<br />
+TSXV                         TSX Venture Exchange<br />
+US$ or USD                 United States dollar WI Working interest </span>
+</p>
+
+
+
+<p style=''>
+<span style=''>WTI                         West Texas Intermediate, the reference price paid in U.S. dollars at Cushing, Oklahoma for crude oil of standard grade</span>
+</p>
+
+<img src="https://tnw-a.thenewswire.com/api/apps/tnw/t/9125acabcca4a36cbc7dcc51f718bdcb.gif?r=1LymFKlWR" width="1" height="1" alt="" style="display:none;border:0;width:1px;height:1px;" />
+
+<p>Copyright (c) 2026 TheNewswire - All rights reserved.</p>
+		</body.content>
+	</body>
+</nitf>
+</DataContent>
+</ContentItem>
+</NewsComponent>
+</NewsItem>
+</NewsML>

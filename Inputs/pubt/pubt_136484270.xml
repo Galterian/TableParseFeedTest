@@ -1,0 +1,262 @@
+<?xml version="1.0" encoding="utf-8"?>
+<newsMessage xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://iptc.org/std/nar/2006-10-01/ https://www.iptc.org/std/NewsML-G2/2.24/specification/NewsML-G2_2.24-spec-All-Power.xsd" xmlns="http://iptc.org/std/nar/2006-10-01/">
+	<header>
+		<sent>2026-11-27T12:53:16.6Z</sent>
+		<sender qcode="PBLorg:62840">PubT</sender>
+		<transmitId>urn:newsml:publicnow.com:20261127-217</transmitId>
+		<destination qcode="PBLdist:217" />
+	</header>
+	<itemSet>
+		<newsItem standard="NewsML-G2" standardversion="2.24" conformance="power" guid="urn:newsml:publicnow.com:20261127:136484270" xml:lang="en">
+			<catalogRef href="http://www.iptc.org/std/catalog/catalog.IPTC-G2-Standards_3.xml" />
+			<rightsInfo>
+				<copyrightHolder qcode="PBLorg:24992" literal="QinetiQ Group plc" />
+				<copyrightNotice xml:lang="en">(C) Copyright 2026 - QinetiQ Group plc</copyrightNotice>
+			</rightsInfo>
+			<itemMeta>
+				<itemClass qcode="icls:text" />
+				<provider qcode="PBLorg:62840" />
+				<versionCreated>2026-11-27T12:53:16.6Z</versionCreated>
+				<firstCreated>2026-11-27T12:53:16.6Z</firstCreated>
+				<pubStatus qcode="stat:usable" />
+				<fileName>npbl_nml_20261127_01_136484270_217.xml</fileName>
+				<incomingFeedId qcode="PBLfeedId:CFD000042239010" role="feedIdRole:provFeedId" />
+			</itemMeta>
+			<contentMeta>
+				<contentCreated>2026-11-27T00:00:00.0000000Z</contentCreated>
+				<located>
+					<name>United Kingdom</name>
+				</located>
+				<infoSource qcode="PBLorg:24992" role="cRole:source" />
+				<creator qcode="PBLorg:24992" role="cRole:source" />
+				<contributor qcode="PBLorg:62840" role="cRole:enhancer" />
+				<altId type="idType:TPCID">136484270</altId>
+				<language tag="en" />
+				<headline>QinetiQ Group plc - QinetiQ's T6 Ion Thrusters boost BepiColombo's Mercury mission</headline>
+				<creditline>QinetiQ Group plc published this content on November 27, 2026, and is solely responsible for the information contained herein. Distributed via Public Technologies (PUBT), unedited and unaltered, on November 27, 2026 at 12:53 UTC.</creditline>
+				<description role="descRole:caption">QinetiQ Group plc:BepiColombo's eight-year mission to Mercury hit a major milestone this week as it entered the planet's orbit, made possible by QinetiQ's groundbreaking T6 Ion Thrusters, built and tested at the company's headquarters in Farnborough. The mission, jointly led by the European Space Agency (ESA) and Japan Aerospace Exploration Agency (JAXA), is the most complex ever and aimed at understanding the secrets beneath Mercury's icy surface.
+ [...]</description>
+				<subject qcode="subj:04000000" />
+				<subject qcode="subj:04008026" />
+				<subject qcode="subj:04016000" />
+				<subject qcode="subj:04016037" />
+				<subject qcode="subj:13000000" />
+				<subject qcode="PBLptg:GTG000004" />
+				<subject qcode="PBLptg:GTG000005" />
+				<subject qcode="PBLptg:GTG000006" />
+				<subject qcode="PBLptg:GTG000008" />
+				<subject qcode="PBLptg:GTG000017" />
+				<subject qcode="PBLptg:GTG000018" />
+				<subject qcode="PBLptg:GTG000067" />
+				<subject qcode="PBLptg:GTG004" />
+				<subject qcode="PBLptg:GTG004037" />
+				<subject qcode="PBLptg:GTG004150" />
+				<subject qcode="PBLptg:GTG004220" />
+				<subject qcode="PBLptg:NTG000076" />
+				<subject qcode="PBLptg:NTG000100" />
+				<subject qcode="PBLptg:NTG000102" />
+				<subject qcode="PBLptg:NTG000141" />
+				<subject qcode="PBLptg:NTG000343" />
+				<subject qcode="PBLptg:NTG000697" />
+				<subject qcode="PBLptg:NTG001021" />
+				<subject qcode="PBLptg:NTG001318" />
+				<subject qcode="PBLptg:NTG001359" />
+				<subject qcode="PBLptg:NTG001435" />
+				<subject qcode="PBLptg:NTG001981" />
+				<subject qcode="PBLptg:NTG002024" />
+				<subject qcode="PBLptg:NTG002188" />
+				<subject qcode="PBLptg:NTG002489" />
+				<subject qcode="PBLptg:NTG002671" />
+				<subject qcode="PBLptg:NTG005000" />
+				<subject qcode="PBLptg:NTG010110" />
+				<subject qcode="PBLptg:NTG049000" />
+				<subject qcode="PBLptg:NTG101030" />
+				<subject qcode="PBLptg:NTG101040" />
+				<subject qcode="PBLptg:NTG102011" />
+				<subject qcode="PBLptg:NTG102100" />
+				<subject qcode="PBLptg:NTG102102" />
+				<subject qcode="PBLptg:NTG102200" />
+				<subject qcode="PBLptg:NTG102205" />
+				<subject qcode="PBLptg:NTG102301" />
+				<subject qcode="PBLptg:NTG102300" />
+				<subject qcode="PBLptg:NTG060000" />
+				<subject qcode="PBLsch:THE003040190" />
+				<subject qcode="PBLsch:THE003040070" />
+				<subject qcode="PBLsch:THE003020020" />
+				<subject qcode="PBLsch:THE003030" />
+				<subject qcode="PBLsco:GEO004037" />
+				<subject qcode="PBLsgr:AZN001015" />
+				<subject qcode="PBLsgr:AZN001015002" />
+				<subject qcode="PBLsgr:AZN001015007" />
+				<subject qcode="PBLsgr:AZN001015029" />
+				<subject qcode="PBLsgr:AZN001015030" />
+				<subject qcode="PBLsgr:AZN001015031" />
+				<subject qcode="PBLsgr:AZN001015032" />
+				<subject qcode="PBLsgr:AZN001015033" />
+				<subject qcode="PBLsgr:AZN001015040" />
+				<subject qcode="PBLsgr:AZN001015058" />
+				<subject qcode="PBLsgr:AZN001015111" />
+				<subject qcode="PBLsgr:AZN001015181" />
+				<subject qcode="PBLsgr:AZN001003010020" />
+				<subject qcode="PBLsgr:AZN001015190010050" />
+				<subject qcode="PBLsgr:AZN001015190010060" />
+				<subject qcode="PBLsgr:AZN001015190010040" />
+				<subject qcode="PBLsgr:AZN001015550" />
+				<subject qcode="PBLsgr:AZN001015590" />
+				<subject qcode="PBLsgr:AZN001015665" />
+				<subject qcode="PBLsgr:AZN001015091" />
+				<subject qcode="PBLsgr:AZN001015740" />
+				<subject qcode="PBLsgr:AZN001015940" />
+				<subject qcode="PBLsgr:AZN001015950" />
+				<subject qcode="PBLspl:GEO004037" />
+				<subject qcode="PBLspl:GEO000008" />
+				<subject qcode="PBLspl:GEO000004" />
+				<subject qcode="PBLspl:GEO000005" />
+				<subject qcode="PBLspl:GEO000006" />
+				<subject qcode="PBLspl:GEO000017" />
+				<subject qcode="PBLspl:GEO000018" />
+				<subject qcode="PBLspl:GEO000067" />
+				<subject qcode="PBLspl:GEO004220" />
+				<subject qcode="PBLspl:GEO004150" />
+				<subject qcode="PBLspl:GEO004215" />
+				<subject qcode="PBLspl:GEO004240" />
+			</contentMeta>
+			<assert qcode="PBLorg:62840" uri="http://www.publicnow.com/">
+				<name>Public Technologies (PUBT)</name>
+				<type qcode="cptType:8" />
+			</assert>
+			<assert qcode="PBLorg:24992" uri="http://www.qinetiq.com">
+				<name>QinetiQ Group plc</name>
+				<organisationDetails>
+					<hasInstrument symbol="QQ." symbolsrc="symSrc:PBL" market="mic:XLON" marketlabel="London Stock Exchange (LSE)" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="1" />
+					<hasInstrument symbol="QY6" symbolsrc="symSrc:PBL" market="mic:XFRA" marketlabel="Frankfurt Stock Exchange" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="QY6" symbolsrc="symSrc:PBL" market="mic:XDUS" marketlabel="Dusseldorf Stock Exchange" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="QY6" symbolsrc="symSrc:PBL" market="mic:XMUN" marketlabel="Munich Stock Exchange" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="QY6" symbolsrc="symSrc:PBL" market="mic:XSTU" marketlabel="Stuttgart Stock Exchange" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="QQN" symbolsrc="symSrc:PBL" market="mic:XMEX" marketlabel="Bolsa Mexicana de Valores (BMV)" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="QNTQF" symbolsrc="symSrc:PBL" market="mic:OTCM" marketlabel="OTC Markets" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="QNTQY" symbolsrc="symSrc:PBL" market="mic:OTCM" marketlabel="OTC Markets" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="QQl" symbolsrc="symSrc:PBL" market="mic:TRQX" marketlabel="Turquoise" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="GB00B0WMWD03" symbolsrc="symSrc:PBL" market="ISIN" marketlabel="ISIN" marketlabelsrc="mktLblSrc:PBL" type="symType:ISIN" rank="0" />
+					<hasInstrument symbol="QY6" symbolsrc="symSrc:PBL" market="mic:XBRN" marketlabel="BX Swiss" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="QY6" symbolsrc="symSrc:PBL" market="mic:XGAT" marketlabel="Tradegate BSX" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="QY6" symbolsrc="symSrc:PBL" market="mic:XHAM" marketlabel="Hamburg Stock Exchange" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="QY6" symbolsrc="symSrc:PBL" market="mic:XHAN" marketlabel="Hannover Stock Exchange" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="QQl" symbolsrc="symSrc:PBL" market="mic:BATE" marketlabel="Cboe BXE Europe" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="QQl" symbolsrc="symSrc:PBL" market="mic:CHIX" marketlabel="Cboe CXE Europe" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="QQl" symbolsrc="symSrc:PBL" market="mic:BOTC" marketlabel="Cboe Off Exchange" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="QQl" symbolsrc="symSrc:PBL" market="mic:XEQT" marketlabel="Equiduct" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="QQl" symbolsrc="symSrc:PBL" market="mic:AQXE" marketlabel="Aquis Exchange" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="QQl" symbolsrc="symSrc:PBL" market="mic:SGMX" marketlabel="SIGMA X MTF" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="QQN" symbolsrc="symSrc:PBL" market="mic:BIVA" marketlabel="Bolsa Institucional de Valores (BIVA)" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="213800S8OBDOZMCMUW34" symbolsrc="symSrc:PBL" market="LEI" marketlabel="Legal Entity Identifier (LEI)" marketlabelsrc="mktLblSrc:PBL" type="symType:Custom" rank="0" />
+				</organisationDetails>
+				<type qcode="cptType:8" />
+				<sameAs qcode="P:4295897710" uri="https://permid.org/1-4295897710" />
+			</assert>
+			<contentSet>
+				<inlineXML contenttype="application/xhtml+html">
+					<html xmlns="http://www.w3.org/1999/xhtml">
+  <head>
+    <meta name="generator" content="HTML Tidy, see www.w3.org" />
+    <meta charset="utf-8" />
+    <title>
+      QinetiQ's T6 Ion Thrusters boost BepiColombo's Mercury mission
+    </title>
+  </head>
+  <body>
+    <div dir="auto">
+      <p dir="auto">
+        BepiColombo's eight-year mission to Mercury hit a major milestone this week as it entered the planet's orbit, made possible by QinetiQ's groundbreaking T6 Ion Thrusters, built and tested at the company's headquarters in Farnborough.
+      </p>
+      <div>
+        <p dir="auto">
+          The mission, jointly led by the European Space Agency (ESA) and Japan Aerospace Exploration Agency (JAXA), is the most complex ever and aimed at understanding the secrets beneath Mercury's icy surface.
+        </p>
+        <p dir="auto">
+          The mission reached a crucial phase this week as the Mercury Planetary Orbiter (MPO) entered Mercury's orbit having travelled 9.9 billion kilometres through the inner Solar System with nine planetary flybys.
+        </p>
+        <p dir="auto">
+          On that mammoth journey the T6 thrusters provided an enduring power output before a planned switch off in June. They finally parted ways in September when the Mercury Transfer Module they were attached to, separated, leaving the MPO to complete its final descent, expected in Spring 2027.
+        </p>
+        <p dir="auto">
+          Andrew Stapleton was the test facility manager at QinetiQ for the BepiColombo Propulsion system, including the T6 thrusters, from 2013-2018 at Cody Technology Park.
+        </p>
+        <p dir="auto">
+          He said: <em>"It was a complex challenge to test the T6 thrusters at Farnborough, recreating the conditions of space in a vacuum chamber, but hugely rewarding to know they have contributed to what's happened so far.</em>
+        </p>
+        <p dir="auto">
+          <em>"While the technology has been under development since the 1970s, what the thrusters have achieved for BepiColombo is remarkable and a huge success."</em>
+        </p>
+        <p dir="auto">
+          The team had to replicate space conditions for the thruster testing, using 10m x 3.8m vacuum chamber at Cody Technology Park where the T6 thrusters were run for more than 6,000 hours to assess how they would cope with the long journey.
+        </p>
+        <p dir="auto">
+          <em>"For the endurance testing the thruster was running continuously for weeks on end, only stopping when we had to reset the chamber to remove the Xenon and assess the state of the carbon target used to absorb the energy of the beam." he said.</em>
+        </p>
+        <p dir="auto">
+          QinetiQ began development of the T6 in the early 2000s following funding from the ESA. A contract to deliver the BepiColombo Propulsion System followed in 2009.
+        </p>
+        <p dir="auto">
+          QinetiQ was contracted to deliver the propulsion system for the mission which encompassed:
+        </p>
+        <ul>
+          <li>
+            4 T6 thrusters, each capable of delivering up to 145mN of thrust
+          </li>
+          <li>
+            2 Power Supply Units (developed by Airbus, Spain)
+          </li>
+          <li>
+            4 Flow Control Units (developed by Moog-Bradford Engineering, Netherlands)
+          </li>
+          <li>
+            Pipework and harnesses
+          </li>
+        </ul>
+        <p dir="auto">
+          It is the second QinetiQ Ion Thruster to enter space, following the success of the T5 used on GOCE which was the ESA's mission to map Earth's gravity. After launching in 2009 it spent four years in orbit, with the T5 running for more than 36,000 hours.
+        </p>
+        <p dir="auto">
+          <strong>How do the T6 thrusters work? The European Space Agency explains</strong>:
+        </p>
+        <p dir="auto">
+          T6 solar electric propulsion thrusters use electricity generated by the spacecraft's solar arrays to ionise xenon gas.
+        </p>
+        <p dir="auto">
+          Unlike traditional chemical propulsion, this system uses solar energy to turn xenon gas into an electrically charged stream (plasma), which is then accelerated and fired out at very high speeds. Requiring far less propellant and able to adjust its thrust based on the available solar power, SEP is one of the most efficient and flexible propulsion systems flown to date, allowing BepiColombo to complete one of the most complex interplanetary journeys ever attempted.
+        </p>
+      </div>
+    </div>
+    <div id="public_attachments">
+      <p>
+        <strong>Attachments</strong>
+      </p>
+      <ul>
+        <li>
+          <a target="_blank" href="https://www.qinetiq.com/en/news/bepicolombo-t6-thrusters" alt="https://www.qinetiq.com/en/news/bepicolombo-t6-thrusters">Original document</a>
+        </li>
+        <li>
+          <a target="_blank" href="https://www.publicnow.com/view/F37764B43976977398E2CF03CA70C27A4A3E7C52" alt="https://www.publicnow.com/view/F37764B43976977398E2CF03CA70C27A4A3E7C52">Permalink</a>
+        </li>
+      </ul>
+    </div>
+    <div id="public_disclaimer">
+      <p>
+        <strong>Disclaimer</strong>
+      </p>
+      <p id="disclaimer_value">
+        QinetiQ Group plc published this content on <strong>November 27, 2026</strong>, and is solely responsible for the information contained herein. Distributed via <a href="https://www.publicnow.com" target="_blank">Public Technologies (PUBT)</a>, unedited and unaltered, on <strong>November 27, 2026</strong> at <strong>12:53 UTC</strong>.
+      </p>
+    </div>
+  </body>
+</html>
+				</inlineXML>
+				<remoteContent href="https://www.qinetiq.com/en/news/bepicolombo-t6-thrusters" contenttype="text/html">
+					<altLoc type="locType:http" role="locRole:permalink">https://www.publicnow.com/view/F37764B43976977398E2CF03CA70C27A4A3E7C52</altLoc>
+					<remoteContentExtProperty qcode="PBLorg:24992" rel="extCptRel:wasProvidedBy" />
+				</remoteContent>
+			</contentSet>
+		</newsItem>
+	</itemSet>
+</newsMessage>

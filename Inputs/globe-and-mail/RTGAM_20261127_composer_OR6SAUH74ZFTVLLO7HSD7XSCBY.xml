@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<!DOCTYPE nitf SYSTEM "nitf-3-0.dtd">
+<nitf>
+    <head>
+        <title type ="main">
+            <![CDATA[ Barlow&#8217;s Research Roundup: CIBC analyst cautious on bank stocks, only one ranked &#8216;outperformer&#8217; ]]>
+        </title>
+
+        <meta name ="subject"   content = ""/>
+        <meta name ="search_id" content = "20261127_composer_OR6SAUH74ZFTVLLO7HSD7XSCBY" />
+        <meta name ="url"       content = "https://www.theglobeandmail.com/investing/markets/inside-the-market/article-barlows-research-roundup-cibc-analyst-cautious-on-bank-stocks-only-one/" />
+
+        <docdata>
+            <doc-id        regsrc    = "Breaking News from globeandmail.com"
+                           id-string = "RTGAM.20261127.composer_OR6SAUH74ZFTVLLO7HSD7XSCBY" />
+
+            <date.release  norm      = "20261127T074917-0500" />
+
+            <doc.copyright year      = "2026"
+                           holder    = "All material Copyright (c) The Globe and Mail Inc. and its licensors. All rights reserved. "/>
+
+            <correction    regsrc    = "Breaking News from globeandmail.com"
+                           id-string = "RTGAM.20261127.composer_OR6SAUH74ZFTVLLO7HSD7XSCBY"
+                           info      = "CREATE" />
+
+            <key-list>
+                <keyword key = "barlow-research-roundup" />
+            </key-list>
+
+            <identified-content>
+                <location> <![CDATA[  ]]> </location>
+                <org> <![CDATA[  ]]> </org>
+            </identified-content>
+        </docdata>
+
+        <pubdata  type              = "web"
+                  name              = "Breaking News from globeandmail.com"
+                  date.publication  = "20261127T074917-0500"
+                  position.section  = "Business"
+                  item-length       = "698"
+                  unit-of-measure   = "word" />
+
+        <revision-history  id       = "revision-history-creation-id"
+                           name     = "Breaking News from globeandmail.com"
+                           comment  = "creation"
+                           norm     = "20261127T074917-0500" />
+
+    </head>
+
+    <body>
+        <body.head>
+            <hedline>
+                <hl1> <![CDATA[ Barlow&#8217;s Research Roundup: CIBC analyst cautious on bank stocks, only one ranked &#8216;outperformer&#8217; ]]> </hl1>
+
+                <hl2><![CDATA[ Daily roundup of research and analysis from The Globe and Mail&#8217;s market strategist Scott Barlow  ]]> </hl2>
+            </hedline>
+
+            <byline> <![CDATA[ Scott Barlow ]]> </byline>
+            <dateline> <![CDATA[  ]]> </dateline>
+        </body.head>
+
+        <body.content>
+            <block>
+                <abstract>
+                    <p>
+                        <![CDATA[ Daily roundup of research and analysis from The Globe and Mail&#8217;s market strategist Scott Barlow ]]>
+                    </p>
+                </abstract>
+                <p>
+                    <![CDATA[  <p><i>Daily roundup of research and analysis from The Globe and Mail&#8217;s market strategist Scott Barlow</i></p><h6>Cautious on banks</h6><p>CIBC analyst Paul Holden is cautious on bank stocks and has an &#8220;outperformer&#8221; rating on only one of the majors,</p><p>&#8220;We expect solid FQ4 EPS growth with group average growth of 12 per cent year-over-year. However, we have reduced our FQ4 and F2027 EPS estimates, which is a change in trend vs. generally increasing estimates for the last 2 years. The outlook for capital markets and PCLs [provisions for credit losses] should be among the most important takeaways from the quarter. We remain cautious on the banks given still-elevated valuation multiples and now a potential re-set of expectations lower. NA remains our only Outperformer among the large-cap banks. EPS estimates revised lower. We have lowered our FQ4 EPS estimates by 2 per cent on average due mostly to lower capital markets assumptions and slightly lower NIM [net interest market] . We have also reduced our F2027E and F2028E EPS by 2 per cent on average, which is due to higher impaired PCL assumptions. On our 2027 EPS estimates, we are lower than consensus for each of BMO, BNS, RY and roughly in line with NA and TD. We also lower our price targets across the group in consideration of the reduction in our EPS estimates. Key industry themes into the quarter. The banks&#8217; results and outlooks for capital markets are likely to be the biggest swing factor&#8221;. </p><h6>Earnings revisions</h6><p>BofA Securities quant strategist Nigel Tupper finds earnings weakness in the emerging markets,</p><p>&#8220;In November, the Global Earnings Revision Ratio fell from 1.01 to 0.86, but the weakness was driven largely by two countries. The Ratio remained stable in Developed Markets (1.14) but fell sharply in Emerging Markets (0.88 to 0.62) and Asia Pac ex-Japan (0.88 to 0.59) as the Ratios in China (0.46) and Korea (0.45) weakening sharply. In contrast, the Ratio improved in the US (1.01 to 1.18) and Europe (0.99 to 1.09), while Japan moderated from 1.94 to 1.44 but remained high. Despite recent weakness in AI-related stocks, the Ratio for global Semiconductors remains strong (1.20) as upgrades continue to outnumber downgrades. Energy and Tech remain bright spots By global sector, the Ratio jumped for Energy (1.47 to 2.40), a seven-month high, while Tech Hardware (1.74) and Software (1.23) also improved. In contrast, the Ratio fell below 1.00 for Banks (1.56 to 0.99). The Ratio is lowest for Consumer Discretionary (0.55), Consumer Staples (0.58), and Materials (0.62). By global style, Momentum reached a 63-month high (2.21 to 2.51), while Growth (1.79) remains relatively strong&#8221;</p><p>The revision ratio measures the number of stocks increasing earnings expectations divided by the number dropping growth estimates. </p><h6>Job market improves</h6><p>BMO chief economist Doug Porter identifies the hottest job markets in Canada,</p><p>&#8220;After falling almost continuously for more than four years, Canada&#8217;s job vacancy rate ticked up in September to 2.9 per cent. That&#8217;s still about half the peak rate, reached in the ultra-tight job market at the tail end of COVID (in late 2021 and early 2022). The small bump up in the rate is a hint that the market is beginning to improve for job seekers, after a tough patch, and is a tad surprising in light of three months of reported job losses in the Labour Force Survey. So which industries are starting to find more vacant jobs? Probably not the ones you would suspect. In the past year, some of the bigger rises in vacancy rates have been in professional &amp; technical jobs, in retail trade, and in manufacturing (!!). Meantime, the sectors that are often widely cited as having ongoing labour shortages&#8212; health care, construction&#8212;have actually reported declining vacancies over the past year (albeit both still have rates a bit above average). But the sector with both the highest vacancy rate and the biggest increase in the past year has been hotels &amp; restaurants (up 0.6 ppts in a year to a 4.7-per-cent vacancy rate). At the other end of the spectrum, education has been stable at 1.1 per cent&#8221;. </p><h6>Bluesky post of the day</h6><h6>Diversion</h6><p>&#8220;The Pop Culture We&#8217;re Thankful for Getting Us Through 2026&#8243; - <a href="https://gizmodo.com/the-pop-culture-were-thankful-for-getting-us-through-2026-2000844682" target="_self" rel="" title="https://gizmodo.com/the-pop-culture-were-thankful-for-getting-us-through-2026-2000844682">Gizmodo </a></p><p>Follow this link to view this story on globeandmail.com: <a href="https://www.theglobeandmail.com/investing/markets/inside-the-market/article-barlows-research-roundup-cibc-analyst-cautious-on-bank-stocks-only-one/">Barlow&#8217;s Research Roundup: CIBC analyst cautious on bank stocks, only one ranked &#8216;outperformer&#8217;</a></p>  ]]>
+                </p>
+                <datasource>
+                    The Globe and Mail
+                </datasource>
+            </block>
+        </body.content>
+
+        <body.end>
+            <tagline> <![CDATA[  ]]> </tagline>
+        </body.end>
+    </body>
+</nitf>

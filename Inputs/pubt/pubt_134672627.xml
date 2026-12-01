@@ -1,0 +1,226 @@
+<?xml version="1.0" encoding="utf-8"?>
+<newsMessage xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://iptc.org/std/nar/2006-10-01/ https://www.iptc.org/std/NewsML-G2/2.24/specification/NewsML-G2_2.24-spec-All-Power.xsd" xmlns="http://iptc.org/std/nar/2006-10-01/">
+	<header>
+		<sent>2026-09-24T00:03:26.77Z</sent>
+		<sender qcode="PBLorg:62840">PubT</sender>
+		<transmitId>urn:newsml:publicnow.com:20260924-217</transmitId>
+		<destination qcode="PBLdist:217" />
+	</header>
+	<itemSet>
+		<newsItem standard="NewsML-G2" standardversion="2.24" conformance="power" guid="urn:newsml:publicnow.com:20260924:134672627" xml:lang="en">
+			<catalogRef href="http://www.iptc.org/std/catalog/catalog.IPTC-G2-Standards_3.xml" />
+			<rightsInfo>
+				<copyrightHolder qcode="PBLorg:174153" literal="Metro AG" />
+				<copyrightNotice xml:lang="en">(C) Copyright 2026 - Metro AG</copyrightNotice>
+			</rightsInfo>
+			<itemMeta>
+				<itemClass qcode="icls:text" />
+				<provider qcode="PBLorg:62840" />
+				<versionCreated>2026-09-24T00:03:26.77Z</versionCreated>
+				<firstCreated>2026-09-24T00:03:26.77Z</firstCreated>
+				<pubStatus qcode="stat:usable" />
+				<fileName>npbl_nml_20260924_01_134672627_217.xml</fileName>
+				<incomingFeedId qcode="PBLfeedId:CFD000042239012" role="feedIdRole:provFeedId" />
+			</itemMeta>
+			<contentMeta>
+				<contentCreated>2026-09-23T00:00:00.0000000Z</contentCreated>
+				<located>
+					<name>Germany</name>
+				</located>
+				<infoSource qcode="PBLorg:174153" role="cRole:source" />
+				<creator qcode="PBLorg:174153" role="cRole:source" />
+				<contributor qcode="PBLorg:62840" role="cRole:enhancer" />
+				<altId type="idType:TPCID">134672627</altId>
+				<language tag="de" />
+				<headline>Metro AG - Statements zum Vorstandwechsel bei METRO AG</headline>
+				<creditline>Metro AG published this content on September 23, 2026, and is solely responsible for the information contained herein. Distributed via Public Technologies (PUBT), unedited and unaltered, on September 24, 2026 at 00:03 UTC.</creditline>
+				<description role="descRole:caption">Metro AG:Eric Riegger zum CEO der METRO AG ernannt - Steffen Greubel gibt Vorsitz des Vorstands auf eigenen Wunsch ab 23. September 2026 Der Aufsichtsrat der METRO AG hat Eric Riegger zum 1. Oktober 2026 zum neuen CEO der METRO AG ernannt. Er wird die Nachfolge von Dr. Steffen Greubel antreten, der um die Aufhebung seines Vertrags gebeten hat.
+ [...]</description>
+				<subject qcode="subj:04000000" />
+				<subject qcode="subj:04008026" />
+				<subject qcode="subj:04016000" />
+				<subject qcode="subj:04018000" />
+				<subject qcode="PBLptg:GTG000004" />
+				<subject qcode="PBLptg:GTG000005" />
+				<subject qcode="PBLptg:GTG000006" />
+				<subject qcode="PBLptg:GTG000008" />
+				<subject qcode="PBLptg:GTG000017" />
+				<subject qcode="PBLptg:GTG000018" />
+				<subject qcode="PBLptg:GTG000067" />
+				<subject qcode="PBLptg:GTG004" />
+				<subject qcode="PBLptg:GTG004016" />
+				<subject qcode="PBLptg:GTG004120" />
+				<subject qcode="PBLptg:GTG004150" />
+				<subject qcode="PBLptg:GTG004160" />
+				<subject qcode="PBLptg:GTG004220" />
+				<subject qcode="PBLptg:NTG000051" />
+				<subject qcode="PBLptg:NTG000100" />
+				<subject qcode="PBLptg:NTG000102" />
+				<subject qcode="PBLptg:NTG000365" />
+				<subject qcode="PBLptg:NTG000697" />
+				<subject qcode="PBLptg:NTG001014" />
+				<subject qcode="PBLptg:NTG001020" />
+				<subject qcode="PBLptg:NTG001021" />
+				<subject qcode="PBLptg:NTG001087" />
+				<subject qcode="PBLptg:NTG001307" />
+				<subject qcode="PBLptg:NTG001318" />
+				<subject qcode="PBLptg:NTG001359" />
+				<subject qcode="PBLptg:NTG001435" />
+				<subject qcode="PBLptg:NTG001477" />
+				<subject qcode="PBLptg:NTG002024" />
+				<subject qcode="PBLptg:NTG002188" />
+				<subject qcode="PBLptg:NTG002671" />
+				<subject qcode="PBLptg:NTG005000" />
+				<subject qcode="PBLptg:NTG010110" />
+				<subject qcode="PBLptg:NTG049000" />
+				<subject qcode="PBLptg:NTG101010" />
+				<subject qcode="PBLptg:NTG102004 " />
+				<subject qcode="PBLptg:NTG102007 " />
+				<subject qcode="PBLptg:NTG102008 " />
+				<subject qcode="PBLptg:NTG102010" />
+				<subject qcode="PBLptg:NTG102100" />
+				<subject qcode="PBLptg:NTG102102" />
+				<subject qcode="PBLptg:NTG102200" />
+				<subject qcode="PBLptg:NTG102205" />
+				<subject qcode="PBLptg:NTG102301" />
+				<subject qcode="PBLptg:NTG102300" />
+				<subject qcode="PBLptg:NTG060000" />
+				<subject qcode="PBLsch:THE003040160" />
+				<subject qcode="PBLsch:THE003020020" />
+				<subject qcode="PBLsch:THE003030" />
+				<subject qcode="PBLsco:GEO004016" />
+				<subject qcode="PBLsgr:AZN001015" />
+				<subject qcode="PBLsgr:AZN001015028" />
+				<subject qcode="PBLsgr:AZN001015031" />
+				<subject qcode="PBLsgr:AZN001015058" />
+				<subject qcode="PBLsgr:AZN001013150020" />
+				<subject qcode="PBLsgr:AZN001015190010040" />
+				<subject qcode="PBLsgr:AZN001015950" />
+				<subject qcode="PBLspl:GEO004016" />
+				<subject qcode="PBLspl:GEO000008" />
+				<subject qcode="PBLspl:GEO000004" />
+				<subject qcode="PBLspl:GEO000005" />
+				<subject qcode="PBLspl:GEO000006" />
+				<subject qcode="PBLspl:GEO000017" />
+				<subject qcode="PBLspl:GEO000018" />
+				<subject qcode="PBLspl:GEO000067" />
+				<subject qcode="PBLspl:GEO004220" />
+				<subject qcode="PBLspl:GEO004160" />
+				<subject qcode="PBLspl:GEO004150" />
+				<subject qcode="PBLspl:GEO004135" />
+				<subject qcode="PBLspl:GEO004240" />
+			</contentMeta>
+			<assert qcode="PBLorg:62840" uri="http://www.publicnow.com/">
+				<name>Public Technologies (PUBT)</name>
+				<type qcode="cptType:8" />
+			</assert>
+			<assert qcode="PBLorg:174153" uri="http://www.metroag.de">
+				<name>Metro AG</name>
+				<organisationDetails>
+					<hasInstrument symbol="MEO" symbolsrc="symSrc:PBL" market="mic:XWBO" marketlabel="Vienna Stock Exchange (ATX)" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="MTTWF" symbolsrc="symSrc:PBL" market="mic:OTCM" marketlabel="OTC Markets" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="DE000BFB0019" symbolsrc="symSrc:PBL" market="ISIN" marketlabel="ISIN" marketlabelsrc="mktLblSrc:PBL" type="symType:ISIN" rank="0" />
+					<hasInstrument symbol="DE000A41YD16" symbolsrc="symSrc:PBL" market="ISIN" marketlabel="ISIN" marketlabelsrc="mktLblSrc:PBL" type="symType:ISIN" rank="0" />
+					<hasInstrument symbol="B4B1" symbolsrc="symSrc:PBL" market="mic:XHAM" marketlabel="Hamburg Stock Exchange" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="B4B0" symbolsrc="symSrc:PBL" market="mic:XHAM" marketlabel="Hamburg Stock Exchange" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="1" />
+					<hasInstrument symbol="B4Bd" symbolsrc="symSrc:PBL" market="mic:BOTC" marketlabel="Cboe Off Exchange" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="B4Bz" symbolsrc="symSrc:PBL" market="mic:BOTC" marketlabel="Cboe Off Exchange" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="MEOv" symbolsrc="symSrc:PBL" market="mic:BOTC" marketlabel="Cboe Off Exchange" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="B4B3d" symbolsrc="symSrc:PBL" market="mic:BOTC" marketlabel="Cboe Off Exchange" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="5299006EQ03K3SSUYS12" symbolsrc="symSrc:PBL" market="LEI" marketlabel="Legal Entity Identifier (LEI)" marketlabelsrc="mktLblSrc:PBL" type="symType:Custom" rank="0" />
+				</organisationDetails>
+				<type qcode="cptType:8" />
+				<sameAs qcode="P:5056412391" uri="https://permid.org/1-5056412391" />
+			</assert>
+			<contentSet>
+				<inlineXML contenttype="application/xhtml+html">
+					<html xmlns="http://www.w3.org/1999/xhtml">
+  <head>
+    <meta name="generator" content="HTML Tidy, see www.w3.org" />
+    <meta charset="utf-8" />
+    <title>
+      Statements zum Vorstandwechsel bei METRO AG
+    </title>
+  </head>
+  <body>
+    <div dir="auto">
+      <div>
+        <div>
+          <h4>
+            Eric Riegger zum CEO der METRO AG ernannt - Steffen Greubel gibt Vorsitz des Vorstands auf eigenen Wunsch ab
+          </h4>
+          <span>23. September 2026</span>
+        </div>
+        <div>
+          <p dir="auto">
+            Der Aufsichtsrat der METRO AG hat Eric Riegger zum 1. Oktober 2026 zum neuen CEO der METRO AG ernannt. Er wird die Nachfolge von Dr. Steffen Greubel antreten, der um die Aufhebung seines Vertrags gebeten hat.
+          </p>
+        </div>
+      </div>
+      <div>
+        <div>
+          <div>
+            <p dir="auto">
+              links: Eric Riegger, rechts: Steffen Greubel
+            </p>
+          </div>
+          <div>
+            <p dir="auto">
+              Der Aufsichtsrat der METRO AG hat Eric Riegger mit Wirkung zum <span>1. Oktober 2026</span> zum neuen Vorstandsvorsitzenden (CEO) der METRO AG ernannt. Eric Riegger ist derzeit Finanzvorstand (CFO) des Unternehmens. Er wird die Nachfolge von Dr. Steffen Greubel antreten, der den Aufsichtsrat um die Aufhebung seines Vertrags zum Ende des laufenden Geschäftsjahrs gebeten hat. Eric Riegger wird die Rolle des CEO zusätzlich zu seinen derzeitigen Aufgaben übernehmen. Mit dieser Ernennung wird Kontinuität gesichert und die Weichen für die konsequente Weiterentwicklung der sCore Wachstumsstrategie gestellt.
+            </p>
+            <p dir="auto">
+              "Der Aufsichtsrat überträgt Eric Riegger die Aufgabe des Vorstands-vorsitzenden der METRO AG mit vollem Vertrauen. Eric Riegger ist nicht nur ein bewährter Finanzexperte, sondern verfügt auch über langjährige operative Handelserfahrung. Gemeinsam mit seinen Vorstandskollegen und unter der Führung unseres ausscheidenden Vorstandsvorsitzenden Dr. Steffen Greubel hat Eric Riegger maßgeblich dazu beigetragen, METRO auf einen nachhaltigen Wachstumskurs zurückzubringen. Gleichzeitig hat er seine besondere Expertise in den Bereichen Kosteneffizienz und Profitabilität unter Beweis gestellt. Im Namen des Aufsichtsrats danke ich Eric Riegger, dass er diese Verantwortung übernimmt und wünsche ihm dabei viel Erfolg", erklärt Roman Šilha, Vorsitzender des Aufsichtsrats der METRO AG.
+            </p>
+          </div>
+        </div>
+        <div>
+          <p dir="auto">
+            Roman Šilha ergänzt: "Steffen Greubel hat METRO neu aufgestellt. Er hat dem Unternehmen eine Kultur gegeben, in der Kundennähe, Vertriebsdynamik, Tempo und unternehmerisches Denken wieder selbstverständlich sind. Der Aufsichtsrat bedauert seine Entscheidung außerordentlich und dankt ihm für eine herausragende Leistung und eine stets vertrauensvolle Zusammenarbeit."
+          </p>
+          <p dir="auto">
+            Eric Riegger: "Mit sCore hat METRO eine starke strategische Basis aufgebaut. Nun geht es darum, die nächste Entwicklungsphase von METRO zu gestalten. Ich danke dem Aufsichtsrat der METRO AG für sein Vertrauen und freue mich sehr darauf, gemeinsam mit meinen Vorstandskollegen und unseren Teams die sCore Strategie weiterzuentwickeln, Wachstumspotenziale zu erschließen und uns dabei konsequent auf die Bedürfnisse unserer Kunden sowie die Chancen in unseren Märkten auszurichten. Gleichzeitig werden wir unsere finanzielle Stärke weiter ausbauen, unsere Prozesse noch effizienter gestalten und so die Ertragskraft von METRO nachhaltig stärken."
+          </p>
+          <p dir="auto">
+            Steffen Greubel erklärt: "METRO zu führen war ein Privileg. Gemeinsam mit einem herausragenden Team haben wir METRO zu einem wachsenden Großhändler gemacht, der seinen Kunden näher ist als je zuvor. Nach fünf Jahren erfolgreicher Transformation beginnt für METRO nun eine neue Phase. Über die künftige Ausrichtung gibt es unterschiedliche Vorstellungen. Ich bin überzeugt, dass dieser nächste Abschnitt von einer Führung gestaltet werden sollte, die ihn von Beginn an verantwortet - deshalb habe ich den Aufsichtsrat um die Aufhebung meines Vertrags gebeten. Meinen Kolleginnen und Kollegen und unseren Kundinnen und Kunden in der Gastronomie danke ich für das Vertrauen und die partnerschaftliche Zusammenarbeit. Ich wünsche METRO, meinem Nachfolger Eric Riegger und allen, die dazugehören, von Herzen alles Gute."
+          </p>
+          <p dir="auto">
+            Eric Riegger ist seit Februar 2024 Mitglied des Vorstands der METRO AG. Seine Bestellung läuft bis zum 31. Dezember 2030.
+          </p>
+          <p dir="auto">
+            Eric Riegger wird in den kommenden Wochen gemeinsam mit seinen Vorstandskollegen Christiane Giesen, Chief Operating Officer und Arbeitsdirektorin, und Guillaume Deruyter, Chief Customer and Merchandise Officer, einen Prozess zur Weiterentwicklung der sCore Strategie initiieren. Ziel des Prozesses ist es, das weitere nachhaltige Wachstum von METRO sicherzustellen. In Verbindung mit seiner fortbestehenden Verantwortung für Finanzen und IT wird Eric Riegger dabei einen besonderen Schwerpunkt auf Profitabilität, Kosteneffizienz sowie auf die konsequente Nutzung digitaler Lösungen zur Steigerung der Leistungsfähigkeit des Unternehmens legen.
+          </p>
+        </div>
+      </div>
+    </div>
+    <div id="public_attachments">
+      <p>
+        <strong>Attachments</strong>
+      </p>
+      <ul>
+        <li>
+          <a target="_blank" href="https://newsroom.metroag.de/de/news/statements-zum-vorstandwechsel-bei-metro-ag?dt=20260923" alt="https://newsroom.metroag.de/de/news/statements-zum-vorstandwechsel-bei-metro-ag?dt=20260923">Original document</a>
+        </li>
+        <li>
+          <a target="_blank" href="https://www.publicnow.com/view/8583419370C2BDC9ACD68EDF0B6BFE022299568B" alt="https://www.publicnow.com/view/8583419370C2BDC9ACD68EDF0B6BFE022299568B">Permalink</a>
+        </li>
+      </ul>
+    </div>
+    <div id="public_disclaimer">
+      <p>
+        <strong>Disclaimer</strong>
+      </p>
+      <p id="disclaimer_value">
+        Metro AG published this content on <strong>September 23, 2026</strong>, and is solely responsible for the information contained herein. Distributed via <a href="https://www.publicnow.com" target="_blank">Public Technologies (PUBT)</a>, unedited and unaltered, on <strong>September 24, 2026</strong> at <strong>00:03 UTC</strong>.
+      </p>
+    </div>
+  </body>
+</html>
+				</inlineXML>
+				<remoteContent href="https://newsroom.metroag.de/de/news/statements-zum-vorstandwechsel-bei-metro-ag?dt=20260923" contenttype="text/html">
+					<altLoc type="locType:http" role="locRole:permalink">https://www.publicnow.com/view/8583419370C2BDC9ACD68EDF0B6BFE022299568B</altLoc>
+					<remoteContentExtProperty qcode="PBLorg:174153" rel="extCptRel:wasProvidedBy" />
+				</remoteContent>
+			</contentSet>
+		</newsItem>
+	</itemSet>
+</newsMessage>

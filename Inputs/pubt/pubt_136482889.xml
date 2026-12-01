@@ -1,0 +1,232 @@
+<?xml version="1.0" encoding="utf-8"?>
+<newsMessage xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://iptc.org/std/nar/2006-10-01/ https://www.iptc.org/std/NewsML-G2/2.24/specification/NewsML-G2_2.24-spec-All-Power.xsd" xmlns="http://iptc.org/std/nar/2006-10-01/">
+	<header>
+		<sent>2026-11-27T12:11:09.92Z</sent>
+		<sender qcode="PBLorg:62840">PubT</sender>
+		<transmitId>urn:newsml:publicnow.com:20261127-217</transmitId>
+		<destination qcode="PBLdist:217" />
+	</header>
+	<itemSet>
+		<newsItem standard="NewsML-G2" standardversion="2.24" conformance="power" guid="urn:newsml:publicnow.com:20261127:136482889" xml:lang="en">
+			<catalogRef href="http://www.iptc.org/std/catalog/catalog.IPTC-G2-Standards_3.xml" />
+			<rightsInfo>
+				<copyrightHolder qcode="PBLorg:49604" literal="Loblaw Companies Limited" />
+				<copyrightNotice xml:lang="en">(C) Copyright 2026 - Loblaw Companies Limited</copyrightNotice>
+			</rightsInfo>
+			<itemMeta>
+				<itemClass qcode="icls:text" />
+				<provider qcode="PBLorg:62840" />
+				<versionCreated>2026-11-27T12:11:09.92Z</versionCreated>
+				<firstCreated>2026-11-27T12:11:09.92Z</firstCreated>
+				<pubStatus qcode="stat:usable" />
+				<fileName>npbl_nml_20261127_01_136482889_217.xml</fileName>
+				<incomingFeedId qcode="PBLfeedId:CFD000042239002" role="feedIdRole:provFeedId" />
+			</itemMeta>
+			<contentMeta>
+				<contentCreated>2026-11-27T00:00:00.0000000Z</contentCreated>
+				<located>
+					<name>Canada</name>
+				</located>
+				<infoSource qcode="PBLorg:49604" role="cRole:source" />
+				<creator qcode="PBLorg:49604" role="cRole:source" />
+				<contributor qcode="PBLorg:62840" role="cRole:enhancer" />
+				<altId type="idType:TPCID">136482889</altId>
+				<language tag="en" />
+				<headline>Loblaw Companies Limited - Pharmaprix Opens New Store in Saint-Eustache</headline>
+				<creditline>Loblaw Companies Limited published this content on November 27, 2026, and is solely responsible for the information contained herein. Distributed via Public Technologies (PUBT), unedited and unaltered, on November 27, 2026 at 12:11 UTC.</creditline>
+				<description role="descRole:caption">Loblaw Companies Limited:The new store brings a modern pharmacy experience and convenient access to primary healthcare services, enhanced beauty offering and expended grocery selection to the community.
+ [...]</description>
+				<subject qcode="subj:04000000" />
+				<subject qcode="subj:04008026" />
+				<subject qcode="subj:04016000" />
+				<subject qcode="subj:07013000" />
+				<subject qcode="PBLptg:GTG000004" />
+				<subject qcode="PBLptg:GTG000005" />
+				<subject qcode="PBLptg:GTG000006" />
+				<subject qcode="PBLptg:GTG000007" />
+				<subject qcode="PBLptg:GTG000011" />
+				<subject qcode="PBLptg:GTG000017" />
+				<subject qcode="PBLptg:GTG000018" />
+				<subject qcode="PBLptg:GTG000067" />
+				<subject qcode="PBLptg:GTG000071" />
+				<subject qcode="PBLptg:GTG007" />
+				<subject qcode="PBLptg:GTG007012" />
+				<subject qcode="PBLptg:NTG000076" />
+				<subject qcode="PBLptg:NTG000100" />
+				<subject qcode="PBLptg:NTG000102" />
+				<subject qcode="PBLptg:NTG000697" />
+				<subject qcode="PBLptg:NTG000719" />
+				<subject qcode="PBLptg:NTG001021" />
+				<subject qcode="PBLptg:NTG001087" />
+				<subject qcode="PBLptg:NTG001318" />
+				<subject qcode="PBLptg:NTG001359" />
+				<subject qcode="PBLptg:NTG001890" />
+				<subject qcode="PBLptg:NTG002024" />
+				<subject qcode="PBLptg:NTG002188" />
+				<subject qcode="PBLptg:NTG002440" />
+				<subject qcode="PBLptg:NTG002671" />
+				<subject qcode="PBLptg:NTG005000" />
+				<subject qcode="PBLptg:NTG010110" />
+				<subject qcode="PBLptg:NTG049000" />
+				<subject qcode="PBLptg:NTG101030" />
+				<subject qcode="PBLptg:NTG101040" />
+				<subject qcode="PBLptg:NTG102011" />
+				<subject qcode="PBLptg:NTG102100" />
+				<subject qcode="PBLptg:NTG102102" />
+				<subject qcode="PBLptg:NTG102200" />
+				<subject qcode="PBLptg:NTG102205" />
+				<subject qcode="PBLptg:NTG102301" />
+				<subject qcode="PBLptg:NTG102300" />
+				<subject qcode="PBLptg:NTG060000" />
+				<subject qcode="PBLsch:THE003040180" />
+				<subject qcode="PBLsch:THE003020020" />
+				<subject qcode="PBLsch:THE003030" />
+				<subject qcode="PBLsco:GEO007012" />
+				<subject qcode="PBLsgr:AZN001015" />
+				<subject qcode="PBLsgr:AZN001015007" />
+				<subject qcode="PBLsgr:AZN001015022" />
+				<subject qcode="PBLsgr:AZN001015029" />
+				<subject qcode="PBLsgr:AZN001015030" />
+				<subject qcode="PBLsgr:AZN001015031" />
+				<subject qcode="PBLsgr:AZN001015032" />
+				<subject qcode="PBLsgr:AZN001015033" />
+				<subject qcode="PBLsgr:AZN001015058" />
+				<subject qcode="PBLsgr:AZN001015181" />
+				<subject qcode="PBLsgr:AZN001060010" />
+				<subject qcode="PBLsgr:AZN001015470" />
+				<subject qcode="PBLsgr:AZN001015600" />
+				<subject qcode="PBLsgr:AZN001015600010" />
+				<subject qcode="PBLsgr:AZN001015690" />
+				<subject qcode="PBLsgr:AZN001015740" />
+				<subject qcode="PBLsgr:AZN001015790010" />
+				<subject qcode="PBLsgr:AZN001015790020" />
+				<subject qcode="PBLsgr:AZN001015930" />
+				<subject qcode="PBLsgr:AZN001015950" />
+				<subject qcode="PBLspl:GEO007012" />
+			</contentMeta>
+			<assert qcode="PBLorg:62840" uri="http://www.publicnow.com/">
+				<name>Public Technologies (PUBT)</name>
+				<type qcode="cptType:8" />
+			</assert>
+			<assert qcode="PBLorg:49604" uri="http://www.loblaw.com">
+				<name>Loblaw Companies Limited</name>
+				<organisationDetails>
+					<hasInstrument symbol="L8G" symbolsrc="symSrc:PBL" market="mic:XFRA" marketlabel="Frankfurt Stock Exchange" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="L.PR.B" symbolsrc="symSrc:PBL" market="mic:XTSE" marketlabel="Toronto Stock Exchange (TSX)" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="L" symbolsrc="symSrc:PBL" market="mic:XTSE" marketlabel="Toronto Stock Exchange (TSX)" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="1" />
+					<hasInstrument symbol="L8G" symbolsrc="symSrc:PBL" market="mic:XDUS" marketlabel="Dusseldorf Stock Exchange" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="L8G" symbolsrc="symSrc:PBL" market="mic:XMUN" marketlabel="Munich Stock Exchange" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="L8G" symbolsrc="symSrc:PBL" market="mic:XSTU" marketlabel="Stuttgart Stock Exchange" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="LBLCF" symbolsrc="symSrc:PBL" market="mic:OTCM" marketlabel="OTC Markets" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="LBLPF" symbolsrc="symSrc:PBL" market="mic:OTCM" marketlabel="OTC Markets" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="CA5394811015" symbolsrc="symSrc:PBL" market="ISIN" marketlabel="ISIN" marketlabelsrc="mktLblSrc:PBL" type="symType:ISIN" rank="0" />
+					<hasInstrument symbol="L8G" symbolsrc="symSrc:PBL" market="mic:XGAT" marketlabel="Tradegate BSX" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="L8G" symbolsrc="symSrc:PBL" market="mic:XHAM" marketlabel="Hamburg Stock Exchange" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="L8G" symbolsrc="symSrc:PBL" market="mic:XHAN" marketlabel="Hannover Stock Exchange" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="L" symbolsrc="symSrc:PBL" market="mic:NEOE" marketlabel="Cboe Canada" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="L.PR.B" symbolsrc="symSrc:PBL" market="mic:NEOE" marketlabel="Cboe Canada" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="L" symbolsrc="symSrc:PBL" market="mic:XATS" marketlabel="TSX Alpha Exchange" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="L.PR.B" symbolsrc="symSrc:PBL" market="mic:XATS" marketlabel="TSX Alpha Exchange" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="L" symbolsrc="symSrc:PBL" market="mic:OMGA" marketlabel="Omega ATS" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="L.PR.B" symbolsrc="symSrc:PBL" market="mic:OMGA" marketlabel="Omega ATS" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="L" symbolsrc="symSrc:PBL" market="mic:LYNX" marketlabel="Lynx ATS" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="L.PR.B" symbolsrc="symSrc:PBL" market="mic:LYNX" marketlabel="Lynx ATS" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="L" symbolsrc="symSrc:PBL" market="mic:CHIC" marketlabel="Nasdaq CXC" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="L.PR.B" symbolsrc="symSrc:PBL" market="mic:CHIC" marketlabel="Nasdaq CXC" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="L" symbolsrc="symSrc:PBL" market="mic:XCX2" marketlabel="Nasdaq CX2" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="L.PR.B" symbolsrc="symSrc:PBL" market="mic:XCX2" marketlabel="Nasdaq CX2" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="L" symbolsrc="symSrc:PBL" market="mic:PURE" marketlabel="CSE Pure Trading" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="L.PR.B" symbolsrc="symSrc:PBL" market="mic:PURE" marketlabel="CSE Pure Trading" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="0001081862" symbolsrc="symSrc:PBL" market="CIK" marketlabel="Central Index Key (CIK)" marketlabelsrc="mktLblSrc:PBL" type="symType:CIK" rank="0" />
+					<hasInstrument symbol="5493008LN3O1DIDTSH67" symbolsrc="symSrc:PBL" market="LEI" marketlabel="Legal Entity Identifier (LEI)" marketlabelsrc="mktLblSrc:PBL" type="symType:Custom" rank="0" />
+				</organisationDetails>
+				<type qcode="cptType:8" />
+				<sameAs qcode="P:4295860619" uri="https://permid.org/1-4295860619" />
+			</assert>
+			<contentSet>
+				<inlineXML contenttype="application/xhtml+html">
+					<html xmlns="http://www.w3.org/1999/xhtml">
+  <head>
+    <meta name="generator" content="HTML Tidy, see www.w3.org" />
+    <meta charset="utf-8" />
+    <title>
+      Pharmaprix Opens New Store in Saint-Eustache
+    </title>
+  </head>
+  <body>
+    <div dir="auto">
+      <h4>
+        The new store brings a modern pharmacy experience and convenient access to primary healthcare services, enhanced beauty offering and expended grocery selection to the community.
+      </h4>
+      <p dir="auto">
+        <strong>Saint-Eustache, Québec - November 27, 2026</strong> - Pharmaprix is pleased to announce the opening of a new store located at 377 Arthur-Sauvé Boulevard in Saint-Eustache. The new pharmacy strengthens Pharmaprix's presence in the region while contributing to the local economy through the creation of approximately 30 jobs. It offers the community convenient access to primary healthcare services, as well as a wide selection of beauty products, personal care items and everyday essentials, all in a modern and welcoming environment.
+      </p>
+      <p dir="auto">
+        With a pharmacy care clinic, the new pharmacy helps make primary healthcare services more accessible. Patients can benefit from prescription services, as well as medication assessments and treatment optimization by a pharmacist. Pharmacists will also provide personalized advice and a range of pharmacy services tailored to patients' needs, including vaccinations, chronic disease management and consultations for common health conditions.
+      </p>
+      <p dir="auto">
+        "We're very excited to open this new Pharmaprix location. Pharmacists play an essential role in primary care, and we want to provide them with a modern environment where they can best meet their patients' needs. We also look forward to welcoming customers and introducing them to everything this new store has to offer, from healthcare services to beauty products and everyday essentials," said Ali Nassiri, Vice-President, Pharmaprix.
+      </p>
+      <p dir="auto">
+        Simon Courtemanche, a pharmacist-owner affiliated with Pharmaprix, has been leading the 25th Avenue location since 2023. Born and raised in Saint-Eustache, he has a special connection to this new location, where his grandmother worked her entire career as a travel agent. Known for his focus on clinical care and close relationships with patients, he places great importance on making healthcare services more accessible.
+      </p>
+      <p dir="auto">
+        "We are incredibly proud and excited to open the doors of this new pharmacy. Having grown up in Saint-Eustache, it is especially meaningful for me to contribute to the development of a place that holds so many family memories. To me, being a pharmacist is first and foremost about being there for people, listening to them and supporting their health and well-being every day. My team and I are committed to providing accessible, personalized care that meets the needs of every patient." - Simon Courtemanche, pharmacist-owner affiliated with Pharmaprix.
+      </p>
+      <p dir="auto">
+        <strong>A One-Stop Destination for Health, Beauty and Everyday Essentials</strong>
+      </p>
+      <p dir="auto">
+        In addition to its pharmacy services, the new Pharmaprix location offers a wide selection of beauty products, cosmetics, fragrances, skincare products and everyday essentials, along with a range of grocery items, providing customers with a convenient shopping experience, all under one roof.
+      </p>
+      <p dir="auto">
+        Customers can also take advantage of the popular PC Optimum<sup>TM</sup> rewards program, which allows them to earn and redeem points on eligible purchases.
+      </p>
+      <p dir="auto">
+        For more information about available services or to book an appointment, please visit: <a href="https://www.pharmaprix.ca/en/stores/9551-pharmaprix-saint-eustache/">https://www.pharmaprix.ca/en/stores/9551-pharmaprix-saint-eustache/</a><span><a href="https://www.pharmaprix.ca/en/stores/9551-pharmaprix-saint-eustache/">(Open in a new tab)</a></span>
+      </p>
+      <p dir="auto">
+        <strong>About Shoppers Drug Mart Inc.</strong>
+      </p>
+      <p dir="auto">
+        Shoppers Drug Mart Inc. is one of the most recognized names in Canadian retailing. The company licenses the Shoppers Drug Mart and Pharmaprix names and trademarks to a network of full-service retail pharmacies. With more than 1,350 Shoppers Drug Mart<sup>®</sup> and Pharmaprix<sup>®</sup> stores operating in prime locations in every province and two territories, the company is one of the most convenient retailers in Canada. The company also licenses or owns more than 150 pharmacies operating under the Shoppers Simply Pharmacy<sup>®</sup> name (Pharmaprix Simplement Santé<sup>®</sup> in Québec) and located in medical clinics. In addition to its retail store network, the company owns Shoppers Drug Mart Specialty Health Network, a provider of specialty drug distribution, pharmacy services and comprehensive patient support services; MediSystem Inc., a provider of pharmacy products and services to long-term care facilities; and Lifemark Health Group, a Canadian provider of outpatient physiotherapy, massage therapy, occupational therapy, chiropractic care, mental health services and other rehabilitation services through a national network of more than 400 clinics.
+      </p>
+      <p dir="auto">
+        Shoppers Drug Mart<sup>®</sup> is an independent operating division of Loblaw Companies Limited.
+      </p>
+      <p dir="auto">
+        <strong>Media Contact:</strong> Geneviève Poirier Senior Manager, Communications <a href="mailto:pr@loblaw.ca">pr@loblaw.ca</a><span><a href="mailto:pr@loblaw.ca">(Open in a new tab)</a></span>
+      </p>
+    </div>
+    <div id="public_attachments">
+      <p>
+        <strong>Attachments</strong>
+      </p>
+      <ul>
+        <li>
+          <a target="_blank" href="https://www.loblaw.ca/en/pharmaprix-opens-new-store-in-saint-eustache/" alt="https://www.loblaw.ca/en/pharmaprix-opens-new-store-in-saint-eustache/">Original document</a>
+        </li>
+        <li>
+          <a target="_blank" href="https://www.publicnow.com/view/5345AD0D894AD138877B20A9FE5C0006F79572C0" alt="https://www.publicnow.com/view/5345AD0D894AD138877B20A9FE5C0006F79572C0">Permalink</a>
+        </li>
+      </ul>
+    </div>
+    <div id="public_disclaimer">
+      <p>
+        <strong>Disclaimer</strong>
+      </p>
+      <p id="disclaimer_value">
+        Loblaw Companies Limited published this content on <strong>November 27, 2026</strong>, and is solely responsible for the information contained herein. Distributed via <a href="https://www.publicnow.com" target="_blank">Public Technologies (PUBT)</a>, unedited and unaltered, on <strong>November 27, 2026</strong> at <strong>12:11 UTC</strong>.
+      </p>
+    </div>
+  </body>
+</html>
+				</inlineXML>
+				<remoteContent href="https://www.loblaw.ca/en/pharmaprix-opens-new-store-in-saint-eustache/" contenttype="text/html">
+					<altLoc type="locType:http" role="locRole:permalink">https://www.publicnow.com/view/5345AD0D894AD138877B20A9FE5C0006F79572C0</altLoc>
+					<remoteContentExtProperty qcode="PBLorg:49604" rel="extCptRel:wasProvidedBy" />
+				</remoteContent>
+			</contentSet>
+		</newsItem>
+	</itemSet>
+</newsMessage>

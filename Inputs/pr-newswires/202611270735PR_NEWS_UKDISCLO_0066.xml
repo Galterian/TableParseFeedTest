@@ -1,0 +1,305 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<NewsML Version="1.2">
+  <Catalog Href="http://www.prnewswire.com/newsml/catalog.xml" />
+  <NewsEnvelope>
+    <TransmissionId>202611270735PR_NEWS_UKDISCLO_0066</TransmissionId>
+    <SentFrom>
+      <Party FormalName="PR Newswire" />
+    </SentFrom>
+    <DateAndTime>20261127T073500-0500</DateAndTime>
+    <Priority FormalName="4" />
+  </NewsEnvelope>
+  <NewsItem xml:lang="en-US">
+    <Identification>
+      <NewsIdentifier>
+        <ProviderId>prnewswire.com</ProviderId>
+        <DateId>20261127</DateId>
+        <NewsItemId>0066</NewsItemId>
+        <RevisionId PreviousRevision="0" Update="N">1</RevisionId>
+        <PublicIdentifier>urn:newsml:prnewswire.com:20261127:0066:1</PublicIdentifier>
+      </NewsIdentifier>
+    </Identification>
+    <NewsManagement>
+      <NewsItemType FormalName="Press Release" />
+      <FirstCreated>20261127T073500-0500</FirstCreated>
+      <ThisRevisionCreated>20261127T073500-0500</ThisRevisionCreated>
+      <Status FormalName="Usable" />
+    </NewsManagement>
+    <NewsComponent Essential="yes" EquivalentsList="yes">
+      <Role FormalName="Main" />
+      <BasisForChoice>MimeType/@FormalName</BasisForChoice>
+      <NewsLines>
+        <HeadLine>Strategic Equity Capital Plc - Net Asset Value(s)</HeadLine>
+        <DateLine>LONDON, United Kingdom, November 27</DateLine>
+        <SlugLine />
+      </NewsLines>
+      <AdministrativeMetadata>
+        <FileName>202611270735PR_NEWS_UKDISCLO_0066.xml</FileName>
+        <Provider>
+          <Party FormalName="PR Newswire" />
+        </Provider>
+        <Creator>
+          <Party FormalName="Name">
+            <Property FormalName="Name" Value="" />
+          </Party>
+          <Contribution FormalName="Supplier" />
+        </Creator>
+        <Contributor>
+          <Party FormalName="Name">
+            <Property FormalName="Name" Value="" />
+          </Party>
+          <Contribution FormalName="Editor" />
+        </Contributor>
+        <Property FormalName="Source" Value="Strategic Equity Capital Plc" />
+      </AdministrativeMetadata>
+      <DescriptiveMetadata>
+        <Language FormalName="en-US" />
+        <Genre FormalName="Press Release" />
+        <SubjectCode>
+          <Subject FormalName="fsa.NAV" Scheme="SubjectCode" />
+        </SubjectCode>
+        <Property FormalName="StockSymbol" Value="LSE:SEC" />
+      </DescriptiveMetadata>
+      <ContentItem>
+        <MimeType FormalName="application/xhtml+xml" />
+        <DataContent>
+          <html xmlns:xn="http://www.xmlnews.org/ns/" xmlns="http://www.w3.org/1999/xhtml">
+            <head>
+              <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+              <title>Strategic Equity Capital Plc - Net Asset Value(s)</title>
+            </head>
+            <body><div class="xn-newslines"><h1 class="xn-hedline">Strategic Equity Capital Plc - Net Asset Value(s)</h1><p class="xn-distributor">PR Newswire</p><p class="xn-dateline">LONDON, United Kingdom, November 27</p></div><div class="xn-content">
+  <div>
+    <table cellpadding="0" cellspacing="0" style="border-collapse:collapse; width:410pt">
+      <tbody>
+        <tr>
+          <td style="height:18pt; vertical-align:bottom; width:33pt">
+            <p style="margin-bottom:8pt;margin-top:12px"><span style="font-family:arial,helvetica,sans-serif; font-size:11pt">To:</span></p>
+          </td>
+          <td style="height:18pt; vertical-align:bottom; width:100pt">
+            <p style="margin-bottom:8pt; margin-top:0pt"><span style="font-family:arial,helvetica,sans-serif; font-size:11pt">PR Newswire</span></p>
+          </td>
+          <td style="height:18pt; vertical-align:bottom; width:277pt">
+            <p style="margin-bottom:8pt; margin-top:0pt"><span style="font-family:arial,helvetica,sans-serif; font-size:11pt"> </span></p>
+          </td>
+        </tr>
+        <tr>
+          <td style="height:18pt; vertical-align:bottom">
+            <p style="margin-bottom:8pt; margin-top:0pt"><span style="font-family:arial,helvetica,sans-serif; font-size:11pt">From</span></p>
+          </td>
+          <td colspan="2" style="height:18pt; vertical-align:bottom">
+            <p style="margin-bottom:8pt; margin-top:0pt"><span style="font-family:arial,helvetica,sans-serif; font-size:11pt">Strategic Equity Capital Plc</span></p>
+          </td>
+        </tr>
+        <tr>
+          <td style="height:18pt; vertical-align:bottom">
+            <p style="margin-bottom:8pt; margin-top:0pt"><span style="font-family:arial,helvetica,sans-serif; font-size:11pt">LEI:</span></p>
+          </td>
+          <td colspan="2" style="height:18pt; vertical-align:middle">
+            <p style="margin-bottom:8pt; margin-top:0pt"><span style="font-family:arial,helvetica,sans-serif; font-size:11pt">2138003R5GB8QZU2G577</span></p>
+          </td>
+        </tr>
+        <tr>
+          <td style="height:18pt; vertical-align:bottom">
+            <p style="margin-bottom:8pt; margin-top:0pt"><span style="font-family:arial,helvetica,sans-serif; font-size:11pt">Date:</span></p>
+          </td>
+          <td style="height:18pt; vertical-align:middle">
+            <p style="margin-bottom:8pt; margin-top:0pt"><span style="font-family:arial,helvetica,sans-serif; font-size:11pt">27 November 2026</span></p>
+          </td>
+          <td style="height:18pt; vertical-align:bottom">
+            <p style="margin-bottom:8pt; margin-top:0pt"><span style="font-family:arial,helvetica,sans-serif; font-size:11pt"> </span></p>
+          </td>
+        </tr>
+        <tr>
+          <td style="height:15pt; vertical-align:middle">
+            <p style="margin-bottom:8pt; margin-top:0pt"><span style="font-family:arial,helvetica,sans-serif; font-size:10pt"> </span></p>
+          </td>
+          <td style="height:15pt; vertical-align:bottom">
+            <p style="margin-bottom:8pt; margin-top:0pt"><span style="font-family:arial,helvetica,sans-serif; font-size:10pt"> </span></p>
+          </td>
+          <td style="height:15pt; vertical-align:middle">
+            <p style="margin-bottom:8pt; margin-top:0pt"><span style="font-family:arial,helvetica,sans-serif; font-size:10pt"> </span></p>
+          </td>
+        </tr>
+        <tr>
+          <td colspan="2" style="height:15pt; vertical-align:middle">
+            <p style="margin-bottom:8pt; margin-top:0pt"><span style="font-family:arial,helvetica,sans-serif; font-size:11pt"><strong>Net Asset Value</strong></span></p>
+          </td>
+          <td style="height:15pt; vertical-align:bottom">
+            <p style="margin-bottom:8pt; margin-top:0pt"><span style="font-family:arial,helvetica,sans-serif; font-size:11pt"><strong> </strong></span></p>
+          </td>
+        </tr>
+        <tr>
+          <td style="height:15pt; vertical-align:middle">
+            <p style="margin-bottom:8pt; margin-top:0pt"><span style="font-family:arial,helvetica,sans-serif; font-size:10pt"> </span></p>
+          </td>
+          <td style="height:15pt; vertical-align:bottom">
+            <p style="margin-bottom:8pt; margin-top:0pt"><span style="font-family:arial,helvetica,sans-serif; font-size:10pt"> </span></p>
+          </td>
+          <td style="height:15pt; vertical-align:bottom">
+            <p style="margin-bottom:8pt; margin-top:0pt"><span style="font-family:arial,helvetica,sans-serif; font-size:10pt"> </span></p>
+          </td>
+        </tr>
+        <tr>
+          <td colspan="3" style="height:36pt; vertical-align:middle; width:410pt">
+            <p style="margin-bottom:8pt; margin-top:0pt"><span style="font-family:arial,helvetica,sans-serif; font-size:11pt">The unaudited cum-income net asset value of the Company as at the close of business on 26 November 2026 is 418.80 pence per share.</span></p>
+          </td>
+        </tr>
+        <tr>
+          <td style="height:15pt; vertical-align:bottom">
+            <p style="margin-bottom:8pt; margin-top:0pt"><span style="font-family:arial,helvetica,sans-serif; font-size:11pt"> </span></p>
+          </td>
+          <td style="height:15pt; vertical-align:bottom">
+            <p style="margin-bottom:8pt; margin-top:0pt"><span style="font-family:arial,helvetica,sans-serif; font-size:10pt"> </span></p>
+          </td>
+          <td style="height:15pt; vertical-align:bottom">
+            <p style="margin-bottom:8pt; margin-top:0pt"><span style="font-family:arial,helvetica,sans-serif; font-size:10pt"> </span></p>
+          </td>
+        </tr>
+        <tr>
+          <td colspan="3" style="height:36pt; vertical-align:middle; width:410pt">
+            <p style="margin-bottom:8pt; margin-top:0pt"><span style="font-family:arial,helvetica,sans-serif; font-size:11pt">The NAV is calculated in accordance with the Company's stated accounting policies. Applicable accounting standards and AIC recommendations are followed. </span></p>
+          </td>
+        </tr>
+        <tr>
+          <td style="height:18pt; vertical-align:bottom">
+            <p style="margin-bottom:8pt; margin-top:0pt"><span style="font-family:arial,helvetica,sans-serif; font-size:11pt"> </span></p>
+          </td>
+          <td style="height:18pt; vertical-align:middle">
+            <p style="margin-bottom:8pt; margin-top:0pt"><span style="font-family:arial,helvetica,sans-serif; font-size:10pt"> </span></p>
+          </td>
+          <td style="height:18pt; vertical-align:middle">
+            <p style="margin-bottom:8pt; margin-top:0pt"><span style="font-family:arial,helvetica,sans-serif; font-size:10pt"> </span></p>
+          </td>
+        </tr>
+        <tr>
+          <td colspan="3" style="height:15pt; vertical-align:middle">
+            <p style="margin-bottom:8pt; margin-top:0pt"><span style="font-family:arial,helvetica,sans-serif; font-size:11pt">For further information please contact:</span></p>
+          </td>
+        </tr>
+        <tr>
+          <td style="height:15pt; vertical-align:middle">
+            <p style="margin-bottom:8pt; margin-top:0pt"><span style="font-family:arial,helvetica,sans-serif; font-size:11pt"> </span></p>
+          </td>
+          <td style="height:15pt; vertical-align:middle">
+            <p style="margin-bottom:8pt; margin-top:0pt"><span style="font-family:arial,helvetica,sans-serif; font-size:10pt"> </span></p>
+          </td>
+          <td style="height:15pt; vertical-align:middle">
+            <p style="margin-bottom:8pt; margin-top:0pt"><span style="font-family:arial,helvetica,sans-serif; font-size:10pt"> </span></p>
+          </td>
+        </tr>
+        <tr>
+          <td colspan="2" style="height:18pt; vertical-align:middle">
+            <p style="margin-bottom:8pt; margin-top:0pt"><span style="font-family:arial,helvetica,sans-serif; font-size:11pt">Juniper Partners</span></p>
+          </td>
+          <td style="height:18pt; vertical-align:middle">
+            <p style="margin-bottom:8pt; margin-top:0pt"><span style="font-family:arial,helvetica,sans-serif; font-size:11pt"> </span></p>
+          </td>
+        </tr>
+        <tr>
+          <td colspan="2" style="height:18pt; vertical-align:middle">
+            <p style="margin-bottom:8pt; margin-top:0pt"><span style="font-family:arial,helvetica,sans-serif; font-size:11pt">Company Secretary</span></p>
+          </td>
+          <td style="height:18pt; vertical-align:middle">
+            <p style="margin-bottom:8pt; margin-top:0pt"><span style="font-family:arial,helvetica,sans-serif; font-size:11pt"> </span></p>
+          </td>
+        </tr>
+        <tr>
+          <td colspan="2" style="height:18pt; vertical-align:middle">
+            <p style="margin-bottom:8pt; margin-top:0pt"><span style="font-family:arial,helvetica,sans-serif; font-size:11pt">0131 378 0500</span></p>
+          </td>
+          <td style="height:18pt; vertical-align:middle">
+            <p style="margin-bottom:8pt; margin-top:0pt"><span style="font-family:arial,helvetica,sans-serif; font-size:11pt"> </span></p>
+          </td>
+        </tr>
+        <tr>
+          <td style="height:18pt; vertical-align:bottom">
+            <p style="margin-bottom:8pt; margin-top:0pt"><span style="font-family:arial,helvetica,sans-serif; font-size:10pt"> </span></p>
+          </td>
+          <td style="height:18pt; vertical-align:bottom">
+            <p style="margin-bottom:8pt; margin-top:0pt"><span style="font-family:arial,helvetica,sans-serif; font-size:10pt"> </span></p>
+          </td>
+          <td style="height:18pt; vertical-align:bottom">
+            <p style="margin-bottom:8pt; margin-top:0pt"><span style="font-family:arial,helvetica,sans-serif; font-size:10pt"> </span></p>
+          </td>
+        </tr>
+        <tr>
+          <td style="height:18pt; vertical-align:middle">
+            <p style="margin-bottom:8pt; margin-top:0pt"><span style="font-family:arial,helvetica,sans-serif; font-size:10pt"> </span></p>
+          </td>
+          <td style="height:18pt; vertical-align:bottom">
+            <p style="margin-bottom:8pt; margin-top:0pt"><span style="font-family:arial,helvetica,sans-serif; font-size:10pt"> </span></p>
+          </td>
+          <td style="height:18pt; vertical-align:bottom">
+            <p style="margin-bottom:8pt; margin-top:0pt"><span style="font-family:arial,helvetica,sans-serif; font-size:10pt"> </span></p>
+          </td>
+        </tr>
+        <tr>
+          <td style="height:15pt; vertical-align:bottom">
+            <p style="margin-bottom:8pt; margin-top:0pt"><span style="font-family:arial,helvetica,sans-serif; font-size:10pt"> </span></p>
+          </td>
+          <td style="height:15pt; vertical-align:bottom">
+            <p style="margin-bottom:8pt; margin-top:0pt"><span style="font-family:arial,helvetica,sans-serif; font-size:10pt"> </span></p>
+          </td>
+          <td style="height:15pt; vertical-align:bottom">
+            <p style="margin-bottom:8pt; margin-top:0pt"><span style="font-family:arial,helvetica,sans-serif; font-size:10pt"> </span></p>
+          </td>
+        </tr>
+        <tr>
+          <td style="height:15pt; vertical-align:bottom">
+            <p style="margin-bottom:8pt; margin-top:0pt"><span style="font-family:arial,helvetica,sans-serif; font-size:10pt"> </span></p>
+          </td>
+          <td style="height:15pt; vertical-align:bottom">
+            <p style="margin-bottom:8pt; margin-top:0pt"><span style="font-family:arial,helvetica,sans-serif; font-size:10pt"> </span></p>
+          </td>
+          <td style="height:15pt; vertical-align:bottom">
+            <p style="margin-bottom:8pt; margin-top:0pt"><span style="font-family:arial,helvetica,sans-serif; font-size:10pt"> </span></p>
+          </td>
+        </tr>
+        <tr>
+          <td style="height:15pt; vertical-align:bottom">
+            <p style="margin-bottom:8pt; margin-top:0pt"><span style="font-family:arial,helvetica,sans-serif; font-size:10pt"> </span></p>
+          </td>
+          <td style="height:15pt; vertical-align:bottom">
+            <p style="margin-bottom:8pt; margin-top:0pt"><span style="font-family:arial,helvetica,sans-serif; font-size:10pt"> </span></p>
+          </td>
+          <td style="height:15pt; vertical-align:bottom">
+            <p style="margin-bottom:8pt; margin-top:0pt"><span style="font-family:arial,helvetica,sans-serif; font-size:10pt"> </span></p>
+          </td>
+        </tr>
+        <tr>
+          <td style="height:15pt; vertical-align:bottom">
+            <p style="margin-bottom:8pt; margin-top:0pt"><span style="font-family:arial,helvetica,sans-serif; font-size:10pt"> </span></p>
+          </td>
+          <td style="height:15pt; vertical-align:bottom">
+            <p style="margin-bottom:8pt; margin-top:0pt"><span style="font-family:arial,helvetica,sans-serif; font-size:10pt"> </span></p>
+          </td>
+          <td style="height:15pt; vertical-align:bottom">
+            <p style="margin-bottom:8pt; margin-top:0pt"><span style="font-family:arial,helvetica,sans-serif; font-size:10pt"> </span></p>
+          </td>
+        </tr>
+        <tr>
+          <td style="height:15pt; vertical-align:middle">
+            <p style="margin-bottom:8pt; margin-top:0pt"><span style="font-family:arial,helvetica,sans-serif; font-size:10pt"> </span></p>
+          </td>
+          <td style="height:15pt; vertical-align:bottom">
+            <p style="margin-bottom:8pt; margin-top:0pt"><span style="font-family:arial,helvetica,sans-serif; font-size:10pt"> </span></p>
+          </td>
+          <td style="height:15pt; vertical-align:bottom">
+            <p style="margin-bottom:8pt; margin-top:0pt"><span style="font-family:arial,helvetica,sans-serif; font-size:10pt"> </span></p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    <p style="margin-bottom:8pt; margin-top:0pt"><span style="font-family:arial,helvetica,sans-serif; font-size:11pt"> </span></p>
+  </div>
+  <br />
+  <hr size="1" />
+  <hr size="1" />
+</div><img alt="" src="https://rt.prnewswire.com/rt.gif?NewsItemId=0066&amp;Transmission_Id=202611270735PR_NEWS_UKDISCLO_0066&amp;DateId=20261127" style="border:0px; width:1px; height:1px;" /></body>
+          </html>
+        </DataContent>
+      </ContentItem>
+    </NewsComponent>
+  </NewsItem>
+</NewsML>

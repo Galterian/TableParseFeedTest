@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <title>FTC Staff Warn Marketers of Healthcare Plans and Lead Generators Not to Deceive Consumers about the Terms of the Advertised Plans</title>
+  <description>Letters cite FTC enforcement actions against alleged violators
+&lt;p&gt;With open enrollment season for healthcare plans in progress, Federal Trade Commission staff are &lt;a href="https://www.ftc.gov/system/files/ftc_gov/pdf/healthcare-warning-letter-template.pdf"&gt;sending warning letters&lt;/a&gt; to 25 companies that market or generate sales leads for healthcare plans.&lt;/p&gt;&lt;a href="https://www.ftc.gov/news-events/news/press-releases/2026/10/ftc-staff-warn-marketers-healthcare-plans-lead-generators-not-deceive-consumers-about-terms"&gt;View Press Release&lt;/a&gt;
+</description>
+  <link>https://www.ftc.gov/news-events/news/press-releases/2026/10/ftc-staff-warn-marketers-healthcare-plans-lead-generators-not-deceive-consumers-about-terms</link>
+  <pubDate>Thu, 29 Oct 2026 08:00:00 -0400</pubDate>
+  <guid>338565</guid>
+  <creator xmlns="http://purl.org/dc/elements/1.1/">eweiner</creator>
+</item>

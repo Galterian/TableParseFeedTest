@@ -1,0 +1,647 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?> 
+<NewsML Version="1.2"><Catalog Href="https://www.businesswire.com/schema/newsml/BusinesswireNewsMLCatalog.xml" /><NewsEnvelope><SentFrom><Party FormalName="Business Wire"><Property FormalName="ProviderProfile" Value="BusinessWireProfile" /><Property FormalName="ProviderProfileVersion" Value="1.18" /></Party></SentFrom><DateAndTime>20261127T102700+0000</DateAndTime><NewsService FormalName="Business Wire" /><NewsProduct FormalName="BUSINESS WIRE" /></NewsEnvelope><NewsItem><Identification><NewsIdentifier><ProviderId>businesswire.com</ProviderId><DateId>20010714</DateId><NewsItemId>20261127400425</NewsItemId><RevisionId PreviousRevision="0" Update="N">1</RevisionId><PublicIdentifier>urn:newsml:businesswire.com:20010714:20261127400425:1</PublicIdentifier></NewsIdentifier></Identification><NewsManagement><NewsItemType FormalName="News" /><FirstCreated>20261127T102700+0000</FirstCreated><ThisRevisionCreated>20261127T102700+0000</ThisRevisionCreated><Status FormalName="Usable" /><AssociatedWith NewsItem="businesswire.com:20010714:6228629" /></NewsManagement><NewsComponent><BasisForChoice Rank="1">./NewsComponent/DescriptiveMetadata/Language</BasisForChoice><NewsLines><CopyrightLine>Copyright Business Wire 2026</CopyrightLine></NewsLines><AdministrativeMetadata><Source><Party FormalName="Tikehau Capital" /></Source><Contributor><Comment FormalName="BWoffices">PS</Comment><Party FormalName="LI" Scheme="BWEditor" /></Contributor></AdministrativeMetadata><DescriptiveMetadata><Language FormalName="en" /><Genre FormalName="Release" /></DescriptiveMetadata><Metadata><MetadataType FormalName="BWKeywords" /><Property FormalName="BWCountryKeywords" Value="France" /><Property FormalName="BWRegionKeywords" Value="Europe" /><Property FormalName="BWCategoryKeywords" Value="Stock Sale/Buyback" /><Property FormalName="BWDisclosureKeywords" Value="France Disclosure" /></Metadata><Metadata><MetadataType FormalName="Securities Identifier" /><Property FormalName="Ticker Symbol" Value="TKO" /><Property FormalName="Exchange" Value="BOURSE" /><Property FormalName="ISIN" Value="FR0013230612" /><Property FormalName="SlugLine Display Order" Value="1" /></Metadata><NewsComponent><BasisForChoice Rank="1">./NewsComponent/Role</BasisForChoice><NewsLines><HeadLine>Tikehau Capital: Disclosure of Shares Repurchases from 20 November 2026 to 26 November 2026</HeadLine><DateLine>PARIS</DateLine><SlugLine>TIKEHAU-CAPITAL</SlugLine></NewsLines><DescriptiveMetadata><Language FormalName="en" /></DescriptiveMetadata><NewsComponent><Role FormalName="StyleSheet" /><BasisForChoice Rank="1">./ContentItem/Format</BasisForChoice><DescriptiveMetadata><Language FormalName="en" /></DescriptiveMetadata><ContentItem Duid="bw95"><Format FormalName="CSS" /><MimeType FormalName="text/css" /><DataContent>.bwalignc { text-align: center; list-style-position: inside }
+.bwblockalignl { margin-left: 0px; margin-right: auto }
+.bwcellpmargin { margin-bottom: 0px; margin-top: 0px }
+.bwpadb3 { padding-bottom: 4px }
+.bwpadl1 { padding-left: 5px }
+.bwpadl2 { padding-left: 10px }
+.bwpadr0 { padding-right: 0px }
+.bwrowaltcolor0 { background-color: #cceeff }
+.bwrowaltcolor1 { background-color: #d3d3d3 }
+.bwsinglebottom { border-bottom: solid black 1pt }
+.bwtablemarginb { margin-bottom: 10px }
+.bwvertalignm { vertical-align: middle }
+.bwwidth10 { width: 10% }
+.bwwidth100 { width: 100% }
+.bwwidth12 { width: 12% }
+.bwwidth14 { width: 14% }
+.bwwidth16 { width: 16% }
+.bwwidth18 { width: 18% }</DataContent></ContentItem></NewsComponent><NewsComponent><Role FormalName="HeadLine" /><BasisForChoice Rank="1">./ContentItem/Format</BasisForChoice><DescriptiveMetadata><Language FormalName="en" /></DescriptiveMetadata><ContentItem Duid="bw165"><Format FormalName="XHTML" /><MimeType FormalName="text/xhtml" /><DataContent><html xmlns="http://www.w3.org/1999/xhtml" lang="en"><head><title /></head><body><p class="bwalignc">
+<b>Tikehau Capital: Disclosure of Shares Repurchases from 20 November 2026 to 26 November 2026</b>
+
+</p></body></html></DataContent></ContentItem></NewsComponent><NewsComponent><Role FormalName="Contact" /><BasisForChoice Rank="1">./ContentItem/Format</BasisForChoice><DescriptiveMetadata><Language FormalName="en" /></DescriptiveMetadata><ContentItem Duid="bw235"><Format FormalName="XHTML" /><MimeType FormalName="text/xhtml" /><DataContent><html xmlns="http://www.w3.org/1999/xhtml" lang="en"><head><title /></head><body><p>
+Tikehau Capital
+
+</p></body></html></DataContent></ContentItem></NewsComponent><NewsComponent><Role FormalName="Body" /><BasisForChoice Rank="1">./ContentItem/Format</BasisForChoice><DescriptiveMetadata><Language FormalName="en" /></DescriptiveMetadata><ContentItem Duid="bw305"><Format FormalName="XHTML" /><MimeType FormalName="text/xhtml" /><DataContent><html xmlns="http://www.w3.org/1999/xhtml" lang="en"><head><title /></head><body><p>
+Regulatory News:
+
+</p><p>
+In accordance with Article 5 of EU Regulation n° 596/2014 (Market Abuse Regulation), detailed information is available on the website of Tikehau Capital (Paris:TKO): <a rel="nofollow" href="https://cts.businesswire.com/ct/CT?id=smartlink&amp;url=https%3A%2F%2Fwww.tikehaucapital.com%2Ffr%2Fshareholders%2Fregulatory-information&amp;esheet=54646866&amp;newsitemid=20261127400425&amp;lan=en-US&amp;anchor=https%3A%2F%2Fwww.tikehaucapital.com%2Ffr%2Fshareholders%2Fregulatory-information&amp;index=1&amp;md5=90713914a89e9b97b50006b2f8e9cd7b" shape="rect">https://www.tikehaucapital.com/fr/shareholders/regulatory-information</a>
+
+</p><table cellspacing="0" class="bwtablemarginb bwblockalignl bwwidth100">
+<tr>
+<td class="bwrowaltcolor0 bwwidth16 bwalignc bwvertalignm bwpadl2" rowspan="1" colspan="1"><p class="bwalignc bwcellpmargin">
+<b>Name of the issuer</b>
+
+</p>
+
+</td>
+
+<td class="bwrowaltcolor0 bwwidth18 bwalignc bwvertalignm bwpadl2" rowspan="1" colspan="1"><p class="bwalignc bwcellpmargin">
+<b>Issuer Identity Code (LEI)</b>
+
+</p>
+
+</td>
+
+<td class="bwrowaltcolor0 bwwidth12 bwalignc bwvertalignm bwpadl2" rowspan="1" colspan="1"><p class="bwalignc bwcellpmargin">
+<b>Trading Day</b>
+
+</p>
+
+</td>
+
+<td class="bwrowaltcolor0 bwwidth16 bwalignc bwvertalignm bwpadl2" rowspan="1" colspan="1"><p class="bwalignc bwcellpmargin">
+<b>ISIN</b>
+
+</p>
+
+</td>
+
+<td class="bwrowaltcolor0 bwwidth14 bwalignc bwvertalignm bwpadl2" rowspan="1" colspan="1"><p class="bwalignc bwcellpmargin">
+<b>Aggregated volume per day (number of shares)</b>
+
+</p>
+
+</td>
+
+<td class="bwrowaltcolor0 bwwidth14 bwalignc bwvertalignm bwpadl2" rowspan="1" colspan="1"><p class="bwalignc bwcellpmargin">
+<b>Weighted average price per day</b>
+
+</p>
+
+</td>
+
+<td class="bwrowaltcolor0 bwwidth10 bwalignc bwvertalignm bwpadl2" rowspan="1" colspan="1"><p class="bwalignc bwcellpmargin">
+<b>Market (MIC Code)</b>
+
+</p>
+
+</td>
+
+</tr>
+<tr>
+<td class="bwwidth16 bwalignc bwvertalignm bwpadl2" rowspan="1" colspan="1"><p class="bwalignc bwcellpmargin">
+TIKEHAU CAPITAL
+
+</p>
+
+</td>
+
+<td class="bwwidth18 bwalignc bwvertalignm bwpadl2" rowspan="1" colspan="1"><p class="bwalignc bwcellpmargin">
+969500BY8TEU16U3SJ94
+
+</p>
+
+</td>
+
+<td class="bwwidth12 bwalignc bwvertalignm bwpadl2" rowspan="1" colspan="1"><p class="bwalignc bwcellpmargin">
+20/11/2026
+
+</p>
+
+</td>
+
+<td class="bwwidth16 bwalignc bwvertalignm bwpadl2" rowspan="1" colspan="1"><p class="bwalignc bwcellpmargin">
+FR0013230612
+
+</p>
+
+</td>
+
+<td class="bwpadr0 bwwidth14 bwalignc bwvertalignm bwpadl2" rowspan="1" colspan="1"><p class="bwcellpmargin bwalignc">
+2 478
+
+</p>
+
+</td>
+
+<td class="bwpadr0 bwwidth14 bwalignc bwvertalignm bwpadl2" rowspan="1" colspan="1"><p class="bwcellpmargin bwalignc">
+15.6951
+
+</p>
+
+</td>
+
+<td class="bwwidth10 bwalignc bwvertalignm bwpadl2" rowspan="1" colspan="1"><p class="bwalignc bwcellpmargin">
+XPAR
+
+</p>
+
+</td>
+
+</tr>
+<tr>
+<td class="bwwidth16 bwalignc bwvertalignm bwpadl2" rowspan="1" colspan="1"><p class="bwalignc bwcellpmargin">
+TIKEHAU CAPITAL
+
+</p>
+
+</td>
+
+<td class="bwwidth18 bwalignc bwvertalignm bwpadl2" rowspan="1" colspan="1"><p class="bwalignc bwcellpmargin">
+969500BY8TEU16U3SJ94
+
+</p>
+
+</td>
+
+<td class="bwwidth12 bwalignc bwvertalignm bwpadl2" rowspan="1" colspan="1"><p class="bwalignc bwcellpmargin">
+20/11/2026
+
+</p>
+
+</td>
+
+<td class="bwwidth16 bwalignc bwvertalignm bwpadl2" rowspan="1" colspan="1"><p class="bwalignc bwcellpmargin">
+FR0013230612
+
+</p>
+
+</td>
+
+<td class="bwpadr0 bwwidth14 bwalignc bwvertalignm bwpadl2" rowspan="1" colspan="1"><p class="bwcellpmargin bwalignc">
+ 738
+
+</p>
+
+</td>
+
+<td class="bwpadr0 bwwidth14 bwalignc bwvertalignm bwpadl2" rowspan="1" colspan="1"><p class="bwcellpmargin bwalignc">
+15.6833
+
+</p>
+
+</td>
+
+<td class="bwwidth10 bwalignc bwvertalignm bwpadl2" rowspan="1" colspan="1"><p class="bwalignc bwcellpmargin">
+CEUX
+
+</p>
+
+</td>
+
+</tr>
+<tr>
+<td class="bwwidth16 bwalignc bwvertalignm bwpadl2" rowspan="1" colspan="1"><p class="bwalignc bwcellpmargin">
+TIKEHAU CAPITAL
+
+</p>
+
+</td>
+
+<td class="bwwidth18 bwalignc bwvertalignm bwpadl2" rowspan="1" colspan="1"><p class="bwalignc bwcellpmargin">
+969500BY8TEU16U3SJ94
+
+</p>
+
+</td>
+
+<td class="bwwidth12 bwalignc bwvertalignm bwpadl2" rowspan="1" colspan="1"><p class="bwalignc bwcellpmargin">
+23/11/2026
+
+</p>
+
+</td>
+
+<td class="bwwidth16 bwalignc bwvertalignm bwpadl2" rowspan="1" colspan="1"><p class="bwalignc bwcellpmargin">
+FR0013230612
+
+</p>
+
+</td>
+
+<td class="bwpadr0 bwwidth14 bwalignc bwvertalignm bwpadl2" rowspan="1" colspan="1"><p class="bwcellpmargin bwalignc">
+4 283
+
+</p>
+
+</td>
+
+<td class="bwpadr0 bwwidth14 bwalignc bwvertalignm bwpadl2" rowspan="1" colspan="1"><p class="bwcellpmargin bwalignc">
+15.4991
+
+</p>
+
+</td>
+
+<td class="bwwidth10 bwalignc bwvertalignm bwpadl2" rowspan="1" colspan="1"><p class="bwalignc bwcellpmargin">
+XPAR
+
+</p>
+
+</td>
+
+</tr>
+<tr>
+<td class="bwwidth16 bwalignc bwvertalignm bwpadl2" rowspan="1" colspan="1"><p class="bwalignc bwcellpmargin">
+TIKEHAU CAPITAL
+
+</p>
+
+</td>
+
+<td class="bwwidth18 bwalignc bwvertalignm bwpadl2" rowspan="1" colspan="1"><p class="bwalignc bwcellpmargin">
+969500BY8TEU16U3SJ94
+
+</p>
+
+</td>
+
+<td class="bwwidth12 bwalignc bwvertalignm bwpadl2" rowspan="1" colspan="1"><p class="bwalignc bwcellpmargin">
+23/11/2026
+
+</p>
+
+</td>
+
+<td class="bwwidth16 bwalignc bwvertalignm bwpadl2" rowspan="1" colspan="1"><p class="bwalignc bwcellpmargin">
+FR0013230612
+
+</p>
+
+</td>
+
+<td class="bwpadr0 bwwidth14 bwalignc bwvertalignm bwpadl2" rowspan="1" colspan="1"><p class="bwcellpmargin bwalignc">
+ 545
+
+</p>
+
+</td>
+
+<td class="bwpadr0 bwwidth14 bwalignc bwvertalignm bwpadl2" rowspan="1" colspan="1"><p class="bwcellpmargin bwalignc">
+15.4468
+
+</p>
+
+</td>
+
+<td class="bwwidth10 bwalignc bwvertalignm bwpadl2" rowspan="1" colspan="1"><p class="bwalignc bwcellpmargin">
+CEUX
+
+</p>
+
+</td>
+
+</tr>
+<tr>
+<td class="bwwidth16 bwalignc bwvertalignm bwpadl2" rowspan="1" colspan="1"><p class="bwalignc bwcellpmargin">
+TIKEHAU CAPITAL
+
+</p>
+
+</td>
+
+<td class="bwwidth18 bwalignc bwvertalignm bwpadl2" rowspan="1" colspan="1"><p class="bwalignc bwcellpmargin">
+969500BY8TEU16U3SJ94
+
+</p>
+
+</td>
+
+<td class="bwwidth12 bwalignc bwvertalignm bwpadl2" rowspan="1" colspan="1"><p class="bwalignc bwcellpmargin">
+24/11/2026
+
+</p>
+
+</td>
+
+<td class="bwwidth16 bwalignc bwvertalignm bwpadl2" rowspan="1" colspan="1"><p class="bwalignc bwcellpmargin">
+FR0013230612
+
+</p>
+
+</td>
+
+<td class="bwpadr0 bwwidth14 bwalignc bwvertalignm bwpadl2" rowspan="1" colspan="1"><p class="bwcellpmargin bwalignc">
+13 879
+
+</p>
+
+</td>
+
+<td class="bwpadr0 bwwidth14 bwalignc bwvertalignm bwpadl2" rowspan="1" colspan="1"><p class="bwcellpmargin bwalignc">
+15.7464
+
+</p>
+
+</td>
+
+<td class="bwwidth10 bwalignc bwvertalignm bwpadl2" rowspan="1" colspan="1"><p class="bwalignc bwcellpmargin">
+XPAR
+
+</p>
+
+</td>
+
+</tr>
+<tr>
+<td class="bwwidth16 bwalignc bwvertalignm bwpadl2" rowspan="1" colspan="1"><p class="bwalignc bwcellpmargin">
+TIKEHAU CAPITAL
+
+</p>
+
+</td>
+
+<td class="bwwidth18 bwalignc bwvertalignm bwpadl2" rowspan="1" colspan="1"><p class="bwalignc bwcellpmargin">
+969500BY8TEU16U3SJ94
+
+</p>
+
+</td>
+
+<td class="bwwidth12 bwalignc bwvertalignm bwpadl2" rowspan="1" colspan="1"><p class="bwalignc bwcellpmargin">
+24/11/2026
+
+</p>
+
+</td>
+
+<td class="bwwidth16 bwalignc bwvertalignm bwpadl2" rowspan="1" colspan="1"><p class="bwalignc bwcellpmargin">
+FR0013230612
+
+</p>
+
+</td>
+
+<td class="bwpadr0 bwwidth14 bwalignc bwvertalignm bwpadl2" rowspan="1" colspan="1"><p class="bwcellpmargin bwalignc">
+ 450
+
+</p>
+
+</td>
+
+<td class="bwpadr0 bwwidth14 bwalignc bwvertalignm bwpadl2" rowspan="1" colspan="1"><p class="bwcellpmargin bwalignc">
+15.7212
+
+</p>
+
+</td>
+
+<td class="bwwidth10 bwalignc bwvertalignm bwpadl2" rowspan="1" colspan="1"><p class="bwalignc bwcellpmargin">
+TQEX
+
+</p>
+
+</td>
+
+</tr>
+<tr>
+<td class="bwwidth16 bwalignc bwvertalignm bwpadl2" rowspan="1" colspan="1"><p class="bwalignc bwcellpmargin">
+TIKEHAU CAPITAL
+
+</p>
+
+</td>
+
+<td class="bwwidth18 bwalignc bwvertalignm bwpadl2" rowspan="1" colspan="1"><p class="bwalignc bwcellpmargin">
+969500BY8TEU16U3SJ94
+
+</p>
+
+</td>
+
+<td class="bwwidth12 bwalignc bwvertalignm bwpadl2" rowspan="1" colspan="1"><p class="bwalignc bwcellpmargin">
+25/11/2026
+
+</p>
+
+</td>
+
+<td class="bwwidth16 bwalignc bwvertalignm bwpadl2" rowspan="1" colspan="1"><p class="bwalignc bwcellpmargin">
+FR0013230612
+
+</p>
+
+</td>
+
+<td class="bwpadr0 bwwidth14 bwalignc bwvertalignm bwpadl2" rowspan="1" colspan="1"><p class="bwcellpmargin bwalignc">
+3 782
+
+</p>
+
+</td>
+
+<td class="bwpadr0 bwwidth14 bwalignc bwvertalignm bwpadl2" rowspan="1" colspan="1"><p class="bwcellpmargin bwalignc">
+15.7818
+
+</p>
+
+</td>
+
+<td class="bwwidth10 bwalignc bwvertalignm bwpadl2" rowspan="1" colspan="1"><p class="bwalignc bwcellpmargin">
+XPAR
+
+</p>
+
+</td>
+
+</tr>
+<tr>
+<td class="bwwidth16 bwalignc bwvertalignm bwpadl2" rowspan="1" colspan="1"><p class="bwalignc bwcellpmargin">
+TIKEHAU CAPITAL
+
+</p>
+
+</td>
+
+<td class="bwwidth18 bwalignc bwvertalignm bwpadl2" rowspan="1" colspan="1"><p class="bwalignc bwcellpmargin">
+969500BY8TEU16U3SJ94
+
+</p>
+
+</td>
+
+<td class="bwwidth12 bwalignc bwvertalignm bwpadl2" rowspan="1" colspan="1"><p class="bwalignc bwcellpmargin">
+25/11/2026
+
+</p>
+
+</td>
+
+<td class="bwwidth16 bwalignc bwvertalignm bwpadl2" rowspan="1" colspan="1"><p class="bwalignc bwcellpmargin">
+FR0013230612
+
+</p>
+
+</td>
+
+<td class="bwpadr0 bwwidth14 bwalignc bwvertalignm bwpadl2" rowspan="1" colspan="1"><p class="bwcellpmargin bwalignc">
+ 590
+
+</p>
+
+</td>
+
+<td class="bwpadr0 bwwidth14 bwalignc bwvertalignm bwpadl2" rowspan="1" colspan="1"><p class="bwcellpmargin bwalignc">
+15.7539
+
+</p>
+
+</td>
+
+<td class="bwwidth10 bwalignc bwvertalignm bwpadl2" rowspan="1" colspan="1"><p class="bwalignc bwcellpmargin">
+CEUX
+
+</p>
+
+</td>
+
+</tr>
+<tr>
+<td class="bwwidth16 bwalignc bwvertalignm bwpadl2" rowspan="1" colspan="1"><p class="bwalignc bwcellpmargin">
+TIKEHAU CAPITAL
+
+</p>
+
+</td>
+
+<td class="bwwidth18 bwalignc bwvertalignm bwpadl2" rowspan="1" colspan="1"><p class="bwalignc bwcellpmargin">
+969500BY8TEU16U3SJ94
+
+</p>
+
+</td>
+
+<td class="bwwidth12 bwalignc bwvertalignm bwpadl2" rowspan="1" colspan="1"><p class="bwalignc bwcellpmargin">
+26/11/2026
+
+</p>
+
+</td>
+
+<td class="bwwidth16 bwalignc bwvertalignm bwpadl2" rowspan="1" colspan="1"><p class="bwalignc bwcellpmargin">
+FR0013230612
+
+</p>
+
+</td>
+
+<td class="bwpadr0 bwwidth14 bwalignc bwvertalignm bwpadl2" rowspan="1" colspan="1"><p class="bwcellpmargin bwalignc">
+2 151
+
+</p>
+
+</td>
+
+<td class="bwpadr0 bwwidth14 bwalignc bwvertalignm bwpadl2" rowspan="1" colspan="1"><p class="bwcellpmargin bwalignc">
+16.0636
+
+</p>
+
+</td>
+
+<td class="bwwidth10 bwalignc bwvertalignm bwpadl2" rowspan="1" colspan="1"><p class="bwalignc bwcellpmargin">
+XPAR
+
+</p>
+
+</td>
+
+</tr>
+<tr>
+<td class="bwsinglebottom bwwidth16 bwalignc bwvertalignm bwpadl2" rowspan="1" colspan="1"><p class="bwalignc bwcellpmargin">
+TIKEHAU CAPITAL
+
+</p>
+
+</td>
+
+<td class="bwsinglebottom bwwidth18 bwalignc bwvertalignm bwpadl2" rowspan="1" colspan="1"><p class="bwalignc bwcellpmargin">
+969500BY8TEU16U3SJ94
+
+</p>
+
+</td>
+
+<td class="bwsinglebottom bwwidth12 bwalignc bwvertalignm bwpadl2" rowspan="1" colspan="1"><p class="bwalignc bwcellpmargin">
+26/11/2026
+
+</p>
+
+</td>
+
+<td class="bwsinglebottom bwwidth16 bwalignc bwvertalignm bwpadl2" rowspan="1" colspan="1"><p class="bwalignc bwcellpmargin">
+FR0013230612
+
+</p>
+
+</td>
+
+<td class="bwsinglebottom bwpadr0 bwpadb3 bwwidth14 bwalignc bwvertalignm bwpadl2" rowspan="1" colspan="1"><p class="bwcellpmargin bwalignc">
+ 303
+
+</p>
+
+</td>
+
+<td class="bwsinglebottom bwpadr0 bwpadb3 bwwidth14 bwalignc bwvertalignm bwpadl2" rowspan="1" colspan="1"><p class="bwcellpmargin bwalignc">
+16.0493
+
+</p>
+
+</td>
+
+<td class="bwsinglebottom bwwidth10 bwalignc bwvertalignm bwpadl2" rowspan="1" colspan="1"><p class="bwalignc bwcellpmargin">
+CEUX
+
+</p>
+
+</td>
+
+</tr>
+<tr>
+<td class="bwsinglebottom bwwidth16 bwalignc bwvertalignm bwpadl2 bwrowaltcolor1" rowspan="1" colspan="1"><p class="bwalignc bwcellpmargin">
+<b> </b>
+
+</p>
+
+</td>
+
+<td class="bwsinglebottom bwwidth18 bwalignc bwvertalignm bwpadl2 bwrowaltcolor1" rowspan="1" colspan="1"><p class="bwcellpmargin bwalignc">
+<b> </b>
+
+</p>
+
+</td>
+
+<td class="bwsinglebottom bwwidth12 bwalignc bwvertalignm bwpadl2 bwrowaltcolor1" rowspan="1" colspan="1"><p class="bwalignc bwcellpmargin">
+<b> </b>
+
+</p>
+
+</td>
+
+<td class="bwsinglebottom bwwidth16 bwalignc bwvertalignm bwpadl2 bwrowaltcolor1" rowspan="1" colspan="1"><p class="bwalignc bwcellpmargin">
+<b>TOTAL</b>
+
+</p>
+
+</td>
+
+<td class="bwsinglebottom bwpadr0 bwpadb3 bwwidth14 bwalignc bwvertalignm bwpadl2 bwrowaltcolor1" rowspan="1" colspan="1"><p class="bwcellpmargin bwalignc">
+<b>29 199</b>
+
+</p>
+
+</td>
+
+<td class="bwsinglebottom bwpadr0 bwpadb3 bwwidth14 bwalignc bwvertalignm bwpadl2 bwrowaltcolor1" rowspan="1" colspan="1"><p class="bwcellpmargin bwalignc">
+<b>15.7294</b>
+
+</p>
+
+</td>
+
+<td class="bwsinglebottom bwwidth10 bwpadl1 bwrowaltcolor1" rowspan="1" colspan="1"><p class="bwalignc bwcellpmargin">
+<b> </b>
+
+</p>
+
+</td>
+
+</tr>
+</table><p>
+ 
+
+</p><p><img alt="" src="https://cts.businesswire.com/ct/CT?id=bwnews&amp;sty=20261127400425r1&amp;sid=djdev2&amp;distro=nx&amp;lang=en" style="width:0;height:0" /><span class="bwct31415" /></p><p id="mmgallerylink"><span id="mmgallerylink-phrase">View source version on businesswire.com: </span><span id="mmgallerylink-link"><a href="https://www.businesswire.com/news/home/20261127400425/en/" rel="nofollow">https://www.businesswire.com/news/home/20261127400425/en/</a></span></p></body></html></DataContent></ContentItem></NewsComponent></NewsComponent></NewsComponent></NewsItem></NewsML>

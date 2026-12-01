@@ -18,17 +18,24 @@ ucpp-files-test-automation   input file, expected story, ComponentsFilter + Comm
 ## Requirements
 
 - Linux or WSL with the .NET 8 SDK. The library is a Linux shared object, so the tool cannot run on Windows.
-- The repos checked out next to this one:
+- The repos checked out next to this one. `./init.sh` clones the ones that are missing, or pass
+  `--dir <path>` to clone them elsewhere. It leaves existing checkouts as they are.
 
   ```
   UCPP-TableParse-dotnet/
-    ucpp-files-test-automation/
-    ucpp-enricher/
-    ucpp-tableparse/
-    ucpp-parser-table-parse/
-    ucpp-table-parse-lib/          with a build in build*/LIBRARY/TABLE_PARSER/libTableParser.so
+    ucpp-files-test-automation/    develop
+    ucpp-management/               develop
+    ucpp-normalizer/               develop
+    ucpp-enricher/                 develop
+    ucpp-jsonlogic-net/            develop
+    ucpp-xmlprocessor/             develop
+    ucpp-jsonprocessor/            develop
+    ucpp-tableparse/               develop
+    ucpp-parser-table-parse/       feature/managed-tableparser
+    ucpp-table-parse-lib/          feature/local-ubuntu-build-test, with a build in
+                                   build*/LIBRARY/TABLE_PARSER/libTableParser.so
                                    and .regress_env/ (query sets, utf8 mappings)
-    ucpp-tableparse-feed-test/     this repo
+    TableParseFeedTest/            this repo
   ```
 - Access to the Artifactory NuGet feed (`Com.Dowjones.Ucpp.*` packages).
 
@@ -71,12 +78,14 @@ done
 |---|---|
 | `--input <file>` | BWF `20261108962633r1` regression input |
 | `--expected <file>` | its int regression output |
+| `--no-compare` | off; on: no fixture, write every story to `stories/NN.txt` and exit 0 (used by `regress-engines.py`) |
 | `--lib <file>` | newest `ucpp-table-parse-lib/build*/LIBRARY/TABLE_PARSER/libTableParser.so` |
 | `--config-path <dir>` | `ucpp-table-parse-lib/.regress_env/config-gbl` (`PARSER_CONFIG_PATH`) |
 | `--database-path <dir>` | `ucpp-table-parse-lib/.regress_env/database` (replaces `/nss/rtns/v_running/database/`) |
 | `--manifest <file>` | `Fixtures/int/bwf_manifest_1.0.json` |
 | `--story <file>` | `Fixtures/int/bwf_story.json` |
 | `--lookups <file>` | `Fixtures/lookups.json` |
+| `--modules <dir>` | `../ucpp-management/configs/int/us/modules` (for `use-module`) |
 | `--provider-symbol`, `--provider-id` | `bwu`, `bwf_sftppush` |
 | `--transaction-id <id>` | the `F/UCPPID` of the expected story |
 | `--out <dir>` | `out/<input file name>` |
@@ -140,8 +149,13 @@ ParseTableData isBody=False
 | `ResetTableParse` re-opens `/usr/local/lib/libTableParser.so`, then calls `Reset()` | `sudo ln -sfn <--lib> /usr/local/lib/libTableParser.so` lets the wrapper's own reload run (`dlopen` returns the already loaded library). Without it, `Pipeline/LocalParserTableParse.cs` calls `Reset()` of the library under test directly. A link to any other file stops the run |
 | `/nss/rtns/v_running/database/PARSER_CONTAINERS/GLOBAL/BWX.ER_QUERY_SET` | `--database-path`; a missing query set fails the run (the wrapper itself ignores the result) |
 | `PARSER_CONFIG_PATH` set in the container | `--config-path`, set through libc `setenv` (`Environment.SetEnvironmentVariable` does not reach native `getenv`) |
-| ucpp-xmlprocessor pod (`normalize-xml`) | `Pipeline/XmlProcessorEmulator.cs`, a port of `XmlV2/XmlProcessorV2.cs` (unencoded XPath, `Encoding`, `EntireXml`); encoded/HtmlAgilityPack queries are rejected |
+| ucpp-xmlprocessor / ucpp-jsonprocessor pods (`normalize-xml`, `normalize-json`) | `Pipeline/InProcessRouter.cs` calls the services' own code in-process (`XmlProcessorV2`, `HtmlProcessor`, `XslProcessor`, `JsonHelper.ExtractData`), referenced as projects from the sibling clones `../ucpp-xmlprocessor` and `../ucpp-jsonprocessor` |
 | Redis/Dynamo `lookup`, `lookup-exists`, `chaining-code` | `Fixtures/lookups.json` (NYSE and NASDAQ, inferred from the expected codes) and a fixed chaining sequence. They only affect codelines; `E/` codes are dropped by the comparison anyway |
+| Redis/Dynamo `ucpp-module-rules` (`use-module`) | `Pipeline/Stubs.cs` `OfflineModuleRulesCache`, read from `--modules` (default `../ucpp-management/configs/int/us/modules`) |
+| Redis/Dynamo `ucpp-codefilter` (`rake`, `rake-list`, ABM coding) | empty (the table is not in git): no codes are dropped. Codelines only |
+| ADA alerts and Slack notifications on invalid HTML | no-ops (`NoopProxy`); `CapiToHtmlConverter` and `HtmlValidatorService` are the real ones |
+| storyproducer `InterchangeStory:HeadlinePrefix` | `UCPP - RTN Interchange Message -`, as in the int regression outputs |
+| `rtns-channel-code` random channel 1..N | always 1, so two runs of an input produce the same routing |
 
 ### Checking which library is loaded
 

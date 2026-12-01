@@ -1,0 +1,527 @@
+<?xml version="1.0" encoding="utf-8"?>
+<newsItem xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:sens="http://JSE/Schemas/SENS/NewsML/Extensions/" xmlns="http://iptc.org/std/nar/2006-10-01/" guid="urn:newsml:jse.co.za:2026-11-27:SENS:S607369:ITNI" version="1" standard="NewsML-G2" standardversion="2.9" conformance="power" xml:lang="en">
+    <catalogRef href="http://www.jse.co.za/is/sens/newsml/catalog/JSE_NewsML_Catalog_1.xml" />
+    <catalogRef href="http://www.iptc.org/std/catalog/catalog.IPTC-G2-Standards_17.xml" />
+    <rightsInfo>
+        <usageTerms>Produced by the JSE SENS Department. The SENS service is an information dissemination service administered by the JSE Limited ('JSE'). 
+The JSE does not, whether expressly, tacitly or implicitly, represent, warrant or in any way guarantee the truth, accuracy or completeness of
+the information published on SENS. The JSE, their officers, employees and agents accept no liability for (or in respect of) any direct, 
+indirect, incidental or consequential loss or damage of any kind or nature, howsoever arising, from the use of SENS or the use of, or reliance on,
+information disseminated through SENS.</usageTerms>
+    </rightsInfo>
+    <itemMeta>
+        <itemClass qcode="ninat:composite" />
+        <provider literal="JSE Ltd" />
+        <versionCreated>2026-11-27T12:30:00.213Z</versionCreated>
+        <firstCreated>2026-11-27T12:30:00.213Z</firstCreated>
+        <embargoed>2026-11-27T12:30:00.000Z</embargoed>
+        <pubStatus qcode="stat:usable" />
+        <fileName>SENS_20261127_S607369_ITNI.XML</fileName>
+        <generator versioninfo="1.0.0.0">JSE.IS.Sens.NewsML</generator>
+        <service qcode="SrvTyp:SENS" />
+    </itemMeta>
+    <contentMeta>
+        <urgency>4</urgency>
+        <contentCreated>2026-11-27T12:19:25.252Z</contentCreated>
+        <located literal="Johannesburg" />
+        <infoSource qcode="OrgId:2689" />
+        <creator qcode="OrgId:2689" />
+        <audience qcode="PrdCde:ITNI" />
+        <altId type="AltIdTyp:AnnNo">202611270061A</altId>
+        <altId type="AltIdTyp:AnnRefNo">S607369</altId>
+        <language tag="en" />
+        <genre qcode="RelTyp:101" />
+        <headline>Results of annual general meeting</headline>
+        <subject qcode="AnnTyp:104">
+            <name>Annual General Meeting</name>
+            <narrower qcode="AnnSubTyp:222">
+                <name>Results</name>
+            </narrower>
+        </subject>
+        <subject qcode="OrgId:2689" />
+        <subject qcode="OrgId:3534" />
+        <subject qcode="InsNumCde:13653" />
+        <subject qcode="InsNumCde:200004608" />
+        <subject qcode="InsNumCde:200005003" />
+        <subject qcode="InsNumCde:200005265" />
+        <subject qcode="InsNumCde:200005561" />
+        <subject qcode="InsNumCde:200005862" />
+        <subject qcode="InsNumCde:200005863" />
+        <subject qcode="InsNumCde:200006366" />
+        <subject qcode="InsNumCde:200006365" />
+        <subject qcode="InsNumCde:200006909" />
+        <subject qcode="InsNumCde:200006910" />
+        <subject qcode="InsNumCde:200007859" />
+        <subject qcode="InsNumCde:200007863" />
+        <subject qcode="InsNumCde:200007927" />
+        <subject qcode="InsNumCde:200008350" />
+        <subject qcode="InsNumCde:200008351" />
+        <subject qcode="InsNumCde:200008352" />
+        <subject qcode="InsNumCde:200003760" />
+        <subject qcode="InsNumCde:200003759" />
+        <sens:AnnouncementRegulatoryCode qcode="AnnRegCde:N" />
+        <sens:PriceSensitivityIndicator qcode="PrcSenInd:N" />
+    </contentMeta>
+    <assert qcode="OrgId:2689">
+        <related rel="RelNat:hasRelSeq" literal="1" />
+        <related rel="RelNat:hasRole" qcode="AnnRol:ISSE" />
+        <related rel="RelNat:hasRoleOn" qcode="MIC:XJSE" />
+        <related rel="RelNat:isRegisteredIn" qcode="iso3166-1a2:ZA" />
+        <sameAs qcode="OrgAlphaCde:FFBE" />
+        <name role="nrol:short">FORTRESS</name>
+        <name role="nrol:full">FORTRESS REAL ESTATE INVESTMENTS LIMITED</name>
+    </assert>
+    <assert qcode="OrgId:3534">
+        <related rel="RelNat:hasRelSeq" literal="2" />
+        <related rel="RelNat:hasRole" qcode="AnnRol:ISSB" />
+        <related rel="RelNat:hasRoleOn" qcode="MIC:XJSE" />
+        <related rel="RelNat:isRegisteredIn" qcode="iso3166-1a2:ZA" />
+        <sameAs qcode="OrgAlphaCde:FORI" />
+        <name role="nrol:short">FORTRESS</name>
+        <name role="nrol:full">FORTRESS REAL ESTATE INVESTMENTS LIMITED</name>
+    </assert>
+    <assert qcode="InsNumCde:13653">
+        <related rel="RelNat:hasRelSeq" literal="1" />
+        <related rel="RelNat:isIssuedBy" qcode="OrgId:2689" />
+        <related rel="RelNat:isIssuedIn" qcode="iso3166-1a2:ZA" />
+        <related rel="RelNat:hasListingType" qcode="LstTyp:Primary" />
+        <related rel="RelNat:isListedOn" qcode="MIC:XJSE" />
+        <related rel="RelNat:isListedOn" qcode="MktTyp:EM" />
+        <related rel="RelNat:isListedOn" qcode="BrdTyp:Main" />
+        <related rel="RelNat:hasSubSector" qcode="ICBSubSec:35101010" />
+        <sameAs qcode="isin:ZAE000248506" />
+        <sameAs qcode="TIDM:null" />
+        <sameAs qcode="InsAlphaCde:FFB" />
+        <name role="nrol:short">FORTRESSB       </name>
+        <name role="nrol:full">Fortress Real Est Inv B</name>
+    </assert>
+    <assert qcode="InsNumCde:200004608">
+        <related rel="RelNat:hasRelSeq" literal="2" />
+        <related rel="RelNat:isIssuedBy" qcode="OrgId:3534" />
+        <related rel="RelNat:isIssuedIn" qcode="iso3166-1a2:ZA" />
+        <related rel="RelNat:hasListingType" qcode="LstTyp:Primary" />
+        <related rel="RelNat:isListedOn" qcode="MIC:XJSE" />
+        <related rel="RelNat:isListedOn" qcode="MktTyp:Interest Rate Market" />
+        <related rel="RelNat:isListedOn" qcode="BrdTyp:No Board" />
+        <related rel="RelNat:hasSubSector" qcode="ICBSubSec:H30" />
+        <sameAs qcode="isin:ZAG000192188" />
+        <sameAs qcode="InsAlphaCde:FIFB20" />
+        <name role="nrol:short">FORTRESS REAL E/VARI FRN 20271121</name>
+        <name role="nrol:full">FORTRESS REAL E/VARI FRN 20271121</name>
+    </assert>
+    <assert qcode="InsNumCde:200005003">
+        <related rel="RelNat:hasRelSeq" literal="3" />
+        <related rel="RelNat:isIssuedBy" qcode="OrgId:3534" />
+        <related rel="RelNat:isIssuedIn" qcode="iso3166-1a2:ZA" />
+        <related rel="RelNat:hasListingType" qcode="LstTyp:Primary" />
+        <related rel="RelNat:isListedOn" qcode="MIC:XJSE" />
+        <related rel="RelNat:isListedOn" qcode="MktTyp:Interest Rate Market" />
+        <related rel="RelNat:isListedOn" qcode="BrdTyp:No Board" />
+        <related rel="RelNat:hasSubSector" qcode="ICBSubSec:H30" />
+        <sameAs qcode="isin:ZAG000196098" />
+        <sameAs qcode="InsAlphaCde:FIFB22" />
+        <name role="nrol:short">FORTRESS REAL E/VARI FRN 20280609</name>
+        <name role="nrol:full">FORTRESS REAL E/VARI FRN 20280609</name>
+    </assert>
+    <assert qcode="InsNumCde:200005265">
+        <related rel="RelNat:hasRelSeq" literal="4" />
+        <related rel="RelNat:isIssuedBy" qcode="OrgId:3534" />
+        <related rel="RelNat:isIssuedIn" qcode="iso3166-1a2:ZA" />
+        <related rel="RelNat:hasListingType" qcode="LstTyp:Primary" />
+        <related rel="RelNat:isListedOn" qcode="MIC:XJSE" />
+        <related rel="RelNat:isListedOn" qcode="MktTyp:Interest Rate Market" />
+        <related rel="RelNat:isListedOn" qcode="BrdTyp:No Board" />
+        <related rel="RelNat:hasSubSector" qcode="ICBSubSec:H30" />
+        <sameAs qcode="isin:ZAG000198706" />
+        <sameAs qcode="InsAlphaCde:FIFB25" />
+        <name role="nrol:short">FORTRESS REAL E/VARI FRN 20280829</name>
+        <name role="nrol:full">FORTRESS REAL E/VARI FRN 20280829</name>
+    </assert>
+    <assert qcode="InsNumCde:200005561">
+        <related rel="RelNat:hasRelSeq" literal="5" />
+        <related rel="RelNat:isIssuedBy" qcode="OrgId:3534" />
+        <related rel="RelNat:isIssuedIn" qcode="iso3166-1a2:ZA" />
+        <related rel="RelNat:hasListingType" qcode="LstTyp:Primary" />
+        <related rel="RelNat:isListedOn" qcode="MIC:XJSE" />
+        <related rel="RelNat:isListedOn" qcode="MktTyp:Interest Rate Market" />
+        <related rel="RelNat:isListedOn" qcode="BrdTyp:No Board" />
+        <related rel="RelNat:hasSubSector" qcode="ICBSubSec:H30" />
+        <sameAs qcode="isin:ZAG000201591" />
+        <sameAs qcode="InsAlphaCde:FIFB26" />
+        <name role="nrol:short">FORTRESS REAL E/VARI FRN 20261130</name>
+        <name role="nrol:full">FORTRESS REAL E/VARI FRN 20261130</name>
+    </assert>
+    <assert qcode="InsNumCde:200005862">
+        <related rel="RelNat:hasRelSeq" literal="6" />
+        <related rel="RelNat:isIssuedBy" qcode="OrgId:3534" />
+        <related rel="RelNat:isIssuedIn" qcode="iso3166-1a2:ZA" />
+        <related rel="RelNat:hasListingType" qcode="LstTyp:Primary" />
+        <related rel="RelNat:isListedOn" qcode="MIC:XJSE" />
+        <related rel="RelNat:isListedOn" qcode="MktTyp:Interest Rate Market" />
+        <related rel="RelNat:isListedOn" qcode="BrdTyp:No Board" />
+        <related rel="RelNat:hasSubSector" qcode="ICBSubSec:H30" />
+        <sameAs qcode="isin:ZAG000204520" />
+        <sameAs qcode="InsAlphaCde:FIFB27" />
+        <name role="nrol:short">FORTRESS REAL E/VARI FRN 20270422</name>
+        <name role="nrol:full">FORTRESS REAL E/VARI FRN 20270422</name>
+    </assert>
+    <assert qcode="InsNumCde:200005863">
+        <related rel="RelNat:hasRelSeq" literal="7" />
+        <related rel="RelNat:isIssuedBy" qcode="OrgId:3534" />
+        <related rel="RelNat:isIssuedIn" qcode="iso3166-1a2:ZA" />
+        <related rel="RelNat:hasListingType" qcode="LstTyp:Primary" />
+        <related rel="RelNat:isListedOn" qcode="MIC:XJSE" />
+        <related rel="RelNat:isListedOn" qcode="MktTyp:Interest Rate Market" />
+        <related rel="RelNat:isListedOn" qcode="BrdTyp:No Board" />
+        <related rel="RelNat:hasSubSector" qcode="ICBSubSec:H30" />
+        <sameAs qcode="isin:ZAG000204538" />
+        <sameAs qcode="InsAlphaCde:FIFB28" />
+        <name role="nrol:short">FORTRESS REAL E/VARI FRN 20290422</name>
+        <name role="nrol:full">FORTRESS REAL E/VARI FRN 20290422</name>
+    </assert>
+    <assert qcode="InsNumCde:200006366">
+        <related rel="RelNat:hasRelSeq" literal="8" />
+        <related rel="RelNat:isIssuedBy" qcode="OrgId:3534" />
+        <related rel="RelNat:isIssuedIn" qcode="iso3166-1a2:ZA" />
+        <related rel="RelNat:hasListingType" qcode="LstTyp:Primary" />
+        <related rel="RelNat:isListedOn" qcode="MIC:XJSE" />
+        <related rel="RelNat:isListedOn" qcode="MktTyp:Interest Rate Market" />
+        <related rel="RelNat:isListedOn" qcode="BrdTyp:No Board" />
+        <related rel="RelNat:hasSubSector" qcode="ICBSubSec:H30" />
+        <sameAs qcode="isin:ZAG000209511" />
+        <sameAs qcode="InsAlphaCde:FIFB29" />
+        <name role="nrol:short">FORTRESS REAL E/VARI FRN 20271015</name>
+        <name role="nrol:full">FORTRESS REAL E/VARI FRN 20271015</name>
+    </assert>
+    <assert qcode="InsNumCde:200006365">
+        <related rel="RelNat:hasRelSeq" literal="9" />
+        <related rel="RelNat:isIssuedBy" qcode="OrgId:3534" />
+        <related rel="RelNat:isIssuedIn" qcode="iso3166-1a2:ZA" />
+        <related rel="RelNat:hasListingType" qcode="LstTyp:Primary" />
+        <related rel="RelNat:isListedOn" qcode="MIC:XJSE" />
+        <related rel="RelNat:isListedOn" qcode="MktTyp:Interest Rate Market" />
+        <related rel="RelNat:isListedOn" qcode="BrdTyp:No Board" />
+        <related rel="RelNat:hasSubSector" qcode="ICBSubSec:H30" />
+        <sameAs qcode="isin:ZAG000209503" />
+        <sameAs qcode="InsAlphaCde:FIFB30" />
+        <name role="nrol:short">FORTRESS REAL E/VARI FRN 20291015</name>
+        <name role="nrol:full">FORTRESS REAL E/VARI FRN 20291015</name>
+    </assert>
+    <assert qcode="InsNumCde:200006909">
+        <related rel="RelNat:hasRelSeq" literal="10" />
+        <related rel="RelNat:isIssuedBy" qcode="OrgId:3534" />
+        <related rel="RelNat:isIssuedIn" qcode="iso3166-1a2:ZA" />
+        <related rel="RelNat:hasListingType" qcode="LstTyp:Primary" />
+        <related rel="RelNat:isListedOn" qcode="MIC:XJSE" />
+        <related rel="RelNat:isListedOn" qcode="MktTyp:Interest Rate Market" />
+        <related rel="RelNat:isListedOn" qcode="BrdTyp:No Board" />
+        <related rel="RelNat:hasSubSector" qcode="ICBSubSec:H30" />
+        <sameAs qcode="isin:ZAG000214719" />
+        <sameAs qcode="InsAlphaCde:FIFB31" />
+        <name role="nrol:short">FORTRESS REAL E/VARI FRN 20280521</name>
+        <name role="nrol:full">FORTRESS REAL E/VARI FRN 20280521</name>
+    </assert>
+    <assert qcode="InsNumCde:200006910">
+        <related rel="RelNat:hasRelSeq" literal="11" />
+        <related rel="RelNat:isIssuedBy" qcode="OrgId:3534" />
+        <related rel="RelNat:isIssuedIn" qcode="iso3166-1a2:ZA" />
+        <related rel="RelNat:hasListingType" qcode="LstTyp:Primary" />
+        <related rel="RelNat:isListedOn" qcode="MIC:XJSE" />
+        <related rel="RelNat:isListedOn" qcode="MktTyp:Interest Rate Market" />
+        <related rel="RelNat:isListedOn" qcode="BrdTyp:No Board" />
+        <related rel="RelNat:hasSubSector" qcode="ICBSubSec:H30" />
+        <sameAs qcode="isin:ZAG000214727" />
+        <sameAs qcode="InsAlphaCde:FIFB32" />
+        <name role="nrol:short">FORTRESS REAL E/VARI FRN 20300521</name>
+        <name role="nrol:full">FORTRESS REAL E/VARI FRN 20300521</name>
+    </assert>
+    <assert qcode="InsNumCde:200007859">
+        <related rel="RelNat:hasRelSeq" literal="12" />
+        <related rel="RelNat:isIssuedBy" qcode="OrgId:3534" />
+        <related rel="RelNat:isIssuedIn" qcode="iso3166-1a2:ZA" />
+        <related rel="RelNat:hasListingType" qcode="LstTyp:Primary" />
+        <related rel="RelNat:isListedOn" qcode="MIC:XJSE" />
+        <related rel="RelNat:isListedOn" qcode="MktTyp:Interest Rate Market" />
+        <related rel="RelNat:isListedOn" qcode="BrdTyp:No Board" />
+        <related rel="RelNat:hasSubSector" qcode="ICBSubSec:H30" />
+        <sameAs qcode="isin:ZAG000223827" />
+        <sameAs qcode="InsAlphaCde:FIFB34" />
+        <name role="nrol:short">FORTRESS REAL E/VARI FRN 20290325</name>
+        <name role="nrol:full">FORTRESS REAL E/VARI FRN 20290325</name>
+    </assert>
+    <assert qcode="InsNumCde:200007863">
+        <related rel="RelNat:hasRelSeq" literal="13" />
+        <related rel="RelNat:isIssuedBy" qcode="OrgId:3534" />
+        <related rel="RelNat:isIssuedIn" qcode="iso3166-1a2:ZA" />
+        <related rel="RelNat:hasListingType" qcode="LstTyp:Primary" />
+        <related rel="RelNat:isListedOn" qcode="MIC:XJSE" />
+        <related rel="RelNat:isListedOn" qcode="MktTyp:Interest Rate Market" />
+        <related rel="RelNat:isListedOn" qcode="BrdTyp:No Board" />
+        <related rel="RelNat:hasSubSector" qcode="ICBSubSec:H30" />
+        <sameAs qcode="isin:ZAG000223868" />
+        <sameAs qcode="InsAlphaCde:FIFB35" />
+        <name role="nrol:short">FORTRESS REAL E/VARI FRN 20310325</name>
+        <name role="nrol:full">FORTRESS REAL E/VARI FRN 20310325</name>
+    </assert>
+    <assert qcode="InsNumCde:200007927">
+        <related rel="RelNat:hasRelSeq" literal="14" />
+        <related rel="RelNat:isIssuedBy" qcode="OrgId:3534" />
+        <related rel="RelNat:isIssuedIn" qcode="iso3166-1a2:ZA" />
+        <related rel="RelNat:hasListingType" qcode="LstTyp:Primary" />
+        <related rel="RelNat:isListedOn" qcode="MIC:XJSE" />
+        <related rel="RelNat:isListedOn" qcode="MktTyp:Interest Rate Market" />
+        <related rel="RelNat:isListedOn" qcode="BrdTyp:No Board" />
+        <related rel="RelNat:hasSubSector" qcode="ICBSubSec:H30" />
+        <sameAs qcode="isin:ZAG000224460" />
+        <sameAs qcode="InsAlphaCde:FIFB36" />
+        <name role="nrol:short">FORTRESS REAL E/VARI FRN 20330416</name>
+        <name role="nrol:full">FORTRESS REAL E/VARI FRN 20330416</name>
+    </assert>
+    <assert qcode="InsNumCde:200008350">
+        <related rel="RelNat:hasRelSeq" literal="15" />
+        <related rel="RelNat:isIssuedBy" qcode="OrgId:3534" />
+        <related rel="RelNat:isIssuedIn" qcode="iso3166-1a2:ZA" />
+        <related rel="RelNat:hasListingType" qcode="LstTyp:Primary" />
+        <related rel="RelNat:isListedOn" qcode="MIC:XJSE" />
+        <related rel="RelNat:isListedOn" qcode="MktTyp:Interest Rate Market" />
+        <related rel="RelNat:isListedOn" qcode="BrdTyp:No Board" />
+        <related rel="RelNat:hasSubSector" qcode="ICBSubSec:H30" />
+        <sameAs qcode="isin:ZAG000228628" />
+        <sameAs qcode="InsAlphaCde:FIFB37" />
+        <name role="nrol:short">FORTRESS REAL E/VARI FRN 20291006</name>
+        <name role="nrol:full">FORTRESS REAL E/VARI FRN 20291006</name>
+    </assert>
+    <assert qcode="InsNumCde:200008351">
+        <related rel="RelNat:hasRelSeq" literal="16" />
+        <related rel="RelNat:isIssuedBy" qcode="OrgId:3534" />
+        <related rel="RelNat:isIssuedIn" qcode="iso3166-1a2:ZA" />
+        <related rel="RelNat:hasListingType" qcode="LstTyp:Primary" />
+        <related rel="RelNat:isListedOn" qcode="MIC:XJSE" />
+        <related rel="RelNat:isListedOn" qcode="MktTyp:Interest Rate Market" />
+        <related rel="RelNat:isListedOn" qcode="BrdTyp:No Board" />
+        <related rel="RelNat:hasSubSector" qcode="ICBSubSec:H30" />
+        <sameAs qcode="isin:ZAG000228636" />
+        <sameAs qcode="InsAlphaCde:FIFB38" />
+        <name role="nrol:short">FORTRESS REAL E/VARI FRN 20311006</name>
+        <name role="nrol:full">FORTRESS REAL E/VARI FRN 20311006</name>
+    </assert>
+    <assert qcode="InsNumCde:200008352">
+        <related rel="RelNat:hasRelSeq" literal="17" />
+        <related rel="RelNat:isIssuedBy" qcode="OrgId:3534" />
+        <related rel="RelNat:isIssuedIn" qcode="iso3166-1a2:ZA" />
+        <related rel="RelNat:hasListingType" qcode="LstTyp:Primary" />
+        <related rel="RelNat:isListedOn" qcode="MIC:XJSE" />
+        <related rel="RelNat:isListedOn" qcode="MktTyp:Interest Rate Market" />
+        <related rel="RelNat:isListedOn" qcode="BrdTyp:No Board" />
+        <related rel="RelNat:hasSubSector" qcode="ICBSubSec:H30" />
+        <sameAs qcode="isin:ZAG000228644" />
+        <sameAs qcode="InsAlphaCde:FIFB39" />
+        <name role="nrol:short">FORTRESS REAL E/VARI FRN 20331006</name>
+        <name role="nrol:full">FORTRESS REAL E/VARI FRN 20331006</name>
+    </assert>
+    <assert qcode="InsNumCde:200003760">
+        <related rel="RelNat:hasRelSeq" literal="18" />
+        <related rel="RelNat:isIssuedBy" qcode="OrgId:3534" />
+        <related rel="RelNat:isIssuedIn" qcode="iso3166-1a2:ZA" />
+        <related rel="RelNat:hasListingType" qcode="LstTyp:Primary" />
+        <related rel="RelNat:isListedOn" qcode="MIC:XJSE" />
+        <related rel="RelNat:isListedOn" qcode="MktTyp:Interest Rate Market" />
+        <related rel="RelNat:isListedOn" qcode="BrdTyp:No Board" />
+        <related rel="RelNat:hasSubSector" qcode="ICBSubSec:H30" />
+        <sameAs qcode="isin:ZAG000183807" />
+        <sameAs qcode="InsAlphaCde:FIFG04" />
+        <name role="nrol:short">FORTRESS REAL E/VARI FRN 20270222</name>
+        <name role="nrol:full">FORTRESS REAL E/VARI FRN 20270222</name>
+    </assert>
+    <assert qcode="InsNumCde:200003759">
+        <related rel="RelNat:hasRelSeq" literal="19" />
+        <related rel="RelNat:isIssuedBy" qcode="OrgId:3534" />
+        <related rel="RelNat:isIssuedIn" qcode="iso3166-1a2:ZA" />
+        <related rel="RelNat:hasListingType" qcode="LstTyp:Primary" />
+        <related rel="RelNat:isListedOn" qcode="MIC:XJSE" />
+        <related rel="RelNat:isListedOn" qcode="MktTyp:Interest Rate Market" />
+        <related rel="RelNat:isListedOn" qcode="BrdTyp:No Board" />
+        <related rel="RelNat:hasSubSector" qcode="ICBSubSec:H30" />
+        <sameAs qcode="isin:ZAG000183799" />
+        <sameAs qcode="InsAlphaCde:FIFG05" />
+        <name role="nrol:short">FORTRESS REAL E/VARI FRN 20270822</name>
+        <name role="nrol:full">FORTRESS REAL E/VARI FRN 20270822</name>
+    </assert>
+    <contentSet>
+        <remoteContent contenttype="application/pdf" size="228137" href="file/jse/regulatory/news/standard/pdf/2026/202611/20261127/v1/S607369/S607369-Announcement.pdf" />
+        <inlineData contenttype="text/plain" xml:space="preserve">Results of annual general meeting
+
+FORTRESS REAL ESTATE INVESTMENTS LIMITED
+(Incorporated in the Republic of South Africa)
+(Registration number 2009/016487/06)
+JSE share code: FFB
+ISIN: ZAE000248506
+Bond company code: FORI
+LEI: 378900FE98E30F24D975
+("Fortress" or the "Company")
+
+
+RESULTS OF ANNUAL GENERAL MEETING
+
+
+Shareholders and noteholders are advised that at the annual general meeting of shareholders held on Thursday,
+26 November 2026 (in terms of the notice dispatched on 26 October 2026), all the resolutions tabled were passed by the
+requisite majority of Fortress shareholders.
+
+Details of the results of voting at the annual general meeting were as follows:
+
+-     total number of Fortress shares in issue as at the date of the annual general meeting: 1 306 737 793;
+-     total number of Fortress shares that were present/represented at the annual general meeting: 1 060 742 543, being
+      81.17% of the total number of Fortress shares that could have been voted at the annual general meeting;
+-     total number of Fortress shares that could have been voted at the annual general meeting in respect of ordinary
+      resolution number 8 (excluding the shares owned or controlled by persons who are existing participants in the
+      2019 Fortress Conditional Share Plan ("CSP")): 1 283 083 322;
+-     total number of Fortress shares that were present/represented at the annual general meeting in respect of ordinary
+      resolution number 8: 1 037 088 072, being 80.83% of the total number of shares that could have been voted at
+      the annual general meeting in respect of that resolution.
+
+Ordinary resolution number 1.1: Re-election of Hermanus Lambertus Bosman as a director
+
+Shares voted*                  For                                   Against                     Abstentions^
+1 059 813 796, being 81.10%    1 057 775 432, being 99.81%           2 038 364, being 0.19%      928 747, being 0.07%
+
+Ordinary resolution number 1.2: Re-election of Jonathon Wade Hillary as a director
+
+Shares voted*                  For                                   Against                     Abstentions^
+1 059 813 796, being 81.10%    1 059 166 670, being 99.94%           647 126, being 0.06%        928 747, being 0.07%
+
+Ordinary resolution number 1.3: Re-election of Susan Melanie Ludolph as a director
+
+Shares voted*                  For                                   Against                     Abstentions^
+1 059 813 796, being 81.10%    1 046 564 678, being 98.75%           13 249 118, being 1.25%     928 747, being 0.07%
+
+Ordinary resolution number 1.4: Re-election of Sipho Vuso Majija as a director
+
+Shares voted*                  For                                   Against                     Abstentions^
+1 059 813 796, being 81.10%    1 035 089 400, being 97.67%           24 724 396, being 2.33%     928 747, being 0.07%
+
+Ordinary resolution number 2.1: Re-election of Susan Melanie Ludolph as a member of the audit committee
+
+Shares voted*                  For                                   Against                     Abstentions^
+1 059 813 796, being 81.10%    1 046 564 678, being 98.75%           13 249 118, being 1.25%     928 747, being 0.07%
+
+Ordinary resolution number 2.2: Re-election of Jonathon Wade Hillary as a member of the audit committee
+
+Shares voted*                  For                                   Against                     Abstentions^
+1 059 813 796, being 81.10%    1 059 381 977, being 99.96%           431 819, being 0.04%        928 747, being 0.07%
+
+Ordinary resolution number 2.3: Re-election of Edwin Oblowitz as a member of the audit committee
+
+Shares voted*                  For                                   Against                     Abstentions^
+1 059 813 796, being 81.10%    1 059 813 796, being 100.00%          -                           928 747, being 0.07%
+
+Ordinary resolution number 2.4: Re-election of Sharron Venessa Naidoo as a member of the audit committee
+
+Shares voted*                  For                                   Against                     Abstentions^
+1 059 813 796, being 81.10%    1 059 813 796, being 100.00%          -                           928 747, being 0.07%
+
+Ordinary resolution number 3.1: Re-election of Thavanesan Chetty as a member of the social, ethics and sustainability
+committee
+
+Shares voted*                  For                                   Against                     Abstentions^
+1 059 813 796, being 81.10%    1 059 813 796, being 100.00%          -                           928 747, being 0.07%
+
+Ordinary resolution number 3.2: Re-election of Susan Melanie Ludolph as a member of the social, ethics and
+sustainability committee
+
+Shares voted*                  For                                   Against                     Abstentions^
+1 059 813 796, being 81.10%    1 046 564 678, being 98.75%           13 249 118, being 1.25%     928 747, being 0.07%
+
+Ordinary resolution number 3.3: Re-election of Sipho Vuso Majija as a member of the social, ethics and sustainability
+committee
+
+Shares voted*                  For                                   Against                     Abstentions^
+1 059 813 796, being 81.10%    1 035 056 979, being 97.66%           24 756 817, being 2.34%     928 747, being 0.07%
+
+Ordinary resolution number 3.4: Re-election of Nonhlanhla Mayisela as a member of the social, ethics and sustainability
+committee
+
+Shares voted*                  For                                   Against                     Abstentions^
+1 059 813 796, being 81.10%    1 059 813 796, being 100.00%          -                           928 747, being 0.07%
+
+Ordinary resolution number 3.5: Re-election of Moshiko Caswell Ramokgadi Rampheri as a member of the social, ethics
+and sustainability committee
+
+Shares voted*                  For                                   Against                     Abstentions^
+1 059 813 796, being 81.10%    1 059 432 488, being 99.96%           381 308, being 0.04%        928 747, being 0.07%
+
+Ordinary resolution number 4: Reappointment of KPMG as auditor of the group with Roxanne Solomon being the
+designated audit partner
+
+Shares voted*                  For                                   Against                     Abstentions^
+1 059 813 796, being 81.10%    1 059 767 169, being 99.996%          46 627, being 0.004%        928 747, being 0.07%
+
+Ordinary resolution number 5: General authority to issue shares for cash
+
+Shares voted*                  For                                   Against                     Abstentions^
+1 059 813 796, being 81.10%    992 112 914, being 93.61%             67 700 882, being 6.39%     928 747, being 0.07%
+
+Ordinary resolution number 6: Approval of the remuneration policy
+
+Shares voted*                  For                                   Against                     Abstentions^
+1 059 808 970, being 81.10%    828 412 575, being 78.17%             231 396 395, being 21.83%   933 573, being 0.07%
+
+Ordinary resolution number 7: Approval of the remuneration report
+
+Shares voted*                  For                                   Against                     Abstentions^
+1 059 808 970, being 81.10%    958 099 815, being 90.40%             101 709 155, being 9.60%    933 573, being 0.07%
+
+Ordinary resolution number 8: Amendments to the rules of the 2019 Fortress CSP to increase the overall CSP limit and
+individual limit
+
+Shares voted*#                  For                                  Against                     Abstentions^
+1 036 151 651, being 79.29%     878 684 946, being 84.80%            157 466 705, being 15.20%   936 421, being 0.07%
+
+Special resolution number 1: Approval of financial assistance in terms of section 45 of the Companies Act
+
+Shares voted*                  For                                   Against                     Abstentions^
+1 059 813 796, being 81.10%    1 053 685 602, being 99.42%           6 128 194, being 0.58%      928 747, being 0.07%
+
+Special resolution number 2: Approval of financial assistance in terms of section 44 of the Companies Act
+
+Shares voted*                  For                                   Against                     Abstentions^
+1 059 813 796, being 81.10%    1 059 677 297, being 99.99%           136 499, being 0.01%        928 747, being 0.07%
+
+Special resolution number 3: Approval of the repurchase of shares
+
+Shares voted*                  For                                   Against                     Abstentions^
+1 059 781 375, being 81.10%    1 037 670 683, being 97.91%           22 110 692, being 2.09%     961 168, being 0.07%
+
+Special resolution number 4: Repurchase and cancellation of Fortress B ordinary shares from wholly-owned subsidiaries
+
+Shares voted*                  For                                   Against                     Abstentions^
+1 059 813 796, being 81.10%    1 059 813 796, being 100.00%          -                           928 747, being 0.07%
+
+Special resolution number 5: Approval of non-executive directors’ remuneration for their services as directors
+
+Shares voted*                  For                                   Against                     Abstentions^
+1 059 808 970, being 81.10%    1 056 676 075, being 99.70%           3 132 895, being 0.30%      933 573, being 0.07%
+
+Ordinary resolution number 9: Authority for directors or the company secretary to implement resolutions
+
+Shares voted*                  For                                   Against                     Abstentions^
+1 059 813 796, being 81.10%    1 059 813 796, being 100.00%          -                           928 747, being 0.07%
+
+* shares voted (excluding abstentions) in relation to the total shares in issue.
+^ in relation to total shares in issue.
+# excluding shares exercisable by persons who are existing participants in the 2019 Fortress CSP.
+
+27 November 2026
+
+
+Lead sponsor                                                               Debt sponsor and joint equity sponsor
+Java Capital                                                               Nedbank Corporate and Investment Banking,
+                                                                           (a division of Nedbank Limited)
+Date: 27/11/2026 02:30:00
+Produced by the JSE SENS Department. The SENS service is an information dissemination service administered by the JSE Limited ('JSE'). 
+The JSE does not, whether expressly, tacitly or implicitly, represent, warrant or in any way guarantee the truth, accuracy or completeness of
+the information published on SENS. The JSE, their officers, employees and agents accept no liability for (or in respect of) any direct, 
+indirect, incidental or consequential loss or damage of any kind or nature, howsoever arising, from the use of SENS or the use of, or reliance on,
+information disseminated through SENS.</inlineData>
+    </contentSet>
+</newsItem>

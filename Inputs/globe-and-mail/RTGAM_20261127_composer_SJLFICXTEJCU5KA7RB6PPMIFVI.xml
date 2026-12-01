@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<!DOCTYPE nitf SYSTEM "nitf-3-0.dtd">
+<nitf>
+    <head>
+        <title type ="main">
+            <![CDATA[ Before the Bell: What every Canadian investor needs to know today ]]>
+        </title>
+
+        <meta name ="subject"   content = ""/>
+        <meta name ="search_id" content = "20261127_composer_SJLFICXTEJCU5KA7RB6PPMIFVI" />
+        <meta name ="url"       content = "https://www.theglobeandmail.com/investing/markets/inside-the-market/article-before-the-bell-what-every-canadian-investor-needs-to-know-today-1612/" />
+
+        <docdata>
+            <doc-id        regsrc    = "Breaking News from globeandmail.com"
+                           id-string = "RTGAM.20261127.composer_SJLFICXTEJCU5KA7RB6PPMIFVI" />
+
+            <date.release  norm      = "20261127T071153-0500" />
+
+            <doc.copyright year      = "2026"
+                           holder    = "All material Copyright (c) The Globe and Mail Inc. and its licensors. All rights reserved. "/>
+
+            <correction    regsrc    = "Breaking News from globeandmail.com"
+                           id-string = "RTGAM.20261127.composer_SJLFICXTEJCU5KA7RB6PPMIFVI"
+                           info      = "CREATE" />
+
+            <key-list>
+                <keyword key = "nasdaq" />
+                <keyword key = "dow jones" />
+                <keyword key = "tsx" />
+                <keyword key = "s&d" />
+                <keyword key = "equities" />
+                <keyword key = "futures" />
+                <keyword key = "oil" />
+                <keyword key = "gold" />
+                <keyword key = "silver" />
+                <keyword key = "bonds" />
+                <keyword key = "canadian dollar" />
+                <keyword key = "loonie" />
+                <keyword key = "newnewsletter" />
+            </key-list>
+
+            <identified-content>
+                <location> <![CDATA[  ]]> </location>
+                <org> <![CDATA[  ]]> </org>
+            </identified-content>
+        </docdata>
+
+        <pubdata  type              = "web"
+                  name              = "Breaking News from globeandmail.com"
+                  date.publication  = "20261127T071153-0500"
+                  position.section  = "Business"
+                  item-length       = "472"
+                  unit-of-measure   = "word" />
+
+        <revision-history  id       = "revision-history-creation-id"
+                           name     = "Breaking News from globeandmail.com"
+                           comment  = "creation"
+                           norm     = "20261127T043940-0500" />
+
+    </head>
+
+    <body>
+        <body.head>
+            <hedline>
+                <hl1> <![CDATA[ Before the Bell: What every Canadian investor needs to know today ]]> </hl1>
+
+                <hl2><![CDATA[ A look at Friday morning&#8217;s market action  ]]> </hl2>
+            </hedline>
+
+            <byline> <![CDATA[ S.R. Slobodian ]]> </byline>
+            <dateline> <![CDATA[  ]]> </dateline>
+        </body.head>
+
+        <body.content>
+            <block>
+                <abstract>
+                    <p>
+                        <![CDATA[ A look at Friday morning&#8217;s market action ]]>
+                    </p>
+                </abstract>
+                <p>
+                    <![CDATA[  <h4> </h4><h4><b>Equities</b></h4><p>Global markets rallied with &#8203;a U.S. holiday lull giving some respite from the AI &#8204;jitters that have weighed heavily on markets this month.</p><p>Wall Street futures were in positive territory ahead of a shortened trading session because of U.S. Thanksgiving. </p><p>TSX futures followed sentiment higher.</p><p> &#8220;It is quite possible that the rebound could go further,&#8221; Shane Oliver, chief economist at AMP, said.</p><p>He cited factors such as the return of Jensen Huang to chipmaking giant Nvidia, the resilient U.S. economy, strong corporate profit growth and December being a seasonally stronger period &#8203;for shares.</p><p>&#8220;However, the risk of a deeper correction at some point &#8204;in the next six months remains high.&#8221;</p><p>Overseas, the pan-European STOXX 600 was up 0.8 per cent in morning trading. Britain&#8217;s FTSE 100 rose 0.61 per cent, Germany&#8217;s DAX gained 0.51 per cent and France&#8217;s CAC 40 advanced 0.1 per cent.</p><p>In Asia, Japan&#8217;s Nikkei closed 2.11 per cent higher, while Hong Kong&#8217;s Hang Seng also gained 2.11 per cent. </p><h4><b>Commodities</b></h4><p>Oil &#8203;prices steadied and are on track to snap &#8203;a three-week losing streak as attacks on &#8204;tankers in the Strait of Hormuz and Saudi energy infrastructure heightened concerns over oil supplies out of the Middle East.</p><p>Brent crude futures gained 0.07 per cent to US$96.64 a &#8288;barrel. West Texas Intermediate (WTI) crude futures were at US$85.29 a barrel, up 1.92 per cent from their close on Wednesday. There was no &#8203;settlement for WTI yesterday because of the U.S. holiday.</p><p>&#8220;We think Brent can still push above [US$100] without another major escalation in the Middle East, but that increasingly requires evidence of constrained deliverable supply,&#8221; ANZ analysts Brian Martin and Daniel Hynes said in a research note.</p><p>In other commodities, spot gold rose 3.1 per cent to US$3,677.00 an ounce. U.S. gold futures &#8204;for December delivery gained nearly 4 per cent to US$3,676.00.</p><h4><b>Currencies and bonds</b></h4><p>The Canadian dollar strengthened against its U.S. counterpart. </p><p>The day range on the loonie was 70.13 US cents to 70.31 US cents in early trading. The Canadian dollar was down about 1.89 per cent against the greenback over the past month. It traded at $1.4245 per US$1. </p><p>The U.S. dollar index, which weighs the greenback against a group of currencies, rose 0.12 per cent to 103.79. </p><p>The euro slipped 0.03 per cent to US$1.0966. The British pound climbed 0.17 per cent to US$1.3129. </p><p>In bonds, the yield on the U.S. 10-year note was last up at 4.900 per cent. </p><h4> </h4><h4><b>Economic news</b></h4><p>China industrial profits; Japan CPI</p><p>Germany employment figures</p><p>France GDP, CPI and consumer spending</p><p>ECB three-year CPI expectations. Euro area economic and consumer confidence</p><p>Ottawa&#8217;s budget balance</p><p>8:30 a.m. ET: Canada current account balance for the third quarter.</p><p>8:30 a.m. ET: U.S. goods trade deficit for October. Consensus is $132.4 billion, down slightly from September</p><p><i>With Reuters and The Canadian Press</i></p><p>Follow this link to view this story on globeandmail.com: <a href="https://www.theglobeandmail.com/investing/markets/inside-the-market/article-before-the-bell-what-every-canadian-investor-needs-to-know-today-1612/">Before the Bell: What every Canadian investor needs to know today</a></p>  ]]>
+                </p>
+                <datasource>
+                    The Globe and Mail
+                </datasource>
+            </block>
+        </body.content>
+
+        <body.end>
+            <tagline> <![CDATA[  ]]> </tagline>
+        </body.end>
+    </body>
+</nitf>

@@ -1,0 +1,792 @@
+[
+  {
+    "id": "ucpp-6918cd97-3ff1-41e9-b761-f19027dc55a7",
+    "file_id": "S607502-Announcement.xml",
+    "file_path": "jse_sftppush/20261127/S607502-Announcement_1234061940036.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T12:34:06.197215Z",
+    "date_started_initial_processing": "2026-11-27T12:34:06.203052Z",
+    "date_started_most_recent_processing": "2026-11-27T12:34:06.203052Z",
+    "date_completed_processing": "2026-11-27T12:34:06.393074Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T12:34:06.393074Z",
+    "published_contents": [
+      {
+        "id": "jse_sftppush/20261127/rtns_S607502-Announcement_123406269759.txt",
+        "headline": "Fortress Real Estate Investments Limited Fori - Interest Payments Notification",
+        "codes": "",
+        "file_alpha": "JSE6501",
+        "publisher": "uk",
+        "routing": "UCPP_EU6",
+        "publication_status": 1
+      },
+      {
+        "id": "jse_sftppush/20261127/S607502-Announcement_123406260681.txt",
+        "headline": "Fortress Real Estate Investments Limited Fori - Interest Payments Notification",
+        "codes": "P/JSE O/RNS ZAG000196098 F/ICV_EVENT=\"FORI - Interest Payments Notification\" F/ICV_COMPANY=\"FORTRESS REAL ESTATE INVESTMENTS LIMITED\" E/CFL22004A F/ICV_TIDM=\"\" N/GPRW N/PRL N/TPCT F/RT=\"2026-11-27T12:34:06.194008Z\" F/PT=\"2026-11-27T12:34:06.258561Z\" F/UN=UCPPJSE P/NONP P/UCPI F/UCPPID=\"6918cd97-3ff1-41e9-b761-f19027dc55a7\"",
+        "file_alpha": "JSE6502",
+        "publisher": "pubs",
+        "routing": "PRPRODUCTPUB NDF",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "jse_sftppush",
+    "manifest_id": "jse_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 64,
+    "saved_as": "S607502-Announcement.xml"
+  },
+  {
+    "id": "ucpp-5dac8aaa-a082-437e-99b7-0f65b7d5ce9a",
+    "file_id": "S607369-Announcement.xml",
+    "file_path": "jse_sftppush/20261127/S607369-Announcement_1230086975844.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T12:30:08.700517Z",
+    "date_started_initial_processing": "2026-11-27T12:30:08.706196Z",
+    "date_started_most_recent_processing": "2026-11-27T12:30:08.706196Z",
+    "date_completed_processing": "2026-11-27T12:30:08.847878Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T12:30:08.847878Z",
+    "published_contents": [
+      {
+        "id": "jse_sftppush/20261127/rtns_S607369-Announcement_123008803985.txt",
+        "headline": "Fortress Real Estate Investments Limited Results Of Annual General Meeting",
+        "codes": "",
+        "file_alpha": "JSE6403",
+        "publisher": "uk",
+        "routing": "UCPP_EU7",
+        "publication_status": 1
+      },
+      {
+        "id": "jse_sftppush/20261127/S607369-Announcement_123008766777.txt",
+        "headline": "Fortress Real Estate Investments Limited Results Of Annual General Meeting",
+        "codes": "P/JSE O/RNS ZAE000248506 R/SF F/ICV_EVENT=\"Results of annual general meeting\" F/ICV_COMPANY=\"FORTRESS REAL ESTATE INVESTMENTS LIMITED\" E/CFL21804A F/ICV_TIDM=\"null\" N/GPRW N/PRL N/TPCT F/RT=\"2026-11-27T12:30:08.697589Z\" F/PT=\"2026-11-27T12:30:08.764120Z\" F/UN=UCPPJSE P/NONP P/UCPI F/UCPPID=\"5dac8aaa-a082-437e-99b7-0f65b7d5ce9a\"",
+        "file_alpha": "JSE6404",
+        "publisher": "pubs",
+        "routing": "PRPRODUCTPUB NDF",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "jse_sftppush",
+    "manifest_id": "jse_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 66,
+    "saved_as": "S607369-Announcement.xml"
+  },
+  {
+    "id": "ucpp-bbcab2a4-ad4b-4e95-8d66-3fa6051e069a",
+    "file_id": "S607499-Announcement.xml",
+    "file_path": "jse_sftppush/20261127/S607499-Announcement_1226074608631.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T12:26:07.463968Z",
+    "date_started_initial_processing": "2026-11-27T12:26:07.469390Z",
+    "date_started_most_recent_processing": "2026-11-27T12:26:07.469390Z",
+    "date_completed_processing": "2026-11-27T12:26:07.651094Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T12:26:07.651094Z",
+    "published_contents": [
+      {
+        "id": "jse_sftppush/20261127/rtns_S607499-Announcement_122607532962.txt",
+        "headline": "Trustco Group Holdings Limited Withdrawal Of Consent To Nomination Of Proposed Director",
+        "codes": "",
+        "file_alpha": "JSE5825",
+        "publisher": "uk",
+        "routing": "UCPP_EU3",
+        "publication_status": 1
+      },
+      {
+        "id": "jse_sftppush/20261127/S607499-Announcement_122607531602.txt",
+        "headline": "Trustco Group Holdings Limited Withdrawal Of Consent To Nomination Of Proposed Director",
+        "codes": "P/JSE O/RNS NA000A0RF067 R/SF F/ICV_EVENT=\"Withdrawal of consent to nomination of proposed director\" F/ICV_COMPANY=\"TRUSTCO GROUP HOLDINGS LIMITED\" E/CFL22003A F/ICV_TIDM=\"null\" N/GPRW N/PRL N/TPCT F/RT=\"2026-11-27T12:26:07.460868Z\" F/PT=\"2026-11-27T12:26:07.524725Z\" F/UN=UCPPJSE P/NONP P/UCPI F/UCPPID=\"bbcab2a4-ad4b-4e95-8d66-3fa6051e069a\"",
+        "file_alpha": "JSE5826",
+        "publisher": "pubs",
+        "routing": "PRPRODUCTPUB NDF",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "jse_sftppush",
+    "manifest_id": "jse_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 63,
+    "saved_as": "S607499-Announcement.xml"
+  },
+  {
+    "id": "ucpp-428a4441-dced-42d6-94ba-01074f671b1d",
+    "file_id": "S607494-Announcement.xml",
+    "file_path": "jse_sftppush/20261127/S607494-Announcement_1217071590779.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T12:17:07.162917Z",
+    "date_started_initial_processing": "2026-11-27T12:17:07.168917Z",
+    "date_started_most_recent_processing": "2026-11-27T12:17:07.168917Z",
+    "date_completed_processing": "2026-11-27T12:17:07.333379Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T12:17:07.333379Z",
+    "published_contents": [
+      {
+        "id": "jse_sftppush/20261127/rtns_S607494-Announcement_121707231106.txt",
+        "headline": "Telemasters Holdings Limited Results Of Annual General Meeting",
+        "codes": "",
+        "file_alpha": "JSE6304",
+        "publisher": "uk",
+        "routing": "UCPP_EU1",
+        "publication_status": 1
+      },
+      {
+        "id": "jse_sftppush/20261127/S607494-Announcement_121707224197.txt",
+        "headline": "Telemasters Holdings Limited Results Of Annual General Meeting",
+        "codes": "P/JSE O/RNS ZAE000093324 R/SF F/ICV_EVENT=\"Results of Annual General Meeting\" F/ICV_COMPANY=\"TELEMASTERS HOLDINGS LIMITED\" E/CFL20614A F/ICV_TIDM=\"null\" N/GPRW N/PRL N/TPCT F/RT=\"2026-11-27T12:17:07.159083Z\" F/PT=\"2026-11-27T12:17:07.222052Z\" F/UN=UCPPJSE P/NONP P/UCPI F/UCPPID=\"428a4441-dced-42d6-94ba-01074f671b1d\"",
+        "file_alpha": "JSE6305",
+        "publisher": "pubs",
+        "routing": "PRPRODUCTPUB NDF",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "jse_sftppush",
+    "manifest_id": "jse_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 62,
+    "saved_as": "S607494-Announcement.xml"
+  },
+  {
+    "id": "ucpp-638158c5-f1c8-4267-b167-422438c18a4d",
+    "file_id": "S607467-Announcement.xml",
+    "file_path": "jse_sftppush/20261127/S607467-Announcement_1209044922771.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T12:09:04.495041Z",
+    "date_started_initial_processing": "2026-11-27T12:09:04.500996Z",
+    "date_started_most_recent_processing": "2026-11-27T12:09:04.500996Z",
+    "date_completed_processing": "2026-11-27T12:09:04.737501Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T12:09:04.737501Z",
+    "published_contents": [
+      {
+        "id": "jse_sftppush/20261127/rtns_S607467-Announcement_120904610240.txt",
+        "headline": "Sibanye Stillwater Limited Notification Of An Acquisition Of Beneficial Interest In Securities By Jpmorgan Chase & Co.",
+        "codes": "",
+        "file_alpha": "JSE6401",
+        "publisher": "uk",
+        "routing": "UCPP_EU1",
+        "publication_status": 1
+      },
+      {
+        "id": "jse_sftppush/20261127/S607467-Announcement_120904559139.txt",
+        "headline": "Sibanye Stillwater Limited Notification Of An Acquisition Of Beneficial Interest In Securities By Jpmorgan Chase & Co.",
+        "codes": "P/JSE O/RNS ZAE000259701 R/SF F/ICV_EVENT=\"Notification of an acquisition of beneficial interest in securities by JPMorgan Chase & Co.\" F/ICV_COMPANY=\"SIBANYE STILLWATER LIMITED\" E/CFL21803A F/ICV_TIDM=\"null\" N/GPRW N/PRL N/TPCT F/RT=\"2026-11-27T12:09:04.492282Z\" F/PT=\"2026-11-27T12:09:04.557145Z\" F/UN=UCPPJSE P/NONP P/UCPI F/UCPPID=\"638158c5-f1c8-4267-b167-422438c18a4d\"",
+        "file_alpha": "JSE6402",
+        "publisher": "pubs",
+        "routing": "PRPRODUCTPUB NDF",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "jse_sftppush",
+    "manifest_id": "jse_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 64,
+    "saved_as": "S607467-Announcement.xml"
+  },
+  {
+    "id": "ucpp-bf04ee50-0800-4fa2-8fb9-675c7336dfbc",
+    "file_id": "S607488-Announcement.xml",
+    "file_path": "jse_sftppush/20261127/S607488-Announcement_1205084533897.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T12:05:08.457140Z",
+    "date_started_initial_processing": "2026-11-27T12:05:08.463129Z",
+    "date_started_most_recent_processing": "2026-11-27T12:05:08.463129Z",
+    "date_completed_processing": "2026-11-27T12:05:08.671457Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T12:05:08.671457Z",
+    "published_contents": [
+      {
+        "id": "jse_sftppush/20261127/rtns_S607488-Announcement_120508524783.txt",
+        "headline": "Super Group Limited Dealing By The Super Group Limited Share Appreciation Rights Scheme",
+        "codes": "",
+        "file_alpha": "JSE6302",
+        "publisher": "uk",
+        "routing": "UCPP_EU7",
+        "publication_status": 1
+      },
+      {
+        "id": "jse_sftppush/20261127/S607488-Announcement_120508520991.txt",
+        "headline": "Super Group Limited Dealing By The Super Group Limited Share Appreciation Rights Scheme",
+        "codes": "P/JSE O/RNS ZAE000161832 R/SF F/ICV_EVENT=\"Dealing by the Super Group Limited Share Appreciation Rights Scheme\" F/ICV_COMPANY=\"SUPER GROUP LIMITED\" E/CFL20613A F/ICV_TIDM=\"null\" N/GPRW N/PRL N/TPCT F/RT=\"2026-11-27T12:05:08.453395Z\" F/PT=\"2026-11-27T12:05:08.519056Z\" F/UN=UCPPJSE P/NONP P/UCPI F/UCPPID=\"bf04ee50-0800-4fa2-8fb9-675c7336dfbc\"",
+        "file_alpha": "JSE6303",
+        "publisher": "pubs",
+        "routing": "PRPRODUCTPUB NDF",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "jse_sftppush",
+    "manifest_id": "jse_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 65,
+    "saved_as": "S607488-Announcement.xml"
+  },
+  {
+    "id": "ucpp-774c305c-7e0d-46ac-84f1-d93fa215a68a",
+    "file_id": "S607489-Announcement.xml",
+    "file_path": "jse_sftppush/20261127/S607489-Announcement_1149098747096.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T11:49:09.878140Z",
+    "date_started_initial_processing": "2026-11-27T11:49:09.886070Z",
+    "date_started_most_recent_processing": "2026-11-27T11:49:09.886070Z",
+    "date_completed_processing": "2026-11-27T11:49:10.645923Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T11:49:10.645923Z",
+    "published_contents": [
+      {
+        "id": "jse_sftppush/20261127/rtns_S607489-Announcement_114910363676.txt",
+        "headline": "Standard Bank Group Limited Pillar 3 Quarterly Disclosures As At 30 September 2026",
+        "codes": "",
+        "file_alpha": "JSE5419",
+        "publisher": "uk",
+        "routing": "UCPP_EU3",
+        "publication_status": 1
+      },
+      {
+        "id": "jse_sftppush/20261127/S607489-Announcement_114910141614.txt",
+        "headline": "Standard Bank Group Limited Pillar 3 Quarterly Disclosures As At 30 September 2026",
+        "codes": "P/JSE O/RNS ZAE000109815 ZAE000038881 ZAE000056339 R/SF F/ICV_EVENT=\"Pillar 3 quarterly disclosures as at 30 September 2026\" F/ICV_COMPANY=\"STANDARD BANK GROUP LIMITED\" E/CFL21603A F/ICV_TIDM=\"null null null\" N/DJG N/CNW P/PRL F/RT=\"2026-11-27T11:49:09.874715Z\" F/PT=\"2026-11-27T11:49:09.952049Z\" F/UN=UCPPJSE P/NONP P/UCPI F/UCPPID=\"774c305c-7e0d-46ac-84f1-d93fa215a68a\"",
+        "file_alpha": "JSE5420",
+        "publisher": "pubs",
+        "routing": "PRPRODUCTPUB NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "jse_sftppush/20261127/S607489-Announcement_114909953567.txt",
+        "headline": "Standard Bank Group Limited Pillar 3 Quarterly Disclosures As At 30 September 2026",
+        "codes": "P/JSE O/RNS ZAE000109815 ZAE000038881 ZAE000056339 R/SF F/ICV_EVENT=\"Pillar 3 quarterly disclosures as at 30 September 2026\" F/ICV_COMPANY=\"STANDARD BANK GROUP LIMITED\" E/CFL21603A F/ICV_TIDM=\"null null null\" N/GPRW N/PRL N/TPCT F/RT=\"2026-11-27T11:49:09.874715Z\" F/PT=\"2026-11-27T11:49:09.952035Z\" F/UN=UCPPJSE P/NONP P/UCPI F/UCPPID=\"774c305c-7e0d-46ac-84f1-d93fa215a68a\"",
+        "file_alpha": "JSE5421",
+        "publisher": "pubs",
+        "routing": "PRPRODUCTPUB NDF",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "jse_sftppush",
+    "manifest_id": "jse_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 77,
+    "saved_as": "S607489-Announcement.xml"
+  },
+  {
+    "id": "ucpp-89f88732-34ad-487b-b843-f5fa1013a44b",
+    "file_id": "S607486-Announcement.xml",
+    "file_path": "jse_sftppush/20261127/S607486-Announcement_1128095127921.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T11:28:09.516538Z",
+    "date_started_initial_processing": "2026-11-27T11:28:09.522212Z",
+    "date_started_most_recent_processing": "2026-11-27T11:28:09.522212Z",
+    "date_completed_processing": "2026-11-27T11:28:09.696435Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T11:28:09.696435Z",
+    "published_contents": [
+      {
+        "id": "jse_sftppush/20261127/rtns_S607486-Announcement_112809585032.txt",
+        "headline": "The Standard Bank Of South Africa Limited New Financial Instrument Listing Announcement - \"Srn016\"",
+        "codes": "",
+        "file_alpha": "JSE5417",
+        "publisher": "uk",
+        "routing": "UCPP_EU4",
+        "publication_status": 1
+      },
+      {
+        "id": "jse_sftppush/20261127/S607486-Announcement_112809579105.txt",
+        "headline": "The Standard Bank Of South Africa Limited New Financial Instrument Listing Announcement - \"Srn016\"",
+        "codes": "P/JSE O/RNS ZAE000373031 R/SF F/ICV_EVENT=\"New Financial Instrument Listing Announcement - \"SRN016\"\" F/ICV_COMPANY=\"THE STANDARD BANK OF SOUTH AFRICA LIMITED\" E/CFL20410A F/ICV_TIDM=\"null\" N/GPRW N/PRL N/TPCT F/RT=\"2026-11-27T11:28:09.512797Z\" F/PT=\"2026-11-27T11:28:09.577180Z\" F/UN=UCPPJSE P/NONP P/UCPI F/UCPPID=\"89f88732-34ad-487b-b843-f5fa1013a44b\"",
+        "file_alpha": "JSE5418",
+        "publisher": "pubs",
+        "routing": "PRPRODUCTPUB NDF",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "jse_sftppush",
+    "manifest_id": "jse_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 64,
+    "saved_as": "S607486-Announcement.xml"
+  },
+  {
+    "id": "ucpp-e242641e-ccf0-4b95-b3ac-67e24f6ef051",
+    "file_id": "S607470-Announcement.xml",
+    "file_path": "jse_sftppush/20261127/S607470-Announcement_1105057163625.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T11:05:05.719375Z",
+    "date_started_initial_processing": "2026-11-27T11:05:05.726290Z",
+    "date_started_most_recent_processing": "2026-11-27T11:05:05.726290Z",
+    "date_completed_processing": "2026-11-27T11:05:11.819275Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T11:05:11.819275Z",
+    "published_contents": [
+      {
+        "id": "jse_sftppush/20261127/rtns_S607470-Announcement_110505860351.txt",
+        "headline": "Acsion Limited Cautionary Announcement",
+        "codes": "",
+        "file_alpha": "JSE5915",
+        "publisher": "uk",
+        "routing": "UCPP_EU4",
+        "publication_status": 1
+      },
+      {
+        "id": "jse_sftppush/20261127/S607470-Announcement_110511317881.txt",
+        "headline": "Acsion Limited Cautionary Announcement",
+        "codes": "P/JSE O/RNS ZAE000198289 R/SF F/ICV_EVENT=\"Cautionary Announcement\" F/ICV_COMPANY=\"ACSION LIMITED\" E/CFL21403A F/ICV_TIDM=\"null\" N/GPRW N/PRL N/TPCT F/RT=\"2026-11-27T11:05:05.716366Z\" F/PT=\"2026-11-27T11:05:11.316290Z\" F/UN=UCPPJSE P/NONP P/UCPI F/UCPPID=\"e242641e-ccf0-4b95-b3ac-67e24f6ef051\"",
+        "file_alpha": "JSE6301",
+        "publisher": "pubs",
+        "routing": "PRPRODUCTPUB NDF",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "jse_sftppush",
+    "manifest_id": "jse_generic_manifest",
+    "error": "Publisher: Error '1253505' in service 'Publisher' while processing transaction 'ucpp-e242641e-ccf0-4b95-b3ac-67e24f6ef051'\nFailed to publish: UCPP restriction encountered with status is 'LoginTooSoon', Denied \n [ConnectionUnavailable] Last reconnect was 15.4s ago. Cooldown is 30s. Retry in 15s. \n Routing: PRPRODUCTPUB NDF\n Destination Publisher: pubs",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 81,
+    "saved_as": "S607470-Announcement.xml"
+  },
+  {
+    "id": "ucpp-5bd51cd6-7e4a-40a1-9586-8db7f96f2d3e",
+    "file_id": "S607461-Announcement.xml",
+    "file_path": "jse_sftppush/20261127/S607461-Announcement_1100140595584.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T11:00:14.062743Z",
+    "date_started_initial_processing": "2026-11-27T11:00:14.068374Z",
+    "date_started_most_recent_processing": "2026-11-27T11:00:14.068374Z",
+    "date_completed_processing": "2026-11-27T11:00:14.196616Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T11:00:14.196616Z",
+    "published_contents": [
+      {
+        "id": "jse_sftppush/20261127/rtns_S607461-Announcement_110014155308.txt",
+        "headline": "Trematon Capital Investments Limited Consolidated Audited Annual Financial Statements For The Year Ended 31 August 2026 - Short-FORM Announcement Availability Of Integrated Annual Report And Notice Of Annual General Meeting",
+        "codes": "",
+        "file_alpha": "JSE5913",
+        "publisher": "uk",
+        "routing": "UCPP_EU1",
+        "publication_status": 1
+      },
+      {
+        "id": "jse_sftppush/20261127/S607461-Announcement_110014143738.txt",
+        "headline": "Trematon Capital Investments Limited Consolidated Audited Annual Financial Statements For The Year Ended 31 August 2026 - Short-FORM Announcement Availability Of Integrated Annual Report And Notice Of Annual General Meeting",
+        "codes": "P/JSE O/RNS ZAE000013991 R/SF F/ICV_EVENT=\"CONSOLIDATED AUDITED ANNUAL FINANCIAL STATEMENTS FOR THE YEAR ENDED 31 AUGUST 2026 - SHORT-FORM ANNOUNCEMENT AVAILABILITY OF INTEGRATED ANNUAL REPORT AND NOTICE OF ANNUAL GENERAL MEETING\" F/ICV_COMPANY=\"TREMATON CAPITAL INVESTMENTS LIMITED\" E/CFL21204A F/ICV_TIDM=\"null\" N/GPRW N/PRL N/TPCT F/RT=\"2026-11-27T11:00:14.059565Z\" F/PT=\"2026-11-27T11:00:14.123146Z\" F/UN=UCPPJSE P/NONP P/UCPI F/UCPPID=\"5bd51cd6-7e4a-40a1-9586-8db7f96f2d3e\"",
+        "file_alpha": "JSE5914",
+        "publisher": "pubs",
+        "routing": "PRPRODUCTPUB NDF",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "jse_sftppush",
+    "manifest_id": "jse_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 63,
+    "saved_as": "S607461-Announcement.xml"
+  },
+  {
+    "id": "ucpp-beec1815-0d82-47dc-85fd-5021483a9b56",
+    "file_id": "S607483-Announcement.xml",
+    "file_path": "jse_sftppush/20261127/S607483-Announcement_1100105090685.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T11:00:10.512241Z",
+    "date_started_initial_processing": "2026-11-27T11:00:10.517506Z",
+    "date_started_most_recent_processing": "2026-11-27T11:00:10.517506Z",
+    "date_completed_processing": "2026-11-27T11:00:10.669343Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T11:00:10.669343Z",
+    "published_contents": [
+      {
+        "id": "jse_sftppush/20261127/rtns_S607483-Announcement_110010572872.txt",
+        "headline": "Crookes Brothers Limited Appointment Of Company Secretary",
+        "codes": "",
+        "file_alpha": "JSE5415",
+        "publisher": "uk",
+        "routing": "UCPP_EU4",
+        "publication_status": 1
+      },
+      {
+        "id": "jse_sftppush/20261127/S607483-Announcement_110010570253.txt",
+        "headline": "Crookes Brothers Limited Appointment Of Company Secretary",
+        "codes": "P/JSE O/RNS ZAE000001434 R/SF F/ICV_EVENT=\"Appointment of Company Secretary\" F/ICV_COMPANY=\"CROOKES BROTHERS LIMITED\" E/CFL19815A F/ICV_TIDM=\"null\" N/GPRW N/PRL N/TPCT F/RT=\"2026-11-27T11:00:10.509073Z\" F/PT=\"2026-11-27T11:00:10.565652Z\" F/UN=UCPPJSE P/NONP P/UCPI F/UCPPID=\"beec1815-0d82-47dc-85fd-5021483a9b56\"",
+        "file_alpha": "JSE5416",
+        "publisher": "pubs",
+        "routing": "PRPRODUCTPUB NDF",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "jse_sftppush",
+    "manifest_id": "jse_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 56,
+    "saved_as": "S607483-Announcement.xml"
+  },
+  {
+    "id": "ucpp-24c358ac-08b9-4ec4-87ef-9c7fd87008b7",
+    "file_id": "S607475-Announcement.xml",
+    "file_path": "jse_sftppush/20261127/S607475-Announcement_1100074112178.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T11:00:07.424955Z",
+    "date_started_initial_processing": "2026-11-27T11:00:07.430479Z",
+    "date_started_most_recent_processing": "2026-11-27T11:00:07.430479Z",
+    "date_completed_processing": "2026-11-27T11:00:07.573632Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T11:00:07.573632Z",
+    "published_contents": [
+      {
+        "id": "jse_sftppush/20261127/rtns_S607475-Announcement_110007483115.txt",
+        "headline": "Coronation Fund Managers Limited Dealings In Securities By Cfm Deferred Remuneration Trust",
+        "codes": "",
+        "file_alpha": "JSE5413",
+        "publisher": "uk",
+        "routing": "UCPP_EU1",
+        "publication_status": 1
+      },
+      {
+        "id": "jse_sftppush/20261127/S607475-Announcement_110007479730.txt",
+        "headline": "Coronation Fund Managers Limited Dealings In Securities By Cfm Deferred Remuneration Trust",
+        "codes": "P/JSE O/RNS ZAE000047353 R/SF F/ICV_EVENT=\"Dealings in Securities by CFM Deferred Remuneration Trust\" F/ICV_COMPANY=\"CORONATION FUND MANAGERS LIMITED\" E/CFL20612A F/ICV_TIDM=\"null\" N/GPRW N/PRL N/TPCT F/RT=\"2026-11-27T11:00:07.411223Z\" F/PT=\"2026-11-27T11:00:07.477970Z\" F/UN=UCPPJSE P/NONP P/UCPI F/UCPPID=\"24c358ac-08b9-4ec4-87ef-9c7fd87008b7\"",
+        "file_alpha": "JSE5414",
+        "publisher": "pubs",
+        "routing": "PRPRODUCTPUB NDF",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "jse_sftppush",
+    "manifest_id": "jse_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 66,
+    "saved_as": "S607475-Announcement.xml"
+  },
+  {
+    "id": "ucpp-2fcd0cb9-4026-44f7-93d7-62ee2060730a",
+    "file_id": "S607482-Announcement.xml",
+    "file_path": "jse_sftppush/20261127/S607482-Announcement_1046065137642.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T10:46:06.517683Z",
+    "date_started_initial_processing": "2026-11-27T10:46:06.523290Z",
+    "date_started_most_recent_processing": "2026-11-27T10:46:06.523290Z",
+    "date_completed_processing": "2026-11-27T10:46:06.687736Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T10:46:06.687736Z",
+    "published_contents": [
+      {
+        "id": "jse_sftppush/20261127/rtns_S607482-Announcement_104606586056.txt",
+        "headline": "The Standard Bank Of South Africa Limited New Financial Instrument Listing Announcement - \"Srn015\"",
+        "codes": "",
+        "file_alpha": "JSE5411",
+        "publisher": "uk",
+        "routing": "UCPP_EU5",
+        "publication_status": 1
+      },
+      {
+        "id": "jse_sftppush/20261127/S607482-Announcement_104606574720.txt",
+        "headline": "The Standard Bank Of South Africa Limited New Financial Instrument Listing Announcement - \"Srn015\"",
+        "codes": "P/JSE O/RNS ZAE000373023 R/SF F/ICV_EVENT=\"New Financial Instrument Listing Announcement - \"SRN015\"\" F/ICV_COMPANY=\"THE STANDARD BANK OF SOUTH AFRICA LIMITED\" E/CFL19814A F/ICV_TIDM=\"null\" N/GPRW N/PRL N/TPCT F/RT=\"2026-11-27T10:46:06.513769Z\" F/PT=\"2026-11-27T10:46:06.569483Z\" F/UN=UCPPJSE P/NONP P/UCPI F/UCPPID=\"2fcd0cb9-4026-44f7-93d7-62ee2060730a\"",
+        "file_alpha": "JSE5412",
+        "publisher": "pubs",
+        "routing": "PRPRODUCTPUB NDF",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "jse_sftppush",
+    "manifest_id": "jse_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 55,
+    "saved_as": "S607482-Announcement.xml"
+  },
+  {
+    "id": "ucpp-36f3b72c-e17c-49b8-ab9f-01658cc14ad0",
+    "file_id": "S607430-Announcement.xml",
+    "file_path": "jse_sftppush/20261127/S607430-Announcement_1035048588650.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T10:35:04.863316Z",
+    "date_started_initial_processing": "2026-11-27T10:35:04.869310Z",
+    "date_started_most_recent_processing": "2026-11-27T10:35:04.869310Z",
+    "date_completed_processing": "2026-11-27T10:35:05.376740Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T10:35:05.376740Z",
+    "published_contents": [
+      {
+        "id": "jse_sftppush/20261127/rtns_S607430-Announcement_103504935850.txt",
+        "headline": "Reunert Limited Dealings In Securities",
+        "codes": "",
+        "file_alpha": "JSE6201",
+        "publisher": "uk",
+        "routing": "UCPP_EU7",
+        "publication_status": 1
+      },
+      {
+        "id": "jse_sftppush/20261127/S607430-Announcement_103504926345.txt",
+        "headline": "Reunert Limited Dealings In Securities",
+        "codes": "P/JSE O/RNS ZAE000057428 R/SF F/ICV_EVENT=\"Dealings in securities\" F/ICV_COMPANY=\"REUNERT LIMITED\" E/CFL19813A F/ICV_TIDM=\"null\" N/GPRW N/PRL N/TPCT F/RT=\"2026-11-27T10:35:04.858871Z\" F/PT=\"2026-11-27T10:35:04.924348Z\" F/UN=UCPPJSE P/NONP P/UCPI F/UCPPID=\"36f3b72c-e17c-49b8-ab9f-01658cc14ad0\"",
+        "file_alpha": "JSE6202",
+        "publisher": "pubs",
+        "routing": "PRPRODUCTPUB NDF",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "jse_sftppush",
+    "manifest_id": "jse_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 65,
+    "saved_as": "S607430-Announcement.xml"
+  },
+  {
+    "id": "ucpp-ea620589-99a4-4197-91c0-8db3e4041b96",
+    "file_id": "S607480-Announcement.xml",
+    "file_path": "jse_sftppush/20261127/S607480-Announcement_1025067981911.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T10:25:06.801880Z",
+    "date_started_initial_processing": "2026-11-27T10:25:06.807659Z",
+    "date_started_most_recent_processing": "2026-11-27T10:25:06.807659Z",
+    "date_completed_processing": "2026-11-27T10:25:07.394300Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T10:25:07.394300Z",
+    "published_contents": [
+      {
+        "id": "jse_sftppush/20261127/rtns_S607480-Announcement_102506924178.txt",
+        "headline": "Discovery Limited Acceptance Of Annual Awards Of Shares In Terms Of The Deferred Portion Of The Single Incentive Plan (\"Sip\") And Outperformance Single Incentive (\"Opsi\") Schemes",
+        "codes": "",
+        "file_alpha": "JSE5823",
+        "publisher": "uk",
+        "routing": "UCPP_EU5",
+        "publication_status": 1
+      },
+      {
+        "id": "jse_sftppush/20261127/S607480-Announcement_102506885648.txt",
+        "headline": "Discovery Limited Acceptance Of Annual Awards Of Shares In Terms Of The Deferred Portion Of The Single Incentive Plan (\"Sip\") And Outperformance Single Incentive (\"Opsi\") Schemes",
+        "codes": "P/JSE O/RNS ZAE000158564 ZAE000022331 R/SF F/ICV_EVENT=\"Acceptance of Annual Awards of Shares in Terms of the Deferred Portion of the Single Incentive Plan (\"SIP\") and Outperformance Single Incentive (\"OPSI\") Schemes\" F/ICV_COMPANY=\"DISCOVERY LIMITED\" E/CFL21203A F/ICV_TIDM=\"null null\" N/GPRW N/PRL N/TPCT F/RT=\"2026-11-27T10:25:06.798198Z\" F/PT=\"2026-11-27T10:25:06.883663Z\" F/UN=UCPPJSE P/NONP P/UCPI F/UCPPID=\"ea620589-99a4-4197-91c0-8db3e4041b96\"",
+        "file_alpha": "JSE5824",
+        "publisher": "pubs",
+        "routing": "PRPRODUCTPUB NDF",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "jse_sftppush",
+    "manifest_id": "jse_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 85,
+    "saved_as": "S607480-Announcement.xml"
+  },
+  {
+    "id": "ucpp-ca3e5b68-565d-4cf6-a64a-c028b639cb06",
+    "file_id": "S607478-Announcement.xml",
+    "file_path": "jse_sftppush/20261127/S607478-Announcement_1009070562650.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T10:09:07.059340Z",
+    "date_started_initial_processing": "2026-11-27T10:09:07.065267Z",
+    "date_started_most_recent_processing": "2026-11-27T10:09:07.065267Z",
+    "date_completed_processing": "2026-11-27T10:09:07.641036Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T10:09:07.641036Z",
+    "published_contents": [
+      {
+        "id": "jse_sftppush/20261127/rtns_S607478-Announcement_100907123636.txt",
+        "headline": "Advtech Limited Change To The Important Functions Of A Director",
+        "codes": "",
+        "file_alpha": "JSE5409",
+        "publisher": "uk",
+        "routing": "UCPP_EU1",
+        "publication_status": 1
+      },
+      {
+        "id": "jse_sftppush/20261127/S607478-Announcement_100907111579.txt",
+        "headline": "Advtech Limited Change To The Important Functions Of A Director",
+        "codes": "P/JSE O/RNS ZAE000031035 R/SF F/ICV_EVENT=\"Change to the important functions of a Director\" F/ICV_COMPANY=\"ADVTECH LIMITED\" E/CFL20808A F/ICV_TIDM=\"null\" N/GPRW N/PRL N/TPCT F/RT=\"2026-11-27T10:09:07.056270Z\" F/PT=\"2026-11-27T10:09:07.109608Z\" F/UN=UCPPJSE P/NONP P/UCPI F/UCPPID=\"ca3e5b68-565d-4cf6-a64a-c028b639cb06\"",
+        "file_alpha": "JSE5410",
+        "publisher": "pubs",
+        "routing": "PRPRODUCTPUB NDF",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "jse_sftppush",
+    "manifest_id": "jse_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 53,
+    "saved_as": "S607478-Announcement.xml"
+  },
+  {
+    "id": "ucpp-cb181960-f8cd-498d-ac20-4fcb3d112398",
+    "file_id": "S607477-Announcement.xml",
+    "file_path": "jse_sftppush/20261127/S607477-Announcement_1008053677500.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T10:08:05.370969Z",
+    "date_started_initial_processing": "2026-11-27T10:08:05.377291Z",
+    "date_started_most_recent_processing": "2026-11-27T10:08:05.377291Z",
+    "date_completed_processing": "2026-11-27T10:08:05.754344Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T10:08:05.754344Z",
+    "published_contents": [
+      {
+        "id": "jse_sftppush/20261127/rtns_S607477-Announcement_100805648959.txt",
+        "headline": "Absa Bank Limited New Financial Instrument Listing: Amb702",
+        "codes": "",
+        "file_alpha": "JSE5407",
+        "publisher": "uk",
+        "routing": "UCPP_EU7",
+        "publication_status": 1
+      },
+      {
+        "id": "jse_sftppush/20261127/S607477-Announcement_100805440340.txt",
+        "headline": "Absa Bank Limited New Financial Instrument Listing: Amb702",
+        "codes": "P/JSE O/RNS ZAE000373072 R/SF F/ICV_EVENT=\"New Financial Instrument Listing: AMB702\" F/ICV_COMPANY=\"ABSA BANK LIMITED\" E/CFL20807A F/ICV_TIDM=\"null\" N/GPRW N/PRL N/TPCT F/RT=\"2026-11-27T10:08:05.367754Z\" F/PT=\"2026-11-27T10:08:05.438528Z\" F/UN=UCPPJSE P/NONP P/UCPI F/UCPPID=\"cb181960-f8cd-498d-ac20-4fcb3d112398\"",
+        "file_alpha": "JSE5408",
+        "publisher": "pubs",
+        "routing": "PRPRODUCTPUB NDF",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "jse_sftppush",
+    "manifest_id": "jse_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 70,
+    "saved_as": "S607477-Announcement.xml"
+  },
+  {
+    "id": "ucpp-14b76134-86c7-4f51-bfec-ac71d55b2ab2",
+    "file_id": "S607476-Announcement.xml",
+    "file_path": "jse_sftppush/20261127/S607476-Announcement_0947062940578.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T09:47:06.297336Z",
+    "date_started_initial_processing": "2026-11-27T09:47:06.316880Z",
+    "date_started_most_recent_processing": "2026-11-27T09:47:06.316880Z",
+    "date_completed_processing": "2026-11-27T09:47:06.858584Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T09:47:06.858584Z",
+    "published_contents": [
+      {
+        "id": "jse_sftppush/20261127/rtns_S607476-Announcement_094706377651.txt",
+        "headline": "New Development Bank Ndbi - Interest Payment Notification",
+        "codes": "",
+        "file_alpha": "JSE6101",
+        "publisher": "uk",
+        "routing": "UCPP_EU1",
+        "publication_status": 1
+      },
+      {
+        "id": "jse_sftppush/20261127/S607476-Announcement_094706377565.txt",
+        "headline": "New Development Bank Ndbi - Interest Payment Notification",
+        "codes": "P/JSE O/RNS ZAG000201252 F/ICV_EVENT=\"NDBI - Interest payment notification\" F/ICV_COMPANY=\"NEW DEVELOPMENT BANK\" E/CFL21003A F/ICV_TIDM=\"\" N/GPRW N/PRL N/TPCT F/RT=\"2026-11-27T09:47:06.294062Z\" F/PT=\"2026-11-27T09:47:06.370355Z\" F/UN=UCPPJSE P/NONP P/UCPI F/UCPPID=\"14b76134-86c7-4f51-bfec-ac71d55b2ab2\"",
+        "file_alpha": "JSE6102",
+        "publisher": "pubs",
+        "routing": "PRPRODUCTPUB NDF",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "jse_sftppush",
+    "manifest_id": "jse_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 76,
+    "saved_as": "S607476-Announcement.xml"
+  },
+  {
+    "id": "ucpp-6ac419e5-8d1a-45ff-83e4-3f7a076dc2a2",
+    "file_id": "S607445-Announcement.xml",
+    "file_path": "jse_sftppush/20261127/S607445-Announcement_0905070201085.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T09:05:07.030625Z",
+    "date_started_initial_processing": "2026-11-27T09:05:07.037042Z",
+    "date_started_most_recent_processing": "2026-11-27T09:05:07.037042Z",
+    "date_completed_processing": "2026-11-27T09:05:07.604152Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T09:05:07.604152Z",
+    "published_contents": [
+      {
+        "id": "jse_sftppush/20261127/rtns_S607445-Announcement_090507126643.txt",
+        "headline": "Oando Plc Oando Plc Announces Final Terms And Timetable For N203.8 Billion Rights Issue",
+        "codes": "",
+        "file_alpha": "JSE5821",
+        "publisher": "uk",
+        "routing": "UCPP_EU8",
+        "publication_status": 1
+      },
+      {
+        "id": "jse_sftppush/20261127/S607445-Announcement_090507119243.txt",
+        "headline": "Oando Plc Oando Plc Announces Final Terms And Timetable For N203.8 Billion Rights Issue",
+        "codes": "P/JSE O/RNS NGOANDO00002 R/NI R/SF F/ICV_EVENT=\"Oando PLC Announces Final Terms and Timetable for N203.8 Billion Rights Issue\" F/ICV_COMPANY=\"OANDO PLC\" E/CFL20611A F/ICV_TIDM=\"null\" N/GPRW N/PRL N/TPCT F/RT=\"2026-11-27T09:05:07.020112Z\" F/PT=\"2026-11-27T09:05:07.110945Z\" F/UN=UCPPJSE P/NONP P/UCPI F/UCPPID=\"6ac419e5-8d1a-45ff-83e4-3f7a076dc2a2\"",
+        "file_alpha": "JSE5822",
+        "publisher": "pubs",
+        "routing": "PRPRODUCTPUB NDF",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "jse_sftppush",
+    "manifest_id": "jse_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 90,
+    "saved_as": "S607445-Announcement.xml"
+  },
+  {
+    "id": "ucpp-d97996b2-f1fe-4c33-8172-7a3fdb2cf029",
+    "file_id": "S607448-Announcement.xml",
+    "file_path": "jse_sftppush/20261127/S607448-Announcement_0900159329228.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T09:00:15.936450Z",
+    "date_started_initial_processing": "2026-11-27T09:00:15.942349Z",
+    "date_started_most_recent_processing": "2026-11-27T09:00:15.942349Z",
+    "date_completed_processing": "2026-11-27T09:00:16.400738Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T09:00:16.400738Z",
+    "published_contents": [
+      {
+        "id": "jse_sftppush/20261127/rtns_S607448-Announcement_090016005306.txt",
+        "headline": "Satrix Collective Investment Scheme Fraction Rate Announcement In Respect Of The Satrix Traci 3 Month Etf Amalgamation With Satrix Income Ametf",
+        "codes": "",
+        "file_alpha": "JSE5911",
+        "publisher": "uk",
+        "routing": "UCPP_EU4",
+        "publication_status": 1
+      },
+      {
+        "id": "jse_sftppush/20261127/S607448-Announcement_090015993697.txt",
+        "headline": "Satrix Collective Investment Scheme Fraction Rate Announcement In Respect Of The Satrix Traci 3 Month Etf Amalgamation With Satrix Income Ametf",
+        "codes": "P/JSE O/RNS ZAE000318903 ZAE000356119 R/SF F/ICV_EVENT=\"Fraction Rate Announcement In Respect Of The Satrix Traci 3 Month Etf Amalgamation With Satrix Income Ametf\" F/ICV_COMPANY=\"SATRIX COLLECTIVE INVESTMENT SCHEME\" E/CFL20806A F/ICV_TIDM=\"null null\" N/GPRW N/PRL N/TPCT F/RT=\"2026-11-27T09:00:15.932928Z\" F/PT=\"2026-11-27T09:00:15.988962Z\" F/UN=UCPPJSE P/NONP P/UCPI F/UCPPID=\"d97996b2-f1fe-4c33-8172-7a3fdb2cf029\"",
+        "file_alpha": "JSE5912",
+        "publisher": "pubs",
+        "routing": "PRPRODUCTPUB NDF",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "jse_sftppush",
+    "manifest_id": "jse_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 56,
+    "saved_as": "S607448-Announcement.xml"
+  }
+]

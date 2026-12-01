@@ -1,0 +1,989 @@
+[
+  {
+    "id": "ucpp-859a2fbb-8a7c-4889-ac12-b90e49dece7d",
+    "file_id": "e787bf114e8e2050-1.json",
+    "file_path": "fns_sftppush/20260730/e787bf114e8e2050-1_0228261268301.json",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T11:03:45.296269Z",
+    "date_started_initial_processing": "2026-11-27T11:03:45.304219Z",
+    "date_started_most_recent_processing": "2026-11-27T11:03:45.304219Z",
+    "date_completed_processing": "2026-11-27T11:03:45.460439Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T11:03:45.460439Z",
+    "published_contents": [
+      {
+        "id": "fns_sftppush/20261127/rtns_e787bf114e8e2050-1_110345368682.txt",
+        "headline": "Ottawa Bancorp 2Q Net Income $1M",
+        "codes": "",
+        "file_alpha": "FNS0901",
+        "publisher": "uk",
+        "routing": "UCPP_EU7",
+        "publication_status": 1
+      },
+      {
+        "id": "fns_sftppush/20261127/e787bf114e8e2050-1_110345369467.txt",
+        "headline": "UCPP Elementized Data FNS - Ottawa Bancorp",
+        "codes": "O/FNS N/ERN F/COMPANY=\"Ottawa Bancorp\" F/PROVIDER=\"FNS\" F/FNS_TYPE=\"earnings\" OTTW F/TAG=\"earnings\" F/MOM=\"S(OTTW)\" F/REV=\"1\" F/GUID=\"e787bf114e8e2050\" F/FNS_PT=\"2026-07-30T02:28:25.838338Z\" E/1b8c1cde36c1a305A US6891951054 F/CLASS=\"CA\" F/META=\" \" F/RT=\"2026-11-27T11:03:45.163750Z\" F/PT=\"2026-11-27T11:03:45.344920Z\" F/UN=UCPPFNS P/NONP P/UCPI F/UCPPID=\"859a2fbb-8a7c-4889-ac12-b90e49dece7d\"",
+        "file_alpha": "FNS0902",
+        "publisher": "uk",
+        "routing": "ULLPUB NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "fns_sftppush/20261127/e787bf114e8e2050-1_110345356820.txt",
+        "headline": "*Ottawa Bancorp 2Q Net Income $1M",
+        "codes": "O/FNS N/ERN F/COMPANY=\"Ottawa Bancorp\" F/PROVIDER=\"FNS\" F/FNS_TYPE=\"earnings\" OTTW F/TAG=\"earnings\" F/MOM=\"S(OTTW)\" F/REV=\"1\" F/GUID=\"e787bf114e8e2050\" F/FNS_PT=\"2026-07-30T02:28:25.838338Z\" E/1b8c1cde36c1a305A US6891951054 P/FNS N/DJG P/EXCL F/RT=\"2026-11-27T11:03:45.163750Z\" F/PT=\"2026-11-27T11:03:45.344976Z\" F/UN=UCPPFNS P/NONP P/UCPI F/UCPPID=\"859a2fbb-8a7c-4889-ac12-b90e49dece7d\"",
+        "file_alpha": "FNS0903",
+        "publisher": "uk",
+        "routing": "PUBLISH NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "fns_sftppush/20261127/e787bf114e8e2050-1_110345366267.txt",
+        "headline": "*FNS: Ottawa Bancorp 2Q Net Income $1M",
+        "codes": "O/FNS N/ERN F/COMPANY=\"Ottawa Bancorp\" F/PROVIDER=\"FNS\" F/FNS_TYPE=\"earnings\" OTTW F/TAG=\"earnings\" F/MOM=\"S(OTTW)\" F/REV=\"1\" F/GUID=\"e787bf114e8e2050\" F/FNS_PT=\"2026-07-30T02:28:25.838338Z\" E/1b8c1cde36c1a305A US6891951054 N/FNSS N/RUBL F/RT=\"2026-11-27T11:03:45.163750Z\" F/PT=\"2026-11-27T11:03:45.345018Z\" F/UN=UCPPFNS P/NONP P/UCPI F/UCPPID=\"859a2fbb-8a7c-4889-ac12-b90e49dece7d\"",
+        "file_alpha": "FNS0904",
+        "publisher": "uk",
+        "routing": "PUBLISH NDF",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "fns_sftppush",
+    "manifest_id": "fns_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 181,
+    "saved_as": "e787bf114e8e2050-1.json"
+  },
+  {
+    "id": "ucpp-a68d120f-5184-4412-92c0-722a735fb956",
+    "file_id": "76d1f77ec33cbd71-1.json",
+    "file_path": "fns_sftppush/20260817/76d1f77ec33cbd71-1_0602215599627.json",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-26T23:31:43.563863Z",
+    "date_started_initial_processing": "2026-11-26T23:31:43.572327Z",
+    "date_started_most_recent_processing": "2026-11-26T23:31:43.572327Z",
+    "date_completed_processing": "2026-11-26T23:31:43.731511Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-26T23:31:43.731511Z",
+    "published_contents": [
+      {
+        "id": "fns_sftppush/20261126/rtns_76d1f77ec33cbd71-1_233143630082.txt",
+        "headline": "argenx SE: argenx Announces Positive Topline Results from Phase 3 ALKIVIA Trial of Efgartigimod in Autoimmune Myositis",
+        "codes": "",
+        "file_alpha": "FNS0805",
+        "publisher": "uk",
+        "routing": "UCPP_EU5",
+        "publication_status": 1
+      },
+      {
+        "id": "fns_sftppush/20261126/76d1f77ec33cbd71-1_233143638346.txt",
+        "headline": "argenx SE: argenx Announces Positive Topline Results from Phase 3 ALKIVIA Trial of Efgartigimod in Autoimmune Myositis",
+        "codes": "O/FNS P/WSP F/COMPANY=\"Argenx\" F/PROVIDER=\"FNS\" F/FNS_TYPE=\"feed_item\" ARGX.BT F/MOM=\"A(ARGX.BT)\" F/REV=\"1\" F/GUID=\"76d1f77ec33cbd71\" F/FNS_PT=\"2026-08-17T06:02:21.243554Z\" E/76d1f77ec33cbd71A NL0010832176 N/FNSS N/RUBL P/ENH F/RT=\"2026-11-26T23:31:43.396406Z\" F/PT=\"2026-11-26T23:31:43.621267Z\" F/UN=UCPPFNS P/NONP P/UCPI F/UCPPID=\"a68d120f-5184-4412-92c0-722a735fb956\"",
+        "file_alpha": "FNS0806",
+        "publisher": "uk",
+        "routing": "PUBLISH NDF",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "fns_sftppush",
+    "manifest_id": "fns_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 224,
+    "saved_as": "76d1f77ec33cbd71-1.json"
+  },
+  {
+    "id": "ucpp-9e277e1c-1d3f-4d37-93ae-57da4b81ceea",
+    "file_id": "e52c106cf1fb537c-1.json",
+    "file_path": "fns_sftppush/20260817/e52c106cf1fb537c-1_0600188222907.json",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-26T23:01:45.203742Z",
+    "date_started_initial_processing": "2026-11-26T23:01:45.211654Z",
+    "date_started_most_recent_processing": "2026-11-26T23:01:45.211654Z",
+    "date_completed_processing": "2026-11-26T23:01:45.433089Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-26T23:01:45.433089Z",
+    "published_contents": [
+      {
+        "id": "fns_sftppush/20261126/rtns_e52c106cf1fb537c-1_230145333589.txt",
+        "headline": "Nitro Games 2Q Revenue EUR 1.03M",
+        "codes": "",
+        "file_alpha": "FNS0801",
+        "publisher": "uk",
+        "routing": "UCPP_EU4",
+        "publication_status": 1
+      },
+      {
+        "id": "fns_sftppush/20261126/e52c106cf1fb537c-1_230145297499.txt",
+        "headline": "UCPP Elementized Data FNS - Nitro Games",
+        "codes": "O/FNS N/ERN F/COMPANY=\"Nitro Games\" F/PROVIDER=\"FNS\" F/FNS_TYPE=\"earnings\" NITRO.SK F/TAG=\"earnings\" F/MOM=\"S(NITRO.SK)\" F/REV=\"1\" F/GUID=\"e52c106cf1fb537c\" F/FNS_PT=\"2026-08-17T06:00:18.539188Z\" E/2109bbb45be1e4beA FI4000242961 F/CLASS=\"CA\" F/META=\" \" F/RT=\"2026-11-26T23:01:45.001674Z\" F/PT=\"2026-11-26T23:01:45.295886Z\" F/UN=UCPPFNS P/NONP P/UCPI F/UCPPID=\"9e277e1c-1d3f-4d37-93ae-57da4b81ceea\"",
+        "file_alpha": "FNS0802",
+        "publisher": "uk",
+        "routing": "ULLPUB NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "fns_sftppush/20261126/e52c106cf1fb537c-1_230145326288.txt",
+        "headline": "*Nitro Games 2Q Revenue EUR 1.03M",
+        "codes": "O/FNS N/ERN F/COMPANY=\"Nitro Games\" F/PROVIDER=\"FNS\" F/FNS_TYPE=\"earnings\" NITRO.SK F/TAG=\"earnings\" F/MOM=\"S(NITRO.SK)\" F/REV=\"1\" F/GUID=\"e52c106cf1fb537c\" F/FNS_PT=\"2026-08-17T06:00:18.539188Z\" E/2109bbb45be1e4beA FI4000242961 P/FNS N/DJG P/EXCL F/RT=\"2026-11-26T23:01:45.001674Z\" F/PT=\"2026-11-26T23:01:45.295917Z\" F/UN=UCPPFNS P/NONP P/UCPI F/UCPPID=\"9e277e1c-1d3f-4d37-93ae-57da4b81ceea\"",
+        "file_alpha": "FNS0803",
+        "publisher": "uk",
+        "routing": "PUBLISH NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "fns_sftppush/20261126/e52c106cf1fb537c-1_230145316635.txt",
+        "headline": "*FNS: Nitro Games 2Q Revenue EUR 1.03M",
+        "codes": "O/FNS N/ERN F/COMPANY=\"Nitro Games\" F/PROVIDER=\"FNS\" F/FNS_TYPE=\"earnings\" NITRO.SK F/TAG=\"earnings\" F/MOM=\"S(NITRO.SK)\" F/REV=\"1\" F/GUID=\"e52c106cf1fb537c\" F/FNS_PT=\"2026-08-17T06:00:18.539188Z\" E/2109bbb45be1e4beA FI4000242961 N/FNSS N/RUBL F/RT=\"2026-11-26T23:01:45.001674Z\" F/PT=\"2026-11-26T23:01:45.295978Z\" F/UN=UCPPFNS P/NONP P/UCPI F/UCPPID=\"9e277e1c-1d3f-4d37-93ae-57da4b81ceea\"",
+        "file_alpha": "FNS0804",
+        "publisher": "uk",
+        "routing": "PUBLISH NDF",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "fns_sftppush",
+    "manifest_id": "fns_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 294,
+    "saved_as": "e52c106cf1fb537c-1.json"
+  },
+  {
+    "id": "ucpp-5aaa6bfc-8141-44af-9e03-dfae451cacb3",
+    "file_id": "d542610e505669fd-1.json",
+    "file_path": "fns_sftppush/20261018/d542610e505669fd-1_2205050900263.json",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-26T22:38:46.580144Z",
+    "date_started_initial_processing": "2026-11-26T22:38:46.588333Z",
+    "date_started_most_recent_processing": "2026-11-26T22:38:46.588333Z",
+    "date_completed_processing": "2026-11-26T22:38:46.739406Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-26T22:38:46.739406Z",
+    "published_contents": [
+      {
+        "id": "fns_sftppush/20261126/rtns_d542610e505669fd-1_223846643771.txt",
+        "headline": "Lilly to Showcase Advances Across Its Oncology Pipeline at the 2026 European Society for Medical Oncology Congress",
+        "codes": "",
+        "file_alpha": "FNS0701",
+        "publisher": "uk",
+        "routing": "UCPP_EU4",
+        "publication_status": 1
+      },
+      {
+        "id": "fns_sftppush/20261126/d542610e505669fd-1_223846652571.txt",
+        "headline": "FNS: Lilly to Showcase Advances Across Its Oncology Pipeline at the 2026 European Society for Medical Oncology Congress",
+        "codes": "O/FNS N/HLT I/DRG F/COMPANY=\"Lilly\" F/PROVIDER=\"FNS\" F/FNS_TYPE=\"story\" LLY F/TAG=\"drug_trial\" F/MOM=\"A(LLY)\" F/REV=\"1\" F/GUID=\"d542610e505669fd\" F/FNS_PT=\"2026-10-18T22:05:04.84107Z\" E/a24ffac113e684e6A US5324571083 N/FNSS N/RUBL P/ENH F/RT=\"2026-11-26T22:38:46.538140Z\" F/PT=\"2026-11-26T22:38:46.635544Z\" F/UN=UCPPFNS P/NONP P/UCPI F/UCPPID=\"5aaa6bfc-8141-44af-9e03-dfae451cacb3\"",
+        "file_alpha": "FNS0702",
+        "publisher": "uk",
+        "routing": "PUBLISH NDF",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "fns_sftppush",
+    "manifest_id": "fns_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 97,
+    "saved_as": "d542610e505669fd-1.json"
+  },
+  {
+    "id": "ucpp-1efcf203-d52d-4401-a828-52985e95cc23",
+    "file_id": "70b617379cdbccae-1.json",
+    "file_path": "fns_sftppush/20261018/70b617379cdbccae-1_2205006282925.json",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-26T17:08:27.034163Z",
+    "date_started_initial_processing": "2026-11-26T17:08:27.042686Z",
+    "date_started_most_recent_processing": "2026-11-26T17:08:27.042686Z",
+    "date_completed_processing": "2026-11-26T17:08:27.178100Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-26T17:08:27.178100Z",
+    "published_contents": [
+      {
+        "id": "fns_sftppush/20261126/rtns_70b617379cdbccae-1_170827088158.txt",
+        "headline": "Lilly to showcase advances across its oncology pipeline at the 2026 European Society for Medical Oncology (ESMO) Congress",
+        "codes": "",
+        "file_alpha": "FNS0601",
+        "publisher": "uk",
+        "routing": "UCPP_EU6",
+        "publication_status": 1
+      },
+      {
+        "id": "fns_sftppush/20261126/70b617379cdbccae-1_170827090830.txt",
+        "headline": "*FNS: Lilly to showcase advances across its oncology pipeline at the 2026 European Society for Medical Oncology (ESMO) Congress",
+        "codes": "O/FNS N/HLT I/DRG F/COMPANY=\"Lilly\" F/PROVIDER=\"FNS\" F/FNS_TYPE=\"headline\" LLY F/TAG=\"drug_trial\" F/MOM=\"A(LLY)\" F/REV=\"1\" F/GUID=\"70b617379cdbccae\" F/FNS_PT=\"2026-10-18T22:05:00.221421Z\" E/a24ffac113e684e6A US5324571083 N/FNSS N/RUBL F/RT=\"2026-11-26T17:08:26.995233Z\" F/PT=\"2026-11-26T17:08:27.079025Z\" F/UN=UCPPFNS P/NONP P/UCPI F/UCPPID=\"1efcf203-d52d-4401-a828-52985e95cc23\"",
+        "file_alpha": "FNS0602",
+        "publisher": "uk",
+        "routing": "PUBLISH NDF",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "fns_sftppush",
+    "manifest_id": "fns_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 83,
+    "saved_as": "70b617379cdbccae-1.json"
+  },
+  {
+    "id": "ucpp-277ec7b7-b37e-4cb6-85de-fdb291b73a65",
+    "file_id": "5578fe38482c48d3-1.json",
+    "file_path": "fns_sftppush/20260722/5578fe38482c48d3-1_2350018585085.json",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-26T16:28:23.899164Z",
+    "date_started_initial_processing": "2026-11-26T16:28:23.908034Z",
+    "date_started_most_recent_processing": "2026-11-26T16:28:23.908034Z",
+    "date_completed_processing": "2026-11-26T16:28:24.088042Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-26T16:28:24.088042Z",
+    "published_contents": [
+      {
+        "id": "fns_sftppush/20261126/rtns_5578fe38482c48d3-1_162823966912.txt",
+        "headline": "Northrim BanCorp 2Q Net Income $15.3M",
+        "codes": "",
+        "file_alpha": "FNS0501",
+        "publisher": "uk",
+        "routing": "UCPP_EU8",
+        "publication_status": 1
+      },
+      {
+        "id": "fns_sftppush/20261126/5578fe38482c48d3-1_162823970107.txt",
+        "headline": "UCPP Elementized Data FNS - Northrim BanCorp",
+        "codes": "O/FNS N/ERN F/COMPANY=\"Northrim BanCorp\" F/PROVIDER=\"FNS\" F/FNS_TYPE=\"earnings\" NRIM F/TAG=\"earnings\" F/MOM=\"S(NRIM)\" F/REV=\"1\" F/GUID=\"5578fe38482c48d3\" F/FNS_PT=\"2026-07-22T23:50:01.558265Z\" E/effc62fc2b52e07bA US6667621097 F/CLASS=\"CA\" F/META=\" \" F/RT=\"2026-11-26T16:28:23.796572Z\" F/PT=\"2026-11-26T16:28:23.956972Z\" F/UN=UCPPFNS P/NONP P/UCPI F/UCPPID=\"277ec7b7-b37e-4cb6-85de-fdb291b73a65\"",
+        "file_alpha": "FNS0502",
+        "publisher": "uk",
+        "routing": "ULLPUB NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "fns_sftppush/20261126/5578fe38482c48d3-1_162823978774.txt",
+        "headline": "*Northrim BanCorp 2Q Net Income $15.3M",
+        "codes": "O/FNS N/ERN F/COMPANY=\"Northrim BanCorp\" F/PROVIDER=\"FNS\" F/FNS_TYPE=\"earnings\" NRIM F/TAG=\"earnings\" F/MOM=\"S(NRIM)\" F/REV=\"1\" F/GUID=\"5578fe38482c48d3\" F/FNS_PT=\"2026-07-22T23:50:01.558265Z\" E/effc62fc2b52e07bA US6667621097 P/FNS N/DJG P/EXCL F/RT=\"2026-11-26T16:28:23.796572Z\" F/PT=\"2026-11-26T16:28:23.957114Z\" F/UN=UCPPFNS P/NONP P/UCPI F/UCPPID=\"277ec7b7-b37e-4cb6-85de-fdb291b73a65\"",
+        "file_alpha": "FNS0503",
+        "publisher": "uk",
+        "routing": "PUBLISH NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "fns_sftppush/20261126/5578fe38482c48d3-1_162823969142.txt",
+        "headline": "*FNS: Northrim BanCorp 2Q Net Income $15.3M",
+        "codes": "O/FNS N/ERN F/COMPANY=\"Northrim BanCorp\" F/PROVIDER=\"FNS\" F/FNS_TYPE=\"earnings\" NRIM F/TAG=\"earnings\" F/MOM=\"S(NRIM)\" F/REV=\"1\" F/GUID=\"5578fe38482c48d3\" F/FNS_PT=\"2026-07-22T23:50:01.558265Z\" E/effc62fc2b52e07bA US6667621097 N/FNSS N/RUBL F/RT=\"2026-11-26T16:28:23.796572Z\" F/PT=\"2026-11-26T16:28:23.957018Z\" F/UN=UCPPFNS P/NONP P/UCPI F/UCPPID=\"277ec7b7-b37e-4cb6-85de-fdb291b73a65\"",
+        "file_alpha": "FNS0504",
+        "publisher": "uk",
+        "routing": "PUBLISH NDF",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "fns_sftppush",
+    "manifest_id": "fns_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 160,
+    "saved_as": "5578fe38482c48d3-1.json"
+  },
+  {
+    "id": "ucpp-c632253f-347e-446e-9761-6fb222949d5b",
+    "file_id": "d2ee226da6f256e6-1.json",
+    "file_path": "fns_sftppush/20261009/d2ee226da6f256e6-1_0613359772823.json",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-26T05:40:57.376638Z",
+    "date_started_initial_processing": "2026-11-26T05:40:57.387764Z",
+    "date_started_most_recent_processing": "2026-11-26T05:40:57.387764Z",
+    "date_completed_processing": "2026-11-26T05:40:57.840368Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-26T05:40:57.840368Z",
+    "published_contents": [
+      {
+        "id": "fns_sftppush/20261126/rtns_d2ee226da6f256e6-1_054057429543.txt",
+        "headline": "Hexagon to acquire Rocscience, closing the loop between real-world monitoring and advanced simulation",
+        "codes": "",
+        "file_alpha": "FNS0405",
+        "publisher": "uk",
+        "routing": "UCPP_EU6",
+        "publication_status": 1
+      },
+      {
+        "id": "fns_sftppush/20261126/d2ee226da6f256e6-1_054057443056.txt",
+        "headline": "*FNS: Hexagon to acquire Rocscience, closing the loop between real-world monitoring and advanced simulation",
+        "codes": "O/FNS N/TNM F/COMPANY=\"Hexagon\" F/PROVIDER=\"FNS\" F/FNS_TYPE=\"headline\" HEXA-B.SK F/TAG=\"mna\" F/MOM=\"A(HEXA-B.SK)\" F/REV=\"1\" F/GUID=\"d2ee226da6f256e6\" F/FNS_PT=\"2026-10-09T06:13:35.707423Z\" E/c574502c6a4b30bcA SE0015961909 N/FNSS N/RUBL F/RT=\"2026-11-26T05:40:57.315904Z\" F/PT=\"2026-11-26T05:40:57.422342Z\" F/UN=UCPPFNS P/NONP P/UCPI F/UCPPID=\"c632253f-347e-446e-9761-6fb222949d5b\"",
+        "file_alpha": "FNS0406",
+        "publisher": "uk",
+        "routing": "PUBLISH NDF",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "fns_sftppush",
+    "manifest_id": "fns_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 106,
+    "saved_as": "d2ee226da6f256e6-1.json"
+  },
+  {
+    "id": "ucpp-d18d94e0-a35b-4fbc-841f-0b0f6ec635e8",
+    "file_id": "53e78a5b0159e6ec-1.json",
+    "file_path": "fns_sftppush/20260724/53e78a5b0159e6ec-1_0618069244906.json",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-26T04:09:58.351567Z",
+    "date_started_initial_processing": "2026-11-26T04:09:58.366298Z",
+    "date_started_most_recent_processing": "2026-11-26T04:09:58.366298Z",
+    "date_completed_processing": "2026-11-26T04:09:58.533927Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-26T04:09:58.533927Z",
+    "published_contents": [
+      {
+        "id": "fns_sftppush/20261126/rtns_53e78a5b0159e6ec-1_040958418673.txt",
+        "headline": "Scandinavian Enviro Systems 2Q Revenue SEK 0.3M",
+        "codes": "",
+        "file_alpha": "FNS0401",
+        "publisher": "uk",
+        "routing": "UCPP_EU4",
+        "publication_status": 1
+      },
+      {
+        "id": "fns_sftppush/20261126/53e78a5b0159e6ec-1_040958415175.txt",
+        "headline": "UCPP Elementized Data FNS - Scandinavian Enviro Systems",
+        "codes": "O/FNS N/ERN F/COMPANY=\"Scandinavian Enviro Systems\" F/PROVIDER=\"FNS\" F/FNS_TYPE=\"earnings\" SES.SK F/TAG=\"earnings\" F/MOM=\"S(SES.SK)\" F/REV=\"1\" F/GUID=\"53e78a5b0159e6ec\" F/FNS_PT=\"2026-07-24T06:18:06.576506Z\" E/65f9ad70ff801247A SE0005877560 F/CLASS=\"CA\" F/META=\" \" F/RT=\"2026-11-26T04:09:58.174531Z\" F/PT=\"2026-11-26T04:09:58.413476Z\" F/UN=UCPPFNS P/NONP P/UCPI F/UCPPID=\"d18d94e0-a35b-4fbc-841f-0b0f6ec635e8\"",
+        "file_alpha": "FNS0402",
+        "publisher": "uk",
+        "routing": "ULLPUB NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "fns_sftppush/20261126/53e78a5b0159e6ec-1_040958424925.txt",
+        "headline": "*Scandinavian Enviro Systems 2Q Revenue SEK 0.3M",
+        "codes": "O/FNS N/ERN F/COMPANY=\"Scandinavian Enviro Systems\" F/PROVIDER=\"FNS\" F/FNS_TYPE=\"earnings\" SES.SK F/TAG=\"earnings\" F/MOM=\"S(SES.SK)\" F/REV=\"1\" F/GUID=\"53e78a5b0159e6ec\" F/FNS_PT=\"2026-07-24T06:18:06.576506Z\" E/65f9ad70ff801247A SE0005877560 P/FNS N/DJG P/EXCL F/RT=\"2026-11-26T04:09:58.174531Z\" F/PT=\"2026-11-26T04:09:58.413306Z\" F/UN=UCPPFNS P/NONP P/UCPI F/UCPPID=\"d18d94e0-a35b-4fbc-841f-0b0f6ec635e8\"",
+        "file_alpha": "FNS0403",
+        "publisher": "uk",
+        "routing": "PUBLISH NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "fns_sftppush/20261126/53e78a5b0159e6ec-1_040958435045.txt",
+        "headline": "*FNS: Scandinavian Enviro Systems 2Q Revenue SEK 0.3M",
+        "codes": "O/FNS N/ERN F/COMPANY=\"Scandinavian Enviro Systems\" F/PROVIDER=\"FNS\" F/FNS_TYPE=\"earnings\" SES.SK F/TAG=\"earnings\" F/MOM=\"S(SES.SK)\" F/REV=\"1\" F/GUID=\"53e78a5b0159e6ec\" F/FNS_PT=\"2026-07-24T06:18:06.576506Z\" E/65f9ad70ff801247A SE0005877560 N/FNSS N/RUBL F/RT=\"2026-11-26T04:09:58.174531Z\" F/PT=\"2026-11-26T04:09:58.412946Z\" F/UN=UCPPFNS P/NONP P/UCPI F/UCPPID=\"d18d94e0-a35b-4fbc-841f-0b0f6ec635e8\"",
+        "file_alpha": "FNS0404",
+        "publisher": "uk",
+        "routing": "PUBLISH NDF",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "fns_sftppush",
+    "manifest_id": "fns_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 238,
+    "saved_as": "53e78a5b0159e6ec-1.json"
+  },
+  {
+    "id": "ucpp-7d8473fe-7186-4935-9d28-892a5e9c7df0",
+    "file_id": "73cc02acefec1313-1.json",
+    "file_path": "fns_sftppush/20260730/73cc02acefec1313-1_0044280595254.json",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-25T20:19:43.795741Z",
+    "date_started_initial_processing": "2026-11-25T20:19:43.804507Z",
+    "date_started_most_recent_processing": "2026-11-25T20:19:43.804507Z",
+    "date_completed_processing": "2026-11-25T20:19:43.975524Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-25T20:19:43.975524Z",
+    "published_contents": [
+      {
+        "id": "fns_sftppush/20261125/rtns_73cc02acefec1313-1_201943867885.txt",
+        "headline": "California Water Service 2Q Net Income $56.5M",
+        "codes": "",
+        "file_alpha": "FNS0301",
+        "publisher": "uk",
+        "routing": "UCPP_EU2",
+        "publication_status": 1
+      },
+      {
+        "id": "fns_sftppush/20261125/73cc02acefec1313-1_201943870645.txt",
+        "headline": "UCPP Elementized Data FNS - California Water Service",
+        "codes": "O/FNS N/ERN F/COMPANY=\"California Water Service\" F/PROVIDER=\"FNS\" F/FNS_TYPE=\"earnings\" CWT F/TAG=\"earnings\" F/MOM=\"S(CWT)\" F/REV=\"1\" F/GUID=\"73cc02acefec1313\" F/FNS_PT=\"2026-07-30T00:44:27.761376Z\" E/a9881256615ea5cdA US1307881029 F/CLASS=\"CA\" F/META=\" \" F/RT=\"2026-11-25T20:19:43.703738Z\" F/PT=\"2026-11-25T20:19:43.863922Z\" F/UN=UCPPFNS P/NONP P/UCPI F/UCPPID=\"7d8473fe-7186-4935-9d28-892a5e9c7df0\"",
+        "file_alpha": "FNS0302",
+        "publisher": "uk",
+        "routing": "ULLPUB NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "fns_sftppush/20261125/73cc02acefec1313-1_201943875872.txt",
+        "headline": "*California Water Service 2Q Net Income $56.5M",
+        "codes": "O/FNS N/ERN F/COMPANY=\"California Water Service\" F/PROVIDER=\"FNS\" F/FNS_TYPE=\"earnings\" CWT F/TAG=\"earnings\" F/MOM=\"S(CWT)\" F/REV=\"1\" F/GUID=\"73cc02acefec1313\" F/FNS_PT=\"2026-07-30T00:44:27.761376Z\" E/a9881256615ea5cdA US1307881029 P/FNS N/DJG P/EXCL F/RT=\"2026-11-25T20:19:43.703738Z\" F/PT=\"2026-11-25T20:19:43.864386Z\" F/UN=UCPPFNS P/NONP P/UCPI F/UCPPID=\"7d8473fe-7186-4935-9d28-892a5e9c7df0\"",
+        "file_alpha": "FNS0303",
+        "publisher": "uk",
+        "routing": "PUBLISH NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "fns_sftppush/20261125/73cc02acefec1313-1_201943885440.txt",
+        "headline": "*FNS: California Water Service 2Q Net Income $56.5M",
+        "codes": "O/FNS N/ERN F/COMPANY=\"California Water Service\" F/PROVIDER=\"FNS\" F/FNS_TYPE=\"earnings\" CWT F/TAG=\"earnings\" F/MOM=\"S(CWT)\" F/REV=\"1\" F/GUID=\"73cc02acefec1313\" F/FNS_PT=\"2026-07-30T00:44:27.761376Z\" E/a9881256615ea5cdA US1307881029 N/FNSS N/RUBL F/RT=\"2026-11-25T20:19:43.703738Z\" F/PT=\"2026-11-25T20:19:43.864165Z\" F/UN=UCPPFNS P/NONP P/UCPI F/UCPPID=\"7d8473fe-7186-4935-9d28-892a5e9c7df0\"",
+        "file_alpha": "FNS0304",
+        "publisher": "uk",
+        "routing": "PUBLISH NDF",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "fns_sftppush",
+    "manifest_id": "fns_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 160,
+    "saved_as": "73cc02acefec1313-1.json"
+  },
+  {
+    "id": "ucpp-c60c8123-8544-421a-886b-ee483bab45c6",
+    "file_id": "fa7d6333ced66823-1.json",
+    "file_path": "fns_sftppush/20260724/fa7d6333ced66823-1_0618069256127.json",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-25T20:15:54.863056Z",
+    "date_started_initial_processing": "2026-11-25T20:15:54.889578Z",
+    "date_started_most_recent_processing": "2026-11-25T20:15:54.889578Z",
+    "date_completed_processing": "2026-11-25T20:15:55.054247Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-25T20:15:55.054247Z",
+    "published_contents": [
+      {
+        "id": "fns_sftppush/20261125/rtns_fa7d6333ced66823-1_201554956927.txt",
+        "headline": "Scandinavian Enviro Systems 2Q Adj Loss/Shr SEK 0.02",
+        "codes": "",
+        "file_alpha": "FNS0201",
+        "publisher": "uk",
+        "routing": "UCPP_EU4",
+        "publication_status": 1
+      },
+      {
+        "id": "fns_sftppush/20261125/fa7d6333ced66823-1_201554957850.txt",
+        "headline": "UCPP Elementized Data FNS - Scandinavian Enviro Systems",
+        "codes": "O/FNS N/ERN F/COMPANY=\"Scandinavian Enviro Systems\" F/PROVIDER=\"FNS\" F/FNS_TYPE=\"earnings\" SES.SK F/TAG=\"earnings\" F/MOM=\"S(SES.SK)\" F/REV=\"1\" F/GUID=\"fa7d6333ced66823\" F/FNS_PT=\"2026-07-24T06:18:06.576506Z\" E/65f9ad70ff801247A SE0005877560 F/CLASS=\"CA\" F/META=\" \" F/RT=\"2026-11-25T20:15:54.828544Z\" F/PT=\"2026-11-25T20:15:54.947295Z\" F/UN=UCPPFNS P/NONP P/UCPI F/UCPPID=\"c60c8123-8544-421a-886b-ee483bab45c6\"",
+        "file_alpha": "FNS0202",
+        "publisher": "uk",
+        "routing": "ULLPUB NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "fns_sftppush/20261125/fa7d6333ced66823-1_201554969273.txt",
+        "headline": "*Scandinavian Enviro Systems 2Q Adj Loss/Shr SEK 0.02",
+        "codes": "O/FNS N/ERN F/COMPANY=\"Scandinavian Enviro Systems\" F/PROVIDER=\"FNS\" F/FNS_TYPE=\"earnings\" SES.SK F/TAG=\"earnings\" F/MOM=\"S(SES.SK)\" F/REV=\"1\" F/GUID=\"fa7d6333ced66823\" F/FNS_PT=\"2026-07-24T06:18:06.576506Z\" E/65f9ad70ff801247A SE0005877560 P/FNS N/DJG P/EXCL F/RT=\"2026-11-25T20:15:54.828544Z\" F/PT=\"2026-11-25T20:15:54.947675Z\" F/UN=UCPPFNS P/NONP P/UCPI F/UCPPID=\"c60c8123-8544-421a-886b-ee483bab45c6\"",
+        "file_alpha": "FNS0203",
+        "publisher": "uk",
+        "routing": "PUBLISH NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "fns_sftppush/20261125/fa7d6333ced66823-1_201554959442.txt",
+        "headline": "*FNS: Scandinavian Enviro Systems 2Q Adj Loss/Shr SEK 0.02",
+        "codes": "O/FNS N/ERN F/COMPANY=\"Scandinavian Enviro Systems\" F/PROVIDER=\"FNS\" F/FNS_TYPE=\"earnings\" SES.SK F/TAG=\"earnings\" F/MOM=\"S(SES.SK)\" F/REV=\"1\" F/GUID=\"fa7d6333ced66823\" F/FNS_PT=\"2026-07-24T06:18:06.576506Z\" E/65f9ad70ff801247A SE0005877560 N/FNSS N/RUBL F/RT=\"2026-11-25T20:15:54.828544Z\" F/PT=\"2026-11-25T20:15:54.947489Z\" F/UN=UCPPFNS P/NONP P/UCPI F/UCPPID=\"c60c8123-8544-421a-886b-ee483bab45c6\"",
+        "file_alpha": "FNS0204",
+        "publisher": "uk",
+        "routing": "PUBLISH NDF",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "fns_sftppush",
+    "manifest_id": "fns_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 118,
+    "saved_as": "fa7d6333ced66823-1.json"
+  },
+  {
+    "id": "ucpp-e6e80a7b-22f0-47b6-9142-99cf81b83971",
+    "file_id": "3f7a0d1ce4713426-1.json",
+    "file_path": "fns_sftppush/20260817/3f7a0d1ce4713426-1_0400146712518.json",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-24T14:13:12.242759Z",
+    "date_started_initial_processing": "2026-11-24T14:13:12.250453Z",
+    "date_started_most_recent_processing": "2026-11-24T14:13:12.250453Z",
+    "date_completed_processing": "2026-11-24T14:13:12.756183Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-24T14:13:12.756183Z",
+    "published_contents": [
+      {
+        "id": "fns_sftppush/20261124/rtns_3f7a0d1ce4713426-1_141312332258.txt",
+        "headline": "HIAG Immobilien 1H Net Income CHF 85M",
+        "codes": "",
+        "file_alpha": "FNS0101",
+        "publisher": "uk",
+        "routing": "UCPP_EU3",
+        "publication_status": 1
+      },
+      {
+        "id": "fns_sftppush/20261124/3f7a0d1ce4713426-1_141312338847.txt",
+        "headline": "UCPP Elementized Data FNS - HIAG Immobilien",
+        "codes": "O/FNS N/ERN F/COMPANY=\"HIAG Immobilien\" F/PROVIDER=\"FNS\" F/FNS_TYPE=\"earnings\" HIAG.EB F/TAG=\"earnings\" F/MOM=\"S(HIAG.EB)\" F/REV=\"1\" F/GUID=\"3f7a0d1ce4713426\" F/FNS_PT=\"2026-08-17T04:00:14.209899Z\" E/bd1d1b18557f96bcA CH0239518779 F/CLASS=\"CA\" F/META=\" \" F/RT=\"2026-11-24T14:13:12.199340Z\" F/PT=\"2026-11-24T14:13:12.331490Z\" F/UN=UCPPFNS P/NONP P/UCPI F/UCPPID=\"e6e80a7b-22f0-47b6-9142-99cf81b83971\"",
+        "file_alpha": "FNS0102",
+        "publisher": "uk",
+        "routing": "ULLPUB NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "fns_sftppush/20261124/3f7a0d1ce4713426-1_141312347789.txt",
+        "headline": "*HIAG Immobilien 1H Net Income CHF 85M",
+        "codes": "O/FNS N/ERN F/COMPANY=\"HIAG Immobilien\" F/PROVIDER=\"FNS\" F/FNS_TYPE=\"earnings\" HIAG.EB F/TAG=\"earnings\" F/MOM=\"S(HIAG.EB)\" F/REV=\"1\" F/GUID=\"3f7a0d1ce4713426\" F/FNS_PT=\"2026-08-17T04:00:14.209899Z\" E/bd1d1b18557f96bcA CH0239518779 P/FNS N/DJG P/EXCL F/RT=\"2026-11-24T14:13:12.199340Z\" F/PT=\"2026-11-24T14:13:12.326413Z\" F/UN=UCPPFNS P/NONP P/UCPI F/UCPPID=\"e6e80a7b-22f0-47b6-9142-99cf81b83971\"",
+        "file_alpha": "FNS0103",
+        "publisher": "uk",
+        "routing": "PUBLISH NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "fns_sftppush/20261124/3f7a0d1ce4713426-1_141312338078.txt",
+        "headline": "*FNS: HIAG Immobilien 1H Net Income CHF 85M",
+        "codes": "O/FNS N/ERN F/COMPANY=\"HIAG Immobilien\" F/PROVIDER=\"FNS\" F/FNS_TYPE=\"earnings\" HIAG.EB F/TAG=\"earnings\" F/MOM=\"S(HIAG.EB)\" F/REV=\"1\" F/GUID=\"3f7a0d1ce4713426\" F/FNS_PT=\"2026-08-17T04:00:14.209899Z\" E/bd1d1b18557f96bcA CH0239518779 N/FNSS N/RUBL F/RT=\"2026-11-24T14:13:12.199340Z\" F/PT=\"2026-11-24T14:13:12.326498Z\" F/UN=UCPPFNS P/NONP P/UCPI F/UCPPID=\"e6e80a7b-22f0-47b6-9142-99cf81b83971\"",
+        "file_alpha": "FNS0104",
+        "publisher": "uk",
+        "routing": "PUBLISH NDF",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "fns_sftppush",
+    "manifest_id": "fns_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 127,
+    "saved_as": "3f7a0d1ce4713426-1.json"
+  },
+  {
+    "id": "ucpp-8b354ada-5961-4b1c-b05d-9e245cf60118",
+    "file_id": "e0b1e12c4a239fd8-1.json",
+    "file_path": "fns_sftppush/20260817/e0b1e12c4a239fd8-1_0500023730961.json",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-24T02:03:05.716293Z",
+    "date_started_initial_processing": "2026-11-24T02:03:05.725250Z",
+    "date_started_most_recent_processing": "2026-11-24T02:03:05.725250Z",
+    "date_completed_processing": "2026-11-24T02:03:06.165587Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-24T02:03:06.165587Z",
+    "published_contents": [
+      {
+        "id": "fns_sftppush/20261124/rtns_e0b1e12c4a239fd8-1_020305779637.txt",
+        "headline": "Kjell Group 2Q Adj Loss/Shr SEK 0.13",
+        "codes": "",
+        "file_alpha": "FNS0001",
+        "publisher": "uk",
+        "routing": "UCPP_EU1",
+        "publication_status": 1
+      },
+      {
+        "id": "fns_sftppush/20261124/e0b1e12c4a239fd8-1_020305784617.txt",
+        "headline": "UCPP Elementized Data FNS - Kjell Group",
+        "codes": "O/FNS N/ERN F/COMPANY=\"Kjell Group\" F/PROVIDER=\"FNS\" F/FNS_TYPE=\"earnings\" KJELL.SK F/TAG=\"earnings\" F/MOM=\"S(KJELL.SK)\" F/REV=\"1\" F/GUID=\"e0b1e12c4a239fd8\" F/FNS_PT=\"2026-08-17T05:00:01.864207Z\" E/6dc771f25b723d01A SE0028354936 F/CLASS=\"CA\" F/META=\" \" F/RT=\"2026-11-24T02:03:05.655891Z\" F/PT=\"2026-11-24T02:03:05.771823Z\" F/UN=UCPPFNS P/NONP P/UCPI F/UCPPID=\"8b354ada-5961-4b1c-b05d-9e245cf60118\"",
+        "file_alpha": "FNS0002",
+        "publisher": "uk",
+        "routing": "ULLPUB NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "fns_sftppush/20261124/e0b1e12c4a239fd8-1_020305793523.txt",
+        "headline": "*Kjell Group 2Q Adj Loss/Shr SEK 0.13",
+        "codes": "O/FNS N/ERN F/COMPANY=\"Kjell Group\" F/PROVIDER=\"FNS\" F/FNS_TYPE=\"earnings\" KJELL.SK F/TAG=\"earnings\" F/MOM=\"S(KJELL.SK)\" F/REV=\"1\" F/GUID=\"e0b1e12c4a239fd8\" F/FNS_PT=\"2026-08-17T05:00:01.864207Z\" E/6dc771f25b723d01A SE0028354936 P/FNS N/DJG P/EXCL F/RT=\"2026-11-24T02:03:05.655891Z\" F/PT=\"2026-11-24T02:03:05.772023Z\" F/UN=UCPPFNS P/NONP P/UCPI F/UCPPID=\"8b354ada-5961-4b1c-b05d-9e245cf60118\"",
+        "file_alpha": "FNS0003",
+        "publisher": "uk",
+        "routing": "PUBLISH NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "fns_sftppush/20261124/e0b1e12c4a239fd8-1_020305783768.txt",
+        "headline": "*FNS: Kjell Group 2Q Adj Loss/Shr SEK 0.13",
+        "codes": "O/FNS N/ERN F/COMPANY=\"Kjell Group\" F/PROVIDER=\"FNS\" F/FNS_TYPE=\"earnings\" KJELL.SK F/TAG=\"earnings\" F/MOM=\"S(KJELL.SK)\" F/REV=\"1\" F/GUID=\"e0b1e12c4a239fd8\" F/FNS_PT=\"2026-08-17T05:00:01.864207Z\" E/6dc771f25b723d01A SE0028354936 N/FNSS N/RUBL F/RT=\"2026-11-24T02:03:05.655891Z\" F/PT=\"2026-11-24T02:03:05.771484Z\" F/UN=UCPPFNS P/NONP P/UCPI F/UCPPID=\"8b354ada-5961-4b1c-b05d-9e245cf60118\"",
+        "file_alpha": "FNS0004",
+        "publisher": "uk",
+        "routing": "PUBLISH NDF",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "fns_sftppush",
+    "manifest_id": "fns_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 116,
+    "saved_as": "e0b1e12c4a239fd8-1.json"
+  },
+  {
+    "id": "ucpp-1f7413b9-aef1-49a8-9896-c23f093434e5",
+    "file_id": "dcf8df890f5c7179-1.json",
+    "file_path": "fns_sftppush/20261018/dcf8df890f5c7179-1_2205007416227.json",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-21T11:54:10.302947Z",
+    "date_started_initial_processing": "2026-11-21T11:54:10.311731Z",
+    "date_started_most_recent_processing": "2026-11-21T11:54:10.311731Z",
+    "date_completed_processing": "2026-11-21T11:54:10.578856Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-21T11:54:10.578856Z",
+    "published_contents": [
+      {
+        "id": "fns_sftppush/20261121/rtns_dcf8df890f5c7179-1_115410357317.txt",
+        "headline": "Zentalis Pharmaceuticals: The primary endpoint was objective response rate; secondary endpoints included duration of response, progression-free survival, OS and safety",
+        "codes": "",
+        "file_alpha": "FNS1101",
+        "publisher": "uk",
+        "routing": "UCPP_EU1",
+        "publication_status": 1
+      },
+      {
+        "id": "fns_sftppush/20261121/dcf8df890f5c7179-1_115410383835.txt",
+        "headline": "*FNS: Zentalis Pharmaceuticals: The primary endpoint was objective response rate; secondary endpoints included duration of response, progression-free survival, OS and safety",
+        "codes": "O/FNS N/HLT I/DRG F/COMPANY=\"Zentalis Pharmaceuticals\" F/PROVIDER=\"FNS\" F/FNS_TYPE=\"headline\" ZNTL F/TAG=\"drug_trial\" F/MOM=\"A(ZNTL)\" F/REV=\"1\" F/GUID=\"dcf8df890f5c7179\" F/FNS_PT=\"2026-10-18T22:05:00.432802Z\" E/a21af156d9e4a7ecA US98943L1070 N/FNSS N/RUBL F/RT=\"2026-11-21T11:54:10.263849Z\" F/PT=\"2026-11-21T11:54:10.345287Z\" F/UN=UCPPFNS P/NONP P/UCPI F/UCPPID=\"1f7413b9-aef1-49a8-9896-c23f093434e5\"",
+        "file_alpha": "FNS1102",
+        "publisher": "uk",
+        "routing": "PUBLISH NDF",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "fns_sftppush",
+    "manifest_id": "fns_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 81,
+    "saved_as": "dcf8df890f5c7179-1.json"
+  },
+  {
+    "id": "ucpp-1ea51a95-a155-4a25-afe2-7685afb03f09",
+    "file_id": "da00cd7ce862ac09-1.json",
+    "file_path": "fns_sftppush/20260817/da00cd7ce862ac09-1_0400146838271.json",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-21T05:47:55.142793Z",
+    "date_started_initial_processing": "2026-11-21T05:47:55.150468Z",
+    "date_started_most_recent_processing": "2026-11-21T05:47:55.150468Z",
+    "date_completed_processing": "2026-11-21T05:47:55.338074Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-21T05:47:55.338074Z",
+    "published_contents": [
+      {
+        "id": "fns_sftppush/20261121/rtns_da00cd7ce862ac09-1_054755206546.txt",
+        "headline": "HIAG Immobilien 1H Adj Net Income CHF 36.9M",
+        "codes": "",
+        "file_alpha": "FNS1001",
+        "publisher": "uk",
+        "routing": "UCPP_EU3",
+        "publication_status": 1
+      },
+      {
+        "id": "fns_sftppush/20261121/da00cd7ce862ac09-1_054755218250.txt",
+        "headline": "*HIAG Immobilien 1H Adj Net Income CHF 36.9M",
+        "codes": "O/FNS N/ERN F/COMPANY=\"HIAG Immobilien\" F/PROVIDER=\"FNS\" F/FNS_TYPE=\"earnings\" HIAG.EB F/TAG=\"earnings\" F/MOM=\"S(HIAG.EB)\" F/REV=\"1\" F/GUID=\"da00cd7ce862ac09\" F/FNS_PT=\"2026-08-17T04:00:14.209899Z\" E/bd1d1b18557f96bcA CH0239518779 P/FNS N/DJG P/EXCL F/RT=\"2026-11-21T05:47:55.075948Z\" F/PT=\"2026-11-21T05:47:55.200297Z\" F/UN=UCPPFNS P/NONP P/UCPI F/UCPPID=\"1ea51a95-a155-4a25-afe2-7685afb03f09\"",
+        "file_alpha": "FNS1002",
+        "publisher": "uk",
+        "routing": "PUBLISH NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "fns_sftppush/20261121/da00cd7ce862ac09-1_054755227105.txt",
+        "headline": "*FNS: HIAG Immobilien 1H Adj Net Income CHF 36.9M",
+        "codes": "O/FNS N/ERN F/COMPANY=\"HIAG Immobilien\" F/PROVIDER=\"FNS\" F/FNS_TYPE=\"earnings\" HIAG.EB F/TAG=\"earnings\" F/MOM=\"S(HIAG.EB)\" F/REV=\"1\" F/GUID=\"da00cd7ce862ac09\" F/FNS_PT=\"2026-08-17T04:00:14.209899Z\" E/bd1d1b18557f96bcA CH0239518779 N/FNSS N/RUBL F/RT=\"2026-11-21T05:47:55.075948Z\" F/PT=\"2026-11-21T05:47:55.200204Z\" F/UN=UCPPFNS P/NONP P/UCPI F/UCPPID=\"1ea51a95-a155-4a25-afe2-7685afb03f09\"",
+        "file_alpha": "FNS1003",
+        "publisher": "uk",
+        "routing": "PUBLISH NDF",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "fns_sftppush",
+    "manifest_id": "fns_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 124,
+    "saved_as": "da00cd7ce862ac09-1.json"
+  },
+  {
+    "id": "ucpp-fa0c6024-9647-452f-9126-af6b800579e8",
+    "file_id": "b71c0ea307075f8f-1.json",
+    "file_path": "fns_sftppush/20260806/b71c0ea307075f8f-1_0120473178258.json",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-21T00:32:28.375056Z",
+    "date_started_initial_processing": "2026-11-21T00:32:28.383962Z",
+    "date_started_most_recent_processing": "2026-11-21T00:32:28.383962Z",
+    "date_completed_processing": "2026-11-21T00:32:28.538757Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-21T00:32:28.538757Z",
+    "published_contents": [
+      {
+        "id": "fns_sftppush/20261121/rtns_b71c0ea307075f8f-1_003228425571.txt",
+        "headline": "Fortuna Mining 2Q Basic EPS $0.25",
+        "codes": "",
+        "file_alpha": "FNS0904",
+        "publisher": "uk",
+        "routing": "UCPP_EU3",
+        "publication_status": 1
+      },
+      {
+        "id": "fns_sftppush/20261121/b71c0ea307075f8f-1_003228441962.txt",
+        "headline": "*Fortuna Mining 2Q Basic EPS $0.25",
+        "codes": "O/FNS N/ERN F/COMPANY=\"Fortuna Mining\" F/PROVIDER=\"FNS\" F/FNS_TYPE=\"earnings\" FVI.T F/TAG=\"earnings\" F/MOM=\"S(FVI.T)\" F/REV=\"1\" F/GUID=\"b71c0ea307075f8f\" F/FNS_PT=\"2026-08-06T01:20:47.021148Z\" E/4de61d94ba7e81baA CA3499421020 P/FNS N/DJG P/EXCL F/RT=\"2026-11-21T00:32:28.331091Z\" F/PT=\"2026-11-21T00:32:28.419100Z\" F/UN=UCPPFNS P/NONP P/UCPI F/UCPPID=\"fa0c6024-9647-452f-9126-af6b800579e8\"",
+        "file_alpha": "FNS0905",
+        "publisher": "uk",
+        "routing": "PUBLISH NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "fns_sftppush/20261121/b71c0ea307075f8f-1_003228430955.txt",
+        "headline": "*FNS: Fortuna Mining 2Q Basic EPS $0.25",
+        "codes": "O/FNS N/ERN F/COMPANY=\"Fortuna Mining\" F/PROVIDER=\"FNS\" F/FNS_TYPE=\"earnings\" FVI.T F/TAG=\"earnings\" F/MOM=\"S(FVI.T)\" F/REV=\"1\" F/GUID=\"b71c0ea307075f8f\" F/FNS_PT=\"2026-08-06T01:20:47.021148Z\" E/4de61d94ba7e81baA CA3499421020 N/FNSS N/RUBL F/RT=\"2026-11-21T00:32:28.331091Z\" F/PT=\"2026-11-21T00:32:28.419088Z\" F/UN=UCPPFNS P/NONP P/UCPI F/UCPPID=\"fa0c6024-9647-452f-9126-af6b800579e8\"",
+        "file_alpha": "FNS0906",
+        "publisher": "uk",
+        "routing": "PUBLISH NDF",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "fns_sftppush",
+    "manifest_id": "fns_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 87,
+    "saved_as": "b71c0ea307075f8f-1.json"
+  },
+  {
+    "id": "ucpp-54181b9f-3149-4c38-8649-110206c1e0cc",
+    "file_id": "149eeabb93b42873-1.json",
+    "file_path": "fns_sftppush/20260904/149eeabb93b42873-1_0615123977391.json",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-21T00:04:05.031290Z",
+    "date_started_initial_processing": "2026-11-21T00:04:05.040183Z",
+    "date_started_most_recent_processing": "2026-11-21T00:04:05.040183Z",
+    "date_completed_processing": "2026-11-21T00:04:05.190407Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-21T00:04:05.190407Z",
+    "published_contents": [
+      {
+        "id": "fns_sftppush/20261121/rtns_149eeabb93b42873-1_000405088280.txt",
+        "headline": "Sectra 1Q EBIT Margin 19.8%",
+        "codes": "",
+        "file_alpha": "FNS0901",
+        "publisher": "uk",
+        "routing": "UCPP_EU8",
+        "publication_status": 1
+      },
+      {
+        "id": "fns_sftppush/20261121/149eeabb93b42873-1_000405095429.txt",
+        "headline": "*Sectra 1Q EBIT Margin 19.8%",
+        "codes": "O/FNS N/ERN F/COMPANY=\"Sectra\" F/PROVIDER=\"FNS\" F/FNS_TYPE=\"earnings\" SECT-B.SK F/TAG=\"earnings\" F/MOM=\"S(SECT-B.SK)\" F/REV=\"1\" F/GUID=\"149eeabb93b42873\" F/FNS_PT=\"2026-09-04T06:15:12.123171Z\" E/071517f8fdce07d2A SE0022419784 P/FNS N/DJG P/EXCL F/RT=\"2026-11-21T00:04:04.947265Z\" F/PT=\"2026-11-21T00:04:05.077714Z\" F/UN=UCPPFNS P/NONP P/UCPI F/UCPPID=\"54181b9f-3149-4c38-8649-110206c1e0cc\"",
+        "file_alpha": "FNS0902",
+        "publisher": "uk",
+        "routing": "PUBLISH NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "fns_sftppush/20261121/149eeabb93b42873-1_000405102072.txt",
+        "headline": "*FNS: Sectra 1Q EBIT Margin 19.8%",
+        "codes": "O/FNS N/ERN F/COMPANY=\"Sectra\" F/PROVIDER=\"FNS\" F/FNS_TYPE=\"earnings\" SECT-B.SK F/TAG=\"earnings\" F/MOM=\"S(SECT-B.SK)\" F/REV=\"1\" F/GUID=\"149eeabb93b42873\" F/FNS_PT=\"2026-09-04T06:15:12.123171Z\" E/071517f8fdce07d2A SE0022419784 N/FNSS N/RUBL F/RT=\"2026-11-21T00:04:04.947265Z\" F/PT=\"2026-11-21T00:04:05.078047Z\" F/UN=UCPPFNS P/NONP P/UCPI F/UCPPID=\"54181b9f-3149-4c38-8649-110206c1e0cc\"",
+        "file_alpha": "FNS0903",
+        "publisher": "uk",
+        "routing": "PUBLISH NDF",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "fns_sftppush",
+    "manifest_id": "fns_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 130,
+    "saved_as": "149eeabb93b42873-1.json"
+  },
+  {
+    "id": "ucpp-350cb815-be52-42aa-81c0-6938f7c3a6fd",
+    "file_id": "8fecf70102cd89de-1.json",
+    "file_path": "fns_sftppush/20260817/8fecf70102cd89de-1_0400147725547.json",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-20T12:49:04.001842Z",
+    "date_started_initial_processing": "2026-11-20T12:49:04.010316Z",
+    "date_started_most_recent_processing": "2026-11-20T12:49:04.010316Z",
+    "date_completed_processing": "2026-11-20T12:49:04.332991Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-20T12:49:04.332991Z",
+    "published_contents": [
+      {
+        "id": "fns_sftppush/20261120/rtns_8fecf70102cd89de-1_124904228552.txt",
+        "headline": "HIAG Immobilien 1H EBIT CHF 105.7M",
+        "codes": "",
+        "file_alpha": "FNS0801",
+        "publisher": "uk",
+        "routing": "UCPP_EU7",
+        "publication_status": 1
+      },
+      {
+        "id": "fns_sftppush/20261120/8fecf70102cd89de-1_124904221210.txt",
+        "headline": "UCPP Elementized Data FNS - HIAG Immobilien",
+        "codes": "O/FNS N/ERN F/COMPANY=\"HIAG Immobilien\" F/PROVIDER=\"FNS\" F/FNS_TYPE=\"earnings\" HIAG.EB F/TAG=\"earnings\" F/MOM=\"S(HIAG.EB)\" F/REV=\"1\" F/GUID=\"8fecf70102cd89de\" F/FNS_PT=\"2026-08-17T04:00:14.209899Z\" E/bd1d1b18557f96bcA CH0239518779 F/CLASS=\"CA\" F/META=\" \" F/RT=\"2026-11-20T12:49:03.921003Z\" F/PT=\"2026-11-20T12:49:04.219579Z\" F/UN=UCPPFNS P/NONP P/UCPI F/UCPPID=\"350cb815-be52-42aa-81c0-6938f7c3a6fd\"",
+        "file_alpha": "FNS0802",
+        "publisher": "uk",
+        "routing": "ULLPUB NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "fns_sftppush/20261120/8fecf70102cd89de-1_124904241706.txt",
+        "headline": "*HIAG Immobilien 1H EBIT CHF 105.7M",
+        "codes": "O/FNS N/ERN F/COMPANY=\"HIAG Immobilien\" F/PROVIDER=\"FNS\" F/FNS_TYPE=\"earnings\" HIAG.EB F/TAG=\"earnings\" F/MOM=\"S(HIAG.EB)\" F/REV=\"1\" F/GUID=\"8fecf70102cd89de\" F/FNS_PT=\"2026-08-17T04:00:14.209899Z\" E/bd1d1b18557f96bcA CH0239518779 P/FNS N/DJG P/EXCL F/RT=\"2026-11-20T12:49:03.921003Z\" F/PT=\"2026-11-20T12:49:04.219537Z\" F/UN=UCPPFNS P/NONP P/UCPI F/UCPPID=\"350cb815-be52-42aa-81c0-6938f7c3a6fd\"",
+        "file_alpha": "FNS0803",
+        "publisher": "uk",
+        "routing": "PUBLISH NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "fns_sftppush/20261120/8fecf70102cd89de-1_124904231821.txt",
+        "headline": "*FNS: HIAG Immobilien 1H EBIT CHF 105.7M",
+        "codes": "O/FNS N/ERN F/COMPANY=\"HIAG Immobilien\" F/PROVIDER=\"FNS\" F/FNS_TYPE=\"earnings\" HIAG.EB F/TAG=\"earnings\" F/MOM=\"S(HIAG.EB)\" F/REV=\"1\" F/GUID=\"8fecf70102cd89de\" F/FNS_PT=\"2026-08-17T04:00:14.209899Z\" E/bd1d1b18557f96bcA CH0239518779 N/FNSS N/RUBL F/RT=\"2026-11-20T12:49:03.921003Z\" F/PT=\"2026-11-20T12:49:04.219615Z\" F/UN=UCPPFNS P/NONP P/UCPI F/UCPPID=\"350cb815-be52-42aa-81c0-6938f7c3a6fd\"",
+        "file_alpha": "FNS0804",
+        "publisher": "uk",
+        "routing": "PUBLISH NDF",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "fns_sftppush",
+    "manifest_id": "fns_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 298,
+    "saved_as": "8fecf70102cd89de-1.json"
+  },
+  {
+    "id": "ucpp-567265dc-78bb-40d3-8339-87e0094bbe09",
+    "file_id": "343fd3987ac48f4a-1.json",
+    "file_path": "fns_sftppush/20260927/343fd3987ac48f4a-1_1200513466440.json",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-20T11:49:17.838438Z",
+    "date_started_initial_processing": "2026-11-20T11:49:17.849209Z",
+    "date_started_most_recent_processing": "2026-11-20T11:49:17.849209Z",
+    "date_completed_processing": "2026-11-20T11:49:18.054763Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-20T11:49:18.054763Z",
+    "published_contents": [
+      {
+        "id": "fns_sftppush/20261120/rtns_343fd3987ac48f4a-1_114917919192.txt",
+        "headline": "ION BEAM APPLICATIONS: IBA Launches QUASAR(R) Penta-Guide Performance Phantom",
+        "codes": "",
+        "file_alpha": "FNS0701",
+        "publisher": "uk",
+        "routing": "UCPP_EU4",
+        "publication_status": 1
+      },
+      {
+        "id": "fns_sftppush/20261120/343fd3987ac48f4a-1_114917924183.txt",
+        "headline": "ION BEAM APPLICATIONS: IBA Launches QUASAR(R) Penta-Guide Performance Phantom",
+        "codes": "O/FNS P/WSP F/COMPANY=\"Ion Beam Applications\" F/PROVIDER=\"FNS\" F/FNS_TYPE=\"feed_item\" IBAB.BT F/MOM=\"A(IBAB.BT)\" F/REV=\"1\" F/GUID=\"343fd3987ac48f4a\" F/FNS_PT=\"2026-09-27T12:00:51.031786Z\" E/343fd3987ac48f4aA BE0003766806 N/FNSS N/RUBL P/ENH F/RT=\"2026-11-20T11:49:17.776365Z\" F/PT=\"2026-11-20T11:49:17.911495Z\" F/UN=UCPPFNS P/NONP P/UCPI F/UCPPID=\"567265dc-78bb-40d3-8339-87e0094bbe09\"",
+        "file_alpha": "FNS0702",
+        "publisher": "uk",
+        "routing": "PUBLISH NDF",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "fns_sftppush",
+    "manifest_id": "fns_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 135,
+    "saved_as": "343fd3987ac48f4a-1.json"
+  },
+  {
+    "id": "ucpp-a479626a-8b34-4889-9d37-b568d4bcd1b3",
+    "file_id": "428843ed103e03bc-1.json",
+    "file_path": "fns_sftppush/20261018/428843ed103e03bc-1_2205017559925.json",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-20T00:47:40.883183Z",
+    "date_started_initial_processing": "2026-11-20T00:47:40.890950Z",
+    "date_started_most_recent_processing": "2026-11-20T00:47:40.890950Z",
+    "date_completed_processing": "2026-11-20T00:47:41.339530Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-20T00:47:41.339530Z",
+    "published_contents": [
+      {
+        "id": "fns_sftppush/20261120/rtns_428843ed103e03bc-1_004740926937.txt",
+        "headline": "BioInvent to present BI-1808 data in platinum-resistant recurrent ovarian cancer at ESMO 2026",
+        "codes": "",
+        "file_alpha": "FNS0605",
+        "publisher": "uk",
+        "routing": "UCPP_EU6",
+        "publication_status": 1
+      },
+      {
+        "id": "fns_sftppush/20261120/428843ed103e03bc-1_004740932252.txt",
+        "headline": "*FNS: BioInvent to present BI-1808 data in platinum-resistant recurrent ovarian cancer at ESMO 2026",
+        "codes": "O/FNS N/HLT I/DRG F/COMPANY=\"BioInvent\" F/PROVIDER=\"FNS\" F/FNS_TYPE=\"headline\" BINV.SK F/TAG=\"drug_trial\" F/MOM=\"A(BINV.SK)\" F/REV=\"1\" F/GUID=\"428843ed103e03bc\" F/FNS_PT=\"2026-10-18T22:05:01.444636Z\" E/78cee28f39fcd183A SE0015244520 N/FNSS N/RUBL F/RT=\"2026-11-20T00:47:40.791343Z\" F/PT=\"2026-11-20T00:47:40.920448Z\" F/UN=UCPPFNS P/NONP P/UCPI F/UCPPID=\"a479626a-8b34-4889-9d37-b568d4bcd1b3\"",
+        "file_alpha": "FNS0606",
+        "publisher": "uk",
+        "routing": "PUBLISH NDF",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "fns_sftppush",
+    "manifest_id": "fns_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 128,
+    "saved_as": "428843ed103e03bc-1.json"
+  },
+  {
+    "id": "ucpp-94b0be0e-915d-4560-9456-0b70de9f23b1",
+    "file_id": "47f1e637628c72d0-1.json",
+    "file_path": "fns_sftppush/20260805/47f1e637628c72d0-1_2005088064837.json",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-19T18:02:39.487580Z",
+    "date_started_initial_processing": "2026-11-19T18:02:39.495544Z",
+    "date_started_most_recent_processing": "2026-11-19T18:02:39.495544Z",
+    "date_completed_processing": "2026-11-19T18:02:39.650271Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-19T18:02:39.650271Z",
+    "published_contents": [
+      {
+        "id": "fns_sftppush/20261119/rtns_47f1e637628c72d0-1_180239540164.txt",
+        "headline": "PacBio 2Q Adj Loss/Shr $0.14; FactSet Est. Loss $0.13",
+        "codes": "",
+        "file_alpha": "FNS0601",
+        "publisher": "uk",
+        "routing": "UCPP_EU1",
+        "publication_status": 1
+      },
+      {
+        "id": "fns_sftppush/20261119/47f1e637628c72d0-1_180239535310.txt",
+        "headline": "UCPP Elementized Data FNS - PacBio",
+        "codes": "O/FNS N/ERN F/COMPANY=\"PacBio\" F/PROVIDER=\"FNS\" F/FNS_TYPE=\"earnings\" PACB F/TAG=\"earnings\" F/MOM=\"S(PACB)\" F/REV=\"1\" F/GUID=\"47f1e637628c72d0\" F/FNS_PT=\"2026-08-05T20:05:03.02083Z\" E/be74d793fff2d608A US69404D1081 F/CLASS=\"CA\" F/META=\" \" F/RT=\"2026-11-19T18:02:39.411017Z\" F/PT=\"2026-11-19T18:02:39.533237Z\" F/UN=UCPPFNS P/NONP P/UCPI F/UCPPID=\"94b0be0e-915d-4560-9456-0b70de9f23b1\"",
+        "file_alpha": "FNS0602",
+        "publisher": "uk",
+        "routing": "ULLPUB NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "fns_sftppush/20261119/47f1e637628c72d0-1_180239545223.txt",
+        "headline": "*PacBio 2Q Adj Loss/Shr $0.14; FactSet Est. Loss $0.13",
+        "codes": "O/FNS N/ERN F/COMPANY=\"PacBio\" F/PROVIDER=\"FNS\" F/FNS_TYPE=\"earnings\" PACB F/TAG=\"earnings\" F/MOM=\"S(PACB)\" F/REV=\"1\" F/GUID=\"47f1e637628c72d0\" F/FNS_PT=\"2026-08-05T20:05:03.02083Z\" E/be74d793fff2d608A US69404D1081 P/FNS N/DJG P/EXCL F/RT=\"2026-11-19T18:02:39.411017Z\" F/PT=\"2026-11-19T18:02:39.533564Z\" F/UN=UCPPFNS P/NONP P/UCPI F/UCPPID=\"94b0be0e-915d-4560-9456-0b70de9f23b1\"",
+        "file_alpha": "FNS0603",
+        "publisher": "uk",
+        "routing": "PUBLISH NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "fns_sftppush/20261119/47f1e637628c72d0-1_180239555230.txt",
+        "headline": "*FNS: PacBio 2Q Adj Loss/Shr $0.14; FactSet Est. Loss $0.13",
+        "codes": "O/FNS N/ERN F/COMPANY=\"PacBio\" F/PROVIDER=\"FNS\" F/FNS_TYPE=\"earnings\" PACB F/TAG=\"earnings\" F/MOM=\"S(PACB)\" F/REV=\"1\" F/GUID=\"47f1e637628c72d0\" F/FNS_PT=\"2026-08-05T20:05:03.02083Z\" E/be74d793fff2d608A US69404D1081 N/FNSS N/RUBL F/RT=\"2026-11-19T18:02:39.411017Z\" F/PT=\"2026-11-19T18:02:39.533567Z\" F/UN=UCPPFNS P/NONP P/UCPI F/UCPPID=\"94b0be0e-915d-4560-9456-0b70de9f23b1\"",
+        "file_alpha": "FNS0604",
+        "publisher": "uk",
+        "routing": "PUBLISH NDF",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "fns_sftppush",
+    "manifest_id": "fns_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 122,
+    "saved_as": "47f1e637628c72d0-1.json"
+  }
+]

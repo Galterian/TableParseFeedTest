@@ -1,0 +1,316 @@
+<?xml version="1.0" encoding="utf-8"?>
+<newsMessage xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://iptc.org/std/nar/2006-10-01/ https://www.iptc.org/std/NewsML-G2/2.24/specification/NewsML-G2_2.24-spec-All-Power.xsd" xmlns="http://iptc.org/std/nar/2006-10-01/">
+	<header>
+		<sent>2026-08-17T05:53:50.76Z</sent>
+		<sender qcode="PBLorg:62840">PubT</sender>
+		<transmitId>urn:newsml:publicnow.com:20260817-217</transmitId>
+		<destination qcode="PBLdist:217" />
+	</header>
+	<itemSet>
+		<newsItem standard="NewsML-G2" standardversion="2.24" conformance="power" guid="urn:newsml:publicnow.com:20260817:133856252" xml:lang="en">
+			<catalogRef href="http://www.iptc.org/std/catalog/catalog.IPTC-G2-Standards_3.xml" />
+			<rightsInfo>
+				<copyrightHolder qcode="PBLorg:82266" literal="ecotel communication AG" />
+				<copyrightNotice xml:lang="en">(C) Copyright 2026 - ecotel communication AG</copyrightNotice>
+			</rightsInfo>
+			<itemMeta>
+				<itemClass qcode="icls:text" />
+				<provider qcode="PBLorg:62840" />
+				<versionCreated>2026-08-17T05:53:50.76Z</versionCreated>
+				<firstCreated>2026-08-17T05:53:50.76Z</firstCreated>
+				<pubStatus qcode="stat:usable" />
+				<fileName>npbl_nml_20260817_01_133856252_217.xml</fileName>
+				<incomingFeedId qcode="PBLfeedId:CFD000042239012" role="feedIdRole:provFeedId" />
+			</itemMeta>
+			<contentMeta>
+				<contentCreated>2026-08-17T00:00:00.0000000Z</contentCreated>
+				<located>
+					<name>Germany</name>
+				</located>
+				<infoSource qcode="PBLorg:82266" role="cRole:source" />
+				<creator qcode="PBLorg:82266" role="cRole:source" />
+				<contributor qcode="PBLorg:62840" role="cRole:enhancer" />
+				<altId type="idType:TPCID">133856252</altId>
+				<language tag="de" />
+				<headline>ecotel communication AG - Original-Research: ecotel communication AG (von Sphene Capital GmbH): Buy</headline>
+				<creditline>ecotel communication AG published this content on August 17, 2026, and is solely responsible for the information contained herein. Distributed via Public Technologies (PUBT), unedited and unaltered, on August 17, 2026 at 05:53 UTC.</creditline>
+				<description role="descRole:caption">ecotel communication AG:Original-Research: ecotel communication AG - von Sphene Capital GmbH 17.08.2026 / 07:30 CET/CEST Veröffentlichung einer Research, übermittelt durch EQS News - ein Service der EQS Group. Für den Inhalt der Mitteilung bzw. Research ist alleine der Herausgeber bzw. Ersteller der Studie verantwortlich. Diese Meldung ist keine Anlageberatung oder Aufforderung zum Abschluss bestimmter Börsengeschäfte.
+ [...]</description>
+				<subject qcode="subj:04000000" />
+				<subject qcode="subj:04008023" />
+				<subject qcode="subj:04008026" />
+				<subject qcode="subj:04009003" />
+				<subject qcode="subj:04016000" />
+				<subject qcode="subj:04018000" />
+				<subject qcode="subj:04019000" />
+				<subject qcode="subj:13000000" />
+				<subject qcode="PBLptg:GTG000004" />
+				<subject qcode="PBLptg:GTG000005" />
+				<subject qcode="PBLptg:GTG000006" />
+				<subject qcode="PBLptg:GTG000008" />
+				<subject qcode="PBLptg:GTG000017" />
+				<subject qcode="PBLptg:GTG000018" />
+				<subject qcode="PBLptg:GTG000067" />
+				<subject qcode="PBLptg:GTG004" />
+				<subject qcode="PBLptg:GTG004016" />
+				<subject qcode="PBLptg:GTG004120" />
+				<subject qcode="PBLptg:GTG004150" />
+				<subject qcode="PBLptg:GTG004160" />
+				<subject qcode="PBLptg:GTG004220" />
+				<subject qcode="PBLptg:NTG000028" />
+				<subject qcode="PBLptg:NTG000100" />
+				<subject qcode="PBLptg:NTG000108" />
+				<subject qcode="PBLptg:NTG000146" />
+				<subject qcode="PBLptg:NTG000365" />
+				<subject qcode="PBLptg:NTG000619" />
+				<subject qcode="PBLptg:NTG000697" />
+				<subject qcode="PBLptg:NTG001021" />
+				<subject qcode="PBLptg:NTG001318" />
+				<subject qcode="PBLptg:NTG001435" />
+				<subject qcode="PBLptg:NTG001727" />
+				<subject qcode="PBLptg:NTG002024" />
+				<subject qcode="PBLptg:NTG002188" />
+				<subject qcode="PBLptg:NTG002416" />
+				<subject qcode="PBLptg:NTG002486" />
+				<subject qcode="PBLptg:NTG002654" />
+				<subject qcode="PBLptg:NTG005000" />
+				<subject qcode="PBLptg:NTG010110" />
+				<subject qcode="PBLptg:NTG049000" />
+				<subject qcode="PBLptg:NTG101030" />
+				<subject qcode="PBLptg:NTG102004 " />
+				<subject qcode="PBLptg:NTG102008 " />
+				<subject qcode="PBLptg:NTG102010" />
+				<subject qcode="PBLptg:NTG102100" />
+				<subject qcode="PBLptg:NTG102102" />
+				<subject qcode="PBLptg:NTG102200" />
+				<subject qcode="PBLptg:NTG102205" />
+				<subject qcode="PBLptg:NTG102302" />
+				<subject qcode="PBLptg:NTG060000" />
+				<subject qcode="PBLsch:THE003040190040" />
+				<subject qcode="PBLsch:THE003020020" />
+				<subject qcode="PBLsch:THE003030" />
+				<subject qcode="PBLsco:GEO004016" />
+				<subject qcode="PBLsgr:AZN001015" />
+				<subject qcode="PBLsgr:AZN001015002" />
+				<subject qcode="PBLsgr:AZN001015007" />
+				<subject qcode="PBLsgr:AZN001015029" />
+				<subject qcode="PBLsgr:AZN001015030" />
+				<subject qcode="PBLsgr:AZN001015031" />
+				<subject qcode="PBLsgr:AZN001015032" />
+				<subject qcode="PBLsgr:AZN001015033" />
+				<subject qcode="PBLsgr:AZN001015111" />
+				<subject qcode="PBLsgr:AZN001015181" />
+				<subject qcode="PBLsgr:AZN001015007010" />
+				<subject qcode="PBLsgr:AZN001070030010" />
+				<subject qcode="PBLsgr:AZN001015190010050" />
+				<subject qcode="PBLsgr:AZN001015190010060" />
+				<subject qcode="PBLsgr:AZN001015190010040" />
+				<subject qcode="PBLsgr:AZN001015550" />
+				<subject qcode="PBLsgr:AZN001015590" />
+				<subject qcode="PBLsgr:AZN001015550010" />
+				<subject qcode="PBLsgr:AZN001015940" />
+				<subject qcode="PBLsgr:AZN001015950" />
+				<subject qcode="PBLspl:GEO004016" />
+				<subject qcode="PBLspl:GEO000008" />
+				<subject qcode="PBLspl:GEO000004" />
+				<subject qcode="PBLspl:GEO000005" />
+				<subject qcode="PBLspl:GEO000006" />
+				<subject qcode="PBLspl:GEO000017" />
+				<subject qcode="PBLspl:GEO000018" />
+				<subject qcode="PBLspl:GEO000067" />
+				<subject qcode="PBLspl:GEO004220" />
+				<subject qcode="PBLspl:GEO004160" />
+				<subject qcode="PBLspl:GEO004150" />
+				<subject qcode="PBLspl:GEO004135" />
+				<subject qcode="PBLspl:GEO004240" />
+			</contentMeta>
+			<assert qcode="PBLorg:62840" uri="http://www.publicnow.com/">
+				<name>Public Technologies (PUBT)</name>
+				<type qcode="cptType:8" />
+			</assert>
+			<assert qcode="PBLorg:82266" uri="http://www.ecotel.de">
+				<name>ecotel communication AG</name>
+				<organisationDetails>
+					<hasInstrument symbol="0GZJ" symbolsrc="symSrc:PBL" market="mic:XLON" marketlabel="London Stock Exchange (LSE)" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="E4C" symbolsrc="symSrc:PBL" market="mic:XFRA" marketlabel="Frankfurt Stock Exchange" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="E4C" symbolsrc="symSrc:PBL" market="mic:XDUS" marketlabel="Dusseldorf Stock Exchange" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="E4C" symbolsrc="symSrc:PBL" market="mic:XMUN" marketlabel="Munich Stock Exchange" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="E4C" symbolsrc="symSrc:PBL" market="mic:XSTU" marketlabel="Stuttgart Stock Exchange" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="E4C" symbolsrc="symSrc:PBL" market="mic:XETR" marketlabel="XETRA" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="1" />
+					<hasInstrument symbol="E4Cd" symbolsrc="symSrc:PBL" market="mic:TRQX" marketlabel="Turquoise" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="DE0005854343" symbolsrc="symSrc:PBL" market="ISIN" marketlabel="ISIN" marketlabelsrc="mktLblSrc:PBL" type="symType:ISIN" rank="0" />
+					<hasInstrument symbol="E4C" symbolsrc="symSrc:PBL" market="mic:XBRN" marketlabel="BX Swiss" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="E4C" symbolsrc="symSrc:PBL" market="mic:XGAT" marketlabel="Tradegate BSX" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="E4C" symbolsrc="symSrc:PBL" market="mic:XHAM" marketlabel="Hamburg Stock Exchange" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="E4Cd" symbolsrc="symSrc:PBL" market="mic:BATE" marketlabel="Cboe BXE Europe" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="E4Cd" symbolsrc="symSrc:PBL" market="mic:CHIX" marketlabel="Cboe CXE Europe" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="E4Cd" symbolsrc="symSrc:PBL" market="mic:BOTC" marketlabel="Cboe Off Exchange" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="E4Cd" symbolsrc="symSrc:PBL" market="mic:AQXE" marketlabel="Aquis Exchange" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="E4Cd" symbolsrc="symSrc:PBL" market="mic:SGMX" marketlabel="SIGMA X MTF" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="391200GSXYBP2TJE6J38" symbolsrc="symSrc:PBL" market="LEI" marketlabel="Legal Entity Identifier (LEI)" marketlabelsrc="mktLblSrc:PBL" type="symType:Custom" rank="0" />
+					<hasInstrument symbol="E4Cd" symbolsrc="symSrc:PBL" market="mic:AQEU" marketlabel="Aquis Exchange Europe" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+				</organisationDetails>
+				<type qcode="cptType:8" />
+				<sameAs qcode="P:4295870032" uri="https://permid.org/1-4295870032" />
+			</assert>
+			<contentSet>
+				<inlineXML contenttype="application/xhtml+html">
+					<html xmlns="http://www.w3.org/1999/xhtml">
+  <head>
+    <meta name="generator" content="HTML Tidy, see www.w3.org" />
+    <meta charset="utf-8" />
+    <title>
+      Original-Research: ecotel communication AG (von Sphene Capital GmbH): Buy
+    </title>
+  </head>
+  <body>
+    <div dir="auto">
+      <p dir="auto">
+        Original-Research: ecotel communication AG - von Sphene Capital GmbH<br />
+        <br />
+         17.08.2026 / 07:30 CET/CEST<br />
+         Veröffentlichung einer Research, übermittelt durch <a href="https://nwr.eqs-cockpit.com/fncls2.ssx?fn=redirect&amp;url=2be925ac0334ae7b4f51fbaee4a6daf0&amp;application_id=2383480&amp;site_id=airport_aws~~~7cc68db1-74de-43c8-af69-2ae0a97efdc3&amp;application_name=news">EQS News</a> - ein Service der <a href="https://nwr.eqs-cockpit.com/fncls2.ssx?fn=redirect&amp;url=f5d50dc7e8798b6eb177f7955e598e60&amp;application_id=2383480&amp;site_id=airport_aws~~~7cc68db1-74de-43c8-af69-2ae0a97efdc3&amp;application_name=news">EQS Group</a>.<br />
+         Für den Inhalt der Mitteilung bzw. Research ist alleine der Herausgeber bzw. Ersteller der Studie verantwortlich. Diese Meldung ist keine Anlageberatung oder Aufforderung zum Abschluss bestimmter Börsengeschäfte.<br />
+        <br />
+      </p>
+      <div>
+        <p dir="auto">
+          Einstufung von Sphene Capital GmbH zu ecotel communication AG
+        </p>
+        <div>
+          <table>
+            <tbody>
+              <tr>
+                <td>
+                  <strong>Unternehmen:</strong> 
+                </td>
+                <td>
+                  <strong>ecotel communication AG</strong> 
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <strong>ISIN:</strong> 
+                </td>
+                <td>
+                  <strong>DE0005854343</strong> 
+                </td>
+              </tr>
+              <tr>
+                <td colspan="2">
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  Anlass der Studie:
+                </td>
+                <td>
+                  Update Report
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  Empfehlung:
+                </td>
+                <td>
+                  Buy
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  seit:
+                </td>
+                <td>
+                  17.08.2026
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  Kursziel:
+                </td>
+                <td>
+                  EUR 23,40 (bislang: EUR 22,80)
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  Kursziel auf Sicht von:
+                </td>
+                <td>
+                  24 Monate
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  Letzte Ratingänderung:
+                </td>
+                <td>
+                  -
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  Analyst:
+                </td>
+                <td>
+                  Peter Thilo Hasler, CEFA
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <br />
+         
+        <p dir="auto">
+          <strong>Das zweite Quartal bestätigt die operative Stabilisierung</strong>
+        </p>
+        <p dir="auto">
+          Die Entwicklung im zweiten Quartal 2026 lieferte weitere Hinweise auf den von uns erwarteten zunehmenden operativen Hebel in der Ertragsentwicklung der ecotel communication: So blieb die operative Kostenbasis trotz eines deutlichen Umsatzanstiegs von 14,7% weitgehend stabil, was in einer deutlich überproportionalen Steigerung des Betriebsergebnisses sichtbar wurde. In den kommenden Quartalen wird nach unserer Einschätzung damit weniger die Entwicklung der Umsatzerlöse im Mittelpunkt stehen als vielmehr, ob der Geschäftskundenumsatz auf einen nachhaltigen Wachstumspfad zurückkehrt, ob sich der Rohertrag trotz des Wholesale-Anteils weiter steigern lässt und ob die positive Cash-Conversion auch nach der Umsatzsteuerzahlung und unter normalisierten Working-Capital-Effekten bestehen bleibt. Sollte dies - wie von uns erwartet - gelingen und ecotel insbesondere im margenstärkeren Geschäftskundensegment zusätzlichen Rohertrag auf die bestehende Plattform skalieren, könnte sich die momentan deutliche Diskrepanz zwischen der operativen Entwicklung des Unternehmens und der Performance des Aktienkurses zunehmend als Bewertungsargument herausstellen. Dies wird auch aus unserer Unternehmensbewertung sichtbar, die unverändert auf Basis eines dreiphasigen DCF-Entity-Modells erfolgt, welches diese langfristigen Ertragsperspektiven der ecotel communication nach unserer Einschätzung am besten widerspiegelt. Aus diesem errechnen wir ein Kursziel von EUR 23,40 je Aktie (bislang: EUR 22,80, +2,6%). Vor dem Hintergrund eines von uns im Base-Case-Szenario auf Sicht von 24 Monaten erwarteten Kurssteigerungspotenzials von 229,6% bestätigen wir unser Buy-Rating für die Aktien der ecotel communication AG.
+        </p>
+        <br />
+        <br />
+         Die vollständige Analyse können Sie hier downloaden: <a href="https://nwr.eqs-cockpit.com/fncls2.ssx?fn=redirect&amp;url=6d43bff6356a5087ce59b34c5d3cb593&amp;application_id=2383480&amp;site_id=airport_aws~~~7cc68db1-74de-43c8-af69-2ae0a97efdc3&amp;application_name=news">ecotelcommunication_UpdateReport20260817</a><br />
+        <br />
+         Kontakt für Rückfragen:<br />
+         Peter Thilo Hasler, CEFA<br />
+         +49 (152) 31764553<br />
+         peter-thilo.hasler@sphene-capital.de
+      </div>
+      <br />
+       
+      <p dir="auto">
+        Die EQS Distributionsservices umfassen gesetzliche Meldepflichten, Corporate News/Finanznachrichten und Pressemitteilungen.<br />
+      </p>
+    </div>
+    <div id="public_attachments">
+      <p>
+        <strong>Attachments</strong>
+      </p>
+      <ul>
+        <li>
+          <a target="_blank" href="https://ir.ecotel.de/investor-relations/financial-news/original-research-ecotel-communication-ag-von-sphene-capital-gmbh-buy/b168c43e-de31-4ae0-9e5d-2493d7313680" alt="https://ir.ecotel.de/investor-relations/financial-news/original-research-ecotel-communication-ag-von-sphene-capital-gmbh-buy/b168c43e-de31-4ae0-9e5d-2493d7313680">Original document</a>
+        </li>
+        <li>
+          <a target="_blank" href="https://www.publicnow.com/view/D0ADDF6555C21229F8A79A8AACB528DEA3A16420" alt="https://www.publicnow.com/view/D0ADDF6555C21229F8A79A8AACB528DEA3A16420">Permalink</a>
+        </li>
+      </ul>
+    </div>
+    <div id="public_disclaimer">
+      <p>
+        <strong>Disclaimer</strong>
+      </p>
+      <p id="disclaimer_value">
+        ecotel communication AG published this content on <strong>August 17, 2026</strong>, and is solely responsible for the information contained herein. Distributed via <a href="https://www.publicnow.com" target="_blank">Public Technologies (PUBT)</a>, unedited and unaltered, on <strong>August 17, 2026</strong> at <strong>05:53 UTC</strong>.
+      </p>
+    </div>
+  </body>
+</html>
+				</inlineXML>
+				<remoteContent href="https://ir.ecotel.de/investor-relations/financial-news/original-research-ecotel-communication-ag-von-sphene-capital-gmbh-buy/b168c43e-de31-4ae0-9e5d-2493d7313680" contenttype="text/html">
+					<altLoc type="locType:http" role="locRole:permalink">https://www.publicnow.com/view/D0ADDF6555C21229F8A79A8AACB528DEA3A16420</altLoc>
+					<remoteContentExtProperty qcode="PBLorg:82266" rel="extCptRel:wasProvidedBy" />
+				</remoteContent>
+			</contentSet>
+		</newsItem>
+	</itemSet>
+</newsMessage>

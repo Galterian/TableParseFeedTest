@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <title>Progress Residential and Owner Pretium Partners to Pay $49.75 Million to Settle FTC and States’ Charges Over Deceptive Rental Pricing Practices and Other Unlawful Conduct</title>
+  <description>Proposed order requires companies to advertise true rental prices, clearly and conspicuously disclose fees and stop improperly withholding security deposits 
+&lt;p&gt;The nation’s largest property manager of single-family rental homes, Progress Residential, and its owner, private equity firm Pretium Partners, will pay $49.75 million to settle charges brought by the Federal Trade Commission and four states that the companies misled consumers with deceptive rental pricing practices.&lt;a href="https://www.ftc.gov/news-events/news/press-releases/2026/11/progress-residential-owner-pretium-partners-pay-4975-million-settle-ftc-states-charges-over"&gt;View Press Release&lt;/a&gt;
+&lt;/p&gt;</description>
+  <link>https://www.ftc.gov/news-events/news/press-releases/2026/11/progress-residential-owner-pretium-partners-pay-4975-million-settle-ftc-states-charges-over</link>
+  <pubDate>Fri, 06 Nov 2026 07:00:00 -0500</pubDate>
+  <guid>338877</guid>
+  <creator xmlns="http://purl.org/dc/elements/1.1/">ndrayton</creator>
+</item>

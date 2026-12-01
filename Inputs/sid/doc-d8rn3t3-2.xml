@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<isdmeldung>
+  <sidstory>
+    <id>http://doc.afp.com/D8RN3T3</id>
+    <status>usable</status>
+    <version>2</version>
+    <verein1></verein1>
+    <verein2></verein2>
+    <datetime>20261127130555</datetime>
+    <rubrik>
+      <value id='1'>Top News</value>
+      <value id='2'>Fußball</value>
+    </rubrik>
+    <sportart>Fußball</sportart>
+    <disziplin></disziplin>
+    <kategorie>Europa League</kategorie>
+    <headline>Krawalle in Marseille: Fünf Lewski-Fans im Krankenhaus</headline>
+    <subteaser>Der französische Präsident Emmanuel Macron verurteilt die Ausschreitungen.</subteaser>
+    <meldung>
+      <p>Nach schweren Krawallen vor dem Europa-League-Spiel zwischen Olympique Marseille und Lewski Sofia (1:0) mussten fünf verletzte Gästefans ins Krankenhaus gebracht werden. Laut der Polizei wurden sechs weitere bulgarische Anhänger im Stadion behandelt. Festnahmen gab es dennoch zunächst keine.</p>
+      <p>Der französische Präsident Emmanuel Macron verurteilte &quot;mit größtmöglicher Schärfe Gewalttaten gegen bulgarische Fans&quot;. Macron sprach am Rande eines EU-Gipfels in Brüssel mit seiner bulgarischen Amtskollegin Ilijana Jotowa und versicherte ihr, dass &quot;diese Taten nicht ungestraft bleiben würden&quot;.</p>
+      <p>Die Staatsanwaltschaft von Marseille gab am Freitag bekannt, dass sie zwei Ermittlungen eingeleitet hat. Einmal wegen einer &quot;schweren vorsätzlichen Gewalttat&quot;, eine zweite wegen &quot;Anstiftung zum Hass infolge der Nazi-Grüße und Provokationen der bulgarischen Fans&quot;, teilte die Staatsanwaltschaft der Nachrichtenagentur AFP mit.</p>
+      <p>Mehrere Hundert Marseille-Anhänger hatten vor dem Anpfiff den Gästeblock gestürmt. Ein massives Aufgebot an Sicherheitskräften beruhigte zunächst die Lage. In der Pause flammten die Auseinandersetzungen erneut auf.</p>
+      <p></p>
+    </meldung>
+    <editor></editor>
+    <geschlecht>M</geschlecht>
+    <ort>Marseille</ort>
+    <land>Frankreich</land>
+  </sidstory>
+  <timestamp>
+    <datum>2026-11-27</datum>
+    <zeit>13:05</zeit>
+  </timestamp>
+  <copyright>
+    <ctext>© 2026 Sport-Informations-Dienst, Köln</ctext>
+    <clink>https://www.sid.de</clink>
+    <cmail>info@sid.de</cmail>
+  </copyright>
+</isdmeldung>

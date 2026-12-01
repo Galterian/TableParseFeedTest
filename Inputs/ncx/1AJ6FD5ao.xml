@@ -1,0 +1,161 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<!DOCTYPE NewsML PUBLIC "urn:newsml:iptc.org:20001006:NewsMLv1.2:1" "http://www.afp.com/dtd/NewsMLv1.2.dtd" [
+<!ENTITY % nitf PUBLIC "-//IPTC//NITF DTD 2.5//EN" "http://www.afp.com/dtd/nitf-2-5.dtd">
+%nitf;
+]>
+
+<NewsML Version="1.2">
+<!--Catalog Href="[link To Catalog: PLACEHOLDER]"/-->
+<NewsEnvelope>
+<TransmissionId>1AMqF26Ee</TransmissionId>
+<SentFrom>
+<Party FormalName="Femto Technologies Inc."/>
+</SentFrom>
+<DateAndTime>20261126T170000-0600</DateAndTime>
+<Priority FormalName="4"/>
+</NewsEnvelope>
+<NewsItem xml:lang="en-US">
+<Identification>
+<NewsIdentifier>
+<ProviderId>Femto Technologies Inc.</ProviderId>
+<DateId>20261126</DateId>
+<NewsItemId>1AJ6FD5ao</NewsItemId>
+<RevisionId PreviousRevision="0" Update="N">1</RevisionId>
+<PublicIdentifier>1AJ6FD5ao</PublicIdentifier>
+</NewsIdentifier>
+</Identification>
+
+<NewsManagement>
+<NewsItemType FormalName="News"/>
+<FirstCreated>20261126T170000-0600</FirstCreated>
+<ThisRevisionCreated>20261126T170000-0600</ThisRevisionCreated>
+<Status FormalName="Usable"/>
+</NewsManagement>
+<NewsComponent Essential="yes">
+<Role FormalName="Main"/>
+<TopicSet FormalName="Companies">
+<Topic>
+<TopicType FormalName="Company"/>
+<FormalName Scheme="ISIN">CA31447N3031</FormalName>
+</Topic>
+</TopicSet>
+<NewsLines>
+<HeadLine>Femto Increases Equity Interest in Israeli Based AI Software Company</HeadLine>
+<DateLine>Nov 26th, 2026</DateLine>
+<CopyrightLine>Copyright (c) 2026 TheNewswire - All rights reserved.</CopyrightLine>
+</NewsLines>
+
+<ContentItem>
+<MediaType FormalName="Text"/>
+<Format FormalName="NITF"/>
+<DataContent>
+<nitf>
+	<head>
+		<docdata>
+			<doc-id id-string='1AJ6FD5ao' />
+			<date.issue norm='20261126T170000-0600' />
+		</docdata>
+	</head>
+	<body>
+		<body.head>
+			<hedline>
+				<hl1>Femto Increases Equity Interest in Israeli Based AI Software Company</hl1>
+			</hedline>
+			<byline>TheNewswire</byline>
+			<distributor>
+				<org idsrc='OTCM' value='FMTOF'>Femto Technologies Inc.</org>
+				<org idsrc='OTCPK' value='FMTOF'>Femto Technologies Inc.</org>
+			</distributor>
+		</body.head>
+		<body.content>
+<p>(TheNewswire)</p>
+<table style='width:fit-content; border: none;'><tr style='background: none;'><td colspan='10' style='padding: 0; margin: 0; border: none; background: none;' valign='bottom'><a target='_blank' href='www.femtocorp.com'><img src="https://tnw-a.thenewswire.com/api/apps/tnw/t/a6aa2fd375bdb55247c0584179f16d71.png?t=1721608048&amp;r=1AJ6FD5ao" alt="Femto Technologies Inc." /></a></td></tr><tr style='background: none;'><td style='padding: 0; margin: 0; border: none; background: none;'></td></tr></table>
+
+
+<p style='text-align:justify; '>
+<span style='font-weight:bold; '>Vancouver, British Columbia – TheNewswire – November 26, 2026 - Femto Technologies Inc. (OTCQB: FMTOF) </span><span style=''>(“</span><span style='font-weight:bold; '>Femto</span><span style=''>” or the “</span><span style='font-weight:bold; '>Company</span><span style=''>”), </span><span style=''>a pioneering femtech company, is pleased to report that it now holds 51% of the issued and outstanding common shares of I-Rat Technologies Ltd. (formerly Gilad R.G. Planning and Implementation of Technologies and Software 2025 Ltd.), having exercised the option granted to it under the share purchase agreement signed earlier this year (refer to Femto’s news release of March 27, 2026). </span>
+</p>
+
+
+
+<p style='text-align:justify; '>
+<span style=''>I-Rat Technologies</span><span style=''> is an Israeli software company focused on the development and sales of advanced, AI-driven research and data analysis solutions with a strategic emphasis on building scalable, software-as-a-service platforms designed for global deployment. Its flagship product, i-RAT (Interactive Researcher Assistant Tool), is an AI-powered SaaS platform designed to guide users across the full lifecycle of quantitative research, integrating statistical learning, hypothesis formulation, data analysis, and automated results reporting into a single, coherent environment. </span>
+</p>
+
+
+
+<p style='text-align:justify; '>
+<span style=''>Femto paid US$250,000 cash to I-Rat Technologies’s shareholder</span> <span style=''>for the additional 11% interest. The purchase price was determined through negotiations</span><span style=''> rather than by a business valuator. Femto also negotiated a reduction of the amount payable to </span><span style=''>I-Rat Technologies for the 30% equity interest subscribed for under the original share purchase agreement, from US$1,000,000 to US$750,000.</span>
+</p>
+
+ 
+
+<p style='text-align:justify; '>
+About Femto Technologies Inc.
+</p>
+
+ 
+
+<p style='text-align:justify; '>
+Femto Technologies Inc. (OTCQB: FMTOF) is a cutting-edge femtech company spearheading transformative advancements in wellness technology. With a strong emphasis on AI-driven solutions, Femto is dedicated to innovating products that enhance well-being through intelligent technology integration.
+</p>
+
+  
+
+<p style='text-align:justify; '>
+<span style='font-weight:bold; '>COMPANY CONTACT</span>
+</p>
+
+
+
+<p style='text-align:justify; '>
+Gabi Kabazo
+</p>
+
+
+
+<p style='text-align:justify; '>
+Chief Financial Officer
+</p>
+
+
+
+<p style='text-align:justify; '>
+Tel: (604) 833-6820
+</p>
+
+
+
+<p style='text-align:justify; '>
+e‐mail: <a href='mailto:ir@femtocorp.com' target='_blank'><span style=''>ir@femtocorp.com</span></a>
+</p>
+
+ 
+
+<p style='text-align:left; '>
+<span style='font-style:italic; font-weight:bold; '>Cautionary Note Regarding Forward-Looking Statements</span>
+</p>
+
+
+
+<p style='text-align:justify; '>
+<span style=''>This press release includes certain statements that may be deemed “forward-looking statements” within the meaning of Section 27A of the U.S. Securities Act of 1933, as amended, and Section 21E of the U.S. Securities Exchange Act of 1934, as amended and under Canadian securities laws. When used in this press release, the words “may”, “would”, “could”, “will”, “intend”, “plan”, “anticipate”, “believe”, “estimate”, “expect” and similar expressions are intended to identify forward‐looking statements. Such statements are subject to certain risks and uncertainties, and actual circumstances, events or results may differ materially from those projected in such forward-looking statements.</span>
+</p>
+
+
+
+<p style='text-align:justify; '>
+<span style=''>Although the Company believes the expectations expressed in such forward-looking statements are based on reasonable assumptions, such statements are not guarantees of future performance, and actual events or developments may differ materially from those in forward-looking statements. Such forward-looking statements necessarily involve known and unknown risks and uncertainties, which may cause the Company’s actual performance and financial results in future periods to differ materially from any projections of future performance or results expressed or implied by such forward-looking statements. Such statements reflect the Company's current views with respect to future events and are subject to such risks and uncertainties. Many factors </span><span style=''>could cause actual results to differ materially from the statements made, including future financial performance, unanticipated regulatory requests and delays, final patents approval, and those factors discussed in filings made by the company with the Canadian securities regulatory authorities, including (without limitation) in the company's management's discussion and analysis for the year ended December 31, 2025, which is available under the company's profile at www.sedarplus.ca, and in the Company’s Annual Report on Form 20-F for the year then ended that was filed with the U.S. Securities and Exchange Commission on April 30, 2026. Should one or more of these factors occur, or should assumptions underlying the forward-looking statements prove incorrect, actual results may vary materially from those described herein as intended, planned, anticipated, or expected. We do not intend and do not assume any obligation to update these forward‐looking statements, except as required by law. Any such forward-looking statements represent management's estimates as of the date of this press release. While we may elect to update such forward-looking statements at some point in the future, we disclaim any obligation to do so, even if subsequent events cause our views to change. Shareholders are cautioned not to put undue reliance on such forward‐looking statements.</span>
+</p>
+
+ <img src="https://tnw-a.thenewswire.com/api/apps/tnw/t/a6aa2fd375bdb55247c0584179f16d71.gif?r=1AJ6FD5ao" width="1" height="1" alt="" style="display:none;border:0;width:1px;height:1px;" />
+
+<p>Copyright (c) 2026 TheNewswire - All rights reserved.</p>
+		</body.content>
+	</body>
+</nitf>
+</DataContent>
+</ContentItem>
+</NewsComponent>
+</NewsItem>
+</NewsML>

@@ -1,0 +1,1079 @@
+[
+  {
+    "id": "ucpp-6ff53d4f-1c48-43e5-824f-516b9b180ddd",
+    "file_id": "10366077.xml",
+    "file_path": "ftxeu_sftppush/20261127/10366077_1252095685308.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T12:52:09.572277Z",
+    "date_started_initial_processing": "2026-11-27T12:52:09.579436Z",
+    "date_started_most_recent_processing": "2026-11-27T12:52:09.579436Z",
+    "date_completed_processing": "2026-11-27T12:52:09.661841Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T12:52:09.661841Z",
+    "published_contents": [
+      {
+        "headline": "*Fitch Ratings Updates French and Italian Public Sector CVB Refinancing Spreads",
+        "codes": "O/TKR P/TAP N/PRL N/DJN N/WER N/CMDI N/CMR N/DJI N/DJIV N/EMR N/EWR N/BON N/COB N/RTG N/FTH P/RTRS R/ASA R/BEL R/CN R/SZ R/CK R/GE R/SP R/FR R/UK R/GR R/HU R/ISR R/ITA R/SK R/NL R/NZ R/PL R/PO R/SN N/COR N/BKG N/FXW N/DJCS N/NRG F/Provider=\"FITC\" E/FITINT57414A F/RT=\"###RECEIVED_TIME###\" F/PT=\"###PUBLISH_TIME###\" F/UN=UCPP###PROVIDER_SYMBOL### P/NONP P/UCPI F/UCPPID=\"###OUTERTRANSACTION###\"",
+        "publisher": "uk",
+        "routing": "PUBLISH UCPP NDF",
+        "publication_status": 2
+      },
+      {
+        "headline": "Fitch Ratings Updates French and Italian Public Sector CVB Refinancing Spreads",
+        "codes": "",
+        "publisher": "uk",
+        "routing": "UCPP_EU6",
+        "publication_status": 2
+      },
+      {
+        "headline": "Press Release: Fitch Ratings Updates French and Italian Public Sector CVB Refinancing Spreads",
+        "codes": "O/TKR P/TAP N/PRL N/DJN N/WER N/CMDI N/CMR N/DJI N/DJIV N/EMR N/EWR N/BON N/COB N/RTG N/FTH P/RTRS R/ASA R/BEL R/CN R/SZ R/CK R/GE R/SP R/FR R/UK R/GR R/HU R/ISR R/ITA R/SK R/NL R/NZ R/PL R/PO R/SN N/COR N/BKG N/FXW N/DJCS N/NRG F/Provider=\"FITC\" E/FITINT57414A F/RT=\"###RECEIVED_TIME###\" F/PT=\"###PUBLISH_TIME###\" F/UN=UCPP###PROVIDER_SYMBOL### P/NONP P/UCPI F/UCPPID=\"###OUTERTRANSACTION###\"",
+        "publisher": "uk",
+        "routing": "PUBLISH UCPP NDF",
+        "publication_status": 2
+      },
+      {
+        "headline": "Fitch Ratings Updates French and Italian Public Sector CVB Refinancing Spreads",
+        "codes": "",
+        "publisher": "pubs",
+        "routing": "UCPP_HAP8",
+        "publication_status": 2
+      }
+    ],
+    "provider_id": "ftxeu_sftppush",
+    "manifest_id": "ftx_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 93,
+    "saved_as": "10366077.xml"
+  },
+  {
+    "id": "ucpp-503b6226-eca9-4d75-bf75-8d88b0bb0bcb",
+    "file_id": "10366077.xml",
+    "file_path": "ftxeu_sftppush/20261127/10366077_1252094416901.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T12:52:09.445416Z",
+    "date_started_initial_processing": "2026-11-27T12:52:09.453751Z",
+    "date_started_most_recent_processing": "2026-11-27T12:52:09.453751Z",
+    "date_completed_processing": "2026-11-27T12:52:09.684759Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T12:52:09.684759Z",
+    "published_contents": [
+      {
+        "id": "ftxeu_sftppush/20261127/10366077_125209566751.txt",
+        "headline": "*Fitch Ratings Updates French and Italian Public Sector CVB Refinancing Spreads",
+        "codes": "O/TKR P/TAP N/PRL N/DJN N/WER N/CMDI N/CMR N/DJI N/DJIV N/EMR N/EWR N/BON N/COB N/RTG N/FTH P/RTRS R/ASA R/BEL R/CN R/SZ R/CK R/GE R/SP R/FR R/UK R/GR R/HU R/ISR R/ITA R/SK R/NL R/NZ R/PL R/PO R/SN N/COR N/BKG N/FXW N/DJCS N/NRG F/Provider=\"FITC\" E/FITINT56615A F/RT=\"2026-11-27T12:52:09.441693Z\" F/PT=\"2026-11-27T12:52:09.554917Z\" F/UN=UCPPFTX P/NONP P/UCPI F/UCPPID=\"503b6226-eca9-4d75-bf75-8d88b0bb0bcb\"",
+        "file_alpha": "FTX0703",
+        "publisher": "uk",
+        "routing": "PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ftxeu_sftppush/20261127/rtns_10366077_125209572960.txt",
+        "headline": "Fitch Ratings Updates French and Italian Public Sector CVB Refinancing Spreads",
+        "codes": "",
+        "file_alpha": "FTX0704",
+        "publisher": "uk",
+        "routing": "UCPP_EU3",
+        "publication_status": 1
+      },
+      {
+        "id": "ftxeu_sftppush/20261127/10366077_125209578179.txt",
+        "headline": "Press Release: Fitch Ratings Updates French and Italian Public Sector CVB Refinancing Spreads",
+        "codes": "O/TKR P/TAP N/PRL N/DJN N/WER N/CMDI N/CMR N/DJI N/DJIV N/EMR N/EWR N/BON N/COB N/RTG N/FTH P/RTRS R/ASA R/BEL R/CN R/SZ R/CK R/GE R/SP R/FR R/UK R/GR R/HU R/ISR R/ITA R/SK R/NL R/NZ R/PL R/PO R/SN N/COR N/BKG N/FXW N/DJCS N/NRG F/Provider=\"FITC\" E/FITINT56615A F/RT=\"2026-11-27T12:52:09.441693Z\" F/PT=\"2026-11-27T12:52:09.555385Z\" F/UN=UCPPFTX P/NONP P/UCPI F/UCPPID=\"503b6226-eca9-4d75-bf75-8d88b0bb0bcb\"",
+        "file_alpha": "FTX0705",
+        "publisher": "uk",
+        "routing": "PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ftxeu_sftppush/20261127/rtns_10366077_125209578868.txt",
+        "headline": "Fitch Ratings Updates French and Italian Public Sector CVB Refinancing Spreads",
+        "codes": "",
+        "file_alpha": "FTX0706",
+        "publisher": "pubs",
+        "routing": "UCPP_HAP5",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "ftxeu_sftppush",
+    "manifest_id": "ftx_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 113,
+    "saved_as": "ucpp-503b6226-eca9-4d75-bf75-8d88b0bb0bcb_10366077.xml"
+  },
+  {
+    "id": "ucpp-b23c90b0-16d3-4f25-adeb-c0fc638942ff",
+    "file_id": "10367640.xml",
+    "file_path": "ftxeu_sftppush/20261127/10367640_1149512321186.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T11:49:51.235429Z",
+    "date_started_initial_processing": "2026-11-27T11:49:51.242641Z",
+    "date_started_most_recent_processing": "2026-11-27T11:49:51.242641Z",
+    "date_completed_processing": "2026-11-27T11:49:51.372963Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T11:49:51.372963Z",
+    "published_contents": [
+      {
+        "headline": "*Fitch Assigns CVC Cordatus Loan Fund XXXIX DAC Final Ratings",
+        "codes": "O/TKR P/TAP N/PRL N/DJN N/WER N/CMDI N/CMR N/DJI N/DJIV N/EMR N/EWR N/BON N/COB N/RTG N/FTH P/RTRS XS3517366319 XS3517366400 XS3517366582 XS3517366665 XS3517366749 XS3517366822 XS3517367044 XS3517367127 XS3517367390 XS3517367473 N/COR F/Provider=\"FITC\" E/FITINT58804A F/RT=\"###RECEIVED_TIME###\" F/PT=\"###PUBLISH_TIME###\" F/UN=UCPP###PROVIDER_SYMBOL### P/NONP P/UCPI F/UCPPID=\"###OUTERTRANSACTION###\"",
+        "publisher": "uk",
+        "routing": "PUBLISH UCPP NDF",
+        "publication_status": 2
+      },
+      {
+        "headline": "Fitch Assigns CVC Cordatus Loan Fund XXXIX DAC Final Ratings",
+        "codes": "",
+        "publisher": "uk",
+        "routing": "UCPP_EU8",
+        "publication_status": 2
+      },
+      {
+        "headline": "Press Release: Fitch Assigns CVC Cordatus Loan Fund XXXIX DAC Final Ratings",
+        "codes": "O/TKR P/TAP N/PRL N/DJN N/WER N/CMDI N/CMR N/DJI N/DJIV N/EMR N/EWR N/BON N/COB N/RTG N/FTH P/RTRS XS3517366319 XS3517366400 XS3517366582 XS3517366665 XS3517366749 XS3517366822 XS3517367044 XS3517367127 XS3517367390 XS3517367473 N/COR F/Provider=\"FITC\" E/FITINT58804A F/RT=\"###RECEIVED_TIME###\" F/PT=\"###PUBLISH_TIME###\" F/UN=UCPP###PROVIDER_SYMBOL### P/NONP P/UCPI F/UCPPID=\"###OUTERTRANSACTION###\"",
+        "publisher": "uk",
+        "routing": "PUBLISH UCPP NDF",
+        "publication_status": 2
+      },
+      {
+        "headline": "Fitch Assigns CVC Cordatus Loan Fund XXXIX DAC Final Ratings",
+        "codes": "",
+        "publisher": "pubs",
+        "routing": "UCPP_HAP6",
+        "publication_status": 2
+      }
+    ],
+    "provider_id": "ftxeu_sftppush",
+    "manifest_id": "ftx_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 140,
+    "saved_as": "10367640.xml"
+  },
+  {
+    "id": "ucpp-5038335b-66c5-46a0-83ea-d6a36e97892e",
+    "file_id": "10367640.xml",
+    "file_path": "ftxeu_sftppush/20261127/10367640_1149510584263.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T11:49:51.067480Z",
+    "date_started_initial_processing": "2026-11-27T11:49:51.075507Z",
+    "date_started_most_recent_processing": "2026-11-27T11:49:51.075507Z",
+    "date_completed_processing": "2026-11-27T11:49:51.725822Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T11:49:51.725822Z",
+    "published_contents": [
+      {
+        "id": "ftxeu_sftppush/20261127/10367640_114951414850.txt",
+        "headline": "*Fitch Assigns CVC Cordatus Loan Fund XXXIX DAC Final Ratings",
+        "codes": "O/TKR P/TAP N/PRL N/DJN N/WER N/CMDI N/CMR N/DJI N/DJIV N/EMR N/EWR N/BON N/COB N/RTG N/FTH P/RTRS XS3517366319 XS3517366400 XS3517366582 XS3517366665 XS3517366749 XS3517366822 XS3517367044 XS3517367127 XS3517367390 XS3517367473 N/COR F/Provider=\"FITC\" E/FITINT57413A F/RT=\"2026-11-27T11:49:51.058430Z\" F/PT=\"2026-11-27T11:49:51.183664Z\" F/UN=UCPPFTX P/NONP P/UCPI F/UCPPID=\"5038335b-66c5-46a0-83ea-d6a36e97892e\"",
+        "file_alpha": "FTX9518",
+        "publisher": "uk",
+        "routing": "PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ftxeu_sftppush/20261127/rtns_10367640_114951208186.txt",
+        "headline": "Fitch Assigns CVC Cordatus Loan Fund XXXIX DAC Final Ratings",
+        "codes": "",
+        "file_alpha": "FTX9519",
+        "publisher": "uk",
+        "routing": "UCPP_EU7",
+        "publication_status": 1
+      },
+      {
+        "id": "ftxeu_sftppush/20261127/10367640_114951209299.txt",
+        "headline": "Press Release: Fitch Assigns CVC Cordatus Loan Fund XXXIX DAC Final Ratings",
+        "codes": "O/TKR P/TAP N/PRL N/DJN N/WER N/CMDI N/CMR N/DJI N/DJIV N/EMR N/EWR N/BON N/COB N/RTG N/FTH P/RTRS XS3517366319 XS3517366400 XS3517366582 XS3517366665 XS3517366749 XS3517366822 XS3517367044 XS3517367127 XS3517367390 XS3517367473 N/COR F/Provider=\"FITC\" E/FITINT57413A F/RT=\"2026-11-27T11:49:51.058430Z\" F/PT=\"2026-11-27T11:49:51.184994Z\" F/UN=UCPPFTX P/NONP P/UCPI F/UCPPID=\"5038335b-66c5-46a0-83ea-d6a36e97892e\"",
+        "file_alpha": "FTX9520",
+        "publisher": "uk",
+        "routing": "PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ftxeu_sftppush/20261127/rtns_10367640_114951211051.txt",
+        "headline": "Fitch Assigns CVC Cordatus Loan Fund XXXIX DAC Final Ratings",
+        "codes": "",
+        "file_alpha": "FTX9521",
+        "publisher": "pubs",
+        "routing": "UCPP_HAP1",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "ftxeu_sftppush",
+    "manifest_id": "ftx_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 127,
+    "saved_as": "ucpp-5038335b-66c5-46a0-83ea-d6a36e97892e_10367640.xml"
+  },
+  {
+    "id": "ucpp-76acb67c-5bea-4a05-9458-6d84c7ba9e37",
+    "file_id": "10367449.xml",
+    "file_path": "ftxeu_sftppush/20261127/10367449_1142509601862.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T11:42:50.963321Z",
+    "date_started_initial_processing": "2026-11-27T11:42:50.969653Z",
+    "date_started_most_recent_processing": "2026-11-27T11:42:50.969653Z",
+    "date_completed_processing": "2026-11-27T11:42:51.055814Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T11:42:51.055814Z",
+    "published_contents": [
+      {
+        "headline": "*Fitch Upgrades Sona Fios CLO IV DAC's Class C Notes; off Rating Watch Positive",
+        "codes": "O/TKR P/TAP N/PRL N/DJN N/WER N/CMDI N/CMR N/DJI N/DJIV N/EMR N/EWR N/BON N/COB N/RTG N/FTH P/RTRS N/COR N/BKG N/FXW N/DJCS N/NRG F/Provider=\"FITC\" E/FITINT57412A F/RT=\"###RECEIVED_TIME###\" F/PT=\"###PUBLISH_TIME###\" F/UN=UCPP###PROVIDER_SYMBOL### P/NONP P/UCPI F/UCPPID=\"###OUTERTRANSACTION###\"",
+        "publisher": "uk",
+        "routing": "PUBLISH UCPP NDF",
+        "publication_status": 2
+      },
+      {
+        "headline": "Fitch Upgrades Sona Fios CLO IV DAC's Class C Notes; off Rating Watch Positive",
+        "codes": "",
+        "publisher": "uk",
+        "routing": "UCPP_EU4",
+        "publication_status": 2
+      },
+      {
+        "headline": "Press Release: Fitch Upgrades Sona Fios CLO IV DAC's Class C Notes; off Rating Watch Positive",
+        "codes": "O/TKR P/TAP N/PRL N/DJN N/WER N/CMDI N/CMR N/DJI N/DJIV N/EMR N/EWR N/BON N/COB N/RTG N/FTH P/RTRS N/COR N/BKG N/FXW N/DJCS N/NRG F/Provider=\"FITC\" E/FITINT57412A F/RT=\"###RECEIVED_TIME###\" F/PT=\"###PUBLISH_TIME###\" F/UN=UCPP###PROVIDER_SYMBOL### P/NONP P/UCPI F/UCPPID=\"###OUTERTRANSACTION###\"",
+        "publisher": "uk",
+        "routing": "PUBLISH UCPP NDF",
+        "publication_status": 2
+      },
+      {
+        "headline": "Fitch Upgrades Sona Fios CLO IV DAC's Class C Notes; off Rating Watch Positive",
+        "codes": "",
+        "publisher": "pubs",
+        "routing": "UCPP_HAP5",
+        "publication_status": 2
+      }
+    ],
+    "provider_id": "ftxeu_sftppush",
+    "manifest_id": "ftx_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 95,
+    "saved_as": "10367449.xml"
+  },
+  {
+    "id": "ucpp-5cb5cac3-ce40-4904-9b21-fc4d83545758",
+    "file_id": "10367449.xml",
+    "file_path": "ftxeu_sftppush/20261127/10367449_1142508173694.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T11:42:50.821214Z",
+    "date_started_initial_processing": "2026-11-27T11:42:50.828011Z",
+    "date_started_most_recent_processing": "2026-11-27T11:42:50.828011Z",
+    "date_completed_processing": "2026-11-27T11:42:51.078532Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T11:42:51.078532Z",
+    "published_contents": [
+      {
+        "id": "ftxeu_sftppush/20261127/10367449_114250968544.txt",
+        "headline": "*Fitch Upgrades Sona Fios CLO IV DAC's Class C Notes; off Rating Watch Positive",
+        "codes": "O/TKR P/TAP N/PRL N/DJN N/WER N/CMDI N/CMR N/DJI N/DJIV N/EMR N/EWR N/BON N/COB N/RTG N/FTH P/RTRS N/COR N/BKG N/FXW N/DJCS N/NRG F/Provider=\"FITC\" E/FITINT58605A F/RT=\"2026-11-27T11:42:50.817374Z\" F/PT=\"2026-11-27T11:42:50.934272Z\" F/UN=UCPPFTX P/NONP P/UCPI F/UCPPID=\"5cb5cac3-ce40-4904-9b21-fc4d83545758\"",
+        "file_alpha": "FTX0603",
+        "publisher": "uk",
+        "routing": "PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ftxeu_sftppush/20261127/rtns_10367449_114250957076.txt",
+        "headline": "Fitch Upgrades Sona Fios CLO IV DAC's Class C Notes; off Rating Watch Positive",
+        "codes": "",
+        "file_alpha": "FTX0604",
+        "publisher": "uk",
+        "routing": "UCPP_EU7",
+        "publication_status": 1
+      },
+      {
+        "id": "ftxeu_sftppush/20261127/10367449_114250964194.txt",
+        "headline": "Press Release: Fitch Upgrades Sona Fios CLO IV DAC's Class C Notes; off Rating Watch Positive",
+        "codes": "O/TKR P/TAP N/PRL N/DJN N/WER N/CMDI N/CMR N/DJI N/DJIV N/EMR N/EWR N/BON N/COB N/RTG N/FTH P/RTRS N/COR N/BKG N/FXW N/DJCS N/NRG F/Provider=\"FITC\" E/FITINT58605A F/RT=\"2026-11-27T11:42:50.817374Z\" F/PT=\"2026-11-27T11:42:50.935043Z\" F/UN=UCPPFTX P/NONP P/UCPI F/UCPPID=\"5cb5cac3-ce40-4904-9b21-fc4d83545758\"",
+        "file_alpha": "FTX0605",
+        "publisher": "uk",
+        "routing": "PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ftxeu_sftppush/20261127/rtns_10367449_114250957421.txt",
+        "headline": "Fitch Upgrades Sona Fios CLO IV DAC's Class C Notes; off Rating Watch Positive",
+        "codes": "",
+        "file_alpha": "FTX0606",
+        "publisher": "pubs",
+        "routing": "UCPP_HAP7",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "ftxeu_sftppush",
+    "manifest_id": "ftx_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 116,
+    "saved_as": "ucpp-5cb5cac3-ce40-4904-9b21-fc4d83545758_10367449.xml"
+  },
+  {
+    "id": "ucpp-a8561ab0-fa2a-4eeb-b264-68fed5d4ebd8",
+    "file_id": "10365366.xml",
+    "file_path": "ftxus_sftppush/20261127/10365366_1133137671535.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T11:33:13.772038Z",
+    "date_started_initial_processing": "2026-11-27T11:33:13.777733Z",
+    "date_started_most_recent_processing": "2026-11-27T11:33:13.777733Z",
+    "date_completed_processing": "2026-11-27T11:33:15.395513Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T11:33:15.395513Z",
+    "published_contents": [
+      {
+        "headline": "*oh",
+        "codes": "",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 2
+      },
+      {
+        "headline": "oh",
+        "codes": "",
+        "publisher": "noop",
+        "routing": "UCPP_HAP6",
+        "publication_status": 2
+      },
+      {
+        "headline": "*oh",
+        "codes": "O/TKR P/TAP N/PRL N/DJN N/WER N/CMR N/DJI N/COB N/RTG N/FTH R/US N/COR N/BKG N/FXW N/DJCS N/NRG F/Provider=\"FITC\" E/APEINT57411A F/RT=\"###RECEIVED_TIME###\" F/PT=\"###PUBLISH_TIME###\" F/UN=UCPP###PROVIDER_SYMBOL### P/NONP P/UCPI F/UCPPID=\"###OUTERTRANSACTION###\"",
+        "publisher": "pubs",
+        "routing": "PUBLISH NDF",
+        "publication_status": 2
+      },
+      {
+        "headline": "*oh",
+        "codes": "",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 2
+      },
+      {
+        "headline": "Press Release: oh",
+        "codes": "O/TKR P/TAP N/PRL N/DJN N/WER N/CMR N/DJI N/COB N/RTG N/FTH R/US N/COR N/BKG N/FXW N/DJCS N/NRG F/Provider=\"FITC\" E/APEINT57411A F/RT=\"###RECEIVED_TIME###\" F/PT=\"###PUBLISH_TIME###\" F/UN=UCPP###PROVIDER_SYMBOL### P/NONP P/UCPI F/UCPPID=\"###OUTERTRANSACTION###\"",
+        "publisher": "pubs",
+        "routing": "PACEDPUB NDF",
+        "publication_status": 2
+      }
+    ],
+    "provider_id": "ftxus_sftppush",
+    "manifest_id": "ftx_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 1628,
+    "saved_as": "10365366.xml"
+  },
+  {
+    "id": "ucpp-52331e3e-6b69-477f-9c6a-646cd636dc9c",
+    "file_id": "10365366.xml",
+    "file_path": "ftxus_sftppush/20261127/10365366_1133136450160.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T11:33:13.649221Z",
+    "date_started_initial_processing": "2026-11-27T11:33:13.660602Z",
+    "date_started_most_recent_processing": "2026-11-27T11:33:13.660602Z",
+    "date_completed_processing": "2026-11-27T11:33:13.861630Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T11:33:13.861630Z",
+    "published_contents": [
+      {
+        "id": "ftxus_sftppush/20261127/rtns_10365366_113313769073.txt",
+        "headline": "*oh",
+        "codes": "",
+        "file_alpha": "FTX0503",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "ftxus_sftppush/20261127/rtns_10365366_113313817062.txt",
+        "headline": "oh",
+        "codes": "",
+        "file_alpha": "FTX0504",
+        "publisher": "noop",
+        "routing": "UCPP_HAP2",
+        "publication_status": 1
+      },
+      {
+        "id": "ftxus_sftppush/20261127/10365366_113313750272.txt",
+        "headline": "*oh",
+        "codes": "O/TKR P/TAP N/PRL N/DJN N/WER N/CMR N/DJI N/COB N/RTG N/FTH R/US N/COR N/BKG N/FXW N/DJCS N/NRG F/Provider=\"FITC\" E/APEINT57410A F/RT=\"2026-11-27T11:33:13.645021Z\" F/PT=\"2026-11-27T11:33:13.738568Z\" F/UN=UCPPFTX P/NONP P/UCPI F/UCPPID=\"52331e3e-6b69-477f-9c6a-646cd636dc9c\"",
+        "file_alpha": "FTX0505",
+        "publisher": "pubs",
+        "routing": "PUBLISH NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ftxus_sftppush/20261127/rtns_10365366_113313770876.txt",
+        "headline": "*oh",
+        "codes": "",
+        "file_alpha": "FTX0506",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "ftxus_sftppush/20261127/10365366_113313745161.txt",
+        "headline": "Press Release: oh",
+        "codes": "O/TKR P/TAP N/PRL N/DJN N/WER N/CMR N/DJI N/COB N/RTG N/FTH R/US N/COR N/BKG N/FXW N/DJCS N/NRG F/Provider=\"FITC\" E/APEINT57410A F/RT=\"2026-11-27T11:33:13.645021Z\" F/PT=\"2026-11-27T11:33:13.738798Z\" F/UN=UCPPFTX P/NONP P/UCPI F/UCPPID=\"52331e3e-6b69-477f-9c6a-646cd636dc9c\"",
+        "file_alpha": "FTX0507",
+        "publisher": "pubs",
+        "routing": "PACEDPUB NDF",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "ftxus_sftppush",
+    "manifest_id": "ftx_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 93,
+    "saved_as": "ucpp-52331e3e-6b69-477f-9c6a-646cd636dc9c_10365366.xml"
+  },
+  {
+    "id": "ucpp-556ccc6d-2e01-40f8-8a5e-9c477314ccd6",
+    "file_id": "10359521.xml",
+    "file_path": "ftxeu_sftppush/20260924/10359521_0213570585697.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T11:29:21.682239Z",
+    "date_started_initial_processing": "2026-11-27T11:29:21.689866Z",
+    "date_started_most_recent_processing": "2026-11-27T11:29:21.689866Z",
+    "date_completed_processing": "2026-11-27T11:29:21.956116Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T11:29:21.956116Z",
+    "published_contents": [
+      {
+        "id": "ftxeu_sftppush/20261127/10359521_112921818605.txt",
+        "headline": "*Fitch Assigns Final Ratings to Upsized Panorama Auto Trust 2026-3; Outlook Stable",
+        "codes": "O/TKR P/TAP N/PRL N/DJN N/WER N/CMDI N/CMR N/DJI N/DJIV N/EMR N/EWR N/BON N/COB N/RTG N/FTH P/RTRS R/ASA AU3FN0113908 AU3FN0113916 AU3FN0113924 AU3FN0113932 AU3FN0113940 AU3FN0113957 AU3FN0113965 N/COR F/Provider=\"FITC\" E/FITINT58604A F/RT=\"2026-11-27T11:29:21.636081Z\" F/PT=\"2026-11-27T11:29:21.806724Z\" F/UN=UCPPFTX P/NONP P/UCPI F/UCPPID=\"556ccc6d-2e01-40f8-8a5e-9c477314ccd6\"",
+        "file_alpha": "FTX0023",
+        "publisher": "uk",
+        "routing": "PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ftxeu_sftppush/20261127/rtns_10359521_112921845608.txt",
+        "headline": "Fitch Assigns Final Ratings to Upsized Panorama Auto Trust 2026-3; Outlook Stable",
+        "codes": "",
+        "file_alpha": "FTX0024",
+        "publisher": "uk",
+        "routing": "UCPP_EU5",
+        "publication_status": 1
+      },
+      {
+        "id": "ftxeu_sftppush/20261127/10359521_112921878808.txt",
+        "headline": "Press Release: Fitch Assigns Final Ratings to Upsized Panorama Auto Trust 2026-3; Outlook Stable",
+        "codes": "O/TKR P/TAP N/PRL N/DJN N/WER N/CMDI N/CMR N/DJI N/DJIV N/EMR N/EWR N/BON N/COB N/RTG N/FTH P/RTRS R/ASA AU3FN0113908 AU3FN0113916 AU3FN0113924 AU3FN0113932 AU3FN0113940 AU3FN0113957 AU3FN0113965 N/COR F/Provider=\"FITC\" E/FITINT58604A F/RT=\"2026-11-27T11:29:21.636081Z\" F/PT=\"2026-11-27T11:29:21.807951Z\" F/UN=UCPPFTX P/NONP P/UCPI F/UCPPID=\"556ccc6d-2e01-40f8-8a5e-9c477314ccd6\"",
+        "file_alpha": "FTX0025",
+        "publisher": "uk",
+        "routing": "PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ftxeu_sftppush/20261127/rtns_10359521_112921836455.txt",
+        "headline": "Fitch Assigns Final Ratings to Upsized Panorama Auto Trust 2026-3; Outlook Stable",
+        "codes": "",
+        "file_alpha": "FTX0026",
+        "publisher": "pubs",
+        "routing": "UCPP_HAP7",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "ftxeu_sftppush",
+    "manifest_id": "ftx_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 171,
+    "saved_as": "10359521.xml"
+  },
+  {
+    "id": "ucpp-863dc563-6599-4a6e-b2c4-b93e15353295",
+    "file_id": "10367476.xml",
+    "file_path": "ftxeu_sftppush/20261127/10367476_1053269913182.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T10:53:26.994944Z",
+    "date_started_initial_processing": "2026-11-27T10:53:27.001246Z",
+    "date_started_most_recent_processing": "2026-11-27T10:53:27.001246Z",
+    "date_completed_processing": "2026-11-27T10:53:27.110116Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T10:53:27.110116Z",
+    "published_contents": [
+      {
+        "headline": "*Fitch Affirms Zhejiang Communications Investment Group at A; Outlook Stable",
+        "codes": "O/TKR P/TAP N/PRL N/DJN N/WER N/CMDI N/CMR N/DJI N/DJIV N/EMR N/EWR N/BON N/COB N/RTG N/FTH P/RTRS R/CH N/COR N/BKG N/FXW N/DJCS N/NRG F/Provider=\"FITC\" E/FITINT56614A F/RT=\"###RECEIVED_TIME###\" F/PT=\"###PUBLISH_TIME###\" F/UN=UCPP###PROVIDER_SYMBOL### P/NONP P/UCPI F/UCPPID=\"###OUTERTRANSACTION###\"",
+        "publisher": "uk",
+        "routing": "PUBLISH UCPP NDF",
+        "publication_status": 2
+      },
+      {
+        "headline": "Fitch Affirms Zhejiang Communications Investment Group at A; Outlook Stable",
+        "codes": "",
+        "publisher": "uk",
+        "routing": "UCPP_EU1",
+        "publication_status": 2
+      },
+      {
+        "headline": "Press Release: Fitch Affirms Zhejiang Communications Investment Group at A; Outlook Stable",
+        "codes": "O/TKR P/TAP N/PRL N/DJN N/WER N/CMDI N/CMR N/DJI N/DJIV N/EMR N/EWR N/BON N/COB N/RTG N/FTH P/RTRS R/CH N/COR N/BKG N/FXW N/DJCS N/NRG F/Provider=\"FITC\" E/FITINT56614A F/RT=\"###RECEIVED_TIME###\" F/PT=\"###PUBLISH_TIME###\" F/UN=UCPP###PROVIDER_SYMBOL### P/NONP P/UCPI F/UCPPID=\"###OUTERTRANSACTION###\"",
+        "publisher": "uk",
+        "routing": "PUBLISH UCPP NDF",
+        "publication_status": 2
+      },
+      {
+        "headline": "Fitch Affirms Zhejiang Communications Investment Group at A; Outlook Stable",
+        "codes": "",
+        "publisher": "pubs",
+        "routing": "UCPP_HAP2",
+        "publication_status": 2
+      }
+    ],
+    "provider_id": "ftxeu_sftppush",
+    "manifest_id": "ftx_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 118,
+    "saved_as": "10367476.xml"
+  },
+  {
+    "id": "ucpp-e1392430-b9cd-4123-9e6b-58d3fad9eca1",
+    "file_id": "10367476.xml",
+    "file_path": "ftxeu_sftppush/20261127/10367476_1053268448887.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T10:53:26.848831Z",
+    "date_started_initial_processing": "2026-11-27T10:53:26.855083Z",
+    "date_started_most_recent_processing": "2026-11-27T10:53:26.855083Z",
+    "date_completed_processing": "2026-11-27T10:53:27.161322Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T10:53:27.161322Z",
+    "published_contents": [
+      {
+        "id": "ftxeu_sftppush/20261127/10367476_105327037296.txt",
+        "headline": "*Fitch Affirms Zhejiang Communications Investment Group at A; Outlook Stable",
+        "codes": "O/TKR P/TAP N/PRL N/DJN N/WER N/CMDI N/CMR N/DJI N/DJIV N/EMR N/EWR N/BON N/COB N/RTG N/FTH P/RTRS R/CH N/COR N/BKG N/FXW N/DJCS N/NRG F/Provider=\"FITC\" E/FITINT57409A F/RT=\"2026-11-27T10:53:26.844892Z\" F/PT=\"2026-11-27T10:53:27.025575Z\" F/UN=UCPPFTX P/NONP P/UCPI F/UCPPID=\"e1392430-b9cd-4123-9e6b-58d3fad9eca1\"",
+        "file_alpha": "FTX0403",
+        "publisher": "uk",
+        "routing": "PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ftxeu_sftppush/20261127/rtns_10367476_105327049205.txt",
+        "headline": "Fitch Affirms Zhejiang Communications Investment Group at A; Outlook Stable",
+        "codes": "",
+        "file_alpha": "FTX0404",
+        "publisher": "uk",
+        "routing": "UCPP_EU1",
+        "publication_status": 1
+      },
+      {
+        "id": "ftxeu_sftppush/20261127/10367476_105327056274.txt",
+        "headline": "Press Release: Fitch Affirms Zhejiang Communications Investment Group at A; Outlook Stable",
+        "codes": "O/TKR P/TAP N/PRL N/DJN N/WER N/CMDI N/CMR N/DJI N/DJIV N/EMR N/EWR N/BON N/COB N/RTG N/FTH P/RTRS R/CH N/COR N/BKG N/FXW N/DJCS N/NRG F/Provider=\"FITC\" E/FITINT57409A F/RT=\"2026-11-27T10:53:26.844892Z\" F/PT=\"2026-11-27T10:53:27.026260Z\" F/UN=UCPPFTX P/NONP P/UCPI F/UCPPID=\"e1392430-b9cd-4123-9e6b-58d3fad9eca1\"",
+        "file_alpha": "FTX0405",
+        "publisher": "uk",
+        "routing": "PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ftxeu_sftppush/20261127/rtns_10367476_105327051173.txt",
+        "headline": "Fitch Affirms Zhejiang Communications Investment Group at A; Outlook Stable",
+        "codes": "",
+        "file_alpha": "FTX0406",
+        "publisher": "pubs",
+        "routing": "UCPP_HAP7",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "ftxeu_sftppush",
+    "manifest_id": "ftx_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 181,
+    "saved_as": "ucpp-e1392430-b9cd-4123-9e6b-58d3fad9eca1_10367476.xml"
+  },
+  {
+    "id": "ucpp-f95118e4-8302-4035-848e-7500d7e217eb",
+    "file_id": "10367753.xml",
+    "file_path": "ftxeu_sftppush/20261127/10367753_1029339071535.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T10:29:33.912130Z",
+    "date_started_initial_processing": "2026-11-27T10:29:33.919564Z",
+    "date_started_most_recent_processing": "2026-11-27T10:29:33.919564Z",
+    "date_completed_processing": "2026-11-27T10:29:34.046101Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T10:29:34.046101Z",
+    "published_contents": [
+      {
+        "headline": "*Fitch Affirms Jaiz Bank at 'B-\u200c'\u200c; Outlook Stable",
+        "codes": "O/TKR P/TAP N/PRL N/DJN N/WER N/CMDI N/CMR N/DJI N/DJIV N/EMR N/EWR N/BON N/COB N/RTG N/FTH P/RTRS R/NI N/COR N/BKG N/FXW N/DJCS N/NRG F/Provider=\"FITC\" E/FITINT58405A F/RT=\"###RECEIVED_TIME###\" F/PT=\"###PUBLISH_TIME###\" F/UN=UCPP###PROVIDER_SYMBOL### P/NONP P/UCPI F/UCPPID=\"###OUTERTRANSACTION###\"",
+        "publisher": "uk",
+        "routing": "PUBLISH UCPP NDF",
+        "publication_status": 2
+      },
+      {
+        "headline": "Fitch Affirms Jaiz Bank at 'B-\u200c'\u200c; Outlook Stable",
+        "codes": "",
+        "publisher": "uk",
+        "routing": "UCPP_EU5",
+        "publication_status": 2
+      },
+      {
+        "headline": "Press Release: Fitch Affirms Jaiz Bank at 'B-\u200c'\u200c; Outlook Stable",
+        "codes": "O/TKR P/TAP N/PRL N/DJN N/WER N/CMDI N/CMR N/DJI N/DJIV N/EMR N/EWR N/BON N/COB N/RTG N/FTH P/RTRS R/NI N/COR N/BKG N/FXW N/DJCS N/NRG F/Provider=\"FITC\" E/FITINT58405A F/RT=\"###RECEIVED_TIME###\" F/PT=\"###PUBLISH_TIME###\" F/UN=UCPP###PROVIDER_SYMBOL### P/NONP P/UCPI F/UCPPID=\"###OUTERTRANSACTION###\"",
+        "publisher": "uk",
+        "routing": "PUBLISH UCPP NDF",
+        "publication_status": 2
+      },
+      {
+        "headline": "Fitch Affirms Jaiz Bank at 'B-\u200c'\u200c; Outlook Stable",
+        "codes": "",
+        "publisher": "pubs",
+        "routing": "UCPP_HAP1",
+        "publication_status": 2
+      }
+    ],
+    "provider_id": "ftxeu_sftppush",
+    "manifest_id": "ftx_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 138,
+    "saved_as": "10367753.xml"
+  },
+  {
+    "id": "ucpp-9adf6d49-3c32-46c4-82d8-6b0a001cb30e",
+    "file_id": "10367753.xml",
+    "file_path": "ftxeu_sftppush/20261127/10367753_1029337755013.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T10:29:33.778977Z",
+    "date_started_initial_processing": "2026-11-27T10:29:33.785129Z",
+    "date_started_most_recent_processing": "2026-11-27T10:29:33.785129Z",
+    "date_completed_processing": "2026-11-27T10:29:34.041671Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T10:29:34.041671Z",
+    "published_contents": [
+      {
+        "id": "ftxeu_sftppush/20261127/10367753_102933934136.txt",
+        "headline": "*Fitch Affirms Jaiz Bank at 'B-\u200c'\u200c; Outlook Stable",
+        "codes": "O/TKR P/TAP N/PRL N/DJN N/WER N/CMDI N/CMR N/DJI N/DJIV N/EMR N/EWR N/BON N/COB N/RTG N/FTH P/RTRS R/NI N/COR N/BKG N/FXW N/DJCS N/NRG F/Provider=\"FITC\" E/FITINT58404A F/RT=\"2026-11-27T10:29:33.775506Z\" F/PT=\"2026-11-27T10:29:33.899203Z\" F/UN=UCPPFTX P/NONP P/UCPI F/UCPPID=\"9adf6d49-3c32-46c4-82d8-6b0a001cb30e\"",
+        "file_alpha": "FTX0303",
+        "publisher": "uk",
+        "routing": "PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ftxeu_sftppush/20261127/rtns_10367753_102933937552.txt",
+        "headline": "Fitch Affirms Jaiz Bank at 'B-\u200c'\u200c; Outlook Stable",
+        "codes": "",
+        "file_alpha": "FTX0304",
+        "publisher": "uk",
+        "routing": "UCPP_EU6",
+        "publication_status": 1
+      },
+      {
+        "id": "ftxeu_sftppush/20261127/10367753_102933924578.txt",
+        "headline": "Press Release: Fitch Affirms Jaiz Bank at 'B-\u200c'\u200c; Outlook Stable",
+        "codes": "O/TKR P/TAP N/PRL N/DJN N/WER N/CMDI N/CMR N/DJI N/DJIV N/EMR N/EWR N/BON N/COB N/RTG N/FTH P/RTRS R/NI N/COR N/BKG N/FXW N/DJCS N/NRG F/Provider=\"FITC\" E/FITINT58404A F/RT=\"2026-11-27T10:29:33.775506Z\" F/PT=\"2026-11-27T10:29:33.900764Z\" F/UN=UCPPFTX P/NONP P/UCPI F/UCPPID=\"9adf6d49-3c32-46c4-82d8-6b0a001cb30e\"",
+        "file_alpha": "FTX0305",
+        "publisher": "uk",
+        "routing": "PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ftxeu_sftppush/20261127/rtns_10367753_102933947300.txt",
+        "headline": "Fitch Affirms Jaiz Bank at 'B-\u200c'\u200c; Outlook Stable",
+        "codes": "",
+        "file_alpha": "FTX0306",
+        "publisher": "pubs",
+        "routing": "UCPP_HAP8",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "ftxeu_sftppush",
+    "manifest_id": "ftx_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 123,
+    "saved_as": "ucpp-9adf6d49-3c32-46c4-82d8-6b0a001cb30e_10367753.xml"
+  },
+  {
+    "id": "ucpp-858ff88b-9509-4411-89ad-7ff2c26acb4e",
+    "file_id": "10367758.xml",
+    "file_path": "ftxeu_sftppush/20261127/10367758_1023174775650.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T10:23:17.482300Z",
+    "date_started_initial_processing": "2026-11-27T10:23:17.489606Z",
+    "date_started_most_recent_processing": "2026-11-27T10:23:17.489606Z",
+    "date_completed_processing": "2026-11-27T10:23:17.611542Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T10:23:17.611542Z",
+    "published_contents": [
+      {
+        "headline": "*Fitch Upgrades CIFC European Funding CLO II DAC's Class C-R Notes; Affirms Others",
+        "codes": "O/TKR P/TAP N/PRL N/DJN N/WER N/CMDI N/CMR N/DJI N/DJIV N/EMR N/EWR N/BON N/COB N/RTG N/FTH P/RTRS XS3199352744 XS3199352827 XS3199353049 XS3199353122 XS3199353395 XS3199353478 XS3199353551 XS3199353635 XS3199353718 XS3199353809 N/COR F/Provider=\"FITC\" E/FITINT56613A F/RT=\"###RECEIVED_TIME###\" F/PT=\"###PUBLISH_TIME###\" F/UN=UCPP###PROVIDER_SYMBOL### P/NONP P/UCPI F/UCPPID=\"###OUTERTRANSACTION###\"",
+        "publisher": "uk",
+        "routing": "PUBLISH UCPP NDF",
+        "publication_status": 2
+      },
+      {
+        "headline": "Fitch Upgrades CIFC European Funding CLO II DAC's Class C-R Notes; Affirms Others",
+        "codes": "",
+        "publisher": "uk",
+        "routing": "UCPP_EU7",
+        "publication_status": 2
+      },
+      {
+        "headline": "Press Release: Fitch Upgrades CIFC European Funding CLO II DAC's Class C-R Notes; Affirms Others",
+        "codes": "O/TKR P/TAP N/PRL N/DJN N/WER N/CMDI N/CMR N/DJI N/DJIV N/EMR N/EWR N/BON N/COB N/RTG N/FTH P/RTRS XS3199352744 XS3199352827 XS3199353049 XS3199353122 XS3199353395 XS3199353478 XS3199353551 XS3199353635 XS3199353718 XS3199353809 N/COR F/Provider=\"FITC\" E/FITINT56613A F/RT=\"###RECEIVED_TIME###\" F/PT=\"###PUBLISH_TIME###\" F/UN=UCPP###PROVIDER_SYMBOL### P/NONP P/UCPI F/UCPPID=\"###OUTERTRANSACTION###\"",
+        "publisher": "uk",
+        "routing": "PUBLISH UCPP NDF",
+        "publication_status": 2
+      },
+      {
+        "headline": "Fitch Upgrades CIFC European Funding CLO II DAC's Class C-R Notes; Affirms Others",
+        "codes": "",
+        "publisher": "pubs",
+        "routing": "UCPP_HAP4",
+        "publication_status": 2
+      }
+    ],
+    "provider_id": "ftxeu_sftppush",
+    "manifest_id": "ftx_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 133,
+    "saved_as": "10367758.xml"
+  },
+  {
+    "id": "ucpp-bcb1b906-3be2-4be8-b0c7-993d419b3074",
+    "file_id": "10367758.xml",
+    "file_path": "ftxeu_sftppush/20261127/10367758_1023173640818.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T10:23:17.369892Z",
+    "date_started_initial_processing": "2026-11-27T10:23:17.377188Z",
+    "date_started_most_recent_processing": "2026-11-27T10:23:17.377188Z",
+    "date_completed_processing": "2026-11-27T10:23:17.611572Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T10:23:17.611572Z",
+    "published_contents": [
+      {
+        "id": "ftxeu_sftppush/20261127/10367758_102317490949.txt",
+        "headline": "*Fitch Upgrades CIFC European Funding CLO II DAC's Class C-R Notes; Affirms Others",
+        "codes": "O/TKR P/TAP N/PRL N/DJN N/WER N/CMDI N/CMR N/DJI N/DJIV N/EMR N/EWR N/BON N/COB N/RTG N/FTH P/RTRS XS3199352744 XS3199352827 XS3199353049 XS3199353122 XS3199353395 XS3199353478 XS3199353551 XS3199353635 XS3199353718 XS3199353809 N/COR F/Provider=\"FITC\" E/FITINT56612A F/RT=\"2026-11-27T10:23:17.364086Z\" F/PT=\"2026-11-27T10:23:17.479003Z\" F/UN=UCPPFTX P/NONP P/UCPI F/UCPPID=\"bcb1b906-3be2-4be8-b0c7-993d419b3074\"",
+        "file_alpha": "FTX0019",
+        "publisher": "uk",
+        "routing": "PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ftxeu_sftppush/20261127/rtns_10367758_102317502716.txt",
+        "headline": "Fitch Upgrades CIFC European Funding CLO II DAC's Class C-R Notes; Affirms Others",
+        "codes": "",
+        "file_alpha": "FTX0020",
+        "publisher": "uk",
+        "routing": "UCPP_EU5",
+        "publication_status": 1
+      },
+      {
+        "id": "ftxeu_sftppush/20261127/10367758_102317503498.txt",
+        "headline": "Press Release: Fitch Upgrades CIFC European Funding CLO II DAC's Class C-R Notes; Affirms Others",
+        "codes": "O/TKR P/TAP N/PRL N/DJN N/WER N/CMDI N/CMR N/DJI N/DJIV N/EMR N/EWR N/BON N/COB N/RTG N/FTH P/RTRS XS3199352744 XS3199352827 XS3199353049 XS3199353122 XS3199353395 XS3199353478 XS3199353551 XS3199353635 XS3199353718 XS3199353809 N/COR F/Provider=\"FITC\" E/FITINT56612A F/RT=\"2026-11-27T10:23:17.364086Z\" F/PT=\"2026-11-27T10:23:17.480651Z\" F/UN=UCPPFTX P/NONP P/UCPI F/UCPPID=\"bcb1b906-3be2-4be8-b0c7-993d419b3074\"",
+        "file_alpha": "FTX0021",
+        "publisher": "uk",
+        "routing": "PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ftxeu_sftppush/20261127/rtns_10367758_102317518045.txt",
+        "headline": "Fitch Upgrades CIFC European Funding CLO II DAC's Class C-R Notes; Affirms Others",
+        "codes": "",
+        "file_alpha": "FTX0022",
+        "publisher": "pubs",
+        "routing": "UCPP_HAP2",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "ftxeu_sftppush",
+    "manifest_id": "ftx_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 117,
+    "saved_as": "ucpp-bcb1b906-3be2-4be8-b0c7-993d419b3074_10367758.xml"
+  },
+  {
+    "id": "ucpp-6c60972c-ecb4-43c2-a850-295a9c75c81e",
+    "file_id": "10367764.xml",
+    "file_path": "ftxeu_sftppush/20261127/10367764_1010241825494.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T10:10:24.187918Z",
+    "date_started_initial_processing": "2026-11-27T10:10:24.194137Z",
+    "date_started_most_recent_processing": "2026-11-27T10:10:24.194137Z",
+    "date_completed_processing": "2026-11-27T10:10:24.550393Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T10:10:24.550393Z",
+    "published_contents": [
+      {
+        "id": "ftxeu_sftppush/20261127/10367764_101024398563.txt",
+        "headline": "*Fitch Affirms SQB Insurance's IFS Rating at 'BB'; Outlook Stable",
+        "codes": "O/TKR P/TAP N/PRL N/DJN N/WER N/CMDI N/CMR N/DJI N/DJIV N/EMR N/EWR N/BON N/COB N/RTG N/FTH P/RTRS R/UZB N/COR N/BKG N/FXW N/DJCS N/NRG F/Provider=\"FITC\" E/FITINT58204A F/RT=\"2026-11-27T10:10:24.182552Z\" F/PT=\"2026-11-27T10:10:24.385837Z\" F/UN=UCPPFTX P/NONP P/UCPI F/UCPPID=\"6c60972c-ecb4-43c2-a850-295a9c75c81e\"",
+        "file_alpha": "FTX0015",
+        "publisher": "uk",
+        "routing": "PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ftxeu_sftppush/20261127/rtns_10367764_101024441030.txt",
+        "headline": "Fitch Affirms SQB Insurance's IFS Rating at 'BB'; Outlook Stable",
+        "codes": "",
+        "file_alpha": "FTX0016",
+        "publisher": "uk",
+        "routing": "UCPP_EU8",
+        "publication_status": 1
+      },
+      {
+        "id": "ftxeu_sftppush/20261127/10367764_101024429131.txt",
+        "headline": "Press Release: Fitch Affirms SQB Insurance's IFS Rating at 'BB'; Outlook Stable",
+        "codes": "O/TKR P/TAP N/PRL N/DJN N/WER N/CMDI N/CMR N/DJI N/DJIV N/EMR N/EWR N/BON N/COB N/RTG N/FTH P/RTRS R/UZB N/COR N/BKG N/FXW N/DJCS N/NRG F/Provider=\"FITC\" E/FITINT58204A F/RT=\"2026-11-27T10:10:24.182552Z\" F/PT=\"2026-11-27T10:10:24.387299Z\" F/UN=UCPPFTX P/NONP P/UCPI F/UCPPID=\"6c60972c-ecb4-43c2-a850-295a9c75c81e\"",
+        "file_alpha": "FTX0017",
+        "publisher": "uk",
+        "routing": "PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ftxeu_sftppush/20261127/rtns_10367764_101024447195.txt",
+        "headline": "Fitch Affirms SQB Insurance's IFS Rating at 'BB'; Outlook Stable",
+        "codes": "",
+        "file_alpha": "FTX0018",
+        "publisher": "pubs",
+        "routing": "UCPP_HAP7",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "ftxeu_sftppush",
+    "manifest_id": "ftx_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 205,
+    "saved_as": "10367764.xml"
+  },
+  {
+    "id": "ucpp-41f4f605-d421-4564-95b8-84a0abebb92b",
+    "file_id": "10367764.xml",
+    "file_path": "ftxeu_sftppush/20261127/10367764_1010240859003.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T10:10:24.089884Z",
+    "date_started_initial_processing": "2026-11-27T10:10:24.095922Z",
+    "date_started_most_recent_processing": "2026-11-27T10:10:24.095922Z",
+    "date_completed_processing": "2026-11-27T10:10:29.314722Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T10:10:29.314722Z",
+    "published_contents": [
+      {
+        "headline": "*Fitch Affirms SQB Insurance's IFS Rating at 'BB'; Outlook Stable",
+        "codes": "O/TKR P/TAP N/PRL N/DJN N/WER N/CMDI N/CMR N/DJI N/DJIV N/EMR N/EWR N/BON N/COB N/RTG N/FTH P/RTRS R/UZB N/COR N/BKG N/FXW N/DJCS N/NRG F/Provider=\"FITC\" E/FITINT57408A F/RT=\"###RECEIVED_TIME###\" F/PT=\"###PUBLISH_TIME###\" F/UN=UCPP###PROVIDER_SYMBOL### P/NONP P/UCPI F/UCPPID=\"###OUTERTRANSACTION###\"",
+        "publisher": "uk",
+        "routing": "PUBLISH UCPP NDF",
+        "publication_status": 2
+      },
+      {
+        "headline": "Fitch Affirms SQB Insurance's IFS Rating at 'BB'; Outlook Stable",
+        "codes": "",
+        "publisher": "uk",
+        "routing": "UCPP_EU5",
+        "publication_status": 2
+      },
+      {
+        "headline": "Press Release: Fitch Affirms SQB Insurance's IFS Rating at 'BB'; Outlook Stable",
+        "codes": "O/TKR P/TAP N/PRL N/DJN N/WER N/CMDI N/CMR N/DJI N/DJIV N/EMR N/EWR N/BON N/COB N/RTG N/FTH P/RTRS R/UZB N/COR N/BKG N/FXW N/DJCS N/NRG F/Provider=\"FITC\" E/FITINT57408A F/RT=\"###RECEIVED_TIME###\" F/PT=\"###PUBLISH_TIME###\" F/UN=UCPP###PROVIDER_SYMBOL### P/NONP P/UCPI F/UCPPID=\"###OUTERTRANSACTION###\"",
+        "publisher": "uk",
+        "routing": "PUBLISH UCPP NDF",
+        "publication_status": 2
+      },
+      {
+        "headline": "Fitch Affirms SQB Insurance's IFS Rating at 'BB'; Outlook Stable",
+        "codes": "",
+        "publisher": "pubs",
+        "routing": "UCPP_HAP5",
+        "publication_status": 2
+      }
+    ],
+    "provider_id": "ftxeu_sftppush",
+    "manifest_id": "ftx_generic_manifest",
+    "error": "Generic Enricher: Error '1253200' in service 'Generic Enricher' while processing transaction 'ucpp-41f4f605-d421-4564-95b8-84a0abebb92b'\ngRPC communication error Additional information: service 'producer-story(http://ucpp-storyproducer:5000)'. Transaction: ucpp-41f4f605-d421-4564-95b8-84a0abebb92b;\n------------------------- Source Exception -------------------------\nStatus(StatusCode=\"Unavailable\", Detail=\"upstream connect error or disconnect/reset before headers. reset reason: connection termination\")",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 5227,
+    "saved_as": "ucpp-41f4f605-d421-4564-95b8-84a0abebb92b_10367764.xml"
+  },
+  {
+    "id": "ucpp-f3ed9f1e-fac8-4769-bec1-72e8cce9e329",
+    "file_id": "10367722.xml",
+    "file_path": "ftxeu_sftppush/20261127/10367722_0955576537072.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T09:55:57.658369Z",
+    "date_started_initial_processing": "2026-11-27T09:55:57.665131Z",
+    "date_started_most_recent_processing": "2026-11-27T09:55:57.665131Z",
+    "date_completed_processing": "2026-11-27T09:55:57.759236Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T09:55:57.759236Z",
+    "published_contents": [
+      {
+        "headline": "*Fitch Assigns CBC Finance's Proposed Subordinated Debt Final 'A-(lka)' Rating",
+        "codes": "O/TKR P/TAP N/PRL N/DJN N/WER N/CMDI N/CMR N/DJI N/DJIV N/EMR N/EWR N/BON N/COB N/RTG N/FTH P/RTRS R/SLK N/COR N/BKG N/FXW N/DJCS N/NRG F/Provider=\"FITC\" E/FITINT58004A F/RT=\"###RECEIVED_TIME###\" F/PT=\"###PUBLISH_TIME###\" F/UN=UCPP###PROVIDER_SYMBOL### P/NONP P/UCPI F/UCPPID=\"###OUTERTRANSACTION###\"",
+        "publisher": "uk",
+        "routing": "PUBLISH UCPP NDF",
+        "publication_status": 2
+      },
+      {
+        "headline": "Fitch Assigns CBC Finance's Proposed Subordinated Debt Final 'A-(lka)' Rating",
+        "codes": "",
+        "publisher": "uk",
+        "routing": "UCPP_EU5",
+        "publication_status": 2
+      },
+      {
+        "headline": "Press Release: Fitch Assigns CBC Finance's Proposed Subordinated Debt Final 'A-(lka)' Rating",
+        "codes": "O/TKR P/TAP N/PRL N/DJN N/WER N/CMDI N/CMR N/DJI N/DJIV N/EMR N/EWR N/BON N/COB N/RTG N/FTH P/RTRS R/SLK N/COR N/BKG N/FXW N/DJCS N/NRG F/Provider=\"FITC\" E/FITINT58004A F/RT=\"###RECEIVED_TIME###\" F/PT=\"###PUBLISH_TIME###\" F/UN=UCPP###PROVIDER_SYMBOL### P/NONP P/UCPI F/UCPPID=\"###OUTERTRANSACTION###\"",
+        "publisher": "uk",
+        "routing": "PUBLISH UCPP NDF",
+        "publication_status": 2
+      },
+      {
+        "headline": "Fitch Assigns CBC Finance's Proposed Subordinated Debt Final 'A-(lka)' Rating",
+        "codes": "",
+        "publisher": "pubs",
+        "routing": "UCPP_HAP8",
+        "publication_status": 2
+      }
+    ],
+    "provider_id": "ftxeu_sftppush",
+    "manifest_id": "ftx_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 105,
+    "saved_as": "10367722.xml"
+  },
+  {
+    "id": "ucpp-d39709f3-d644-4d15-aee1-8927ac148b8b",
+    "file_id": "10367722.xml",
+    "file_path": "ftxeu_sftppush/20261127/10367722_0955574288220.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T09:55:57.432178Z",
+    "date_started_initial_processing": "2026-11-27T09:55:57.439510Z",
+    "date_started_most_recent_processing": "2026-11-27T09:55:57.439510Z",
+    "date_completed_processing": "2026-11-27T09:55:57.671298Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T09:55:57.671298Z",
+    "published_contents": [
+      {
+        "id": "ftxeu_sftppush/20261127/10367722_095557555122.txt",
+        "headline": "*Fitch Assigns CBC Finance's Proposed Subordinated Debt Final 'A-(lka)' Rating",
+        "codes": "O/TKR P/TAP N/PRL N/DJN N/WER N/CMDI N/CMR N/DJI N/DJIV N/EMR N/EWR N/BON N/COB N/RTG N/FTH P/RTRS R/SLK N/COR N/BKG N/FXW N/DJCS N/NRG F/Provider=\"FITC\" E/FITINT56611A F/RT=\"2026-11-27T09:55:57.428826Z\" F/PT=\"2026-11-27T09:55:57.542942Z\" F/UN=UCPPFTX P/NONP P/UCPI F/UCPPID=\"d39709f3-d644-4d15-aee1-8927ac148b8b\"",
+        "file_alpha": "FTX0011",
+        "publisher": "uk",
+        "routing": "PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ftxeu_sftppush/20261127/rtns_10367722_095557572973.txt",
+        "headline": "Fitch Assigns CBC Finance's Proposed Subordinated Debt Final 'A-(lka)' Rating",
+        "codes": "",
+        "file_alpha": "FTX0012",
+        "publisher": "uk",
+        "routing": "UCPP_EU6",
+        "publication_status": 1
+      },
+      {
+        "id": "ftxeu_sftppush/20261127/10367722_095557567105.txt",
+        "headline": "Press Release: Fitch Assigns CBC Finance's Proposed Subordinated Debt Final 'A-(lka)' Rating",
+        "codes": "O/TKR P/TAP N/PRL N/DJN N/WER N/CMDI N/CMR N/DJI N/DJIV N/EMR N/EWR N/BON N/COB N/RTG N/FTH P/RTRS R/SLK N/COR N/BKG N/FXW N/DJCS N/NRG F/Provider=\"FITC\" E/FITINT56611A F/RT=\"2026-11-27T09:55:57.428826Z\" F/PT=\"2026-11-27T09:55:57.544172Z\" F/UN=UCPPFTX P/NONP P/UCPI F/UCPPID=\"d39709f3-d644-4d15-aee1-8927ac148b8b\"",
+        "file_alpha": "FTX0013",
+        "publisher": "uk",
+        "routing": "PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ftxeu_sftppush/20261127/rtns_10367722_095557562914.txt",
+        "headline": "Fitch Assigns CBC Finance's Proposed Subordinated Debt Final 'A-(lka)' Rating",
+        "codes": "",
+        "file_alpha": "FTX0014",
+        "publisher": "pubs",
+        "routing": "UCPP_HAP8",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "ftxeu_sftppush",
+    "manifest_id": "ftx_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 115,
+    "saved_as": "ucpp-d39709f3-d644-4d15-aee1-8927ac148b8b_10367722.xml"
+  },
+  {
+    "id": "ucpp-5c620de4-c3d7-4e89-a46c-1eea36e5be16",
+    "file_id": "10367762.xml",
+    "file_path": "ftxeu_sftppush/20261127/10367762_0942364138761.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T09:42:36.418123Z",
+    "date_started_initial_processing": "2026-11-27T09:42:36.425213Z",
+    "date_started_most_recent_processing": "2026-11-27T09:42:36.425213Z",
+    "date_completed_processing": "2026-11-27T09:42:36.529866Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T09:42:36.529866Z",
+    "published_contents": [
+      {
+        "headline": "*Fitch Affirms Bain Capital Euro CLO 2025-1 DAC Class D and E Notes; Removes Rating Watch Positive",
+        "codes": "O/TKR P/TAP N/PRL N/DJN N/WER N/CMDI N/CMR N/DJI N/DJIV N/EMR N/EWR N/BON N/COB N/RTG N/FTH P/RTRS XS3006151982 XS3006152105 XS3006152014 XS3006152360 XS3006152790 XS3006152956 XS3006152527 XS3006153095 XS3006152873 XS3006153251 N/COR F/Provider=\"FITC\" E/FITINT56610A F/RT=\"###RECEIVED_TIME###\" F/PT=\"###PUBLISH_TIME###\" F/UN=UCPP###PROVIDER_SYMBOL### P/NONP P/UCPI F/UCPPID=\"###OUTERTRANSACTION###\"",
+        "publisher": "uk",
+        "routing": "PUBLISH UCPP NDF",
+        "publication_status": 2
+      },
+      {
+        "headline": "Fitch Affirms Bain Capital Euro CLO 2025-1 DAC Class D and E Notes; Removes Rating Watch Positive",
+        "codes": "",
+        "publisher": "uk",
+        "routing": "UCPP_EU5",
+        "publication_status": 2
+      },
+      {
+        "headline": "Press Release: Fitch Affirms Bain Capital Euro CLO 2025-1 DAC Class D and E Notes; Removes Rating Watch Positive",
+        "codes": "O/TKR P/TAP N/PRL N/DJN N/WER N/CMDI N/CMR N/DJI N/DJIV N/EMR N/EWR N/BON N/COB N/RTG N/FTH P/RTRS XS3006151982 XS3006152105 XS3006152014 XS3006152360 XS3006152790 XS3006152956 XS3006152527 XS3006153095 XS3006152873 XS3006153251 N/COR F/Provider=\"FITC\" E/FITINT56610A F/RT=\"###RECEIVED_TIME###\" F/PT=\"###PUBLISH_TIME###\" F/UN=UCPP###PROVIDER_SYMBOL### P/NONP P/UCPI F/UCPPID=\"###OUTERTRANSACTION###\"",
+        "publisher": "uk",
+        "routing": "PUBLISH UCPP NDF",
+        "publication_status": 2
+      },
+      {
+        "headline": "Fitch Affirms Bain Capital Euro CLO 2025-1 DAC Class D and E Notes; Removes Rating Watch Positive",
+        "codes": "",
+        "publisher": "pubs",
+        "routing": "UCPP_HAP4",
+        "publication_status": 2
+      }
+    ],
+    "provider_id": "ftxeu_sftppush",
+    "manifest_id": "ftx_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 115,
+    "saved_as": "10367762.xml"
+  }
+]

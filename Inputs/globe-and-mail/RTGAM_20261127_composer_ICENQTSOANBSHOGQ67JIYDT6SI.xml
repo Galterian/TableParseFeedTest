@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<!DOCTYPE nitf SYSTEM "nitf-3-0.dtd">
+<nitf>
+    <head>
+        <title type ="main">
+            <![CDATA[ Business Brief: Will Canada seize the Montney opportunity? ]]>
+        </title>
+
+        <meta name ="subject"   content = ""/>
+        <meta name ="search_id" content = "20261127_composer_ICENQTSOANBSHOGQ67JIYDT6SI" />
+        <meta name ="url"       content = "https://www.theglobeandmail.com/business/article-business-brief-will-canada-seize-the-montney-opportunity/" />
+
+        <docdata>
+            <doc-id        regsrc    = "Breaking News from globeandmail.com"
+                           id-string = "RTGAM.20261127.composer_ICENQTSOANBSHOGQ67JIYDT6SI" />
+
+            <date.release  norm      = "20261127T070837-0500" />
+
+            <doc.copyright year      = "2026"
+                           holder    = "All material Copyright (c) The Globe and Mail Inc. and its licensors. All rights reserved. "/>
+
+            <correction    regsrc    = "Breaking News from globeandmail.com"
+                           id-string = "RTGAM.20261127.composer_ICENQTSOANBSHOGQ67JIYDT6SI"
+                           info      = "CREATE" />
+
+            <key-list>
+                <keyword key = "businessbrief" />
+                <keyword key = "newsletter" />
+                <keyword key = "noastack" />
+                <keyword key = "newnewsletter" />
+            </key-list>
+
+            <identified-content>
+                <location> <![CDATA[  ]]> </location>
+                <org> <![CDATA[  ]]> </org>
+            </identified-content>
+        </docdata>
+
+        <pubdata  type              = "web"
+                  name              = "Breaking News from globeandmail.com"
+                  date.publication  = "20261127T070837-0500"
+                  position.section  = "Business"
+                  item-length       = "898"
+                  unit-of-measure   = "word" />
+
+        <revision-history  id       = "revision-history-creation-id"
+                           name     = "Breaking News from globeandmail.com"
+                           comment  = "creation"
+                           norm     = "20261127T062441-0500" />
+
+    </head>
+
+    <body>
+        <body.head>
+            <hedline>
+                <hl1> <![CDATA[ Business Brief: Will Canada seize the Montney opportunity? ]]> </hl1>
+
+                <hl2><![CDATA[ Inside the vast natural gas play spanning the B.C.-Alberta border  ]]> </hl2>
+            </hedline>
+
+            <byline> <![CDATA[ Tim Kiladze ]]> </byline>
+            <dateline> <![CDATA[  ]]> </dateline>
+        </body.head>
+
+        <body.content>
+            <block>
+                <abstract>
+                    <p>
+                        <![CDATA[ Inside the vast natural gas play spanning the B.C.-Alberta border ]]>
+                    </p>
+                </abstract>
+                <p>
+                    <![CDATA[  <p>Good morning. For the past 18 months, oil has dominated the domestic conversation about natural resources. Ottawa proposed a new pipeline, and crude prices have soared because of the Iran war. Yet globally, natural gas is just as intriguing &#8211; and lucky for Canada, we&#8217;re home to one of the world&#8217;s hottest gas plays. Today, we&#8217;re taking you inside the Montney. But first:</p><h6>Up first</h6><h4>In the news</h4><p><b>Telecom: </b>Anthony Lacavera, a founder of what is now Freedom Mobile, tried to buy back the wireless carrier in 2008. Now, the proposed takeover of Telus by the carrier&#8217;s current owner, Quebecor, has <a href="https://www.theglobeandmail.com/business/article-globalive-anthony-lacavera-freedom-mobile-quebecor-telus-takeover/" target="_blank" rel="noreferrer" title="https://www.theglobeandmail.com/business/article-globalive-anthony-lacavera-freedom-mobile-quebecor-telus-takeover/">inspired him to try again</a>.</p><p><b>Trade: </b>Ottawa is clamping down on <a href="https://www.theglobeandmail.com/business/article-ottawa-cheap-canned-vegetables-import-tariffs-domestic-industry/" target="_blank" rel="noreferrer" title="https://www.theglobeandmail.com/business/article-ottawa-cheap-canned-vegetables-import-tariffs-domestic-industry/">cheap canned-vegetable imports</a> that Canada&#8217;s trade tribunal says are flooding the market and outcompeting domestic processors.</p><p><b>Tech:</b> Ottawa begins rolling out <a href="https://www.theglobeandmail.com/business/technology/article-ottawa-rolling-out-700-million-in-ai-compute-funding-evan-solomon/" target="_blank" rel="noreferrer" title="https://www.theglobeandmail.com/business/technology/article-ottawa-rolling-out-700-million-in-ai-compute-funding-evan-solomon/">$700-million in AI compute funding</a> under new sector-based approach, starting with companies in health and life sciences.</p><h6>In focus</h6><h4>The world wants Montney gas</h4><p>Hi, I&#8217;m Tim Kiladze, a business reporter and columnist with The Globe, and I recently travelled to the heart of the Montney Formation, which straddles the British Columbia-Alberta border, to understand <a href="https://www.theglobeandmail.com/business/article-montney-region-alberta-natural-gas-reserves-canada-seize-opportunity/" target="_blank" rel="noreferrer" title="https://www.theglobeandmail.com/business/article-montney-region-alberta-natural-gas-reserves-canada-seize-opportunity/">why the natural gas play is so hot right now</a>.</p><p>It&#8217;s a bit of a mind trip for anyone who has followed oil and gas for some time. Two decades ago, the Montney was all the rage because new drilling techniques had unlocked the gas trapped in its tight rock. </p><p>The problem: The same technology was deployed in the U.S., and Americans were able to tap vast reserves that once seemed inaccessible. In no time, Canada&#8217;s top export market for natural gas became its biggest competitor, and investors got burned.</p><p>It was a particularly bruising period for Encana Corp., which used to be Canada&#8217;s most valuable company. In 2008, management went all-in on natural gas and hived off the company&#8217;s oil sands assets, only for natural gas prices to tank once North American supply surged.</p><p>So it can be disorienting to hear people talk up the Montney again. Yet, the potential is very real. The Montney has hundreds of trillions of cubic feet of gas, making it one of the world&#8217;s largest gas plays, and the region has barely been developed. Its gas is also quite affordable to produce.</p><p>What really changes things this time around is LNG, or liquefied natural gas. Canada&#8217;s first large LNG export facility is now up and running, and a major expansion was just greenlit. The lead backer of that project, Shell, is so gung-ho on the Montney that it swooped in this spring and bought Calgary&#8217;s Arc Resources for $19-billion.</p><p>It&#8217;s fuelled a rush in the region, and there have been even more acquisitions this fall.</p><p>For some, the hope is that more LNG plants will sprout up, which will enable more Canadian gas to hit the open sea. The second it leaves Canada, natural gas becomes 10 to 15 times more valuable, because countries that import LNG have to pay global prices. And those prices shot up after 20 per cent of the world&#8217;s LNG supply got trapped in the Strait of Hormuz in March. </p><p>Data centres have also changed the Montney equation. Canada is keen on achieving data sovereignty when it comes to AI, and Alberta has opened its arms to developers of these facilities. However, the province has stipulated that new projects must not drain the existing electricity grid, so developers are looking to build natural gas plants to power their facilities. That gas will largely come from the Montney.</p><p>Is it possible this all ends badly again? Absolutely. Geopolitics are hard to predict, and the U.S. is building LNG export facilities like crazy, which steals some of Canada&#8217;s shine. </p><p>Yet, the potential is also undeniable, and it supports Ottawa&#8217;s recent thesis. Amid the trade war with the United States, Prime Minister Mark Carney is telling anyone who will listen that Canada has what the world wants. When it comes to the Montney, it&#8217;s absolutely true.</p><h6>Charted</h6><h4>The homeowner gamble</h4><p>Over the past century, nominal home prices in Canada have risen by an average of 5.8 per cent a year. A look at <a href="https://www.theglobeandmail.com/investing/personal-finance/article-sell-now-or-wait-the-gamble-facing-canadian-homeowners/" target="_blank" rel="noreferrer" title="https://www.theglobeandmail.com/investing/personal-finance/article-sell-now-or-wait-the-gamble-facing-canadian-homeowners/">100 years of Canadian home prices</a> may offer some guidance for homeowners wondering whether to list now or wait for a recovery. </p><h6>Quoted</h6><p>In the wake of a recent string of <a href="https://www.theglobeandmail.com/canada/article-ontario-doug-ford-toronto-home-invasions-gun/" target="_blank" rel="noreferrer" title="https://www.theglobeandmail.com/canada/article-ontario-doug-ford-toronto-home-invasions-gun/">Toronto home invasions</a>, Ontario&#8217;s Doug Ford said he would use his (legally owned) gun to protect his family. </p><h6>Up next</h6><h4>More files we&#8217;re following</h4><p><b>Chips: </b>Jensen Huang survived his scandal, but China&#8217;s <a href="https://www.theglobeandmail.com/world/article-jensen-huang-survived-his-scandal-but-chinas-remote-access-to-nvidia/" target="_blank" rel="noreferrer" title="https://www.theglobeandmail.com/world/article-jensen-huang-survived-his-scandal-but-chinas-remote-access-to-nvidia/">remote access to Nvidia&#8217;s advanced computer chips</a> didn&#8217;t.</p><p><b>Calls:</b> Ontario and Unifor say Ottawa should <a href="https://www.theglobeandmail.com/business/article-ford-unifor-greenhouse-gas-rules-automakers-stellantis-plant/" target="_blank" rel="noreferrer" title="https://www.theglobeandmail.com/business/article-ford-unifor-greenhouse-gas-rules-automakers-stellantis-plant/">exempt Canadian automakers</a> from tailpipe-emissions rules and other greenhouse-gas regulations.</p><p><b>Comments: </b>Lululemon founder <a href="https://www.theglobeandmail.com/business/commentary/article-lululemon-founder-chip-wilson-remarks-self-control/" target="_self" rel="" title="https://www.theglobeandmail.com/business/commentary/article-lululemon-founder-chip-wilson-remarks-self-control/">Chip Wilson should focus on self-control</a>, not birth control, writes Rita Trichur. </p><h4>Morning update</h4><p>Global markets <a href="https://www.theglobeandmail.com/investing/markets/inside-the-market/article-before-the-bell-what-every-canadian-investor-needs-to-know-today-1612/" target="_blank" rel="noreferrer" title="https://www.theglobeandmail.com/investing/markets/inside-the-market/article-before-the-bell-what-every-canadian-investor-needs-to-know-today-1612/">rallied</a> with &#8203;a U.S. holiday lull giving some respite from the AI &#8204;jitters that have weighed heavily on markets this month.</p><p>Wall Street futures were in positive territory ahead of a shortened trading session, while TSX futures followed sentiment higher.</p><p>Overseas, the pan-European STOXX 600 was up 0.8 per cent in morning trading. Britain&#8217;s FTSE 100 rose 0.61 per cent, Germany&#8217;s DAX gained 0.51 per cent and France&#8217;s CAC 40 advanced 0.1 per cent.</p><p>In Asia, Japan&#8217;s Nikkei closed 2.11 per cent higher, while Hong Kong&#8217;s Hang Seng also gained 2.11 per cent. </p><p>The Canadian dollar traded at 70.21 U.S. cents.</p><p>Follow this link to view this story on globeandmail.com: <a href="https://www.theglobeandmail.com/business/article-business-brief-will-canada-seize-the-montney-opportunity/">Business Brief: Will Canada seize the Montney opportunity?</a></p>  ]]>
+                </p>
+                <datasource>
+                    The Globe and Mail
+                </datasource>
+            </block>
+        </body.content>
+
+        <body.end>
+            <tagline> <![CDATA[  ]]> </tagline>
+        </body.end>
+    </body>
+</nitf>

@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?><doc>
+<articolo>
+<titolazione>
+<titolo>
+<p>
+Eurozona: indice fiducia consumatori novembre a -16,9, -17,9 a ottobre</p>
+</titolo>
+</titolazione>
+<testo> (Il Sole 24 Ore Radiocor) - Milano,<data>27 nov</data>
+
+ 
+
+  (MORE TO FOLLOW) Dow Jones Newswires
+
+  27-11-26 1003GMT
+</testo>
+</articolo>
+<dbMetadata>
+<sys>
+<dbid>33</dbid>
+<loid>9.0.2134529515</loid>
+<uuid>ebde02b6-ea49-11f1-aa75-0e237ba2696d</uuid>
+<path>/Radiocor/2026/11/27/Testi/IT20261127000468.xml</path>
+<name>IT20261127000468.xml</name>
+<description/>
+<type>EOM::CompoundStory</type>
+<owner>system_mis_radiocor</owner>
+<creator>system_mis_radiocor</creator>
+<timeCreated>1795773863</timeCreated>
+<lastModifier>system_mis_radiocor</lastModifier>
+<timeModified>1795773865</timeModified>
+<locker/>
+<timeLocked>1795773864</timeLocked>
+<statusName/>
+<statusIdentifier/>
+<size>661</size>
+<updateCounter>10</updateCounter>
+<props>
+<productInfo>
+<issueDate>20261127</issueDate>
+<name>Radiocor-Agenzie</name>
+</productInfo>
+<charsCount>89</charsCount>
+<wordCount>16</wordCount>
+<summary/>
+<templateName>/SysConfig/Radiocor/Templates/Agenzie/agenzie.xml</templateName>
+<title>(DJR) 
+Eurozona: indice fiducia consumatori novembre a -16,9, -17,9 a ottobre</title>
+</props>
+</sys>
+<Metadata>    <General>      <DocCategory>Dow Jones Radiocor</DocCategory>      <DocKeywords>        <DocKeyword/>      </DocKeywords>      <DocDesk>Milano</DocDesk>      <DocTitle>Eurozona: indice fiducia consumatori novembre a -16,9, -17,9 a ottobre</DocTitle>      <DocAuthor/>      <Custom_Source>RCO</Custom_Source>      <DocType>Take</DocType>      <fromMail/>      <Swing_Footer>PROD- 11:04 27/11</Swing_Footer>      <Publish>TRUE</Publish>      <Note/>      <ConvertToDigital/>    </General>    <PubInfo>      <PubData>        <BusinessUnit>Radiocor-Agenzie</BusinessUnit>        <DocTypology>Notiziario</DocTypology>        <Product>RCO</Product>        <ProgressiveNumber/>        <DateTimePublication/>        <DocDateEmbargo/>        <ClearEmbargo/>        <AlertInterval/>      </PubData>    </PubInfo>    <CogitoManagement>      <SendCogito>Si</SendCogito>      <ResetClassify>No</ResetClassify>      <IsClassified>Si</IsClassified>      <ArticleCreationDate/>      <ClassificationReviewed>false</ClassificationReviewed>    </CogitoManagement>    <TechnicalData>      <ReferenceDate>20261127</ReferenceDate>      <DocCreator>system_mis_radiocor</DocCreator>      <CreationDate>1795773863</CreationDate>      <DocLastModifier>system_mis_radiocor</DocLastModifier>      <LastModifiedDate>1795773863</LastModifiedDate>      <DocAbbreviation>DJR</DocAbbreviation>      <SwingModified>20261127</SwingModified>    </TechnicalData>    <ClassificationData>      <GlobalPrimaryArgument/>      <PrimaryArgument RANK="100">Economia, imprese e finanza/Congiuntura/Domanda e consumi</PrimaryArgument>      <DocPeople/>      <DocCompanies cogito="OK" ranking="100">Zona euro</DocCompanies>      <DocCompanies cogito="OK" ranking="67">Dow Jones Newswires</DocCompanies>      <DocArgument cogito="OK" id="-1" ranking="71">indice</DocArgument>      <DocArgument cogito="OK" id="-1" ranking="80">fiducia</DocArgument>      <DocArgument cogito="OK" id="-1" ranking="85">novembre</DocArgument>      <DocBrand/>      <DocProduct/>      <GeographicalPlaces/>      <ClassificationTypology/>      <Typologies/>      <IndustrialSectors/>      <Authors>        <Author>          <AuthorName/>          <AuthorFirstName/>          <AuthorLastName/>          <Signature/>          <Twitter/>          <Gender/>          <Known/>        </Author>      </Authors>      <ClassificationTag RANK="5" TYPE="ORGANIZATIONS" URL="dow-jones-newswires.html" WIKIID="" cogito="OK" ranking="253">Dow Jones Newswires</ClassificationTag>      <ClassificationTag RANK="4" TYPE="CONCEPTS" URL="indice.html" WIKIID="" cogito="OK" ranking="444">indice</ClassificationTag>      <ClassificationTag RANK="3" TYPE="CONCEPTS" URL="fiducia.html" WIKIID="" cogito="OK" ranking="495">fiducia</ClassificationTag>      <ClassificationTag RANK="2" TYPE="CONCEPTS" URL="novembre.html" WIKIID="" cogito="OK" ranking="529">novembre</ClassificationTag>      <ClassificationTag RANK="1" TYPE="ORGANIZATIONS" URL="zona-euro.html" WIKIID="Q8268" cogito="OK" ranking="725">Zona euro</ClassificationTag>      <Topic/>      <StrumentiFinanziari>        <Societa>          <descrizione/>          <codice/>          <strumento>            <descrizioneStrumento/>            <codice/>          </strumento>        </Societa>      </StrumentiFinanziari>    </ClassificationData>    <DescriptiveMetadata>      <IndustrialSectors/>      <DocPeople/>      <GeographicalPlaces/>      <Concept>novembre</Concept>      <Concept>fiducia</Concept>      <Concept>indice</Concept>      <Category>CONGIUNTURA</Category>      <Category>CONSUMI</Category>    </DescriptiveMetadata>  <DateTimeSent>20261127110426</DateTimeSent>
+</Metadata>
+</dbMetadata>
+</doc>

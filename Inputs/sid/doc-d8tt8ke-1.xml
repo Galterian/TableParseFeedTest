@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<isdmeldung>
+  <sidstory>
+    <id>http://doc.afp.com/D8TT8KE</id>
+    <status>usable</status>
+    <version>1</version>
+    <verein1>FC Augsburg</verein1>
+    <verein2>TSG Hoffenheim</verein2>
+    <datetime>20261127135703</datetime>
+    <rubrik>
+      <value id='1'>Fußball</value>
+    </rubrik>
+    <sportart>Fußball</sportart>
+    <disziplin></disziplin>
+    <kategorie>Bundesliga</kategorie>
+    <headline>Gesperrter Baum als &quot;Fan&quot; nach Sinsheim</headline>
+    <subteaser>Der FCA-Coach sucht aber für das Duell mit Hoffenheim noch nach der besten &quot;Position&quot; im Stadion.</subteaser>
+    <meldung>
+      <p>Der gesperrte Trainer Manuel Baum vom Fußball-Bundesligisten FC Augsburg fährt als &quot;Fan&quot; seiner Mannschaft zum Auswärtsspiel am Sonntag (17.30 Uhr/DAZN) bei der TSG Hoffenheim - und mit einem großen Fragezeichen. &quot;Ich muss noch mal in mich gehen, wo die beste Position für mich ist&quot;, sagte der Coach am Freitag.</p>
+      <p>Auf der Tribüne womöglich? Davon ist Baum noch nicht überzeugt. &quot;Ich könnte da schon sehr hibbelig sein und glaube, dass das eine große Herausforderung für mich wird.&quot; Er nehme gerne noch Tipps entgegen, was gegen die Nervosität helfen könne, meinte der 47-Jährige mit einem Schmunzeln.</p>
+      <p>Nach seiner Roten Karte im Duell mit dem FSV Mainz 05 (3:1) ist Baum für ein Spiel gesperrt. Er darf eine halbe Stunde vor Spielbeginn nicht mehr in den Innenraum und damit nicht mehr mit seiner Mannschaft in Kontakt treten. Das Verbot gilt bis eine halbe Stunde nach Abpfiff.</p>
+      <p>Seine Zuständigkeiten hat er &quot;auf mehrere Köpfe verteilt - nicht auf einen, an dem alles hängt. Wir arbeiten die ganze Zeit so, dass wir nicht abhängig von Personen sind. Es geht um Aufgaben, die erfüllt werden müssen.&quot;</p>
+      <p>Und das sind gegen die TSG nicht wenige. Hoffenheim verfüge über &quot;eine brutale, außergewöhnliche Spieler-Qualität&quot;, die Mannschaft der TSG sei &quot;Top-6-verdächtig&quot;, sagte Baum: &quot;Sie haben sich punktemäßig in der Tabelle verlaufen und gehören deutlich weiter oben hin, deswegen wird es eine große Herausforderung.&quot;</p>
+      <p>Wieder mithelfen kann dabei der zuletzt erkrankte Calvin Brackelmann. Verzichten muss Augsburg auf Noahkai Banks, Jeffrey Gouweleeuw, Noah Massengo, Chrislain Matsima und Steve Mounié. &quot;Wir wollen da nicht hinfahren, und nur verteidigen&quot;, sagte Baum, &quot;wir wollen mutig und zielstrebig Fußball spielen.&quot;</p>
+    </meldung>
+    <editor></editor>
+    <geschlecht>M</geschlecht>
+    <ort>Augsburg</ort>
+    <land>Deutschland</land>
+  </sidstory>
+  <timestamp>
+    <datum>2026-11-27</datum>
+    <zeit>13:57</zeit>
+  </timestamp>
+  <copyright>
+    <ctext>© 2026 Sport-Informations-Dienst, Köln</ctext>
+    <clink>https://www.sid.de</clink>
+    <cmail>info@sid.de</cmail>
+  </copyright>
+</isdmeldung>

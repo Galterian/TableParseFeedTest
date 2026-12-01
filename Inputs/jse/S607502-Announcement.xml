@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="utf-8"?>
+<newsItem xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:sens="http://JSE/Schemas/SENS/NewsML/Extensions/" xmlns="http://iptc.org/std/nar/2006-10-01/" guid="urn:newsml:jse.co.za:2026-11-27:SENS:S607502:ITNI" version="1" standard="NewsML-G2" standardversion="2.9" conformance="power" xml:lang="en">
+    <catalogRef href="http://www.jse.co.za/is/sens/newsml/catalog/JSE_NewsML_Catalog_1.xml" />
+    <catalogRef href="http://www.iptc.org/std/catalog/catalog.IPTC-G2-Standards_17.xml" />
+    <rightsInfo>
+        <usageTerms>Produced by the JSE SENS Department. The SENS service is an information dissemination service administered by the JSE Limited ('JSE'). 
+The JSE does not, whether expressly, tacitly or implicitly, represent, warrant or in any way guarantee the truth, accuracy or completeness of
+the information published on SENS. The JSE, their officers, employees and agents accept no liability for (or in respect of) any direct, 
+indirect, incidental or consequential loss or damage of any kind or nature, howsoever arising, from the use of SENS or the use of, or reliance on,
+information disseminated through SENS.</usageTerms>
+    </rightsInfo>
+    <itemMeta>
+        <itemClass qcode="ninat:composite" />
+        <provider literal="JSE Ltd" />
+        <versionCreated>2026-11-27T12:34:00.175Z</versionCreated>
+        <firstCreated>2026-11-27T12:34:00.175Z</firstCreated>
+        <embargoed>2026-11-27T12:34:00.000Z</embargoed>
+        <pubStatus qcode="stat:usable" />
+        <fileName>SENS_20261127_S607502_ITNI.XML</fileName>
+        <generator versioninfo="1.0.0.0">JSE.IS.Sens.NewsML</generator>
+        <service qcode="SrvTyp:SENS" />
+    </itemMeta>
+    <contentMeta>
+        <urgency>4</urgency>
+        <contentCreated>2026-11-27T12:24:49.573Z</contentCreated>
+        <located literal="Johannesburg" />
+        <infoSource qcode="OrgId:3534" />
+        <creator qcode="OrgId:3534" />
+        <audience qcode="PrdCde:ITNI" />
+        <altId type="AltIdTyp:AnnNo">202611270062A</altId>
+        <altId type="AltIdTyp:AnnRefNo">S607502</altId>
+        <language tag="en" />
+        <genre qcode="RelTyp:101" />
+        <headline>FORI - Interest Payments Notification</headline>
+        <subject qcode="AnnTyp:133">
+            <name>Dividend/Interest</name>
+            <narrower qcode="AnnSubTyp:135">
+                <name>Interest payment</name>
+            </narrower>
+        </subject>
+        <subject qcode="OrgId:3534" />
+        <subject qcode="InsNumCde:200005003" />
+        <subject qcode="InsNumCde:200007859" />
+        <subject qcode="InsNumCde:200007863" />
+        <sens:AnnouncementRegulatoryCode qcode="AnnRegCde:N" />
+        <sens:PriceSensitivityIndicator qcode="PrcSenInd:N" />
+    </contentMeta>
+    <assert qcode="OrgId:3534">
+        <related rel="RelNat:hasRelSeq" literal="1" />
+        <related rel="RelNat:hasRole" qcode="AnnRol:ISSB" />
+        <related rel="RelNat:hasRoleOn" qcode="MIC:XJSE" />
+        <related rel="RelNat:isRegisteredIn" qcode="iso3166-1a2:ZA" />
+        <sameAs qcode="OrgAlphaCde:FORI" />
+        <name role="nrol:short">FORTRESS</name>
+        <name role="nrol:full">FORTRESS REAL ESTATE INVESTMENTS LIMITED</name>
+    </assert>
+    <assert qcode="InsNumCde:200005003">
+        <related rel="RelNat:hasRelSeq" literal="1" />
+        <related rel="RelNat:isIssuedBy" qcode="OrgId:3534" />
+        <related rel="RelNat:isIssuedIn" qcode="iso3166-1a2:ZA" />
+        <related rel="RelNat:hasListingType" qcode="LstTyp:Primary" />
+        <related rel="RelNat:isListedOn" qcode="MIC:XJSE" />
+        <related rel="RelNat:isListedOn" qcode="MktTyp:Interest Rate Market" />
+        <related rel="RelNat:isListedOn" qcode="BrdTyp:No Board" />
+        <related rel="RelNat:hasSubSector" qcode="ICBSubSec:H30" />
+        <sameAs qcode="isin:ZAG000196098" />
+        <sameAs qcode="InsAlphaCde:FIFB22" />
+        <name role="nrol:short">FORTRESS REAL E/VARI FRN 20280609</name>
+        <name role="nrol:full">FORTRESS REAL E/VARI FRN 20280609</name>
+    </assert>
+    <assert qcode="InsNumCde:200007859">
+        <related rel="RelNat:hasRelSeq" literal="2" />
+        <related rel="RelNat:isIssuedBy" qcode="OrgId:3534" />
+        <related rel="RelNat:isIssuedIn" qcode="iso3166-1a2:ZA" />
+        <related rel="RelNat:hasListingType" qcode="LstTyp:Primary" />
+        <related rel="RelNat:isListedOn" qcode="MIC:XJSE" />
+        <related rel="RelNat:isListedOn" qcode="MktTyp:Interest Rate Market" />
+        <related rel="RelNat:isListedOn" qcode="BrdTyp:No Board" />
+        <related rel="RelNat:hasSubSector" qcode="ICBSubSec:H30" />
+        <sameAs qcode="isin:ZAG000223827" />
+        <sameAs qcode="InsAlphaCde:FIFB34" />
+        <name role="nrol:short">FORTRESS REAL E/VARI FRN 20290325</name>
+        <name role="nrol:full">FORTRESS REAL E/VARI FRN 20290325</name>
+    </assert>
+    <assert qcode="InsNumCde:200007863">
+        <related rel="RelNat:hasRelSeq" literal="3" />
+        <related rel="RelNat:isIssuedBy" qcode="OrgId:3534" />
+        <related rel="RelNat:isIssuedIn" qcode="iso3166-1a2:ZA" />
+        <related rel="RelNat:hasListingType" qcode="LstTyp:Primary" />
+        <related rel="RelNat:isListedOn" qcode="MIC:XJSE" />
+        <related rel="RelNat:isListedOn" qcode="MktTyp:Interest Rate Market" />
+        <related rel="RelNat:isListedOn" qcode="BrdTyp:No Board" />
+        <related rel="RelNat:hasSubSector" qcode="ICBSubSec:H30" />
+        <sameAs qcode="isin:ZAG000223868" />
+        <sameAs qcode="InsAlphaCde:FIFB35" />
+        <name role="nrol:short">FORTRESS REAL E/VARI FRN 20310325</name>
+        <name role="nrol:full">FORTRESS REAL E/VARI FRN 20310325</name>
+    </assert>
+    <contentSet>
+        <remoteContent contenttype="application/pdf" size="254284" href="file/jse/regulatory/news/standard/pdf/2026/202611/20261127/v1/S607502/S607502-Announcement.pdf" />
+        <inlineData contenttype="text/plain" xml:space="preserve">FORI - Interest Payments Notification
+
+Fortress Real Estate Investments Limited
+(Incorporated in the Republic of South Africa)
+(Registration no.: 2009/016487/06)
+JSE alpha code: FORI
+LEI: 378900FE98E30F24D975
+(“Fortress”)
+
+
+Interest Payments Notification
+
+
+Noteholders are advised of the following interest payment due 9 December 2026.
+
+ Bond code:                       FIFB22
+ ISIN:                            ZAG000196098
+ Coupon:                          8.925%
+ Interest amount due:             R 9 345 575.34
+ Interest period:                 9 September 2026 to 8 December 2026
+ Payment date:                    9 December 2026
+ Date convention:                 Following Business Day
+
+Noteholders are advised of the following interest payments due 28 December 2026.
+
+ Bond code:                       FIFB34
+ ISIN:                            ZAG000223827
+ Coupon:                          8.175%
+ Interest amount due:             R 11 810 971.23
+ Interest period:                 25 September 2026 to 27 December 2026
+ Payment date:                    28 December 2026
+ Date convention:                 Following Business Day
+
+ Bond code:                       FIFB35
+ ISIN:                            ZAG000223868
+ Coupon:                          8.355%
+ Interest amount due:             R 10 650 908.22
+ Interest period:                 25 September 2026 to 27 December 2026
+ Payment date:                    28 December 2026
+ Date convention:                 Following Business Day
+
+27 November 2026
+
+Debt Sponsor
+Nedbank Corporate and Investment Banking, a division of Nedbank Limited
+
+Date: 27/11/2026 02:34:00
+Produced by the JSE SENS Department. The SENS service is an information dissemination service administered by the JSE Limited ('JSE'). 
+The JSE does not, whether expressly, tacitly or implicitly, represent, warrant or in any way guarantee the truth, accuracy or completeness of
+the information published on SENS. The JSE, their officers, employees and agents accept no liability for (or in respect of) any direct, 
+indirect, incidental or consequential loss or damage of any kind or nature, howsoever arising, from the use of SENS or the use of, or reliance on,
+information disseminated through SENS.</inlineData>
+    </contentSet>
+</newsItem>

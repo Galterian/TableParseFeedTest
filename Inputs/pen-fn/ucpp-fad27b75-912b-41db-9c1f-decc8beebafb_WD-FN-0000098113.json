@@ -1,0 +1,495 @@
+{
+  "sqs": {
+    "Message": "{\"source\":\"pubedit_intlzv\",\"status\":\"Create\",\"republished\":false,\"contentId\":\"WD-FN-0000098113\",\"correlationId\":\"3413b337-b3f0-4f08-92f0-6c1f31f73e6f\",\"type\":\"Content\",\"datetime\":\"11/26/2026 09:15:00\",\"publishDatetime\":\"11/26/2026 09:15:00\",\"publishDatetimeUtc\":\"11/26/2026 14:15:00\",\"liveDatetime\":\"11/26/2026 09:15:00\",\"liveDatetimeUtc\":\"11/26/2026 14:15:00\",\"datetimeUtc\":\"11/26/2026 14:15:00\",\"sourceUrl\":\"https://www.dev.fnlondon.com/articles/test-test-schedule-after-vmdp-change-c5450b57\",\"user\":\"egrig\",\"minorRevision\":false,\"meta\":{\"articleType\":\"Commentary\",\"language\":\"en-gb\",\"product\":\"FN Online\",\"publisher\":\"Financial News\",\"docType\":\"438\",\"rootId\":\"WD-FN-0000098113\",\"sectionType\":\"Commentary\"}}",
+    "MessageAttributes": {
+      "Codes": {
+        "Type": "String.Array",
+        "Value": "[\"pdjething|tech/personal-tech\",\"djething|tech/personal-tech\",\"djn|N/DJN\",\"fcode|n/eec\",\"djn|N/EEC\",\"fcode|n/gen\",\"djn|N/GEN\",\"fcode|n/plt\",\"djn|N/PLT\",\"djn|N/WER\",\"fcode|p/bllm\",\"djn|P/BLLM\",\"fcode|r/ec\",\"djn|R/EC\",\"fcode|r/eu\",\"djn|R/EU\",\"fcode|r/fr\",\"djn|R/FR\",\"fcode|r/weu\",\"djn|R/WEU\",\"fcode|gcat\",\"nsname|Political/General News\",\"nscode|gcat\",\"fcode|gpir\",\"nsname|Politics/International Relations\",\"nscode|gpir\",\"fcode|gpol\",\"nsname|Domestic Politics\",\"nscode|gpol\",\"fcode|ncat\",\"nsname|Content Types\",\"nscode|ncat\",\"fcode|nedc\",\"nsname|Commentaries/Opinions\",\"nscode|nedc\",\"fcode|nfact\",\"nsname|Factiva Filters\",\"nscode|nfact\",\"fcode|nfcpex\",\"nsname|C&E Executive News Filter\",\"nscode|nfcpex\",\"fcode|dfeuro\",\"rename|Dragonfly - Europe\",\"recode|dfeuro\",\"fcode|dfworl\",\"rename|Dragonfly - World\",\"recode|dfworl\",\"fcode|eecz\",\"rename|European Union Countries\",\"recode|eecz\",\"fcode|eurz\",\"rename|Europe\",\"recode|eurz\",\"fcode|fra\",\"rename|France\",\"recode|fra\",\"fcode|medz\",\"rename|Mediterranean Countries\",\"recode|medz\",\"fcode|weurz\",\"rename|Western Europe\",\"recode|weurz\",\"relay|SYND\",\"djething|Tech/Personal-Tech\",\"djething|Tech\",\"relay|GCAPI\"]"
+      },
+      "SectionType": {
+        "Type": "String",
+        "Value": "Commentary"
+      },
+      "ContentType": {
+        "Type": "String",
+        "Value": "article"
+      },
+      "EventType": {
+        "Type": "String",
+        "Value": "Create"
+      },
+      "Product": {
+        "Type": "String",
+        "Value": "FN Online"
+      },
+      "SectionName": {
+        "Type": "String",
+        "Value": "Commentary"
+      },
+      "ArticleType": {
+        "Type": "String",
+        "Value": "Commentary"
+      }
+    }
+  },
+  "api": {
+    "jsonapi": {
+      "version": "1.0"
+    },
+    "data": {
+      "id": "WD-FN-0000098113",
+      "type": "article",
+      "attributes": {
+        "type": "article",
+        "body": [
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Cras velit arcu, laoreet id ipsum eu, sodales luctus leo. Duis auctor interdum leo. Nunc eu tempor sapien. Duis molestie enim ac velit suscipit rhoncus. Nullam eget quam nec orci dignissim gravida. Donec risus diam, pellentesque vitae orci eget, convallis volutpat diam. Nunc at posuere velit. Aenean malesuada, orci at viverra congue, leo augue auctor purus, elementum lobortis elit purus eu elit. Phasellus rhoncus consectetur ligula vitae condimentum. "
+              }
+            ]
+          }
+        ],
+        "headline": {
+          "text": "TEST: Test schedule after VMDP change"
+        },
+        "published_datetime": "2026-11-26T09:15:00",
+        "published_datetime_utc": "2026-11-26T14:15:00Z",
+        "seo_id": "test-test-schedule-after-vmdp-change-c5450b57",
+        "snippet": null,
+        "id": "12552914-d5ae-40eb-9a9a-cb9bd7fbb46a",
+        "associations": {
+          "root_id": "WD-FN-0000098113"
+        },
+        "type_display_name": "Commentary",
+        "date_type": "auto",
+        "copyright": "Dow Jones & Company, Inc.",
+        "first_paragraph": {
+          "type": "paragraph"
+        },
+        "keywords": [],
+        "upstream_origin_id": "WD-FN-0000098113",
+        "content_status": "live",
+        "ads_allowed": true,
+        "doc_type": 438,
+        "availability_flags": [
+          "DISABLEUSERCOMMENTS"
+        ],
+        "source_url": "https://www.dev.fnlondon.com/articles/test-test-schedule-after-vmdp-change-c5450b57",
+        "language_code": "en-gb",
+        "upstream_origin": "FN Authoring DEV",
+        "related_page": [],
+        "section_type": "Commentary",
+        "seo_path": {
+          "value": "tech/personal-tech",
+          "score": "0.32",
+          "code_type": "seo-path",
+          "source": "MONDECA",
+          "uid": "seo-path:seo_path",
+          "timestamp": "2026-11-26T09:05:55"
+        },
+        "do_not_archive": false,
+        "live_datetime_utc": "2026-11-26T14:15:00Z",
+        "updated_datetime": "2026-11-26T09:15:00",
+        "newscloud_id": "20805574-4464-E17F-410A-C0FD9B3B6202",
+        "alt_summaries": [
+          {
+            "content": [
+              {
+                "type": "paragraph",
+                "content": [
+                  {
+                    "type": "headline",
+                    "content": [
+                      {
+                        "text": "Test schedule after VMDP change"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "paragraph",
+                "content": [
+                  {
+                    "text": "Test schedule after VMDP change"
+                  }
+                ]
+              }
+            ],
+            "variant": "|SEO|"
+          },
+          {
+            "content": [
+              {
+                "type": "paragraph",
+                "content": [
+                  {
+                    "type": "headline",
+                    "content": [
+                      {
+                        "text": "Test schedule after VMDP change"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "variant": "|Article Card|"
+          }
+        ],
+        "minor_revision": false,
+        "updated_tz_offset": -5,
+        "summary": {
+          "content": [
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "type": "headline",
+                  "content": [
+                    {
+                      "text": "Test schedule after VMDP change"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "text": ""
+                }
+              ]
+            }
+          ]
+        },
+        "embargo_type": "scheduled",
+        "product": "FN Online",
+        "source_credit": "",
+        "major_revision_date": "2026-11-26T09:15:00",
+        "section_name": "Commentary",
+        "source_publication": "Financial News",
+        "standfirst": {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Imagine launching a new feature for your web app, only to find it breaks half the site as soon as it goes live."
+            }
+          ]
+        },
+        "updated_datetime_utc": "2026-11-26T14:15:00Z",
+        "canonical_url": "",
+        "sub_headline": [],
+        "version": "1",
+        "relay_codes": [
+          {
+            "type": "relay",
+            "value": "SYND",
+            "item_id": "RELAY|SYND",
+            "properties": {
+              "codeType": "RELAY",
+              "origin": "visualmetadata",
+              "name": "Syndication",
+              "source": "visualmetadata",
+              "_uid": "relay:synd",
+              "value": "SYND",
+              "_timestamp": "2026-11-26 09:05:55",
+              "status": "modified",
+              "Name": "Syndication"
+            }
+          },
+          {
+            "type": "relay",
+            "value": "GCAPI",
+            "item_id": "relay|GCAPI",
+            "properties": {
+              "name": "GCAPI",
+              "seoname": "GCAPI"
+            }
+          }
+        ],
+        "live_datetime": "2026-11-26T09:15:00",
+        "original_headline": {
+          "text": "TEST: Test schedule after VMDP change"
+        },
+        "publisher": "Financial News",
+        "page": "Commentary",
+        "authors": []
+      }
+    },
+    "links": {
+      "self": "https://mesh.dsv.int.pib.dowjones.io/onefetch-api/content/WD-FN-0000098113",
+      "related": []
+    },
+    "meta": {
+      "metrics": {
+        "paragraph_count": 1,
+        "character_count": 549,
+        "word_count": 82,
+        "image_count": 0,
+        "video_count": 0,
+        "chart_count": 0,
+        "audio_count": 0,
+        "chunk_count": 0
+      },
+      "source": null,
+      "codes": {
+        "code": [
+          "pdjething|tech/personal-tech",
+          "djething|tech/personal-tech",
+          "djn|N/DJN",
+          "fcode|n/eec",
+          "djn|N/EEC",
+          "fcode|n/gen",
+          "djn|N/GEN",
+          "fcode|n/plt",
+          "djn|N/PLT",
+          "djn|N/WER",
+          "fcode|p/bllm",
+          "djn|P/BLLM",
+          "fcode|r/ec",
+          "djn|R/EC",
+          "fcode|r/eu",
+          "djn|R/EU",
+          "fcode|r/fr",
+          "djn|R/FR",
+          "fcode|r/weu",
+          "djn|R/WEU",
+          "fcode|gcat",
+          "nsname|Political/General News",
+          "nscode|gcat",
+          "fcode|gpir",
+          "nsname|Politics/International Relations",
+          "nscode|gpir",
+          "fcode|gpol",
+          "nsname|Domestic Politics",
+          "nscode|gpol",
+          "fcode|ncat",
+          "nsname|Content Types",
+          "nscode|ncat",
+          "fcode|nedc",
+          "nsname|Commentaries/Opinions",
+          "nscode|nedc",
+          "fcode|nfact",
+          "nsname|Factiva Filters",
+          "nscode|nfact",
+          "fcode|nfcpex",
+          "nsname|C&E Executive News Filter",
+          "nscode|nfcpex",
+          "fcode|dfeuro",
+          "rename|Dragonfly - Europe",
+          "recode|dfeuro",
+          "fcode|dfworl",
+          "rename|Dragonfly - World",
+          "recode|dfworl",
+          "fcode|eecz",
+          "rename|European Union Countries",
+          "recode|eecz",
+          "fcode|eurz",
+          "rename|Europe",
+          "recode|eurz",
+          "fcode|fra",
+          "rename|France",
+          "recode|fra",
+          "fcode|medz",
+          "rename|Mediterranean Countries",
+          "recode|medz",
+          "fcode|weurz",
+          "rename|Western Europe",
+          "recode|weurz",
+          "relay|SYND",
+          "djething|Tech/Personal-Tech",
+          "djething|Tech",
+          "relay|GCAPI"
+        ],
+        "code_with_significance": [
+          "djething|tech/personal-tech|significant",
+          "djething|Tech/Personal-Tech|mention",
+          "djething|Tech|mention"
+        ]
+      },
+      "parser_version": "1.0.0.0",
+      "type": "article",
+      "properties": [
+        {
+          "type": "code",
+          "symbol": "tech/personal-tech",
+          "codeType": "seo-path",
+          "properties": {
+            "process-id": "5662365",
+            "score": "0.32",
+            "codeType": "seo-path",
+            "origin": "MONDECA",
+            "source": "MONDECA",
+            "_uid": "seo-path:seo_path",
+            "_timestamp": "2026-11-26 09:05:55",
+            "value": "tech/personal-tech"
+          }
+        },
+        {
+          "type": "code",
+          "symbol": "Personal Technology",
+          "codeType": "highest-scoring-topic",
+          "properties": {
+            "process-id": "5662365",
+            "score": "0.32",
+            "codeType": "highest-scoring-topic",
+            "origin": "MONDECA",
+            "seoPath": "tech/personal-tech",
+            "source": "MONDECA",
+            "_uid": "highest-scoring-topic:highest_scoring_topic",
+            "_timestamp": "2026-11-26 09:05:55",
+            "uri": "http://dje.ai/Thing/Tech/Personal-Tech",
+            "value": "Personal Technology"
+          }
+        },
+        {
+          "type": "code",
+          "symbol": "gcat",
+          "codeType": "ns",
+          "properties": {
+            "djnSymbol": "N/GEN",
+            "name": "Political/General News",
+            "why": "lineage",
+            "source": "FACTIVA",
+            "fcode": "gcat"
+          }
+        },
+        {
+          "type": "code",
+          "symbol": "gpir",
+          "codeType": "ns",
+          "properties": {
+            "djnSymbol": "N/PLT",
+            "name": "Politics/International Relations",
+            "why": "lineage",
+            "source": "FACTIVA",
+            "fcode": "gpir"
+          }
+        },
+        {
+          "type": "code",
+          "symbol": "gpol",
+          "codeType": "ns",
+          "properties": {
+            "significance": "prominent",
+            "onlineSignificance": "prominent",
+            "name": "Domestic Politics",
+            "why": "about",
+            "source": "FACTIVA",
+            "fcode": "gpol"
+          }
+        },
+        {
+          "type": "code",
+          "symbol": "ncat",
+          "codeType": "ns",
+          "properties": {
+            "name": "Content Types",
+            "why": "lineage",
+            "source": "FACTIVA",
+            "internalSymbol": "true",
+            "fcode": "ncat"
+          }
+        },
+        {
+          "type": "code",
+          "symbol": "nedc",
+          "codeType": "ns",
+          "properties": {
+            "significance": "prominent",
+            "onlineSignificance": "prominent",
+            "name": "Commentaries/Opinions",
+            "why": "about",
+            "source": "FACTIVA",
+            "fcode": "nedc"
+          }
+        },
+        {
+          "type": "code",
+          "symbol": "nfact",
+          "codeType": "ns",
+          "properties": {
+            "name": "Factiva Filters",
+            "why": "lineage",
+            "source": "FACTIVA",
+            "internalSymbol": "true",
+            "fcode": "nfact"
+          }
+        },
+        {
+          "type": "code",
+          "symbol": "nfcpex",
+          "codeType": "ns",
+          "properties": {
+            "name": "C&E Executive News Filter",
+            "why": "lineage",
+            "source": "FACTIVA",
+            "internalSymbol": "true",
+            "fcode": "nfcpex"
+          }
+        },
+        {
+          "type": "code",
+          "symbol": "Personal Technology",
+          "codeType": "Thing",
+          "properties": {
+            "codeType": "Thing",
+            "origin": "MONDECA",
+            "seoPath": "tech/personal-tech",
+            "source": "MONDECA",
+            "uri": "http://dje.ai/Thing/Tech/Personal-Tech",
+            "Name": "Personal Technology",
+            "process-id": "5662365",
+            "score": "0.32",
+            "folder": "true",
+            "name": "Personal Technology",
+            "_uid": "thing:thing_personal-technology",
+            "value": "Personal Technology",
+            "_timestamp": "2026-11-26 09:05:55"
+          }
+        },
+        {
+          "type": "code",
+          "symbol": "Technology",
+          "codeType": "Thing",
+          "properties": {
+            "codeType": "Thing",
+            "origin": "MONDECA",
+            "seoPath": "tech",
+            "source": "MONDECA",
+            "uri": "http://dje.ai/Thing/Tech",
+            "Name": "Technology",
+            "process-id": "5662365",
+            "score": "0.14",
+            "folder": "true",
+            "name": "Technology",
+            "_uid": "thing:thing_technology",
+            "value": "Technology",
+            "_timestamp": "2026-11-26 09:05:55"
+          }
+        },
+        {
+          "type": "DJII",
+          "dJII": [
+            "DJII-INDUSTRY ",
+            "DJII-REGION dfeuro,dfworl,eecz,eurz,fra,medz,weurz",
+            "DJII-SUBJECT gcat,gpir,gpol,ncat,nedc,nfact,nfcpex"
+          ]
+        },
+        {
+          "type": "DJN",
+          "dJN": [
+            "DJN N/DJN,N/EEC,N/GEN,N/PLT,N/WER,P/BLLM,R/EC,R/EU,R/FR,R/WEU, "
+          ]
+        }
+      ],
+      "problems": []
+    },
+    "binaryRenditions": [],
+    "billingIndex": 0
+  }
+}

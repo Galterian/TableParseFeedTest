@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?><doc>
+<articolo>
+<titolazione>
+<titolo>
+<p>L'aumento dei prezzi del petrolio potrebbe pesare sull'euro contro dollaro -- Market Talk<chain/>
+</p>
+</titolo>
+</titolazione>
+<testo>
+<p> (Il Sole 24 Ore Radiocor) - Milano, <data>27 nov</data> -  L'aumento dei prezzi del petrolio potrebbe causare un indebolimento dell'euro rispetto al dollaro, afferma Derek Halpenny di MUFG in una nota. L'aumento dei prezzi dell'energia potrebbe accrescere le probabilità di forti aumenti dei tassi d'interesse da parte della Federal Reserve statunitense nei prossimi mesi e determinare un rafforzamento del dollaro rispetto alle altre valute, aggiunge. </p>
+<p>L'euro è stabile rispetto al dollaro a 1,0964 dollari. (miriam.mukuru@wsj.com) </p>
+</testo>
+</articolo>
+<dbMetadata>
+<sys>
+<dbid>33</dbid>
+<loid>9.0.2133550602</loid>
+<uuid>984e9ce4-ea41-11f1-99c3-e877c42de325</uuid>
+<path>/Radiocor/2026/11/27/Testi/DN20261127001429.xml/DN20261127001429@Radiocor-Agenzie-TRL.xml</path>
+<name>DN20261127001429@Radiocor-Agenzie-TRL.xml</name>
+<description/>
+<type>EOM::CompoundStory</type>
+<owner>SCHYAE99</owner>
+<creator>SCHYAE99</creator>
+<timeCreated>1795770287</timeCreated>
+<lastModifier>WEBPHI99</lastModifier>
+<timeModified>1795774094</timeModified>
+<locker>WEBPHI99</locker>
+<timeLocked>1795774049</timeLocked>
+<statusName>RCO-Articoli/Redazione_DJ</statusName>
+<statusIdentifier>RGB(255,0,0)</statusIdentifier>
+<size>1580</size>
+<updateCounter>54</updateCounter>
+<props>
+	<workFolder>/Radiocor-Agenzie/Dow Jones Radiocor</workFolder>
+	<productInfo>
+		<name>Radiocor-Agenzie</name>
+		<edition>TRL</edition>
+		<issueDate>20261127</issueDate>
+		<section/>
+	</productInfo>
+	<process>
+		<type>spelling</type>
+		<user>SCHYAE99</user>
+	</process>
+	<inherit>Radiocor-Agenzie</inherit>
+	
+	
+	
+	
+	
+<charsCount>548</charsCount>
+<wordCount>81</wordCount>
+<summary>(Il Sole 24 Ore Radiocor) - , 27 nov -  L'aumento dei prezzi del petrolio potrebbe causare un indebolimento dell'euro rispetto al dollaro, afferma Derek Halpenny di MUFG in una nota. L'aumento dei prezzi dell'energia potrebbe accrescere le probabilità di forti aumenti dei tassi d'interesse da parte della Federal Reserve statunitense nei prossimi mesi e determinare un rafforzamento del dollaro rispetto alle altre valute, aggiunge.</summary>
+<templateName>/SysConfig/Radiocor/Templates/Standard/Articolo.xml</templateName>
+<title>(DJR) L'aumento dei prezzi del petrolio potrebbe pesare sull'euro contro dollaro -- Market Talk</title>
+</props>
+</sys>
+<Metadata>    <DowJonesMetadata>      <djn-mdata accession-number="20261127001429" brand="DJ" display-date="20261127T0900Z" hot="N" original-source="FW" page-citation="" retention="N" temp-perm="P">        <djn-coding>          <djn-government>            <c>G/FED</c>            <c>G/USG</c>          </djn-government>          <djn-page>            <c>1012</c>            <c>1085</c>            <c>75112</c>          </djn-page>          <djn-subject>            <c>N/BKG</c>            <c>N/CMDI</c>            <c>N/CMR</c>            <c>N/DJEN</c>            <c>N/DJG</c>            <c>N/DJG7</c>            <c>N/DJI</c>            <c>N/DJMS</c>            <c>N/DJN</c>            <c>N/DJPF</c>            <c>N/DJRT</c>            <c>N/DN</c>            <c>N/EUCM</c>            <c>N/EWR</c>            <c>N/FXW</c>            <c>N/MADN</c>            <c>N/OSOV</c>            <c>N/WED</c>            <c>N/WER</c>            <c>N/ALMT</c>            <c>N/ANL</c>            <c>N/CBK</c>            <c>N/DJFN</c>            <c>N/DJMT</c>            <c>N/DJWI</c>            <c>N/ECO</c>            <c>N/EMP</c>            <c>N/ENTR</c>            <c>N/FRX</c>            <c>N/FXMT</c>            <c>N/FXTR</c>            <c>N/GENI</c>            <c>N/GVU</c>            <c>N/MFO</c>            <c>N/MKT</c>            <c>N/STK</c>          </djn-subject>          <djn-market>            <c>M/EUR</c>            <c>M/NND</c>            <c>M/USD</c>          </djn-market>          <djn-product>            <c>P/FXTR</c>            <c>P/ACTW</c>            <c>P/AEI</c>            <c>P/AEQI</c>            <c>P/AFXB</c>            <c>P/AFXI</c>            <c>P/AFXP</c>            <c>P/BCL</c>            <c>P/E2LL</c>            <c>P/LLM</c>            <c>P/MAAD</c>            <c>P/MC1</c>            <c>P/MTFN</c>            <c>P/MTSN</c>            <c>P/NAE</c>            <c>P/PACT</c>            <c>P/PSH</c>            <c>P/RCC</c>            <c>P/WMAI</c>            <c>P/WMMI</c>          </djn-product>          <djn-geo>            <c>R/EU</c>            <c>R/EZN</c>            <c>R/NME</c>            <c>R/US</c>          </djn-geo>        </djn-coding>      </djn-mdata>    </DowJonesMetadata>    <General>      <DocCategory>Dow Jones Radiocor</DocCategory>      <DocKeywords>        <DocKeyword/>      </DocKeywords>      <DocDesk>Milano</DocDesk>      <DocTitle>L'aumento dei prezzi del petrolio potrebbe pesare sull'euro contro dollaro -- Market Talk</DocTitle>      <DocAuthor/>      <Custom_Source>RCO</Custom_Source>      <DocType>Take</DocType>      <fromMail/>      <Swing_Footer>PROD- 10:06 27/11</Swing_Footer>      <Publish>TRUE</Publish>      <Note/>      <ConvertToDigital/>    </General>    <PubInfo>      <PubData>        <BusinessUnit>Radiocor-Agenzie</BusinessUnit>        <DocTypology>Notiziario</DocTypology>        <Product>RCO</Product>        <ProgressiveNumber/>        <DateTimePublication/>        <DocDateEmbargo/>        <ClearEmbargo/>        <AlertInterval/>      </PubData>    </PubInfo>    <CogitoManagement>      <SendCogito>Si</SendCogito>      <ResetClassify>No</ResetClassify>      <IsClassified>Si</IsClassified>      <ArticleCreationDate/>      <ClassificationReviewed>false</ClassificationReviewed>    </CogitoManagement>    <TechnicalData>      <ReferenceDate>20261127</ReferenceDate>      <DocCreator>SCHYAE99</DocCreator>      <CreationDate>1795770287</CreationDate>      <DocLastModifier>SCHYAE99</DocLastModifier>      <LastModifiedDate>1795770408</LastModifiedDate>      <DocAbbreviation>DJR</DocAbbreviation>      <SwingModified>20261127</SwingModified>    </TechnicalData>    <ClassificationData>      <GlobalPrimaryArgument/>      <PrimaryArgument RANK="100">Economia, imprese e finanza/Economia/Macroeconomia/Moneta e politiche monetarie/Decisioni e raccomandazioni banche centrali</PrimaryArgument>      <DocPeople/>      <DocCompanies/>      <DocArgument cogito="APPROX" id="-1" ranking="29">tasso di interesse</DocArgument>      <DocArgument cogito="APPROX" id="-1" ranking="37">petrolio</DocArgument>      <DocArgument cogito="OK" id="-1" ranking="53">euro</DocArgument>      <DocArgument cogito="OK" id="-1" ranking="69">dollaro</DocArgument>      <DocArgument cogito="OK" id="-1" ranking="85">aumento dei prezzi</DocArgument>      <DocBrand/>      <DocProduct/>      <GeographicalPlaces/>      <ClassificationTypology/>      <Typologies/>      <IndustrialSectors/>      <Authors>        <Author>          <AuthorName/>          <AuthorFirstName/>          <AuthorLastName/>          <Signature/>          <Twitter/>          <Gender/>          <Known/>        </Author>      </Authors>      <ClassificationTag RANK="9" TYPE="CONCEPTS" URL="rafforzamento.html" WIKIID="" cogito="OK" ranking="60">rafforzamento</ClassificationTag>      <ClassificationTag RANK="8" TYPE="CONCEPTS" URL="valuta.html" WIKIID="" cogito="OK" ranking="67">valuta</ClassificationTag>      <ClassificationTag RANK="7" TYPE="CONCEPTS" URL="possibilita.html" WIKIID="" cogito="OK" ranking="77">possibilità</ClassificationTag>      <ClassificationTag RANK="6" TYPE="CONCEPTS" URL="stanchezza.html" WIKIID="" cogito="OK" ranking="145">stanchezza</ClassificationTag>      <ClassificationTag RANK="5" TYPE="CONCEPTS" URL="tasso-di-interesse.html" WIKIID="" cogito="OK" ranking="205">tasso di interesse</ClassificationTag>      <ClassificationTag RANK="4" TYPE="CONCEPTS" URL="petrolio.html" WIKIID="" cogito="OK" ranking="266">petrolio</ClassificationTag>      <ClassificationTag RANK="3" TYPE="CONCEPTS" URL="euro.html" WIKIID="" cogito="OK" ranking="379">euro</ClassificationTag>      <ClassificationTag RANK="2" TYPE="CONCEPTS" URL="dollaro.html" WIKIID="" cogito="OK" ranking="494">dollaro</ClassificationTag>      <ClassificationTag RANK="1" TYPE="CONCEPTS" URL="aumento-dei-prezzi.html" WIKIID="" cogito="OK" ranking="611">aumento dei prezzi</ClassificationTag>      <Topic/>      <StrumentiFinanziari>        <Societa>          <descrizione/>          <codice/>          <strumento>            <descrizioneStrumento/>            <codice/>          </strumento>        </Societa>      </StrumentiFinanziari>    </ClassificationData>    <DescriptiveMetadata>      <IndustrialSectors/>      <DocPeople/>      <GeographicalPlaces/>      <DocCompanies/>      <Concept>aumento_dei_prezzi</Concept>      <Concept>dollaro</Concept>      <Concept>euro</Concept>      <Concept>petrolio</Concept>      <Concept>tasso_di_interesse</Concept>      <Concept>stanchezza</Concept>      <Concept>possibilita</Concept>      <Concept>valuta</Concept>      <Concept>rafforzamento</Concept>      <Category>POLITICA_MONETARIA</Category>      <Category>DECISIONI_E_RACCOMANDAZIONI_BANCHE_CENTRALI</Category>      <Category>FED</Category>    </DescriptiveMetadata>  <DateTimeSent>20261127110815</DateTimeSent>
+</Metadata>
+</dbMetadata>
+</doc>

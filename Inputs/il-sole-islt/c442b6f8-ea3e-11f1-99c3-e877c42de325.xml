@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?><doc>
+<articolo>
+<titolazione>
+<titolo>
+<p>Impatto limitato sulle economie asiatiche dal selloff dei titoli legati all’AI  -- Market Talk<chain/>
+</p>
+</titolo>
+</titolazione>
+<testo>
+<p> (Il Sole 24 Ore Radiocor) - Milano, <data>27 nov</data> - La recente ondata di vendite sui titoli legati all'intelligenza artificiale non ha ancora inciso sulle esportazioni asiatiche, affermano gli analisti di ANZ Research in un rapporto.</p>
+<p> I primi dati sulle esportazioni della Corea del Sud relativi ai primi 20 giorni di novembre mostrano che la domanda continua a essere forte, trainata dai semiconduttori. </p>
+<p>Anche i dati sulle esportazioni del Vietnam relativi alla prima metà di novembre evidenziano una domanda robusta. </p>
+<p>"Ciò suggerisce quindi che la correzione nel settore dell’IA rappresenti attualmente uno shock per i mercati finanziari e non per l’economia reale", afferma ANZ.</p>
+<p> La regione è sostenuta dagli ordini esistenti e dai programmi di produzione nel breve termine, aggiungono. </p>
+<p>Tuttavia, ANZ osserva che gli ordini previsti per il 2027 o il 2028 dipenderanno dalla volontà e dalla capacità delle aziende di finanziare gli ingenti investimenti necessari per costruire le infrastrutture per l’AI. (amanda.lee@wsj.com) </p>
+</testo>
+</articolo>
+<dbMetadata>
+<sys>
+<dbid>33</dbid>
+<loid>9.0.2133319730</loid>
+<uuid>c442b6f8-ea3e-11f1-99c3-e877c42de325</uuid>
+<path>/Radiocor/2026/11/27/Testi/DN20261127001189.xml/DN20261127001189@Radiocor-Agenzie-TRL.xml</path>
+<name>DN20261127001189@Radiocor-Agenzie-TRL.xml</name>
+<description/>
+<type>EOM::CompoundStory</type>
+<owner>SCHYAE99</owner>
+<creator>SCHYAE99</creator>
+<timeCreated>1795769072</timeCreated>
+<lastModifier>WEBPHI99</lastModifier>
+<timeModified>1795773347</timeModified>
+<locker>WEBPHI99</locker>
+<timeLocked>1795773306</timeLocked>
+<statusName>RCO-Articoli/Redazione_DJ</statusName>
+<statusIdentifier>RGB(255,0,0)</statusIdentifier>
+<size>2129</size>
+<updateCounter>68</updateCounter>
+<props>
+	<workFolder>/Radiocor-Agenzie/Dow Jones Radiocor</workFolder>
+	<productInfo>
+		<name>Radiocor-Agenzie</name>
+		<edition>TRL</edition>
+		<issueDate>20261127</issueDate>
+		<section/>
+	</productInfo>
+	<process>
+		<type>spelling</type>
+		<user>SCHYAE99</user>
+	</process>
+	<inherit>Radiocor-Agenzie</inherit>
+	<charsCount>1044</charsCount>
+	<wordCount>160</wordCount>
+	<summary>(Il Sole 24 Ore Radiocor) - , 27 nov - La recente ondata di vendite sui titoli legati all'intelligenza artificiale non ha ancora inciso sulle esportazioni asiatiche, affermano gli analisti di ANZ Research in un rapporto.</summary>
+	<templateName>/SysConfig/Radiocor/Templates/Standard/Articolo.xml</templateName>
+	<title>(DJR) Impatto limitato sulle economie asiatiche dal selloff dei titoli legati all’AI  -- Market Talk</title>
+</props>
+</sys>
+<Metadata>    <DowJonesMetadata>      <djn-mdata accession-number="20261127001189" brand="DJ" display-date="20261127T0821Z" hot="N" original-source="FW" page-citation="" retention="N" temp-perm="P">        <djn-coding>          <djn-industry>            <c>I/AMG</c>            <c>I/BKS</c>            <c>I/BNK</c>            <c>I/CEF</c>            <c>I/CFN</c>            <c>I/EXT</c>            <c>I/FDS</c>            <c>I/FIS</c>            <c>I/IAV</c>            <c>I/INS</c>            <c>I/MFN</c>            <c>I/SCR</c>            <c>I/ZFU</c>          </djn-industry>          <djn-subject>            <c>N/BKG</c>            <c>N/CMDI</c>            <c>N/CMR</c>            <c>N/DJEN</c>            <c>N/DJG</c>            <c>N/DJG7</c>            <c>N/DJI</c>            <c>N/DJMS</c>            <c>N/DJN</c>            <c>N/DJRT</c>            <c>N/DN</c>            <c>N/EWR</c>            <c>N/FXW</c>            <c>N/OSOV</c>            <c>N/WED</c>            <c>N/WER</c>            <c>N/ALMT</c>            <c>N/ANL</c>            <c>N/ARG</c>            <c>N/DJMT</c>            <c>N/DJWI</c>            <c>N/ENTR</c>            <c>N/MKT</c>            <c>N/STK</c>            <c>N/TRD</c>          </djn-subject>          <djn-market>            <c>M/FCL</c>            <c>M/NND</c>          </djn-market>          <djn-product>            <c>P/ACTW</c>            <c>P/AEI</c>            <c>P/AEQI</c>            <c>P/AFXI</c>            <c>P/ASIA</c>            <c>P/E2LL</c>            <c>P/LLM</c>            <c>P/MC1</c>            <c>P/MCT</c>            <c>P/MTFS</c>            <c>P/MTSN</c>            <c>P/MTTN</c>            <c>P/NAE</c>            <c>P/PACT</c>            <c>P/PSH</c>            <c>P/RCC</c>            <c>P/WMMI</c>          </djn-product>          <djn-geo>            <c>R/ASI</c>            <c>R/NME</c>            <c>R/US</c>          </djn-geo>        </djn-coding>      </djn-mdata>    </DowJonesMetadata>    <General>      <DocCategory>Dow Jones Radiocor</DocCategory>      <DocKeywords>        <DocKeyword/>      </DocKeywords>      <DocDesk>Milano</DocDesk>      <DocTitle>Impatto limitato sulle economie asiatiche dal selloff dei titoli legati all’AI  -- Market Talk</DocTitle>      <DocAuthor/>      <Custom_Source>RCO</Custom_Source>      <DocType>Take</DocType>      <fromMail/>      <Swing_Footer>PROD- 10:55 27/11</Swing_Footer>      <Publish>TRUE</Publish>      <Note/>      <ConvertToDigital/>    </General>    <PubInfo>      <PubData>        <BusinessUnit>Radiocor-Agenzie</BusinessUnit>        <DocTypology>Notiziario</DocTypology>        <Product>RCO</Product>        <ProgressiveNumber/>        <DateTimePublication/>        <DocDateEmbargo/>        <ClearEmbargo/>        <AlertInterval/>      </PubData>    </PubInfo>    <CogitoManagement>      <SendCogito>Si</SendCogito>      <ResetClassify>No</ResetClassify>      <IsClassified>Si</IsClassified>      <ArticleCreationDate/>      <ClassificationReviewed>false</ClassificationReviewed>    </CogitoManagement>    <TechnicalData>      <ReferenceDate>20261127</ReferenceDate>      <DocCreator>SCHYAE99</DocCreator>      <CreationDate>1795769072</CreationDate>      <DocLastModifier>WEBPHI99</DocLastModifier>      <LastModifiedDate>1795773343</LastModifiedDate>      <DocAbbreviation>DJR</DocAbbreviation>      <SwingModified>20261127</SwingModified>    </TechnicalData>    <ClassificationData>      <GlobalPrimaryArgument/>      <PrimaryArgument RANK="100">Imprese e attività produttive/Ristrutturazioni industriali e produttive</PrimaryArgument>      <PrimaryArgument RANK="100">Imprese e attività produttive/Investimenti</PrimaryArgument>      <DocPeople/>      <DocCompanies/>      <DocArgument cogito="APPROX" id="-1" ranking="26">intelligenza artificiale</DocArgument>      <DocArgument cogito="APPROX" id="-1" ranking="41">analista</DocArgument>      <DocArgument cogito="APPROX" id="-1" ranking="45">domanda</DocArgument>      <DocArgument cogito="APPROX" id="-1" ranking="45">novembre</DocArgument>      <DocArgument cogito="OK" id="-1" ranking="63">dato</DocArgument>      <DocArgument cogito="OK" id="-1" ranking="75">titolo</DocArgument>      <DocArgument cogito="OK" id="-1" ranking="85">esportazione</DocArgument>      <DocBrand/>      <DocProduct/>      <GeographicalPlaces cogito="OK" ranking="80">Asia/Vietnam</GeographicalPlaces>      <GeographicalPlaces cogito="OK" ranking="80">Asia/Corea del Sud</GeographicalPlaces>      <ClassificationTypology/>      <Typologies/>      <IndustrialSectors/>      <Authors>        <Author>          <AuthorName/>          <AuthorFirstName/>          <AuthorLastName/>          <Signature/>          <Twitter/>          <Gender/>          <Known/>        </Author>      </Authors>      <ClassificationTag RANK="14" TYPE="ORGANIZATIONS" URL="anz.html" WIKIID="" cogito="OK" ranking="53">ANZ</ClassificationTag>      <ClassificationTag RANK="13" TYPE="CONCEPTS" URL="mercato-finanziario.html" WIKIID="" cogito="OK" ranking="61">mercato finanziario</ClassificationTag>      <ClassificationTag RANK="12" TYPE="CONCEPTS" URL="vendita.html" WIKIID="" cogito="OK" ranking="64">vendita</ClassificationTag>      <ClassificationTag RANK="11" TYPE="CONCEPTS" URL="ventata.html" WIKIID="" cogito="OK" ranking="69">ventata</ClassificationTag>      <ClassificationTag RANK="10" TYPE="CONCEPTS" URL="shock.html" WIKIID="" cogito="OK" ranking="78">shock</ClassificationTag>      <ClassificationTag RANK="9" TYPE="CONCEPTS" URL="intelligenza-artificiale.html" WIKIID="" cogito="OK" ranking="91">intelligenza artificiale</ClassificationTag>      <ClassificationTag RANK="8" TYPE="PLACES" URL="vietnam.html" WIKIID="Q881" cogito="OK" ranking="103">Vietnam</ClassificationTag>      <ClassificationTag RANK="7" TYPE="CONCEPTS" URL="analista.html" WIKIID="" cogito="OK" ranking="146">analista</ClassificationTag>      <ClassificationTag RANK="6" TYPE="CONCEPTS" URL="domanda.html" WIKIID="" cogito="OK" ranking="160">domanda</ClassificationTag>      <ClassificationTag RANK="5" TYPE="PLACES" URL="corea-del-sud.html" WIKIID="Q884" cogito="OK" ranking="161">Corea del Sud</ClassificationTag>      <ClassificationTag RANK="4" TYPE="CONCEPTS" URL="novembre.html" WIKIID="" cogito="OK" ranking="162">novembre</ClassificationTag>      <ClassificationTag RANK="3" TYPE="CONCEPTS" URL="dato.html" WIKIID="" cogito="OK" ranking="226">dato</ClassificationTag>      <ClassificationTag RANK="2" TYPE="CONCEPTS" URL="titolo.html" WIKIID="" cogito="OK" ranking="269">titolo</ClassificationTag>      <ClassificationTag RANK="1" TYPE="CONCEPTS" URL="esportazione.html" WIKIID="" cogito="OK" ranking="303">esportazione</ClassificationTag>      <Topic/>      <StrumentiFinanziari>        <Societa>          <descrizione/>          <codice/>          <strumento>            <descrizioneStrumento/>            <codice/>          </strumento>        </Societa>      </StrumentiFinanziari>    </ClassificationData>    <DescriptiveMetadata>      <IndustrialSectors/>      <DocPeople/>      <DocCompanies/>      <GeographicalPlaces>Asia</GeographicalPlaces>      <GeographicalPlaces>Corea_del_Sud</GeographicalPlaces>      <GeographicalPlaces>Vietnam</GeographicalPlaces>      <Concept>esportazione</Concept>      <Concept>titolo</Concept>      <Concept>dato</Concept>      <Concept>novembre</Concept>      <Concept>domanda</Concept>      <Concept>analista</Concept>      <Concept>intelligenza_artificiale</Concept>      <Concept>shock</Concept>      <Concept>ventata</Concept>      <Concept>vendita</Concept>      <Concept>mercato_finanziario</Concept>      <Category>ECONOMIA</Category>      <Category>IMPRESA</Category>      <Category>RISTRUTTURAZIONE</Category>      <Category>SVILUPPO_ATTIVITA</Category>      <Category>INVESTIMENTI</Category>      <Category>INNOVAZIONI</Category>    </DescriptiveMetadata>  <DateTimeSent>20261127105549</DateTimeSent>
+</Metadata>
+</dbMetadata>
+</doc>

@@ -1,0 +1,204 @@
+<?xml version="1.0" encoding="utf-8"?>
+<newsItem xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:sens="http://JSE/Schemas/SENS/NewsML/Extensions/" xmlns="http://iptc.org/std/nar/2006-10-01/" guid="urn:newsml:jse.co.za:2026-11-27:SENS:S607461:ITNI" version="1" standard="NewsML-G2" standardversion="2.9" conformance="power" xml:lang="en">
+    <catalogRef href="http://www.jse.co.za/is/sens/newsml/catalog/JSE_NewsML_Catalog_1.xml" />
+    <catalogRef href="http://www.iptc.org/std/catalog/catalog.IPTC-G2-Standards_17.xml" />
+    <rightsInfo>
+        <usageTerms>Produced by the JSE SENS Department. The SENS service is an information dissemination service administered by the JSE Limited ('JSE'). 
+The JSE does not, whether expressly, tacitly or implicitly, represent, warrant or in any way guarantee the truth, accuracy or completeness of
+the information published on SENS. The JSE, their officers, employees and agents accept no liability for (or in respect of) any direct, 
+indirect, incidental or consequential loss or damage of any kind or nature, howsoever arising, from the use of SENS or the use of, or reliance on,
+information disseminated through SENS.</usageTerms>
+    </rightsInfo>
+    <itemMeta>
+        <itemClass qcode="ninat:composite" />
+        <provider literal="JSE Ltd" />
+        <versionCreated>2026-11-27T11:00:00.334Z</versionCreated>
+        <firstCreated>2026-11-27T11:00:00.334Z</firstCreated>
+        <embargoed>2026-11-27T11:00:00.000Z</embargoed>
+        <pubStatus qcode="stat:usable" />
+        <fileName>SENS_20261127_S607461_ITNI.XML</fileName>
+        <generator versioninfo="1.0.0.0">JSE.IS.Sens.NewsML</generator>
+        <service qcode="SrvTyp:SENS" />
+    </itemMeta>
+    <contentMeta>
+        <urgency>1</urgency>
+        <contentCreated>2026-11-27T08:09:55.195Z</contentCreated>
+        <located literal="Johannesburg" />
+        <infoSource qcode="OrgId:1967" />
+        <creator qcode="OrgId:1967" />
+        <audience qcode="PrdCde:ITNI" />
+        <altId type="AltIdTyp:AnnNo">202611270051A</altId>
+        <altId type="AltIdTyp:AnnRefNo">S607461</altId>
+        <language tag="en" />
+        <genre qcode="RelTyp:101" />
+        <headline>CONSOLIDATED AUDITED ANNUAL FINANCIAL STATEMENTS FOR THE YEAR ENDED 31 AUGUST 2026 -  SHORT-FORM ANNOUNCEMENT AVAILABILITY OF INTEGRATED ANNUAL REPORT AND NOTICE OF ANNUAL GENERAL MEETING</headline>
+        <subject qcode="AnnTyp:140">
+            <name>Financial Results</name>
+            <narrower qcode="AnnSubTyp:514">
+                <name>Annual Report</name>
+            </narrower>
+            <narrower qcode="AnnSubTyp:510">
+                <name>Annual Financial Statements</name>
+            </narrower>
+        </subject>
+        <subject qcode="AnnTyp:104">
+            <name>Annual General Meeting</name>
+            <narrower qcode="AnnSubTyp:105">
+                <name>Notice</name>
+            </narrower>
+        </subject>
+        <subject qcode="OrgId:1967" />
+        <subject qcode="InsNumCde:2239" />
+        <sens:AnnouncementRegulatoryCode qcode="AnnRegCde:N" />
+        <sens:PriceSensitivityIndicator qcode="PrcSenInd:Y" />
+    </contentMeta>
+    <assert qcode="OrgId:1967">
+        <related rel="RelNat:hasRelSeq" literal="1" />
+        <related rel="RelNat:hasRole" qcode="AnnRol:ISSE" />
+        <related rel="RelNat:hasRoleOn" qcode="MIC:XJSE" />
+        <related rel="RelNat:isRegisteredIn" qcode="iso3166-1a2:ZA" />
+        <sameAs qcode="OrgAlphaCde:TMT" />
+        <name role="nrol:short">TREMATON</name>
+        <name role="nrol:full">TREMATON CAPITAL INVESTMENTS LIMITED</name>
+    </assert>
+    <assert qcode="InsNumCde:2239">
+        <related rel="RelNat:hasRelSeq" literal="1" />
+        <related rel="RelNat:isIssuedBy" qcode="OrgId:1967" />
+        <related rel="RelNat:isIssuedIn" qcode="iso3166-1a2:ZA" />
+        <related rel="RelNat:hasListingType" qcode="LstTyp:Primary" />
+        <related rel="RelNat:isListedOn" qcode="MIC:XJSE" />
+        <related rel="RelNat:isListedOn" qcode="MktTyp:EM" />
+        <related rel="RelNat:isListedOn" qcode="BrdTyp:Main" />
+        <related rel="RelNat:hasSubSector" qcode="ICBSubSec:35101010" />
+        <sameAs qcode="isin:ZAE000013991" />
+        <sameAs qcode="TIDM:null" />
+        <sameAs qcode="InsAlphaCde:TMT" />
+        <name role="nrol:short">TREMATON</name>
+        <name role="nrol:full">Trematon Capital Inv Ltd</name>
+    </assert>
+    <contentSet>
+        <remoteContent contenttype="application/pdf" size="20337" href="file/jse/regulatory/news/standard/pdf/2026/202611/20261127/v1/S607461/S607461-Announcement.pdf;file/jse/regulatory/news/standard/pdf/2026/202611/20261127/v1/S607461/S607461-FinancialResults.pdf" />
+        <inlineData contenttype="text/plain" xml:space="preserve">CONSOLIDATED AUDITED ANNUAL FINANCIAL STATEMENTS FOR THE YEAR ENDED 31 AUGUST 2026 -  SHORT-FORM ANNOUNCEMENT AVAILABILITY OF INTEGRATED ANNUAL REPORT AND NOTICE OF ANNUAL GENERAL MEETING
+
+TREMATON CAPITAL INVESTMENTS LIMITED
+(Incorporated in the Republic of South Africa)
+(Registration number: 1997/008691/06)
+JSE code: TMT ISIN: ZAE000013991
+Main Board - General Segment
+("Trematon", "the company" or "the group")
+
+CONSOLIDATED AUDITED ANNUAL FINANCIAL STATEMENTS FOR THE YEAR ENDED 31 AUGUST 2026 - 
+SHORT-FORM ANNOUNCEMENT
+AVAILABILITY OF INTEGRATED ANNUAL REPORT AND NOTICE OF ANNUAL GENERAL MEETING
+
+Shareholders of Trematon are advised that the company published its Integrated Annual Report 
+("Integrated Report") containing its consolidated audited annual financial statements for the year 
+ended 31 August 2026 ("Annual Results") and Notice of Annual General Meeting ("AGM") on the 
+websites of the JSE Limited and the company today, 27 November 2026. The Integrated Report and 
+Notice of AGM will be posted to the relevant shareholders on Friday, 27 November 2026.
+
+
+ANNUAL RESULTS
+SALIENT FEATURES
+                                                                         Re-presented*
+                                                            August 2026   August 2025             %
+                                                                      R             R        change
+Revenue                                                       6 154 400    15 247 645           (60)
+Operating loss                                              (15 728 269)   (3 929 091)         (300)
+Loss after tax - continuing operations                      (32 304 099)  (15 994 195)         (102) 
+Loss after tax - continuing and discontinued operations     (73 301 532)  (89 375 969)           18 
+Headline loss                                               (10 595 745)  (30 146 318)           65
+                           
+Loss per share (cents) - continuing operations                    (14.4)         (7.2)         (100) 
+Loss per share (cents) - discontinued operations                  (16.2)        (33.9)           
+Loss per share (cents) - continuing and discontinued operations   (30.6)        (41.1)           
+                           
+Headline loss per share (cents) 
+- continuing operations                                            (7.5)         (3.6)         (108)
+Headline earnings/(loss) per share (cents) 
+- discontinued operations                                           2.7          (9.9)         
+Headline loss per share (cents) 
+- continuing and discontinued operations                           (4.8)        (13.5)         
+
+Net asset value per share (cents)                                   111           143           (22)
+Intrinsic net asset value per share (cents)                         133           170           (22)
+
+
+* The Statement of comprehensive income comparative figures were re-presented to account for the 
+  discontinued operations being the disposal of Trematon's 100% interest in Club Mykonos Langebaan 
+  and 87% interest in Generation Education. For details regarding the discontinued operations 
+  removed from the comparative line items, refer to note 5.1 of the Annual Results in the 
+  Integrated Annual Report.
+
+
+DIRECTORS' STATEMENT
+The directors, who take responsibility for the contents of this short-form announcement, present 
+the Annual Results of Trematon Capital Investments Limited for the year ended 31 August 2026.
+
+The Annual Results were prepared under the supervision of the Chief Financial Officer, 
+Mr AL Winkler CA (SA).
+
+The information in this announcement has been extracted from the Annual Results, which form part 
+of the company's Integrated Report and has been audited by the Trematon Group's auditors, 
+Moore Cape Town Inc., who expressed an unqualified audit opinion thereon. Their independent auditor's 
+report is available on the company's website at https://www.trematon.co.za/download/2677
+
+The financial information in this announcement is only a summary and does not contain full details 
+of the Annual Results. Any investment decisions by investors and/or shareholders should be based 
+on information contained in the Annual Results, which forms part of Trematon's Integrated Report, 
+and is available as follows:
+
+- on the company's website at: 
+  https://www.trematon.co.za/download/2677
+- on the JSE website at the following address: 
+  https://senspdf.jse.co.za/documents/2026/jse/isse/tmt/fy2026.pdf 
+
+Copies of the Integrated Report and auditor's report may also be requested at the company's 
+registered office by phoning the company during office hours on +27 21 421 5550 or by directing an 
+e-mail to jac@trematon.co.za.
+
+NOTICE OF AGM
+Notice is hereby given that the AGM of Trematon shareholders will be held entirely by electronic 
+communication at 10:00 on Wednesday, 27 January 2027, to transact the business as stated in the 
+Notice of Annual General Meeting. 
+
+Salient dates:
+Record date to determine which shareholders are entitled to receive the 
+  notice of AGM                                                            Friday, 20 November 2026
+Date of posting of the notice of AGM and announcement of AGM on SENS       Friday, 27 November 2026
+Last day to trade in order to be eligible to attend and vote at the AGM    Tuesday, 12 January 2027
+Record date to determine which shareholders are entitled to attend and 
+  vote at the AGM                                                           Friday, 15 January 2027
+Forms of proxy to be lodged at Transfer Secretaries by 10:00 on             Monday, 25 January 2027
+AGM of the company to be held at 10:00 on                                Wednesday, 27 January 2027
+Results of the AGM announced on SENS                                     Wednesday, 27 January 2027
+
+Forms of Proxy may be presented at any time prior to, or at, the AGM. If Forms of Proxy are 
+directed to the company's transfer secretaries these must be lodged by no later than 10:00 on 
+Monday, 25 January 2027. 
+
+
+Domicile and registered office: 3rd Floor, Aria North Wharf
+42 Hans Strijdom Avenue, Foreshore, Cape Town 8001 
+PO Box 15176, Vlaeberg 8018
+Transfer secretaries: JSE Investor Services Proprietary Limited
+Fifth Floor, One Exchange Square, 2 Gwen Lane, Sandown, 2196
+Directors: R Lockhart-Ross (Chairman)*#, AJ Shapiro (Chief Executive Officer), 
+AL Winkler (Chief Financial Officer), JP Fisher*#, K Getz*, A Groll, MA Sessions*#, R Stumpf*
+* Non-executive # Independent 
+Secretary: JJ Vos
+Sponsor: Questco Corporate Advisory Proprietary Limited 
+Auditor: Moore Cape Town Inc.
+Date published: 27 November 2026
+Contact details: Tel: 021 421 5550 
+Website: www.trematon.co.za
+
+
+Date: 27/11/2026 01:00:00
+Produced by the JSE SENS Department. The SENS service is an information dissemination service administered by the JSE Limited ('JSE'). 
+The JSE does not, whether expressly, tacitly or implicitly, represent, warrant or in any way guarantee the truth, accuracy or completeness of
+the information published on SENS. The JSE, their officers, employees and agents accept no liability for (or in respect of) any direct, 
+indirect, incidental or consequential loss or damage of any kind or nature, howsoever arising, from the use of SENS or the use of, or reliance on,
+information disseminated through SENS.</inlineData>
+    </contentSet>
+</newsItem>

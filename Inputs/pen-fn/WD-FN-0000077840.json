@@ -1,0 +1,360 @@
+{
+  "sqs": {
+    "Message": "{\"source\":\"pubedit_intlzv\",\"status\":\"Create\",\"republished\":false,\"contentId\":\"WD-FN-0000077840\",\"correlationId\":\"799a8125-aa93-41b9-b4b5-c5c491e6d00a\",\"type\":\"Content\",\"datetime\":\"08/16/2026 00:03:00\",\"publishDatetime\":\"08/16/2026 00:03:00\",\"publishDatetimeUtc\":\"08/16/2026 04:03:00\",\"liveDatetime\":\"08/16/2026 00:03:00\",\"liveDatetimeUtc\":\"08/16/2026 04:03:00\",\"datetimeUtc\":\"08/16/2026 04:03:00\",\"sourceUrl\":\"https://www.dev.fnlondon.com/articles/test-regression-test-c9b93b10\",\"user\":\"svc_dj_cms_qa\",\"minorRevision\":false,\"meta\":{\"articleType\":\"Accountancy\",\"language\":\"en-gb\",\"product\":\"FN Online\",\"publisher\":\"Financial News\",\"docType\":\"438\",\"rootId\":\"WD-FN-0000077840\",\"sectionType\":\"Accountancy\"}}",
+    "MessageAttributes": {
+      "Codes": {
+        "Type": "String.Array",
+        "Value": "[\"djn|N/DJN\",\"djn|N/WER\",\"relay|SYND\",\"relay|WSJ-PRO-FN Online\",\"relay|GCAPI\",\"pdjething|articles\",\"djething|articles\"]"
+      },
+      "SectionType": {
+        "Type": "String",
+        "Value": "Accountancy"
+      },
+      "ContentType": {
+        "Type": "String",
+        "Value": "article"
+      },
+      "EventType": {
+        "Type": "String",
+        "Value": "Create"
+      },
+      "Product": {
+        "Type": "String",
+        "Value": "FN Online"
+      },
+      "SectionName": {
+        "Type": "String",
+        "Value": "Accountancy"
+      },
+      "ArticleType": {
+        "Type": "String",
+        "Value": "Accountancy"
+      }
+    }
+  },
+  "api": {
+    "jsonapi": {
+      "version": "1.0"
+    },
+    "data": {
+      "id": "WD-FN-0000077840",
+      "type": "article",
+      "attributes": {
+        "type": "article",
+        "body": [
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "testdata"
+              }
+            ]
+          }
+        ],
+        "headline": {
+          "text": "TEST: Regression Test"
+        },
+        "published_datetime": "2026-08-16T00:03:00",
+        "published_datetime_utc": "2026-08-16T04:03:00Z",
+        "seo_id": "test-regression-test-c9b93b10",
+        "snippet": null,
+        "id": "f655d2e3-195b-4573-b4b7-c1ad24aedd15",
+        "associations": {
+          "root_id": "WD-FN-0000077840"
+        },
+        "type_display_name": "Accountancy",
+        "date_type": "auto",
+        "copyright": "Dow Jones & Company, Inc.",
+        "first_paragraph": {
+          "type": "paragraph"
+        },
+        "keywords": [],
+        "upstream_origin_id": "WD-FN-0000077840",
+        "content_status": "live",
+        "ads_allowed": true,
+        "doc_type": 438,
+        "availability_flags": [
+          "DISABLEUSERCOMMENTS"
+        ],
+        "source_url": "https://www.dev.fnlondon.com/articles/test-regression-test-c9b93b10",
+        "text_to_speech": [
+          {
+            "voice_id": "us-female",
+            "type": "full",
+            "clip": {
+              "file_name": "ele-wd-fn-0000077840-full",
+              "encodings": [
+                {
+                  "bitrate": 128,
+                  "format": "mp3"
+                }
+              ],
+              "date_path": "20260816",
+              "revision": 2
+            },
+            "duration": 9,
+            "audio_url": "https://m.dev.shdsvc.dowjones.io/audio/20260816/wd-fn-0000077840/2/ele-wd-fn-0000077840-full.mp3"
+          }
+        ],
+        "language_code": "en-gb",
+        "upstream_origin": "FN Authoring DEV",
+        "related_page": [],
+        "section_type": "Accountancy",
+        "seo_path": {
+          "value": "articles",
+          "score": "0.1",
+          "code_type": "seo-path",
+          "source": "EXPANDER",
+          "uid": "seo-path:seo_path",
+          "timestamp": "2026-08-16T00:04:27"
+        },
+        "do_not_archive": false,
+        "live_datetime_utc": "2026-08-16T04:04:00Z",
+        "updated_datetime": "2026-08-16T00:05:00",
+        "newscloud_id": "20805574-4464-E130-10C3-1DBAE5B242CE",
+        "alt_summaries": [
+          {
+            "content": [
+              {
+                "type": "paragraph",
+                "content": [
+                  {
+                    "type": "headline",
+                    "content": [
+                      {
+                        "text": "Regression Test"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "paragraph",
+                "content": [
+                  {
+                    "text": "Regression Test"
+                  }
+                ]
+              }
+            ],
+            "variant": "|SEO|"
+          },
+          {
+            "content": [
+              {
+                "type": "paragraph",
+                "content": [
+                  {
+                    "type": "headline",
+                    "content": [
+                      {
+                        "text": "Regression Test"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "variant": "|Article Card|"
+          },
+          {
+            "content": [
+              {
+                "type": "paragraph",
+                "content": [
+                  {
+                    "type": "headline"
+                  }
+                ]
+              }
+            ],
+            "variant": "|Social|"
+          }
+        ],
+        "minor_revision": true,
+        "byline": [
+          {
+            "type": "phrase",
+            "phrase_type": "author",
+            "id": "",
+            "ref": "author|Custom Author",
+            "text": "Custom Author"
+          }
+        ],
+        "updated_tz_offset": -4,
+        "summary": {
+          "content": [
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "type": "headline",
+                  "content": [
+                    {
+                      "text": "Regression Test"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "text": ""
+                }
+              ]
+            }
+          ]
+        },
+        "product": "FN Online",
+        "source_credit": "",
+        "major_revision_date": "2026-08-16T00:04:00",
+        "section_name": "Accountancy",
+        "source_publication": "Financial News",
+        "standfirst": {
+          "type": "paragraph"
+        },
+        "updated_datetime_utc": "2026-08-16T04:05:00Z",
+        "canonical_url": "https://www.dev.fnlondon.com/articles/test-regression-test-c9b93b10",
+        "sub_headline": [],
+        "version": "3",
+        "relay_codes": [
+          {
+            "type": "relay",
+            "value": "SYND",
+            "item_id": "relay|SYND",
+            "properties": {
+              "codetype": "RELAY",
+              "origin": "visualmetadata",
+              "name": "Syndication",
+              "source": "visualmetadata",
+              "value": "SYND",
+              "_timestamp": "2026-08-16 00:03:34",
+              "_uid": "RELAY:SYND",
+              "status": "modified"
+            }
+          },
+          {
+            "type": "relay",
+            "value": "WSJ-PRO-FN Online",
+            "item_id": "relay|WSJ-PRO-FN Online",
+            "properties": {
+              "codetype": "RELAY",
+              "name": "WSJ-PRO-FN Online",
+              "source": "MANUAL",
+              "value": "WSJ-PRO-FN Online",
+              "status": "modified"
+            }
+          },
+          {
+            "type": "relay",
+            "value": "GCAPI",
+            "item_id": "relay|GCAPI",
+            "properties": {
+              "name": "GCAPI",
+              "seoname": "GCAPI"
+            }
+          }
+        ],
+        "live_datetime": "2026-08-16T00:04:00",
+        "original_headline": {
+          "text": "TEST: Regression Test"
+        },
+        "publisher": "Financial News",
+        "page": "Accountancy",
+        "authors": [
+          {
+            "id": "",
+            "text": "Custom Author"
+          }
+        ]
+      }
+    },
+    "links": {
+      "self": "https://mesh.dsv.int.pib.dowjones.io/onefetch-api/content/WD-FN-0000077840",
+      "related": [
+        {
+          "name": "Custom Author",
+          "id": "author|Custom Author",
+          "type": "author"
+        }
+      ]
+    },
+    "meta": {
+      "metrics": {
+        "paragraph_count": 1,
+        "character_count": 29,
+        "word_count": 4,
+        "image_count": 0,
+        "video_count": 0,
+        "chart_count": 0,
+        "audio_count": 0,
+        "chunk_count": 0
+      },
+      "source": null,
+      "codes": {
+        "code": [
+          "djn|N/DJN",
+          "djn|N/WER",
+          "relay|SYND",
+          "relay|WSJ-PRO-FN Online",
+          "relay|GCAPI",
+          "pdjething|articles",
+          "djething|articles",
+          "ttstype|full"
+        ],
+        "code_with_significance": [
+          "djething|articles|significant"
+        ]
+      },
+      "parser_version": "1.0.0.0",
+      "type": "article",
+      "properties": [
+        {
+          "type": "code",
+          "symbol": "Custom Author",
+          "codeType": "author",
+          "properties": {
+            "topicid": null,
+            "author": "Custom Author",
+            "name": "Custom Author",
+            "rank": "1",
+            "id": "custom_author",
+            "seoname": null
+          }
+        },
+        {
+          "type": "code",
+          "symbol": "articles",
+          "codeType": "seo-path",
+          "properties": {
+            "score": "0.1",
+            "codetype": "seo-path",
+            "origin": "EXPANDER",
+            "source": "EXPANDER",
+            "_uid": "seo-path:seo_path",
+            "_timestamp": "2026-08-16 00:04:27",
+            "value": "articles",
+            "status": "modified"
+          }
+        },
+        {
+          "type": "DJII",
+          "dJII": [
+            "DJII-INDUSTRY ",
+            "DJII-REGION ",
+            "DJII-SUBJECT "
+          ]
+        },
+        {
+          "type": "DJN",
+          "dJN": [
+            "DJN N/DJN,N/WER, "
+          ]
+        }
+      ],
+      "problems": []
+    }
+  }
+}

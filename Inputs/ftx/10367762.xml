@@ -1,0 +1,474 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<newsMessage xmlns="http://iptc.org/std/nar/2006-10-01/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <header>
+    <sent>2026-11-27T09:42:33.004Z</sent>
+    <catalogRef href="http://www.iptc.org/std/catalog/catalog.IPTC-G2-Standards_34.xml"/>
+    <sender>Fitch Ratings</sender>
+    <transmitId>tag:fitchratings.com::20262742:10367762:PR-PKG</transmitId>
+    <priority>1</priority>
+    <destination>DOWJONES_NML</destination>
+    <timestamp role="transmitted">2026-11-27T09:42:33.003Z</timestamp>
+    <signal qcode="nmsig:atomic"/>
+  </header>
+  <itemSet>
+    <packageItem standard="NewsML-G2" standardVersion="2.28" conformance="power" guid="urn:newsml:fitchratings.com:20262742:PR_10367762" version="1">
+      <catalogRef href="http://www.iptc.org/std/catalog/catalog.IPTC-G2-Standards_34.xml"/>
+      <itemMeta>
+        <itemClass qcode="ninat:text"/>
+        <provider uri="https://www.fitchratings.com/site/about/"/>
+        <versionCreated>2026-11-27T09:42:33.003Z</versionCreated>
+        <pubStatus qcode="stat:usable"/>
+        <signal qcode="sig:update"/>
+      </itemMeta>
+      <contentMeta>
+        <contentCreated>2026-11-27T09:42:20.679Z</contentCreated>
+        <creator>
+          <name>Sonia Casal Bugallo</name>
+        </creator>
+        <located>
+          <name>Madrid</name>
+        </located>
+        <headline>Fitch Affirms Bain Capital Euro CLO 2025-1 DAC Class D and E Notes; Removes Rating Watch Positive</headline>
+        <infoSource uri="http://www.fitchratings.com"/>
+      </contentMeta>
+      <groupSet root="G1">
+        <group id="G1" role="group:main">
+          <itemRef residref="urn:newsml:fitchratings.com:20262742:PR_10367762_Text" contenttype="application/vnd.iptc.g2.newsitem+xml" size="2345">
+            <itemClass qcode="ninat:text"/>
+            <provider uri="https://www.fitchratings.com/site/about/"/>
+            <pubStatus qcode="stat:usable"/>
+            <title>Fitch Affirms Bain Capital Euro CLO 2025-1 DAC Class D and E Notes; Removes Rating Watch Positive</title>
+            <description role="drol:summary"> 
+
+
+Fitch Ratings-Madrid-27 November 2026: Fitch Ratings has affirmed Bain Capital Euro CLO 2025-1 DAC and removed its class D and E notes from Rating Watch Positive (RWP). A full list of rating actions is below.
+Bain Capital Euro CLO 2025-1 DAC----A XS3006152105; Long ...</description>
+          </itemRef>
+        </group>
+      </groupSet>
+    </packageItem>
+    <newsItem guid="urn:newsml:fitchratings.com:20262742:PR_10367762_Text" version="1" standard="NewsML-G2" standardVersion="2.28" conformance="power" xml:lang="en-US">
+      <catalogRef href="http://www.iptc.org/std/catalog/catalog.IPTC-G2-Standards_34.xml"/>
+      <rightsInfo>
+        <copyrightHolder uri="regulatory">
+          <name>Fitch Ratings</name>
+        </copyrightHolder>
+        <copyrightNotice>Copyright 2019 Fitch Ratings</copyrightNotice>
+      </rightsInfo>
+      <itemMeta>
+        <itemClass qcode="ninat:text"/>
+        <provider uri="about/"/>
+        <versionCreated>2026-11-27T09:42:33.003Z</versionCreated>
+        <pubStatus qcode="stat:usable"/>
+        <signal qcode="sig:update"/>
+        <link rel="irel:seeAlso" href="https://www.fitchratings.com/site/pr/10367762"/>
+      </itemMeta>
+      <contentMeta>
+        <contentCreated>2026-11-27T09:42:20.679Z</contentCreated>
+        <creator>
+          <name>Sonia Casal Bugallo</name>
+        </creator>
+        <located>
+          <name>Madrid</name>
+        </located>
+        <infoSource uri="http://www.fitchratings.com"/>
+        <headline>Fitch Affirms Bain Capital Euro CLO 2025-1 DAC Class D and E Notes; Removes Rating Watch Positive</headline>
+      </contentMeta>
+      <contentSet>
+        <inlineXML contentType="application/nitf+xml">
+          <nitf xmlns="http://iptc.org/std/NITF/2006-10-18/">
+            <languageCode>EN</languageCode>
+            <body> 
+
+
+Fitch Ratings-Madrid-27 November 2026: <p>Fitch Ratings has affirmed Bain Capital Euro CLO 2025-1 DAC and removed its class D and E notes from Rating Watch Positive (RWP). A full list of rating actions is below.</p>
+<br/>Bain Capital Euro CLO 2025-1 DAC<br/>----A XS3006152105; Long Term Rating; Affirmed; AAAsf; Rating Outlook Stable<br/>----B XS3006152360; Long Term Rating; Affirmed; AAsf; Rating Outlook Stable<br/>----C XS3006152956; Long Term Rating; Affirmed; Asf; Rating Outlook Stable<br/>----D XS3006153095; Long Term Rating; Affirmed; BBB-sf; Rating Outlook Stable<br/>----E XS3006152873; Long Term Rating; Affirmed; BB-sf; Rating Outlook Stable<br/>----F XS3006153509; Long Term Rating; Affirmed; B-sf; Rating Outlook Stable<br/><br/>Transaction Summary
+<p>Bain Capital Euro CLO 2025-1 DAC is a cash flow CLO comprising mostly senior secured obligations (at least 90%). The transaction is within its reinvestment period until 25 October 2029 and is actively managed by Bain Capital Credit U.S. CLO Manager II, LP.</p>
+KEY RATING DRIVERS
+<p><b>Amendment Executed:</b> The rating actions incorporate the combined effect of the executed amendments to the transaction documentation, in line with Fitch's updated CLOs and Corporate CDOs Rating Criteria published on 1 June 2026, and the portfolio performance. On 29 October 2026, Fitch placed the class D and E notes on RWP, as portfolio performance had indicated upgrade potential under the updated criteria while the amendments to the Fitch test matrices were still in progress. The amendments have since been executed, aligning the transaction documentation with the updated criteria.</p><p><b>Stable Performance:</b> The portfolio's credit quality has been broadly stable since the class D and E notes were placed on RWP. The transaction has experienced a slight weakening in its over-collateralization cushion and credit enhancement. However, it continues to pass all collateral quality and coverage tests. Exposure to assets with a Fitch-Derived Rating of 'CCC+' remained unchanged at 1.4%, well below the 7.5% limit.</p><p>The stable performance and the updated matrices result in the affirmation of all outstanding notes, the removal of the RWP from the class D and E notes, and the assignment of Stable Outlooks to both tranches.</p><p><b>'B' Portfolio</b>: Fitch assesses the average credit quality of the underlying obligors at 'B'. The weighted average rating factor of the current portfolio is 23.7 as calculated by Fitch under its latest criteria. About 16.4% of the portfolio is currently on Negative Outlook.</p><p><b>High Recovery Expectations</b>: Senior secured obligations comprise 99.6% of the portfolio as per the trustee report. Fitch views the recovery prospects for these assets as more favorable than for second-lien, unsecured and mezzanine assets. The Fitch-calculated weighted average recovery rate of the current portfolio is 64.7%.</p><p><b>Diversified Portfolio</b>: The portfolio is well-diversified across obligors, countries and industries. The top 10 obligor concentration, as calculated by Fitch, is 9.7% of the portfolio balance, and no obligor represents more than 1.1%, well within the limits of 20% and 3%, respectively. Exposure to the three largest Fitch-defined industries is 28.1%, based on Fitch's calculations, within the limit of 40%. Fixed-rate assets as reported by the trustee are at 2.7%, complying with the limit of 5%.</p><p><b>Transaction Within Reinvestment Period</b>: The transaction is still in its reinvestment period, which is scheduled to end in October 2029. Given the manager's ability to reinvest, Fitch's analysis was based on a stressed portfolio, in which the transaction covenants were stressed to their limits and the notes' ratings were tested based on the collateral quality test matrices set out in the transaction documentation.</p><p><b>Cash</b><b> F</b><b>low Analysis:</b> Fitch used a customized proprietary cash flow model to replicate the principal and interest waterfalls and the various structural features of the transaction, and to assess their effectiveness, including the structural protection provided by excess spread diverted through the par-value and interest coverage tests.</p>
+RATING SENSITIVITIES
+Factors that Could, Individually or Collectively, Lead to Negative Rating Action/Downgrade
+<p>Downgrades, which are based on the current portfolio, may occur if the loss expectation is larger than assumed, due to unexpectedly high levels of default and portfolio deterioration.</p>
+Factors that Could, Individually or Collectively, Lead to Positive Rating Action/Upgrade
+<p>Upgrades may result from stable portfolio credit quality and deleveraging, leading to higher credit enhancement and excess spread available to cover losses in the remaining portfolio.</p>
+USE OF THIRD PARTY DUE DILIGENCE PURSUANT TO SEC RULE 17G -10
+<p>Form ABS Due Diligence-15E was not provided to, or reviewed by, Fitch in relation to this rating action.</p>
+DATA ADEQUACY
+<p></p><p>Fitch has checked the consistency and plausibility of the information it has received about the performance of the asset pool and the transaction. Fitch has not reviewed the results of any third-party assessment of the asset portfolio information or conducted a review of origination files as part of its ongoing monitoring.</p><p>The majority of the underlying assets or risk-presenting entities have ratings or credit opinions from Fitch and/or other Nationally Recognized Statistical Rating Organizations and/or European Securities and Markets Authority- registered rating agencies. Fitch has relied on the practices of the relevant groups within Fitch and/or other rating agencies to assess the asset portfolio information or information on the risk-presenting entities.</p><p>Overall, and together with any assumptions referred to above, Fitch's assessment of the information relied upon for the agency's rating analysis according to its applicable rating methodologies indicates that it is adequately reliable.</p>
+REFERENCES FOR SUBSTANTIALLY MATERIAL SOURCE CITED AS KEY DRIVER OF RATING
+The principal sources of information used in the analysis are described in the Applicable Criteria.
+ESG Considerations
+<p>Fitch does not provide ESG relevance scores for Bain Capital Euro CLO 2025-1 DAC.</p><p>In cases where Fitch does not provide ESG relevance scores in connection with the credit rating of a transaction, programme, instrument or issuer, Fitch will disclose any ESG factor that is a key rating driver in the key rating drivers section of the relevant rating action commentary. For more information on Fitch's ESG Relevance Scores, visit <a href="https://www.fitchratings.com/environmental-social-and-governance-considerations">https://www.fitchratings.com/environmental-social-and-governance-considerations</a></p>
+
+Contacts: <br/>Surveillance Rating Analyst<br/>Sonia Casal Bugallo, <br/>Senior Analyst<br/>+34 91 702 5770<br/>sonia.casal@fitchratings.com<br/>Fitch Ratings Ireland Spanish Branch, Sucursal en España<br/>Pza de Pablo Ruiz Picasso 1 Torre Picasso 19th floor<br/>Madrid 28020<br/><br/>Committee Chairperson<br/>Julien Pillaud, <br/>Senior Director<br/>+33 1 44 29 91 38<br/>julien.pillaud@fitchratings.com<br/> <br/>MEDIA RELATIONS: Athos Larkou, London, Tel: +44 20 3530 1549, Email: athos.larkou@thefitchgroup.com<br/>Pilar Perez, Barcelona, Tel: +34 93 323 8414, Email: pilar.perez@fitchratings.com<br/><br/>Additional information is available on www.fitchratings.com<br/><br/><b>APPLICABLE CRITERIA</b> <br/><a href="https://www.fitchratings.com/site/re/10346384">Structured Finance and Covered Bonds Counterparty Rating Criteria Derivative Addendum (pub. 26 Jun 2026) </a><br/><a href="https://www.fitchratings.com/site/re/10346471">CLOs and Corporate CDOs Rating Criteria (pub. 01 Jun 2026) (including rating assumption sensitivity)</a><br/><a href="https://www.fitchratings.com/site/re/10329635">Global Structured Finance Rating Criteria (pub. 05 Dec 2025) (including rating assumption sensitivity)</a><br/><a href="https://www.fitchratings.com/site/re/10348819">Structured Finance and Covered Bonds Country Risk Rating Criteria (pub. 16 Jun 2026) </a><br/><a href="https://www.fitchratings.com/site/re/10346093">Structured Finance and Covered Bonds Counterparty Rating Criteria (pub. 26 Jun 2026) </a><br/><a href="https://www.fitchratings.com/site/re/10325732">Structured Finance and Covered Bonds Interest Rate Stresses Rating Criteria (pub. 24 Oct 2025) </a><br/><br/><b>Applicable Model</b><br/>Numbers in parentheses accompanying applicable model(s) contain hyperlinks to criteria providing description of model(s).<br/>Global CLO Cash Flow Model, v1.4.6 (<a href="https://www.fitchratings.com/site/re/1070049">1</a>)<br/>Portfolio Stress Model, v1.11.2 (<a href="https://www.fitchratings.com/site/re/1051251">1</a>)<br/><br/><b>ADDITIONAL DISCLOSURES</b><br/><a href="https://www.fitchratings.com/site/dodd-frank-disclosure/10367762">Dodd-Frank Rating Information Disclosure Form</a><br/><a href="https://www.fitchratings.com/site/pr/10367762#solicitation-status">Solicitation Status</a><br/><a href="https://www.fitchratings.com/site/pr/10367762#unsolicited-credit-ratings-disclosures">Additional Disclosures For Unsolicited Credit Ratings</a><br/><a href="https://www.fitchratings.com/site/pr/10367762#endorsement-status">Endorsement Status</a><br/><a href="https://www.fitchratings.com/site/pr/10367762#endorsement-policy">Endorsement Policy</a><br/><br/>ALL FITCH CREDIT RATINGS ARE SUBJECT TO CERTAIN LIMITATIONS AND DISCLAIMERS. PLEASE READ THESE LIMITATIONS AND DISCLAIMERS BY FOLLOWING THIS LINK: <a href="HTTPS://WWW.FITCHRATINGS.COM/UNDERSTANDINGCREDITRATINGS">HTTPS://WWW.FITCHRATINGS.COM/UNDERSTANDINGCREDITRATINGS</a>. IN ADDITION, THE FOLLOWING <a href="https://www.fitchratings.com/rating-definitions-document">HTTPS://WWW.FITCHRATINGS.COM/RATING-DEFINITIONS-DOCUMENT</a> DETAILS FITCH'S RATING DEFINITIONS FOR EACH RATING SCALE AND RATING CATEGORIES, INCLUDING DEFINITIONS RELATING TO DEFAULT. PUBLISHED RATINGS, CRITERIA, AND METHODOLOGIES ARE AVAILABLE FROM THIS SITE AT ALL TIMES. FITCH'S CODE OF CONDUCT, CONFIDENTIALITY, CONFLICTS OF INTEREST, AFFILIATE FIREWALL, COMPLIANCE, AND OTHER RELEVANT POLICIES AND PROCEDURES ARE ALSO AVAILABLE FROM THE CODE OF CONDUCT SECTION OF THIS SITE. DIRECTORS AND SHAREHOLDERS RELEVANT INTERESTS ARE AVAILABLE AT <a href="https://www.fitchratings.com/site/regulatory">HTTPS://WWW.FITCHRATINGS.COM/SITE/REGULATORY</a>. FITCH MAY HAVE PROVIDED ANOTHER PERMISSIBLE SERVICE OR ANCILLARY SERVICE TO THE RATED ENTITY OR ITS RELATED THIRD PARTIES. DETAILS OF PERMISSIBLE SERVICE(S) FOR WHICH THE LEAD ANALYST IS BASED IN AN ESMA- OR FCA-REGISTERED FITCH RATINGS COMPANY (OR BRANCH OF SUCH A COMPANY) OR ANCILLARY SERVICE(S) CAN BE FOUND ON THE ENTITY SUMMARY PAGE FOR THIS ISSUER ON THE FITCH RATINGS WEBSITE.<br/><br/>Copyright &amp;#169; 2022 by Fitch Ratings, Inc., Fitch Ratings Ltd. and its subsidiaries. 33 Whitehall Street, NY, NY 10004. Telephone: 1-800-753-4824, (212) 908-0500. Fax: (212) 480-4435. Reproduction or retransmission in whole or in part is prohibited except by permission. All rights reserved. In issuing and maintaining its ratings and in making other reports (including forecast information), Fitch relies on factual information it receives from issuers and underwriters and from other sources Fitch believes to be credible. Fitch conducts a reasonable investigation of the factual information relied upon by it in accordance with its ratings methodology, and obtains reasonable verification of that information from independent sources, to the extent such sources are available for a given security or in a given jurisdiction. The manner of Fitch’s factual investigation and the scope of the third-party verification it obtains will vary depending on the nature of the rated security and its issuer, the requirements and practices in the jurisdiction in which the rated security is offered and sold and/or the issuer is located, the availability and nature of relevant public information, access to the management of the issuer and its advisers, the availability of pre-existing third-party verifications such as audit reports, agreed-upon procedures letters, appraisals, actuarial reports, engineering reports, legal opinions and other reports provided by third parties, the availability of independent and competent third- party verification sources with respect to the particular security or in the particular jurisdiction of the issuer, and a variety of other factors. Users of Fitch’s ratings and reports should understand that neither an enhanced factual investigation nor any third-party verification can ensure that all of the information Fitch relies on in connection with a rating or a report will be accurate and complete. Ultimately, the issuer and its advisers are responsible for the accuracy of the information they provide to Fitch and to the market in offering documents and other reports. In issuing its ratings and its reports, Fitch must rely on the work of experts, including independent auditors with respect to financial statements and attorneys with respect to legal and tax matters. Further, ratings and forecasts of financial and other information are inherently forward-looking and embody assumptions and predictions about future events that by their nature cannot be verified as facts. As a result, despite any verification of current facts, ratings and forecasts can be affected by future events or conditions that were not anticipated at the time a rating or forecast was issued or affirmed. <br/>The information in this report is provided “as is” without any representation or warranty of any kind, and Fitch does not represent or warrant that the report or any of its contents will meet any of the requirements of a recipient of the report. A Fitch rating is an opinion as to the creditworthiness of a security. This opinion and reports made by Fitch are based on established criteria and methodologies that Fitch is continuously evaluating and updating. Therefore, ratings and reports are the collective work product of Fitch and no individual, or group of individuals, is solely responsible for a rating or   a report. The rating does not address the risk of loss due to risks other than credit risk, unless such risk is specifically mentioned. Fitch is not engaged in the offer or sale of any security. All Fitch reports have shared authorship. Individuals identified in a Fitch report were involved in, but are not solely responsible for, the opinions stated therein. The individuals are named for contact purposes only. A report providing a Fitch rating is neither a prospectus nor a substitute for the information assembled, verified and presented to investors by the issuer and its agents in connection with the sale of the securities. Ratings may be changed or withdrawn at any time for any reason in the sole discretion of Fitch. Fitch does not provide investment advice of any sort. Ratings are not a recommendation to buy, sell, or hold any security. Ratings do not comment on the adequacy of market price, the suitability of any security for a particular investor, or the tax-exempt nature or taxability of payments made in respect to any security. Fitch receives fees from issuers, insurers, guarantors, other obligors, and underwriters for rating securities. Such fees generally vary from US$1,000 to US$750,000 (or the applicable currency equivalent) per issue. In certain cases, Fitch will rate all or a number of issues issued by a particular issuer, or insured or guaranteed by a particular insurer or guarantor, for a single annual fee. Such fees are expected to vary from US$10,000 to US$1,500,000 (or the applicable currency equivalent). The assignment, publication, or dissemination of a rating by Fitch shall not constitute a consent by Fitch to use its name as an expert in connection with any registration statement filed under the United States securities laws, the Financial Services and Markets Act of 2000 of the United Kingdom, or the securities laws of any particular jurisdiction. Due to the relative efficiency of electronic publishing and distribution, Fitch research may be available to electronic subscribers up to three days earlier than to print subscribers. <br/>For Australia, New Zealand, Taiwan and South Korea only: Fitch Australia Pty Ltd holds an Australian financial services license (AFS license no. 337123) which authorizes it to provide credit ratings to wholesale clients only. Credit ratings information published by Fitch is not intended to be used by persons who are retail clients within the meaning of the Corporations Act 2001<br/>Fitch Ratings, Inc. is registered with the U.S. Securities and Exchange Commission as a Nationally Recognized Statistical Rating Organization (the “NRSRO”). While certain of the NRSRO’s credit rating subsidiaries are listed on Item 3 of Form NRSRO and as such are authorized to issue credit ratings on behalf of the NRSRO (see <a href="https://www.fitchratings.com/site/regulatory">https://www.fitchratings.com/site/regulatory</a>), other credit rating subsidiaries are not listed on Form NRSRO (the “non-NRSROs”) and therefore credit ratings issued by those subsidiaries are not issued on behalf of the NRSRO. However, non-NRSRO personnel may participate in determining credit ratings issued by or on behalf of the NRSRO.</body>
+            <disclosure>Additional information is available on www.fitchratings.com</disclosure>
+            <title>Fitch Affirms Bain Capital Euro CLO 2025-1 DAC Class D and E Notes; Removes Rating Watch Positive</title>
+            <additionalDisclosures>
+              <ridfFormUrl>https://www.fitchratings.com/site/dodd-frank-disclosure/10367762</ridfFormUrl>
+              <solicitationStatus>https://www.fitchratings.com/site/pr/10367762#solicitation-status</solicitationStatus>
+              <unsolicitedCreditRatings>https://www.fitchratings.com/site/pr/10367762#unsolicited-credit-ratings-disclosures</unsolicitedCreditRatings>
+              <endorsementStatus>https://www.fitchratings.com/site/pr/10367762#endorsement-status</endorsementStatus>
+              <endorsementPolicy>https://www.fitchratings.com/site/pr/10367762#endorsement-policy</endorsementPolicy>
+            </additionalDisclosures>
+            <disclaimer>ALL FITCH CREDIT RATINGS ARE SUBJECT TO CERTAIN LIMITATIONS AND DISCLAIMERS. PLEASE READ THESE LIMITATIONS AND DISCLAIMERS BY FOLLOWING THIS LINK: <a href="HTTPS://WWW.FITCHRATINGS.COM/UNDERSTANDINGCREDITRATINGS">HTTPS://WWW.FITCHRATINGS.COM/UNDERSTANDINGCREDITRATINGS</a>. IN ADDITION, THE FOLLOWING <a href="https://www.fitchratings.com/rating-definitions-document">HTTPS://WWW.FITCHRATINGS.COM/RATING-DEFINITIONS-DOCUMENT</a> DETAILS FITCH'S RATING DEFINITIONS FOR EACH RATING SCALE AND RATING CATEGORIES, INCLUDING DEFINITIONS RELATING TO DEFAULT. PUBLISHED RATINGS, CRITERIA, AND METHODOLOGIES ARE AVAILABLE FROM THIS SITE AT ALL TIMES. FITCH'S CODE OF CONDUCT, CONFIDENTIALITY, CONFLICTS OF INTEREST, AFFILIATE FIREWALL, COMPLIANCE, AND OTHER RELEVANT POLICIES AND PROCEDURES ARE ALSO AVAILABLE FROM THE CODE OF CONDUCT SECTION OF THIS SITE. DIRECTORS AND SHAREHOLDERS RELEVANT INTERESTS ARE AVAILABLE AT <a href="https://www.fitchratings.com/site/regulatory">HTTPS://WWW.FITCHRATINGS.COM/SITE/REGULATORY</a>. FITCH MAY HAVE PROVIDED ANOTHER PERMISSIBLE SERVICE OR ANCILLARY SERVICE TO THE RATED ENTITY OR ITS RELATED THIRD PARTIES. DETAILS OF PERMISSIBLE SERVICE(S) FOR WHICH THE LEAD ANALYST IS BASED IN AN ESMA- OR FCA-REGISTERED FITCH RATINGS COMPANY (OR BRANCH OF SUCH A COMPANY) OR ANCILLARY SERVICE(S) CAN BE FOUND ON THE ENTITY SUMMARY PAGE FOR THIS ISSUER ON THE FITCH RATINGS WEBSITE.</disclaimer>
+            <copyRight>Copyright &amp;#169; 2022 by Fitch Ratings, Inc., Fitch Ratings Ltd. and its subsidiaries. 33 Whitehall Street, NY, NY 10004. Telephone: 1-800-753-4824, (212) 908-0500. Fax: (212) 480-4435. Reproduction or retransmission in whole or in part is prohibited except by permission. All rights reserved. In issuing and maintaining its ratings and in making other reports (including forecast information), Fitch relies on factual information it receives from issuers and underwriters and from other sources Fitch believes to be credible. Fitch conducts a reasonable investigation of the factual information relied upon by it in accordance with its ratings methodology, and obtains reasonable verification of that information from independent sources, to the extent such sources are available for a given security or in a given jurisdiction. The manner of Fitch’s factual investigation and the scope of the third-party verification it obtains will vary depending on the nature of the rated security and its issuer, the requirements and practices in the jurisdiction in which the rated security is offered and sold and/or the issuer is located, the availability and nature of relevant public information, access to the management of the issuer and its advisers, the availability of pre-existing third-party verifications such as audit reports, agreed-upon procedures letters, appraisals, actuarial reports, engineering reports, legal opinions and other reports provided by third parties, the availability of independent and competent third- party verification sources with respect to the particular security or in the particular jurisdiction of the issuer, and a variety of other factors. Users of Fitch’s ratings and reports should understand that neither an enhanced factual investigation nor any third-party verification can ensure that all of the information Fitch relies on in connection with a rating or a report will be accurate and complete. Ultimately, the issuer and its advisers are responsible for the accuracy of the information they provide to Fitch and to the market in offering documents and other reports. In issuing its ratings and its reports, Fitch must rely on the work of experts, including independent auditors with respect to financial statements and attorneys with respect to legal and tax matters. Further, ratings and forecasts of financial and other information are inherently forward-looking and embody assumptions and predictions about future events that by their nature cannot be verified as facts. As a result, despite any verification of current facts, ratings and forecasts can be affected by future events or conditions that were not anticipated at the time a rating or forecast was issued or affirmed. <br/>The information in this report is provided “as is” without any representation or warranty of any kind, and Fitch does not represent or warrant that the report or any of its contents will meet any of the requirements of a recipient of the report. A Fitch rating is an opinion as to the creditworthiness of a security. This opinion and reports made by Fitch are based on established criteria and methodologies that Fitch is continuously evaluating and updating. Therefore, ratings and reports are the collective work product of Fitch and no individual, or group of individuals, is solely responsible for a rating or   a report. The rating does not address the risk of loss due to risks other than credit risk, unless such risk is specifically mentioned. Fitch is not engaged in the offer or sale of any security. All Fitch reports have shared authorship. Individuals identified in a Fitch report were involved in, but are not solely responsible for, the opinions stated therein. The individuals are named for contact purposes only. A report providing a Fitch rating is neither a prospectus nor a substitute for the information assembled, verified and presented to investors by the issuer and its agents in connection with the sale of the securities. Ratings may be changed or withdrawn at any time for any reason in the sole discretion of Fitch. Fitch does not provide investment advice of any sort. Ratings are not a recommendation to buy, sell, or hold any security. Ratings do not comment on the adequacy of market price, the suitability of any security for a particular investor, or the tax-exempt nature or taxability of payments made in respect to any security. Fitch receives fees from issuers, insurers, guarantors, other obligors, and underwriters for rating securities. Such fees generally vary from US$1,000 to US$750,000 (or the applicable currency equivalent) per issue. In certain cases, Fitch will rate all or a number of issues issued by a particular issuer, or insured or guaranteed by a particular insurer or guarantor, for a single annual fee. Such fees are expected to vary from US$10,000 to US$1,500,000 (or the applicable currency equivalent). The assignment, publication, or dissemination of a rating by Fitch shall not constitute a consent by Fitch to use its name as an expert in connection with any registration statement filed under the United States securities laws, the Financial Services and Markets Act of 2000 of the United Kingdom, or the securities laws of any particular jurisdiction. Due to the relative efficiency of electronic publishing and distribution, Fitch research may be available to electronic subscribers up to three days earlier than to print subscribers. <br/>For Australia, New Zealand, Taiwan and South Korea only: Fitch Australia Pty Ltd holds an Australian financial services license (AFS license no. 337123) which authorizes it to provide credit ratings to wholesale clients only. Credit ratings information published by Fitch is not intended to be used by persons who are retail clients within the meaning of the Corporations Act 2001<br/>Fitch Ratings, Inc. is registered with the U.S. Securities and Exchange Commission as a Nationally Recognized Statistical Rating Organization (the “NRSRO”). While certain of the NRSRO’s credit rating subsidiaries are listed on Item 3 of Form NRSRO and as such are authorized to issue credit ratings on behalf of the NRSRO (see <a href="https://www.fitchratings.com/site/regulatory">https://www.fitchratings.com/site/regulatory</a>), other credit rating subsidiaries are not listed on Form NRSRO (the “non-NRSROs”) and therefore credit ratings issued by those subsidiaries are not issued on behalf of the NRSRO. However, non-NRSRO personnel may participate in determining credit ratings issued by or on behalf of the NRSRO.</copyRight>
+            <ratingList>
+              <rating>
+                <issuer>A XS3006152105</issuer>
+                <ratingType>Long Term Rating</ratingType>
+                <ratingAction>Affirmed</ratingAction>
+                <ratingOutlook>Rating Outlook Stable</ratingOutlook>
+                <ratingEffectiveDate>2026-11-27T00:00:58.000Z</ratingEffectiveDate>
+              </rating>
+              <rating>
+                <issuer>B XS3006152360</issuer>
+                <ratingType>Long Term Rating</ratingType>
+                <ratingAction>Affirmed</ratingAction>
+                <ratingOutlook>Rating Outlook Stable</ratingOutlook>
+                <ratingEffectiveDate>2026-11-27T00:00:58.000Z</ratingEffectiveDate>
+              </rating>
+              <rating>
+                <issuer>C XS3006152956</issuer>
+                <ratingType>Long Term Rating</ratingType>
+                <ratingAction>Affirmed</ratingAction>
+                <ratingOutlook>Rating Outlook Stable</ratingOutlook>
+                <ratingEffectiveDate>2026-11-27T00:00:58.000Z</ratingEffectiveDate>
+              </rating>
+              <rating>
+                <issuer>D XS3006153095</issuer>
+                <ratingType>Long Term Rating</ratingType>
+                <ratingAction>Affirmed</ratingAction>
+                <ratingOutlook>Rating Outlook Stable</ratingOutlook>
+                <ratingEffectiveDate>2026-11-27T00:00:58.000Z</ratingEffectiveDate>
+              </rating>
+              <rating>
+                <issuer>E XS3006152873</issuer>
+                <ratingType>Long Term Rating</ratingType>
+                <ratingAction>Affirmed</ratingAction>
+                <ratingOutlook>Rating Outlook Stable</ratingOutlook>
+                <ratingEffectiveDate>2026-11-27T00:00:58.000Z</ratingEffectiveDate>
+              </rating>
+              <rating>
+                <issuer>F XS3006153509</issuer>
+                <ratingType>Long Term Rating</ratingType>
+                <ratingAction>Affirmed</ratingAction>
+                <ratingOutlook>Rating Outlook Stable</ratingOutlook>
+                <ratingEffectiveDate>2026-11-27T00:00:58.000Z</ratingEffectiveDate>
+              </rating>
+            </ratingList>
+            <isinList>
+              <isin>
+                <attributeList>
+                  <attribute>
+                    <attributeName>isinCode</attributeName>
+                    <attributeValue>XS3006151982</attributeValue>
+                  </attribute>
+                </attributeList>
+              </isin>
+              <isin>
+                <attributeList>
+                  <attribute>
+                    <attributeName>isinCode</attributeName>
+                    <attributeValue>XS3006152105</attributeValue>
+                  </attribute>
+                </attributeList>
+              </isin>
+              <isin>
+                <attributeList>
+                  <attribute>
+                    <attributeName>isinCode</attributeName>
+                    <attributeValue>XS3006152014</attributeValue>
+                  </attribute>
+                </attributeList>
+              </isin>
+              <isin>
+                <attributeList>
+                  <attribute>
+                    <attributeName>isinCode</attributeName>
+                    <attributeValue>XS3006152360</attributeValue>
+                  </attribute>
+                </attributeList>
+              </isin>
+              <isin>
+                <attributeList>
+                  <attribute>
+                    <attributeName>isinCode</attributeName>
+                    <attributeValue>XS3006152790</attributeValue>
+                  </attribute>
+                </attributeList>
+              </isin>
+              <isin>
+                <attributeList>
+                  <attribute>
+                    <attributeName>isinCode</attributeName>
+                    <attributeValue>XS3006152956</attributeValue>
+                  </attribute>
+                </attributeList>
+              </isin>
+              <isin>
+                <attributeList>
+                  <attribute>
+                    <attributeName>isinCode</attributeName>
+                    <attributeValue>XS3006152527</attributeValue>
+                  </attribute>
+                </attributeList>
+              </isin>
+              <isin>
+                <attributeList>
+                  <attribute>
+                    <attributeName>isinCode</attributeName>
+                    <attributeValue>XS3006153095</attributeValue>
+                  </attribute>
+                </attributeList>
+              </isin>
+              <isin>
+                <attributeList>
+                  <attribute>
+                    <attributeName>isinCode</attributeName>
+                    <attributeValue>XS3006152873</attributeValue>
+                  </attribute>
+                </attributeList>
+              </isin>
+              <isin>
+                <attributeList>
+                  <attribute>
+                    <attributeName>isinCode</attributeName>
+                    <attributeValue>XS3006153251</attributeValue>
+                  </attribute>
+                </attributeList>
+              </isin>
+              <isin>
+                <attributeList>
+                  <attribute>
+                    <attributeName>isinCode</attributeName>
+                    <attributeValue>XS3006153335</attributeValue>
+                  </attribute>
+                </attributeList>
+              </isin>
+              <isin>
+                <attributeList>
+                  <attribute>
+                    <attributeName>isinCode</attributeName>
+                    <attributeValue>XS3006153509</attributeValue>
+                  </attribute>
+                </attributeList>
+              </isin>
+            </isinList>
+            <marketSectorList>
+              <marketSector>
+                <attributeList>
+                  <attribute>
+                    <attributeName>marketSectorName</attributeName>
+                    <attributeValue>Structured Finance</attributeValue>
+                  </attribute>
+                </attributeList>
+              </marketSector>
+            </marketSectorList>
+            <issuerList>
+              <issuer>
+                <attributeList>
+                  <attribute>
+                    <attributeName>IssuerName</attributeName>
+                    <attributeValue>Bain Capital Euro CLO 2025-1 DAC</attributeValue>
+                  </attribute>
+                </attributeList>
+              </issuer>
+            </issuerList>
+            <countryList>
+              <country>
+                <attributeList>
+                  <attribute>
+                    <attributeName>countryName</attributeName>
+                    <attributeValue>Multiple</attributeValue>
+                  </attribute>
+                  <attribute>
+                    <attributeName>countryCode</attributeName>
+                    <attributeValue>XXX</attributeValue>
+                  </attribute>
+                </attributeList>
+              </country>
+            </countryList>
+            <applicableCriteria>
+              <criteriaReport>
+                <attributeList>
+                  <attribute>
+                    <attributeName>criteriaReportTitle</attributeName>
+                    <attributeValue>Structured Finance and Covered Bonds Counterparty Rating Criteria Derivative Addendum(pub. 26 Jun 2026)</attributeValue>
+                  </attribute>
+                  <attribute>
+                    <attributeName>criteriaReportURL</attributeName>
+                    <attributeValue>https://www.fitchratings.com/site/re/10346384</attributeValue>
+                  </attribute>
+                </attributeList>
+              </criteriaReport>
+              <criteriaReport>
+                <attributeList>
+                  <attribute>
+                    <attributeName>criteriaReportTitle</attributeName>
+                    <attributeValue>CLOs and Corporate CDOs Rating Criteria(pub. 01 Jun 2026)</attributeValue>
+                  </attribute>
+                  <attribute>
+                    <attributeName>criteriaReportURL</attributeName>
+                    <attributeValue>https://www.fitchratings.com/site/re/10346471</attributeValue>
+                  </attribute>
+                </attributeList>
+              </criteriaReport>
+              <criteriaReport>
+                <attributeList>
+                  <attribute>
+                    <attributeName>criteriaReportTitle</attributeName>
+                    <attributeValue>Global Structured Finance Rating Criteria(pub. 05 Dec 2025)</attributeValue>
+                  </attribute>
+                  <attribute>
+                    <attributeName>criteriaReportURL</attributeName>
+                    <attributeValue>https://www.fitchratings.com/site/re/10329635</attributeValue>
+                  </attribute>
+                </attributeList>
+              </criteriaReport>
+              <criteriaReport>
+                <attributeList>
+                  <attribute>
+                    <attributeName>criteriaReportTitle</attributeName>
+                    <attributeValue>Structured Finance and Covered Bonds Country Risk Rating Criteria(pub. 16 Jun 2026)</attributeValue>
+                  </attribute>
+                  <attribute>
+                    <attributeName>criteriaReportURL</attributeName>
+                    <attributeValue>https://www.fitchratings.com/site/re/10348819</attributeValue>
+                  </attribute>
+                </attributeList>
+              </criteriaReport>
+              <criteriaReport>
+                <attributeList>
+                  <attribute>
+                    <attributeName>criteriaReportTitle</attributeName>
+                    <attributeValue>Structured Finance and Covered Bonds Counterparty Rating Criteria(pub. 26 Jun 2026)</attributeValue>
+                  </attribute>
+                  <attribute>
+                    <attributeName>criteriaReportURL</attributeName>
+                    <attributeValue>https://www.fitchratings.com/site/re/10346093</attributeValue>
+                  </attribute>
+                </attributeList>
+              </criteriaReport>
+              <criteriaReport>
+                <attributeList>
+                  <attribute>
+                    <attributeName>criteriaReportTitle</attributeName>
+                    <attributeValue>Structured Finance and Covered Bonds Interest Rate Stresses Rating Criteria(pub. 24 Oct 2025)</attributeValue>
+                  </attribute>
+                  <attribute>
+                    <attributeName>criteriaReportURL</attributeName>
+                    <attributeValue>https://www.fitchratings.com/site/re/10325732</attributeValue>
+                  </attribute>
+                </attributeList>
+              </criteriaReport>
+            </applicableCriteria>
+            <applicableModel>
+              <model>
+                <attributeList>
+                  <attribute>
+                    <attributeName>modelName</attributeName>
+                    <attributeValue>Global CLO Cash Flow Model</attributeValue>
+                  </attribute>
+                  <attribute>
+                    <attributeName>modelVersion</attributeName>
+                    <attributeValue>1.4.6</attributeValue>
+                  </attribute>
+                  <modelReportList>
+                    <modelReport>
+                      <modelAttributeList>
+                        <modelAttribute>
+                          <attributeName>modelReportTitle</attributeName>
+                          <attributeValue>CLOs and Corporate CDOs Rating Criteria</attributeValue>
+                        </modelAttribute>
+                        <modelAttribute>
+                          <attributeName>modelReportURL</attributeName>
+                          <attributeValue>https://www.fitchratings.com/site/re/10346471</attributeValue>
+                        </modelAttribute>
+                      </modelAttributeList>
+                    </modelReport>
+                  </modelReportList>
+                </attributeList>
+              </model>
+              <model>
+                <attributeList>
+                  <attribute>
+                    <attributeName>modelName</attributeName>
+                    <attributeValue>Portfolio Stress Model</attributeValue>
+                  </attribute>
+                  <attribute>
+                    <attributeName>modelVersion</attributeName>
+                    <attributeValue>1.11.2</attributeValue>
+                  </attribute>
+                  <modelReportList>
+                    <modelReport>
+                      <modelAttributeList>
+                        <modelAttribute>
+                          <attributeName>modelReportTitle</attributeName>
+                          <attributeValue>State Revolving Fund and Municipal Finance Pool Program Rating Criteria</attributeValue>
+                        </modelAttribute>
+                        <modelAttribute>
+                          <attributeName>modelReportURL</attributeName>
+                          <attributeValue>https://www.fitchratings.com/site/re/10299248</attributeValue>
+                        </modelAttribute>
+                      </modelAttributeList>
+                    </modelReport>
+                  </modelReportList>
+                </attributeList>
+              </model>
+            </applicableModel>
+            <mediaContactsList>
+              <mediaContact>
+                <attributeList>
+                  <attribute>
+                    <attributeName>firstName</attributeName>
+                    <attributeValue>Athos</attributeValue>
+                  </attribute>
+                  <attribute>
+                    <attributeName>lastName</attributeName>
+                    <attributeValue>Larkou</attributeValue>
+                  </attribute>
+                  <attribute>
+                    <attributeName>email</attributeName>
+                    <attributeValue>athos.larkou@thefitchgroup.com</attributeValue>
+                  </attribute>
+                  <attribute>
+                    <attributeName>phone</attributeName>
+                    <attributeValue>+44 20 3530 1549</attributeValue>
+                  </attribute>
+                  <attribute>
+                    <attributeName>location</attributeName>
+                    <attributeValue>London</attributeValue>
+                  </attribute>
+                </attributeList>
+              </mediaContact>
+              <mediaContact>
+                <attributeList>
+                  <attribute>
+                    <attributeName>firstName</attributeName>
+                    <attributeValue>Pilar</attributeValue>
+                  </attribute>
+                  <attribute>
+                    <attributeName>lastName</attributeName>
+                    <attributeValue>Perez</attributeValue>
+                  </attribute>
+                  <attribute>
+                    <attributeName>email</attributeName>
+                    <attributeValue>pilar.perez@fitchratings.com</attributeValue>
+                  </attribute>
+                  <attribute>
+                    <attributeName>phone</attributeName>
+                    <attributeValue>+34 93 323 8414</attributeValue>
+                  </attribute>
+                  <attribute>
+                    <attributeName>location</attributeName>
+                    <attributeValue>Barcelona</attributeValue>
+                  </attribute>
+                </attributeList>
+              </mediaContact>
+            </mediaContactsList>
+          </nitf>
+        </inlineXML>
+      </contentSet>
+    </newsItem>
+  </itemSet>
+</newsMessage>

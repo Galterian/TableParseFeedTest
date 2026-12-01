@@ -1,0 +1,1142 @@
+[
+  {
+    "id": "ucpp-011db450-b3be-45a7-bb70-5a0439ccfa13",
+    "file_id": "nRC_27.11.2026_13.55_364.xml",
+    "file_path": "isl_sftppush/20261127/nRC_27.11.2026_13.55_364_1255220122377.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T12:55:22.015760Z",
+    "date_started_initial_processing": "2026-11-27T12:55:22.021830Z",
+    "date_started_most_recent_processing": "2026-11-27T12:55:22.021830Z",
+    "date_completed_processing": "2026-11-27T12:55:22.205874Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T12:55:22.205874Z",
+    "published_contents": [
+      {
+        "id": "isl_sftppush/20261127/rtns_nRC_27.11.2026_13.55_364_125522091954.txt",
+        "headline": "Banca Agricola Popolare di Sicilia: Standard Ethics assegna Outlook Positivo",
+        "codes": "",
+        "file_alpha": "ISL7650",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "isl_sftppush/20261127/nRC_27.11.2026_13.55_364_125522097496.txt",
+        "headline": "Banca Agricola Popolare di Sicilia: Standard Ethics assegna Outlook Positivo",
+        "codes": "O/DJIT N/DJIT P/ISL F/PROVIDER=\"ISL\" N/ITAL N/NENG F/CAT=\"ESG\" F/CAT=\"RDC\" F/CAT=\"ITA\" F/ISL_ID=\"nRC_27.11.2026_13.55_364\" F/REV=\"1\" F/RT=\"2026-11-27T12:55:22.012242Z\" F/PT=\"2026-11-27T12:55:22.062065Z\" F/UN=UCPPISL P/NONP P/UCPI F/UCPPID=\"011db450-b3be-45a7-bb70-5a0439ccfa13\"",
+        "file_alpha": "ISL7651",
+        "publisher": "pubs",
+        "routing": "PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "isl_sftppush/20261127/rtns_nRC_27.11.2026_13.55_364_125522095838.txt",
+        "headline": "Banca Agricola Popolare di Sicilia: Standard Ethics assegna Outlook Positivo",
+        "codes": "",
+        "file_alpha": "ISL7652",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL2",
+        "publication_status": 1
+      },
+      {
+        "id": "isl_sftppush/20261127/rtns_nRC_27.11.2026_13.55_364_125522085920.txt",
+        "headline": "Banca Agricola Popolare di Sicilia: Standard Ethics assegna Outlook Positivo",
+        "codes": "",
+        "file_alpha": "ISL7653",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "isl_sftppush",
+    "manifest_id": "isl_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 49,
+    "saved_as": "nRC_27.11.2026_13.55_364.xml"
+  },
+  {
+    "id": "ucpp-0cea807b-9b4c-44c6-8b60-c403485e4fa3",
+    "file_id": "nRC_27.11.2026_13.50_361.xml",
+    "file_path": "isl_sftppush/20261127/nRC_27.11.2026_13.50_361_1250199345996.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T12:50:19.937914Z",
+    "date_started_initial_processing": "2026-11-27T12:50:19.943093Z",
+    "date_started_most_recent_processing": "2026-11-27T12:50:19.943093Z",
+    "date_completed_processing": "2026-11-27T12:50:20.113114Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T12:50:20.113114Z",
+    "published_contents": [
+      {
+        "id": "isl_sftppush/20261127/rtns_nRC_27.11.2026_13.50_361_125020017727.txt",
+        "headline": "Borse Asiatiche: roundup",
+        "codes": "",
+        "file_alpha": "ISL7741",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "isl_sftppush/20261127/nRC_27.11.2026_13.50_361_125020009947.txt",
+        "headline": "Borse Asiatiche: roundup",
+        "codes": "O/DJIT N/DJIT P/ISL F/PROVIDER=\"ISL\" N/ITAL N/NENG F/CAT=\"BET\" F/CAT=\"RDC\" F/CAT=\"ITA\" F/ISL_ID=\"nRC_27.11.2026_13.50_361\" F/REV=\"1\" F/RT=\"2026-11-27T12:50:19.934603Z\" F/PT=\"2026-11-27T12:50:19.998232Z\" F/UN=UCPPISL P/NONP P/UCPI F/UCPPID=\"0cea807b-9b4c-44c6-8b60-c403485e4fa3\"",
+        "file_alpha": "ISL7742",
+        "publisher": "pubs",
+        "routing": "PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "isl_sftppush/20261127/rtns_nRC_27.11.2026_13.50_361_125020005682.txt",
+        "headline": "Borse Asiatiche: roundup",
+        "codes": "",
+        "file_alpha": "ISL7743",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL1",
+        "publication_status": 1
+      },
+      {
+        "id": "isl_sftppush/20261127/rtns_nRC_27.11.2026_13.50_361_125020023681.txt",
+        "headline": "Borse Asiatiche: roundup",
+        "codes": "",
+        "file_alpha": "ISL7744",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "isl_sftppush",
+    "manifest_id": "isl_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 63,
+    "saved_as": "nRC_27.11.2026_13.50_361.xml"
+  },
+  {
+    "id": "ucpp-d164ca04-9c7c-4d89-9526-9252ba11da16",
+    "file_id": "nRC_27.11.2026_13.49_360.xml",
+    "file_path": "isl_sftppush/20261127/nRC_27.11.2026_13.49_360_1249422544563.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T12:49:42.257422Z",
+    "date_started_initial_processing": "2026-11-27T12:49:42.262752Z",
+    "date_started_most_recent_processing": "2026-11-27T12:49:42.262752Z",
+    "date_completed_processing": "2026-11-27T12:49:42.417514Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T12:49:42.417514Z",
+    "published_contents": [
+      {
+        "id": "isl_sftppush/20261127/rtns_nRC_27.11.2026_13.49_360_124942349387.txt",
+        "headline": "Kuwait: Tajani, drone costruito in Iran, inaccettabile attacco a Paesi del Golfo",
+        "codes": "",
+        "file_alpha": "ISL7405",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "isl_sftppush/20261127/nRC_27.11.2026_13.49_360_124942313071.txt",
+        "headline": "Kuwait: Tajani, drone costruito in Iran, inaccettabile attacco a Paesi del Golfo",
+        "codes": "O/DJIT N/DJIT P/ISL F/PROVIDER=\"ISL\" N/ITAL N/NENG F/CAT=\"POL\" F/CAT=\"RDC\" F/CAT=\"EUROPA\" F/CAT=\"ITALIA\" F/CAT=\"VENETO\" F/CAT=\"PROVINCIA_DI_VERONA\" F/CAT=\"COMUNE_DI_VERONA\" F/CAT=\"VERONA\" F/CAT=\"ASIA\" F/CAT=\"IRAN\" F/CAT=\"KUWAIT\" F/CAT=\"POLITICA\" F/CAT=\"ITA\" F/ISL_ID=\"nRC_27.11.2026_13.49_360\" F/REV=\"1\" F/RT=\"2026-11-27T12:49:42.254461Z\" F/PT=\"2026-11-27T12:49:42.301332Z\" F/UN=UCPPISL P/NONP P/UCPI F/UCPPID=\"d164ca04-9c7c-4d89-9526-9252ba11da16\"",
+        "file_alpha": "ISL7406",
+        "publisher": "pubs",
+        "routing": "PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "isl_sftppush/20261127/rtns_nRC_27.11.2026_13.49_360_124942322197.txt",
+        "headline": "Kuwait: Tajani, drone costruito in Iran, inaccettabile attacco a Paesi del Golfo",
+        "codes": "",
+        "file_alpha": "ISL7407",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL7",
+        "publication_status": 1
+      },
+      {
+        "id": "isl_sftppush/20261127/rtns_nRC_27.11.2026_13.49_360_124942390582.txt",
+        "headline": "Kuwait: Tajani, drone costruito in Iran, inaccettabile attacco a Paesi del Golfo",
+        "codes": "",
+        "file_alpha": "ISL7408",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "isl_sftppush",
+    "manifest_id": "isl_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 46,
+    "saved_as": "nRC_27.11.2026_13.49_360.xml"
+  },
+  {
+    "id": "ucpp-17f814a2-c5e6-4ce5-8c51-9303932899c1",
+    "file_id": "nRC_27.11.2026_13.49_359.xml",
+    "file_path": "isl_sftppush/20261127/nRC_27.11.2026_13.49_359_1249389505184.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T12:49:38.956388Z",
+    "date_started_initial_processing": "2026-11-27T12:49:38.962165Z",
+    "date_started_most_recent_processing": "2026-11-27T12:49:38.962165Z",
+    "date_completed_processing": "2026-11-27T12:49:39.118028Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T12:49:39.118028Z",
+    "published_contents": [
+      {
+        "id": "isl_sftppush/20261127/rtns_nRC_27.11.2026_13.49_359_124939059390.txt",
+        "headline": "Tassi Euribor: fixing",
+        "codes": "",
+        "file_alpha": "ISL7401",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "isl_sftppush/20261127/nRC_27.11.2026_13.49_359_124939020956.txt",
+        "headline": "Tassi Euribor: fixing",
+        "codes": "O/DJIT N/DJIT P/ISL F/PROVIDER=\"ISL\" N/ITAL N/NENG F/CAT=\"TUT\" F/CAT=\"RDC\" F/CAT=\"ITA\" F/ISL_ID=\"nRC_27.11.2026_13.49_359\" F/REV=\"1\" F/RT=\"2026-11-27T12:49:38.950522Z\" F/PT=\"2026-11-27T12:49:39.004438Z\" F/UN=UCPPISL P/NONP P/UCPI F/UCPPID=\"17f814a2-c5e6-4ce5-8c51-9303932899c1\"",
+        "file_alpha": "ISL7402",
+        "publisher": "pubs",
+        "routing": "PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "isl_sftppush/20261127/rtns_nRC_27.11.2026_13.49_359_124939017160.txt",
+        "headline": "Tassi Euribor: fixing",
+        "codes": "",
+        "file_alpha": "ISL7403",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL8",
+        "publication_status": 1
+      },
+      {
+        "id": "isl_sftppush/20261127/rtns_nRC_27.11.2026_13.49_359_124939028630.txt",
+        "headline": "Tassi Euribor: fixing",
+        "codes": "",
+        "file_alpha": "ISL7404",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "isl_sftppush",
+    "manifest_id": "isl_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 53,
+    "saved_as": "nRC_27.11.2026_13.49_359.xml"
+  },
+  {
+    "id": "ucpp-dd1b4974-e227-4c58-99d6-3a20361673dd",
+    "file_id": "nRC_27.11.2026_13.49_358.xml",
+    "file_path": "isl_sftppush/20261127/nRC_27.11.2026_13.49_358_1249088735681.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T12:49:08.876681Z",
+    "date_started_initial_processing": "2026-11-27T12:49:08.881540Z",
+    "date_started_most_recent_processing": "2026-11-27T12:49:08.881540Z",
+    "date_completed_processing": "2026-11-27T12:49:09.427492Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T12:49:09.427492Z",
+    "published_contents": [
+      {
+        "id": "isl_sftppush/20261127/rtns_nRC_27.11.2026_13.49_358_124908931032.txt",
+        "headline": "Euribor 3M(360/365):2.791/2.830",
+        "codes": "",
+        "file_alpha": "ISL7646",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "isl_sftppush/20261127/nRC_27.11.2026_13.49_358_124908925746.txt",
+        "headline": "Euribor 3M(360/365):2.791/2.830",
+        "codes": "O/DJIT N/DJIT P/ISL F/PROVIDER=\"ISL\" N/ITAL N/NENG F/CAT=\"TUT\" F/CAT=\"RDC\" F/CAT=\"ITA\" F/ISL_ID=\"nRC_27.11.2026_13.49_358\" F/REV=\"1\" F/RT=\"2026-11-27T12:49:08.873573Z\" F/PT=\"2026-11-27T12:49:08.908831Z\" F/UN=UCPPISL P/NONP P/UCPI F/UCPPID=\"dd1b4974-e227-4c58-99d6-3a20361673dd\"",
+        "file_alpha": "ISL7647",
+        "publisher": "pubs",
+        "routing": "PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "isl_sftppush/20261127/rtns_nRC_27.11.2026_13.49_358_124908920295.txt",
+        "headline": "Euribor 3M(360/365):2.791/2.830",
+        "codes": "",
+        "file_alpha": "ISL7648",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL1",
+        "publication_status": 1
+      },
+      {
+        "id": "isl_sftppush/20261127/rtns_nRC_27.11.2026_13.49_358_124908934920.txt",
+        "headline": "Euribor 3M(360/365):2.791/2.830",
+        "codes": "",
+        "file_alpha": "ISL7649",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "isl_sftppush",
+    "manifest_id": "isl_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 35,
+    "saved_as": "nRC_27.11.2026_13.49_358.xml"
+  },
+  {
+    "id": "ucpp-a7c29dd4-214f-489b-ac03-98c72ae8fa5a",
+    "file_id": "nRC_27.11.2026_13.47_357.xml",
+    "file_path": "isl_sftppush/20261127/nRC_27.11.2026_13.47_357_1247579446479.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T12:47:57.948000Z",
+    "date_started_initial_processing": "2026-11-27T12:47:57.953609Z",
+    "date_started_most_recent_processing": "2026-11-27T12:47:57.953609Z",
+    "date_completed_processing": "2026-11-27T12:47:58.478399Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T12:47:58.478399Z",
+    "published_contents": [
+      {
+        "id": "isl_sftppush/20261127/rtns_nRC_27.11.2026_13.47_357_124758132242.txt",
+        "headline": "Bouygues: Standard Ethics ha assegnato un Outlook 'Negativo' e confermato Rating 'EE-'",
+        "codes": "",
+        "file_alpha": "ISL7015",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "isl_sftppush/20261127/nRC_27.11.2026_13.47_357_124758004924.txt",
+        "headline": "Bouygues: Standard Ethics ha assegnato un Outlook 'Negativo' e confermato Rating 'EE-'",
+        "codes": "O/DJIT N/DJIT P/ISL F/PROVIDER=\"ISL\" N/ITAL N/NENG F/CAT=\"ESG\" F/CAT=\"RDC\" F/CAT=\"ENE\" F/CAT=\"BOUYGUES\" F/CAT=\"FINANZA\" F/CAT=\"RATING_DI_SOCIETA\" F/CAT=\"ITA\" FR0000120503 F/ISL_ID=\"nRC_27.11.2026_13.47_357\" F/REV=\"1\" F/RT=\"2026-11-27T12:47:57.944651Z\" F/PT=\"2026-11-27T12:47:57.992841Z\" F/UN=UCPPISL P/NONP P/UCPI F/UCPPID=\"a7c29dd4-214f-489b-ac03-98c72ae8fa5a\"",
+        "file_alpha": "ISL7016",
+        "publisher": "pubs",
+        "routing": "PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "isl_sftppush/20261127/rtns_nRC_27.11.2026_13.47_357_124757998279.txt",
+        "headline": "Bouygues: Standard Ethics ha assegnato un Outlook 'Negativo' e confermato Rating 'EE-'",
+        "codes": "",
+        "file_alpha": "ISL7017",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL8",
+        "publication_status": 1
+      },
+      {
+        "id": "isl_sftppush/20261127/rtns_nRC_27.11.2026_13.47_357_124758022560.txt",
+        "headline": "Bouygues: Standard Ethics ha assegnato un Outlook 'Negativo' e confermato Rating 'EE-'",
+        "codes": "",
+        "file_alpha": "ISL7018",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "isl_sftppush",
+    "manifest_id": "isl_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 48,
+    "saved_as": "nRC_27.11.2026_13.47_357.xml"
+  },
+  {
+    "id": "ucpp-a1916633-59ce-4ce6-a205-b53611a93302",
+    "file_id": "nRC_27.11.2026_13.43_356.xml",
+    "file_path": "isl_sftppush/20261127/nRC_27.11.2026_13.43_356_1243276579567.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T12:43:27.662559Z",
+    "date_started_initial_processing": "2026-11-27T12:43:27.667685Z",
+    "date_started_most_recent_processing": "2026-11-27T12:43:27.667685Z",
+    "date_completed_processing": "2026-11-27T12:43:27.850039Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T12:43:27.850039Z",
+    "published_contents": [
+      {
+        "id": "isl_sftppush/20261127/rtns_nRC_27.11.2026_13.43_356_124327778435.txt",
+        "headline": "Cambi: Indicazioni della mattina",
+        "codes": "",
+        "file_alpha": "ISL7397",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "isl_sftppush/20261127/nRC_27.11.2026_13.43_356_124327743858.txt",
+        "headline": "Cambi: Indicazioni della mattina",
+        "codes": "O/DJIT N/DJIT P/ISL F/PROVIDER=\"ISL\" N/ITAL N/NENG F/CAT=\"CMB\" F/CAT=\"RDC\" F/CAT=\"ITA\" F/CAT=\"BOX_CAMBI\" F/ISL_ID=\"nRC_27.11.2026_13.43_356\" F/REV=\"1\" F/RT=\"2026-11-27T12:43:27.657960Z\" F/PT=\"2026-11-27T12:43:27.731562Z\" F/UN=UCPPISL P/NONP P/UCPI F/UCPPID=\"a1916633-59ce-4ce6-a205-b53611a93302\"",
+        "file_alpha": "ISL7398",
+        "publisher": "pubs",
+        "routing": "PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "isl_sftppush/20261127/rtns_nRC_27.11.2026_13.43_356_124327737358.txt",
+        "headline": "Cambi: Indicazioni della mattina",
+        "codes": "",
+        "file_alpha": "ISL7399",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL1",
+        "publication_status": 1
+      },
+      {
+        "id": "isl_sftppush/20261127/rtns_nRC_27.11.2026_13.43_356_124327757686.txt",
+        "headline": "Cambi: Indicazioni della mattina",
+        "codes": "",
+        "file_alpha": "ISL7400",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "isl_sftppush",
+    "manifest_id": "isl_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 73,
+    "saved_as": "nRC_27.11.2026_13.43_356.xml"
+  },
+  {
+    "id": "ucpp-dc9d15da-ca4d-45a2-9395-5bce7d2a209f",
+    "file_id": "nRC_27.11.2026_13.40_355.xml",
+    "file_path": "isl_sftppush/20261127/nRC_27.11.2026_13.40_355_1240182061472.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T12:40:18.209777Z",
+    "date_started_initial_processing": "2026-11-27T12:40:18.219145Z",
+    "date_started_most_recent_processing": "2026-11-27T12:40:18.219145Z",
+    "date_completed_processing": "2026-11-27T12:40:18.862751Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T12:40:18.862751Z",
+    "published_contents": [
+      {
+        "id": "isl_sftppush/20261127/rtns_nRC_27.11.2026_13.40_355_124018278316.txt",
+        "headline": "Cme: Futures su Indici",
+        "codes": "",
+        "file_alpha": "ISL7393",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "isl_sftppush/20261127/nRC_27.11.2026_13.40_355_124018270415.txt",
+        "headline": "Cme: Futures su Indici",
+        "codes": "O/DJIT N/DJIT P/ISL F/PROVIDER=\"ISL\" N/ITAL N/NENG F/CAT=\"BET\" F/CAT=\"RDC\" F/CAT=\"ITA\" F/ISL_ID=\"nRC_27.11.2026_13.40_355\" F/REV=\"1\" F/RT=\"2026-11-27T12:40:18.206153Z\" F/PT=\"2026-11-27T12:40:18.247272Z\" F/UN=UCPPISL P/NONP P/UCPI F/UCPPID=\"dc9d15da-ca4d-45a2-9395-5bce7d2a209f\"",
+        "file_alpha": "ISL7394",
+        "publisher": "pubs",
+        "routing": "PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "isl_sftppush/20261127/rtns_nRC_27.11.2026_13.40_355_124018253174.txt",
+        "headline": "Cme: Futures su Indici",
+        "codes": "",
+        "file_alpha": "ISL7395",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL7",
+        "publication_status": 1
+      },
+      {
+        "id": "isl_sftppush/20261127/rtns_nRC_27.11.2026_13.40_355_124018272841.txt",
+        "headline": "Cme: Futures su Indici",
+        "codes": "",
+        "file_alpha": "ISL7396",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "isl_sftppush",
+    "manifest_id": "isl_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 41,
+    "saved_as": "nRC_27.11.2026_13.40_355.xml"
+  },
+  {
+    "id": "ucpp-135c1ef2-9dc0-4d0c-b662-f0de3057561d",
+    "file_id": "nRC_27.11.2026_13.38_354.xml",
+    "file_path": "isl_sftppush/20261127/nRC_27.11.2026_13.38_354_1238523949080.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T12:38:52.398151Z",
+    "date_started_initial_processing": "2026-11-27T12:38:52.404981Z",
+    "date_started_most_recent_processing": "2026-11-27T12:38:52.404981Z",
+    "date_completed_processing": "2026-11-27T12:38:52.575607Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T12:38:52.575607Z",
+    "published_contents": [
+      {
+        "id": "isl_sftppush/20261127/rtns_nRC_27.11.2026_13.38_354_123852490087.txt",
+        "headline": "Moda: 'Renzo Rosso. Una Vita Oltre', la biografia del fondatore di OTB",
+        "codes": "",
+        "file_alpha": "ISL7011",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "isl_sftppush/20261127/nRC_27.11.2026_13.38_354_123852468708.txt",
+        "headline": "Moda: 'Renzo Rosso. Una Vita Oltre', la biografia del fondatore di OTB",
+        "codes": "O/DJIT N/DJIT P/ISL F/PROVIDER=\"ISL\" N/ITAL N/NENG F/CAT=\"FIN\" F/CAT=\"RDC\" F/CAT=\"AMERICA_DEL_NORD\" F/CAT=\"STATI_UNITI_D_AMERICA\" F/CAT=\"FLORIDA\" F/CAT=\"MIAMI\" F/CAT=\"EUROPA\" F/CAT=\"ITALIA\" F/CAT=\"LOMBARDIA\" F/CAT=\"PROVINCIA_DI_MILANO\" F/CAT=\"COMUNE_DI_MILANO\" F/CAT=\"MILANO\" F/CAT=\"ECONOMIA\" F/CAT=\"IMPRESA\" F/CAT=\"ITA\" F/ISL_ID=\"nRC_27.11.2026_13.38_354\" F/REV=\"1\" F/RT=\"2026-11-27T12:38:52.394911Z\" F/PT=\"2026-11-27T12:38:52.456835Z\" F/UN=UCPPISL P/NONP P/UCPI F/UCPPID=\"135c1ef2-9dc0-4d0c-b662-f0de3057561d\"",
+        "file_alpha": "ISL7012",
+        "publisher": "pubs",
+        "routing": "PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "isl_sftppush/20261127/rtns_nRC_27.11.2026_13.38_354_123852491561.txt",
+        "headline": "Moda: 'Renzo Rosso. Una Vita Oltre', la biografia del fondatore di OTB",
+        "codes": "",
+        "file_alpha": "ISL7013",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL1",
+        "publication_status": 1
+      },
+      {
+        "id": "isl_sftppush/20261127/rtns_nRC_27.11.2026_13.38_354_123852516356.txt",
+        "headline": "Moda: 'Renzo Rosso. Una Vita Oltre', la biografia del fondatore di OTB",
+        "codes": "",
+        "file_alpha": "ISL7014",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "isl_sftppush",
+    "manifest_id": "isl_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 61,
+    "saved_as": "nRC_27.11.2026_13.38_354.xml"
+  },
+  {
+    "id": "ucpp-257a3807-6750-42c0-be36-f396d1ff9b59",
+    "file_id": "nRC_27.11.2026_13.36_353.xml",
+    "file_path": "isl_sftppush/20261127/nRC_27.11.2026_13.36_353_1236206080728.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T12:36:20.612724Z",
+    "date_started_initial_processing": "2026-11-27T12:36:20.617856Z",
+    "date_started_most_recent_processing": "2026-11-27T12:36:20.617856Z",
+    "date_completed_processing": "2026-11-27T12:36:20.777695Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T12:36:20.777695Z",
+    "published_contents": [
+      {
+        "id": "isl_sftppush/20261127/rtns_nRC_27.11.2026_13.36_353_123620697039.txt",
+        "headline": "Deutsche Borse: da Commissione Ue ok ad acquisizione di Allfunds",
+        "codes": "",
+        "file_alpha": "ISL7557",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "isl_sftppush/20261127/nRC_27.11.2026_13.36_353_123620678861.txt",
+        "headline": "Deutsche Borse: da Commissione Ue ok ad acquisizione di Allfunds",
+        "codes": "O/DJIT N/DJIT P/ISL F/PROVIDER=\"ISL\" N/ITAL N/NENG F/CAT=\"FIN\" F/CAT=\"RDC\" F/CAT=\"ASS\" F/CAT=\"EURO\" F/CAT=\"FINANZA\" F/CAT=\"FUSIONI_ACQUISIZIONI\" F/CAT=\"ACQUISIZIONE\" F/CAT=\"POLITICA\" F/CAT=\"ISTITUZIONI_UE\" F/CAT=\"COMMISSIONE\" F/CAT=\"MERCATI\" F/CAT=\"BORSE\" F/CAT=\"ITA\" F/CAT=\"EURO_BOTTOM\" F/ISL_ID=\"nRC_27.11.2026_13.36_353\" F/REV=\"1\" F/RT=\"2026-11-27T12:36:20.608076Z\" F/PT=\"2026-11-27T12:36:20.667231Z\" F/UN=UCPPISL P/NONP P/UCPI F/UCPPID=\"257a3807-6750-42c0-be36-f396d1ff9b59\"",
+        "file_alpha": "ISL7558",
+        "publisher": "pubs",
+        "routing": "PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "isl_sftppush/20261127/rtns_nRC_27.11.2026_13.36_353_123620687395.txt",
+        "headline": "Deutsche Borse: da Commissione Ue ok ad acquisizione di Allfunds",
+        "codes": "",
+        "file_alpha": "ISL7559",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL5",
+        "publication_status": 1
+      },
+      {
+        "id": "isl_sftppush/20261127/rtns_nRC_27.11.2026_13.36_353_123620690920.txt",
+        "headline": "Deutsche Borse: da Commissione Ue ok ad acquisizione di Allfunds",
+        "codes": "",
+        "file_alpha": "ISL7560",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "isl_sftppush",
+    "manifest_id": "isl_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 59,
+    "saved_as": "nRC_27.11.2026_13.36_353.xml"
+  },
+  {
+    "id": "ucpp-8f073396-0753-42b4-b8d0-02d5dc12d2db",
+    "file_id": "nRC_27.11.2026_13.35_352.xml",
+    "file_path": "isl_sftppush/20261127/nRC_27.11.2026_13.35_352_1235579979139.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T12:35:58.007119Z",
+    "date_started_initial_processing": "2026-11-27T12:35:58.012144Z",
+    "date_started_most_recent_processing": "2026-11-27T12:35:58.012144Z",
+    "date_completed_processing": "2026-11-27T12:35:58.532701Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T12:35:58.532701Z",
+    "published_contents": [
+      {
+        "id": "isl_sftppush/20261127/rtns_nRC_27.11.2026_13.35_352_123558091742.txt",
+        "headline": "Borsa elettrica: prezzi orari di mercato - MGP",
+        "codes": "",
+        "file_alpha": "ISL7553",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "isl_sftppush/20261127/nRC_27.11.2026_13.35_352_123558080823.txt",
+        "headline": "Borsa elettrica: prezzi orari di mercato - MGP",
+        "codes": "O/DJIT N/DJIT P/ISL F/PROVIDER=\"ISL\" N/ITAL N/NENG F/CAT=\"ECO\" F/CAT=\"RDC\" F/CAT=\"ITA\" F/ISL_ID=\"nRC_27.11.2026_13.35_352\" F/REV=\"1\" F/RT=\"2026-11-27T12:35:57.997921Z\" F/PT=\"2026-11-27T12:35:58.069118Z\" F/UN=UCPPISL P/NONP P/UCPI F/UCPPID=\"8f073396-0753-42b4-b8d0-02d5dc12d2db\"",
+        "file_alpha": "ISL7554",
+        "publisher": "pubs",
+        "routing": "PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "isl_sftppush/20261127/rtns_nRC_27.11.2026_13.35_352_123558078638.txt",
+        "headline": "Borsa elettrica: prezzi orari di mercato - MGP",
+        "codes": "",
+        "file_alpha": "ISL7555",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL6",
+        "publication_status": 1
+      },
+      {
+        "id": "isl_sftppush/20261127/rtns_nRC_27.11.2026_13.35_352_123558094674.txt",
+        "headline": "Borsa elettrica: prezzi orari di mercato - MGP",
+        "codes": "",
+        "file_alpha": "ISL7556",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "isl_sftppush",
+    "manifest_id": "isl_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 71,
+    "saved_as": "nRC_27.11.2026_13.35_352.xml"
+  },
+  {
+    "id": "ucpp-0988fbef-1a1e-45a6-baa5-c2e24779ff14",
+    "file_id": "nRC_27.11.2026_13.34_351.xml",
+    "file_path": "isl_sftppush/20261127/nRC_27.11.2026_13.34_351_1234124711935.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T12:34:12.474187Z",
+    "date_started_initial_processing": "2026-11-27T12:34:12.481025Z",
+    "date_started_most_recent_processing": "2026-11-27T12:34:12.481025Z",
+    "date_completed_processing": "2026-11-27T12:34:12.686535Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T12:34:12.686535Z",
+    "published_contents": [
+      {
+        "id": "isl_sftppush/20261127/rtns_nRC_27.11.2026_13.34_351_123412594690.txt",
+        "headline": "Economia e finanza dai giornali Usa",
+        "codes": "",
+        "file_alpha": "ISL7493",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "isl_sftppush/20261127/nRC_27.11.2026_13.34_351_123412579774.txt",
+        "headline": "Economia e finanza dai giornali Usa",
+        "codes": "O/DJIT N/DJIT P/ISL F/PROVIDER=\"ISL\" N/ITAL N/NENG F/CAT=\"FIN\" F/CAT=\"RDC\" F/CAT=\"NEWS\" F/CAT=\"EUROPA\" F/CAT=\"RUSSIA\" F/CAT=\"AMERICA_DEL_NORD\" F/CAT=\"STATI_UNITI_D_AMERICA\" F/CAT=\"CALIFORNIA\" F/CAT=\"LOS_ANGELES\" F/CAT=\"ITA\" F/ISL_ID=\"nRC_27.11.2026_13.34_351\" F/REV=\"1\" F/RT=\"2026-11-27T12:34:12.471198Z\" F/PT=\"2026-11-27T12:34:12.568230Z\" F/UN=UCPPISL P/NONP P/UCPI F/UCPPID=\"0988fbef-1a1e-45a6-baa5-c2e24779ff14\"",
+        "file_alpha": "ISL7494",
+        "publisher": "pubs",
+        "routing": "PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "isl_sftppush/20261127/rtns_nRC_27.11.2026_13.34_351_123412575967.txt",
+        "headline": "Economia e finanza dai giornali Usa",
+        "codes": "",
+        "file_alpha": "ISL7495",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL2",
+        "publication_status": 1
+      },
+      {
+        "id": "isl_sftppush/20261127/rtns_nRC_27.11.2026_13.34_351_123412595912.txt",
+        "headline": "Economia e finanza dai giornali Usa",
+        "codes": "",
+        "file_alpha": "ISL7496",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "isl_sftppush",
+    "manifest_id": "isl_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 97,
+    "saved_as": "nRC_27.11.2026_13.34_351.xml"
+  },
+  {
+    "id": "ucpp-85db3cfc-0715-4fb1-9896-139257d21bb1",
+    "file_id": "nRC_27.11.2026_13.31_349.xml",
+    "file_path": "isl_sftppush/20261127/nRC_27.11.2026_13.31_349_1231302361903.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T12:31:30.239480Z",
+    "date_started_initial_processing": "2026-11-27T12:31:30.246417Z",
+    "date_started_most_recent_processing": "2026-11-27T12:31:30.246417Z",
+    "date_completed_processing": "2026-11-27T12:31:30.425974Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T12:31:30.425974Z",
+    "published_contents": [
+      {
+        "id": "isl_sftppush/20261127/rtns_nRC_27.11.2026_13.31_349_123130325592.txt",
+        "headline": "Ddl bilancio: Foti, su condono nessuna rincorsa in maggioranza",
+        "codes": "",
+        "file_alpha": "ISL7642",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "isl_sftppush/20261127/nRC_27.11.2026_13.31_349_123130329097.txt",
+        "headline": "Ddl bilancio: Foti, su condono nessuna rincorsa in maggioranza",
+        "codes": "O/DJIT N/DJIT P/ISL F/PROVIDER=\"ISL\" N/ITAL N/NENG F/CAT=\"ECO\" F/CAT=\"RDC\" F/CAT=\"PA\" F/CAT=\"IMM\" F/CAT=\"EUROPA\" F/CAT=\"ITALIA\" F/CAT=\"VENETO\" F/CAT=\"PROVINCIA_DI_VERONA\" F/CAT=\"COMUNE_DI_VERONA\" F/CAT=\"VERONA\" F/CAT=\"GOVERNO\" F/CAT=\"FINANZA\" F/CAT=\"BILANCIO_DI_SOCIETA\" F/CAT=\"POLITICA\" F/CAT=\"POLITICA_ECONOMICA\" F/CAT=\"LEGGE_FINANZIARIA\" F/CAT=\"ITA\" F/ISL_ID=\"nRC_27.11.2026_13.31_349\" F/REV=\"1\" F/RT=\"2026-11-27T12:31:30.236196Z\" F/PT=\"2026-11-27T12:31:30.294508Z\" F/UN=UCPPISL P/NONP P/UCPI F/UCPPID=\"85db3cfc-0715-4fb1-9896-139257d21bb1\"",
+        "file_alpha": "ISL7643",
+        "publisher": "pubs",
+        "routing": "PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "isl_sftppush/20261127/rtns_nRC_27.11.2026_13.31_349_123130302963.txt",
+        "headline": "Ddl bilancio: Foti, su condono nessuna rincorsa in maggioranza",
+        "codes": "",
+        "file_alpha": "ISL7644",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL3",
+        "publication_status": 1
+      },
+      {
+        "id": "isl_sftppush/20261127/rtns_nRC_27.11.2026_13.31_349_123130321414.txt",
+        "headline": "Ddl bilancio: Foti, su condono nessuna rincorsa in maggioranza",
+        "codes": "",
+        "file_alpha": "ISL7645",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "isl_sftppush",
+    "manifest_id": "isl_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 58,
+    "saved_as": "nRC_27.11.2026_13.31_349.xml"
+  },
+  {
+    "id": "ucpp-3fb6ad47-7b92-4ba3-b247-6ccaf1807a5e",
+    "file_id": "nRC_27.11.2026_13.29_344.xml",
+    "file_path": "isl_sftppush/20261127/nRC_27.11.2026_13.29_344_1229328396996.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T12:29:32.843425Z",
+    "date_started_initial_processing": "2026-11-27T12:29:32.849299Z",
+    "date_started_most_recent_processing": "2026-11-27T12:29:32.849299Z",
+    "date_completed_processing": "2026-11-27T12:29:33.007613Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T12:29:33.007613Z",
+    "published_contents": [
+      {
+        "id": "isl_sftppush/20261127/rtns_nRC_27.11.2026_13.29_344_122932922115.txt",
+        "headline": "Data center: Urso, sette progetti approvati per 27 miliardi, tutti ecosostenibili",
+        "codes": "",
+        "file_alpha": "ISL7389",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "isl_sftppush/20261127/nRC_27.11.2026_13.29_344_122932911086.txt",
+        "headline": "Data center: Urso, sette progetti approvati per 27 miliardi, tutti ecosostenibili",
+        "codes": "O/DJIT N/DJIT P/ISL F/PROVIDER=\"ISL\" N/ITAL N/NENG F/CAT=\"ECO\" F/CAT=\"RDC\" F/CAT=\"EUROPA\" F/CAT=\"ITALIA\" F/CAT=\"VENETO\" F/CAT=\"PROVINCIA_DI_VERONA\" F/CAT=\"COMUNE_DI_VERONA\" F/CAT=\"VERONA\" F/CAT=\"LOMBARDIA\" F/CAT=\"ITA\" F/ISL_ID=\"nRC_27.11.2026_13.29_344\" F/REV=\"1\" F/RT=\"2026-11-27T12:29:32.839703Z\" F/PT=\"2026-11-27T12:29:32.892897Z\" F/UN=UCPPISL P/NONP P/UCPI F/UCPPID=\"3fb6ad47-7b92-4ba3-b247-6ccaf1807a5e\"",
+        "file_alpha": "ISL7390",
+        "publisher": "pubs",
+        "routing": "PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "isl_sftppush/20261127/rtns_nRC_27.11.2026_13.29_344_122932902208.txt",
+        "headline": "Data center: Urso, sette progetti approvati per 27 miliardi, tutti ecosostenibili",
+        "codes": "",
+        "file_alpha": "ISL7391",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL7",
+        "publication_status": 1
+      },
+      {
+        "id": "isl_sftppush/20261127/rtns_nRC_27.11.2026_13.29_344_122932949622.txt",
+        "headline": "Data center: Urso, sette progetti approvati per 27 miliardi, tutti ecosostenibili",
+        "codes": "",
+        "file_alpha": "ISL7392",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "isl_sftppush",
+    "manifest_id": "isl_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 53,
+    "saved_as": "nRC_27.11.2026_13.29_344.xml"
+  },
+  {
+    "id": "ucpp-e01a3b12-861b-4c89-b1ac-94773c468b6f",
+    "file_id": "nRC_27.11.2026_13.28_343.xml",
+    "file_path": "isl_sftppush/20261127/nRC_27.11.2026_13.28_343_1228084203620.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T12:28:08.423397Z",
+    "date_started_initial_processing": "2026-11-27T12:28:08.429230Z",
+    "date_started_most_recent_processing": "2026-11-27T12:28:08.429230Z",
+    "date_completed_processing": "2026-11-27T12:28:08.962568Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T12:28:08.962568Z",
+    "published_contents": [
+      {
+        "id": "isl_sftppush/20261127/rtns_nRC_27.11.2026_13.28_343_122808562742.txt",
+        "headline": "Il Sole 24 Ore: da domani con Banca D'Italia e Cnel in edicola con \"Piccole imprese, scelte grandi\"",
+        "codes": "",
+        "file_alpha": "ISL7549",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "isl_sftppush/20261127/nRC_27.11.2026_13.28_343_122808505228.txt",
+        "headline": "Il Sole 24 Ore: da domani con Banca D'Italia e Cnel in edicola con \"Piccole imprese, scelte grandi\"",
+        "codes": "O/DJIT N/DJIT P/ISL F/PROVIDER=\"ISL\" N/ITAL N/NENG F/CAT=\"ECO\" F/CAT=\"RDC\" F/CAT=\"ATTIVITA_MANIFATTURIERE\" F/CAT=\"EDITORIA_STAMPA_E_SUPPORTI_REGISTRATI\" F/CAT=\"IL_SOLE_24_ORE\" F/CAT=\"ARTIGIANATO\" F/CAT=\"ENTI_ASSOCIAZIONI\" F/CAT=\"CONFEDERAZIONI\" F/CAT=\"FINANZA\" F/CAT=\"AUTORITA_DI_CONTROLLO\" F/CAT=\"BANCA_D_ITALIA\" F/CAT=\"POLITICA\" F/CAT=\"ECONOMIA\" F/CAT=\"IMPRESA\" F/CAT=\"ITA\" IT0005283111 F/ISL_ID=\"nRC_27.11.2026_13.28_343\" F/REV=\"1\" F/RT=\"2026-11-27T12:28:08.420366Z\" F/PT=\"2026-11-27T12:28:08.490244Z\" F/UN=UCPPISL P/NONP P/UCPI F/UCPPID=\"e01a3b12-861b-4c89-b1ac-94773c468b6f\"",
+        "file_alpha": "ISL7550",
+        "publisher": "pubs",
+        "routing": "PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "isl_sftppush/20261127/rtns_nRC_27.11.2026_13.28_343_122808498651.txt",
+        "headline": "Il Sole 24 Ore: da domani con Banca D'Italia e Cnel in edicola con \"Piccole imprese, scelte grandi\"",
+        "codes": "",
+        "file_alpha": "ISL7551",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL5",
+        "publication_status": 1
+      },
+      {
+        "id": "isl_sftppush/20261127/rtns_nRC_27.11.2026_13.28_343_122808515756.txt",
+        "headline": "Il Sole 24 Ore: da domani con Banca D'Italia e Cnel in edicola con \"Piccole imprese, scelte grandi\"",
+        "codes": "",
+        "file_alpha": "ISL7552",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "isl_sftppush",
+    "manifest_id": "isl_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 69,
+    "saved_as": "nRC_27.11.2026_13.28_343.xml"
+  },
+  {
+    "id": "ucpp-dfd53e52-2fed-4d17-94c1-4ae2b507978f",
+    "file_id": "nRC_27.11.2026_13.27_342.xml",
+    "file_path": "isl_sftppush/20261127/nRC_27.11.2026_13.27_342_1227520057114.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T12:27:52.012210Z",
+    "date_started_initial_processing": "2026-11-27T12:27:52.019378Z",
+    "date_started_most_recent_processing": "2026-11-27T12:27:52.019378Z",
+    "date_completed_processing": "2026-11-27T12:27:52.582486Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T12:27:52.582486Z",
+    "published_contents": [
+      {
+        "id": "isl_sftppush/20261127/rtns_nRC_27.11.2026_13.27_342_122752108142.txt",
+        "headline": "Borsa elettrica: quotazioni e scambi MGP",
+        "codes": "",
+        "file_alpha": "ISL7545",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "isl_sftppush/20261127/nRC_27.11.2026_13.27_342_122752088519.txt",
+        "headline": "Borsa elettrica: quotazioni e scambi MGP",
+        "codes": "O/DJIT N/DJIT P/ISL F/PROVIDER=\"ISL\" N/ITAL N/NENG F/CAT=\"ECO\" F/CAT=\"RDC\" F/CAT=\"ENE\" F/CAT=\"EUROPA\" F/CAT=\"ITALIA\" F/CAT=\"LOMBARDIA\" F/CAT=\"PROVINCIA_DI_MILANO\" F/CAT=\"COMUNE_DI_MILANO\" F/CAT=\"MILANO\" F/CAT=\"MERCATI\" F/CAT=\"BORSE\" F/CAT=\"MATERIE_PRIME\" F/CAT=\"ELETTRICO\" F/CAT=\"BORSA_ELETTRICA\" F/CAT=\"ITA\" F/ISL_ID=\"nRC_27.11.2026_13.27_342\" F/REV=\"1\" F/RT=\"2026-11-27T12:27:52.005716Z\" F/PT=\"2026-11-27T12:27:52.076637Z\" F/UN=UCPPISL P/NONP P/UCPI F/UCPPID=\"dfd53e52-2fed-4d17-94c1-4ae2b507978f\"",
+        "file_alpha": "ISL7546",
+        "publisher": "pubs",
+        "routing": "PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "isl_sftppush/20261127/rtns_nRC_27.11.2026_13.27_342_122752094087.txt",
+        "headline": "Borsa elettrica: quotazioni e scambi MGP",
+        "codes": "",
+        "file_alpha": "ISL7547",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL8",
+        "publication_status": 1
+      },
+      {
+        "id": "isl_sftppush/20261127/rtns_nRC_27.11.2026_13.27_342_122752132647.txt",
+        "headline": "Borsa elettrica: quotazioni e scambi MGP",
+        "codes": "",
+        "file_alpha": "ISL7548",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "isl_sftppush",
+    "manifest_id": "isl_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 70,
+    "saved_as": "nRC_27.11.2026_13.27_342.xml"
+  },
+  {
+    "id": "ucpp-90e417a9-bded-4d7a-89d0-43606c1c69c1",
+    "file_id": "nRC_27.11.2026_13.27_341.xml",
+    "file_path": "isl_sftppush/20261127/nRC_27.11.2026_13.27_341_1227157347911.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T12:27:15.738345Z",
+    "date_started_initial_processing": "2026-11-27T12:27:15.743860Z",
+    "date_started_most_recent_processing": "2026-11-27T12:27:15.743860Z",
+    "date_completed_processing": "2026-11-27T12:27:15.922195Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T12:27:15.922195Z",
+    "published_contents": [
+      {
+        "id": "isl_sftppush/20261127/rtns_nRC_27.11.2026_13.27_341_122715836714.txt",
+        "headline": "Fondi Comuni: Indici Fideuram definitivi",
+        "codes": "",
+        "file_alpha": "ISL7007",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "isl_sftppush/20261127/nRC_27.11.2026_13.27_341_122715816979.txt",
+        "headline": "Fondi Comuni: Indici Fideuram definitivi",
+        "codes": "O/DJIT N/DJIT P/ISL F/PROVIDER=\"ISL\" N/ITAL N/NENG F/CAT=\"FNT\" F/CAT=\"RDC\" F/CAT=\"ITA\" F/ISL_ID=\"nRC_27.11.2026_13.27_341\" F/REV=\"1\" F/RT=\"2026-11-27T12:27:15.734795Z\" F/PT=\"2026-11-27T12:27:15.804595Z\" F/UN=UCPPISL P/NONP P/UCPI F/UCPPID=\"90e417a9-bded-4d7a-89d0-43606c1c69c1\"",
+        "file_alpha": "ISL7008",
+        "publisher": "pubs",
+        "routing": "PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "isl_sftppush/20261127/rtns_nRC_27.11.2026_13.27_341_122715810797.txt",
+        "headline": "Fondi Comuni: Indici Fideuram definitivi",
+        "codes": "",
+        "file_alpha": "ISL7009",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL5",
+        "publication_status": 1
+      },
+      {
+        "id": "isl_sftppush/20261127/rtns_nRC_27.11.2026_13.27_341_122715830037.txt",
+        "headline": "Fondi Comuni: Indici Fideuram definitivi",
+        "codes": "",
+        "file_alpha": "ISL7010",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "isl_sftppush",
+    "manifest_id": "isl_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 69,
+    "saved_as": "nRC_27.11.2026_13.27_341.xml"
+  },
+  {
+    "id": "ucpp-ec6eb898-397d-4aae-9f84-b134024c4824",
+    "file_id": "nRC_27.11.2026_13.26_340.xml",
+    "file_path": "isl_sftppush/20261127/nRC_27.11.2026_13.26_340_1226470470568.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T12:26:47.052363Z",
+    "date_started_initial_processing": "2026-11-27T12:26:47.058466Z",
+    "date_started_most_recent_processing": "2026-11-27T12:26:47.058466Z",
+    "date_completed_processing": "2026-11-27T12:26:47.216922Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T12:26:47.216922Z",
+    "published_contents": [
+      {
+        "id": "isl_sftppush/20261127/rtns_nRC_27.11.2026_13.26_340_122647129869.txt",
+        "headline": "Bilancio Ue: Foti, Pac e coesione da sostenere, non subire politica europea",
+        "codes": "",
+        "file_alpha": "ISL7541",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "isl_sftppush/20261127/nRC_27.11.2026_13.26_340_122647120241.txt",
+        "headline": "Bilancio Ue: Foti, Pac e coesione da sostenere, non subire politica europea",
+        "codes": "O/DJIT N/DJIT P/ISL F/PROVIDER=\"ISL\" N/ITAL N/NENG F/CAT=\"ECO\" F/CAT=\"RDC\" F/CAT=\"EURO\" F/CAT=\"FONUE\" F/CAT=\"EUROPA\" F/CAT=\"ITALIA\" F/CAT=\"GOVERNO\" F/CAT=\"POLITICA_UE\" F/CAT=\"POLITICA\" F/CAT=\"ITA\" F/CAT=\"EURO_BOTTOM\" F/CAT=\"FONUE_BOTTOM\" F/ISL_ID=\"nRC_27.11.2026_13.26_340\" F/REV=\"1\" F/RT=\"2026-11-27T12:26:47.047061Z\" F/PT=\"2026-11-27T12:26:47.108140Z\" F/UN=UCPPISL P/NONP P/UCPI F/UCPPID=\"ec6eb898-397d-4aae-9f84-b134024c4824\"",
+        "file_alpha": "ISL7542",
+        "publisher": "pubs",
+        "routing": "PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "isl_sftppush/20261127/rtns_nRC_27.11.2026_13.26_340_122647115964.txt",
+        "headline": "Bilancio Ue: Foti, Pac e coesione da sostenere, non subire politica europea",
+        "codes": "",
+        "file_alpha": "ISL7543",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL5",
+        "publication_status": 1
+      },
+      {
+        "id": "isl_sftppush/20261127/rtns_nRC_27.11.2026_13.26_340_122647156300.txt",
+        "headline": "Bilancio Ue: Foti, Pac e coesione da sostenere, non subire politica europea",
+        "codes": "",
+        "file_alpha": "ISL7544",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "isl_sftppush",
+    "manifest_id": "isl_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 61,
+    "saved_as": "nRC_27.11.2026_13.26_340.xml"
+  },
+  {
+    "id": "ucpp-357ff0fe-8b65-4d38-a79c-ad7b331bf5cb",
+    "file_id": "nRC_27.11.2026_13.25_339.xml",
+    "file_path": "isl_sftppush/20261127/nRC_27.11.2026_13.25_339_1226021848789.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T12:26:02.187572Z",
+    "date_started_initial_processing": "2026-11-27T12:26:02.193402Z",
+    "date_started_most_recent_processing": "2026-11-27T12:26:02.193402Z",
+    "date_completed_processing": "2026-11-27T12:26:02.377742Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T12:26:02.377742Z",
+    "published_contents": [
+      {
+        "id": "isl_sftppush/20261127/rtns_nRC_27.11.2026_13.25_339_122602277288.txt",
+        "headline": "Droghe: insediata a P. Chigi commissione per linee guida recupero detenuti -2-",
+        "codes": "",
+        "file_alpha": "ISL7232",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "isl_sftppush/20261127/nRC_27.11.2026_13.25_339_122602265846.txt",
+        "headline": "Droghe: insediata a P. Chigi commissione per linee guida recupero detenuti -2-",
+        "codes": "O/DJIT N/DJIT P/ISL F/PROVIDER=\"ISL\" N/ITAL N/NENG F/CAT=\"ECO\" F/CAT=\"RDC\" F/CAT=\"SAN\" F/CAT=\"GOV\" F/CAT=\"PA\" F/CAT=\"ITA\" F/ISL_ID=\"nRC_27.11.2026_13.25_339\" F/REV=\"1\" F/RT=\"2026-11-27T12:26:02.184883Z\" F/PT=\"2026-11-27T12:26:02.253920Z\" F/UN=UCPPISL P/NONP P/UCPI F/UCPPID=\"357ff0fe-8b65-4d38-a79c-ad7b331bf5cb\"",
+        "file_alpha": "ISL7233",
+        "publisher": "pubs",
+        "routing": "PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "isl_sftppush/20261127/rtns_nRC_27.11.2026_13.25_339_122602281650.txt",
+        "headline": "Droghe: insediata a P. Chigi commissione per linee guida recupero detenuti -2-",
+        "codes": "",
+        "file_alpha": "ISL7234",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL2",
+        "publication_status": 1
+      },
+      {
+        "id": "isl_sftppush/20261127/rtns_nRC_27.11.2026_13.25_339_122602303086.txt",
+        "headline": "Droghe: insediata a P. Chigi commissione per linee guida recupero detenuti -2-",
+        "codes": "",
+        "file_alpha": "ISL7235",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "isl_sftppush",
+    "manifest_id": "isl_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 69,
+    "saved_as": "nRC_27.11.2026_13.25_339.xml"
+  },
+  {
+    "id": "ucpp-95adc159-b2fa-4108-a023-bf4581174341",
+    "file_id": "nRC_27.11.2026_13.24_338.xml",
+    "file_path": "isl_sftppush/20261127/nRC_27.11.2026_13.24_338_1224559923508.xml",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T12:24:55.995298Z",
+    "date_started_initial_processing": "2026-11-27T12:24:56.000716Z",
+    "date_started_most_recent_processing": "2026-11-27T12:24:56.000716Z",
+    "date_completed_processing": "2026-11-27T12:24:56.601947Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T12:24:56.601947Z",
+    "published_contents": [
+      {
+        "id": "isl_sftppush/20261127/rtns_nRC_27.11.2026_13.24_338_122456065437.txt",
+        "headline": "Droghe: insediata a P. Chigi commissione per linee guida recupero detenuti",
+        "codes": "",
+        "file_alpha": "ISL7003",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "isl_sftppush/20261127/nRC_27.11.2026_13.24_338_122456053150.txt",
+        "headline": "Droghe: insediata a P. Chigi commissione per linee guida recupero detenuti",
+        "codes": "O/DJIT N/DJIT P/ISL F/PROVIDER=\"ISL\" N/ITAL N/NENG F/CAT=\"ECO\" F/CAT=\"RDC\" F/CAT=\"SAN\" F/CAT=\"GOV\" F/CAT=\"PA\" F/CAT=\"POLITICA\" F/CAT=\"GOVERNO\" F/CAT=\"ITA\" F/ISL_ID=\"nRC_27.11.2026_13.24_338\" F/REV=\"1\" F/RT=\"2026-11-27T12:24:55.992356Z\" F/PT=\"2026-11-27T12:24:56.041629Z\" F/UN=UCPPISL P/NONP P/UCPI F/UCPPID=\"95adc159-b2fa-4108-a023-bf4581174341\"",
+        "file_alpha": "ISL7004",
+        "publisher": "pubs",
+        "routing": "PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "isl_sftppush/20261127/rtns_nRC_27.11.2026_13.24_338_122456051267.txt",
+        "headline": "Droghe: insediata a P. Chigi commissione per linee guida recupero detenuti",
+        "codes": "",
+        "file_alpha": "ISL7005",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL5",
+        "publication_status": 1
+      },
+      {
+        "id": "isl_sftppush/20261127/rtns_nRC_27.11.2026_13.24_338_122456067487.txt",
+        "headline": "Droghe: insediata a P. Chigi commissione per linee guida recupero detenuti",
+        "codes": "",
+        "file_alpha": "ISL7006",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "isl_sftppush",
+    "manifest_id": "isl_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 50,
+    "saved_as": "nRC_27.11.2026_13.24_338.xml"
+  }
+]

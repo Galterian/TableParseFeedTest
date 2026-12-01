@@ -1,0 +1,240 @@
+<?xml version="1.0" encoding="utf-8"?>
+<newsMessage xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://iptc.org/std/nar/2006-10-01/ https://www.iptc.org/std/NewsML-G2/2.24/specification/NewsML-G2_2.24-spec-All-Power.xsd" xmlns="http://iptc.org/std/nar/2006-10-01/">
+	<header>
+		<sent>2026-11-27T11:02:51.01Z</sent>
+		<sender qcode="PBLorg:62840">PubT</sender>
+		<transmitId>urn:newsml:publicnow.com:20261127-217</transmitId>
+		<destination qcode="PBLdist:217" />
+	</header>
+	<itemSet>
+		<newsItem standard="NewsML-G2" standardversion="2.24" conformance="power" guid="urn:newsml:publicnow.com:20261127:136480013" xml:lang="en">
+			<catalogRef href="http://www.iptc.org/std/catalog/catalog.IPTC-G2-Standards_3.xml" />
+			<rightsInfo>
+				<copyrightHolder qcode="PBLorg:33779" literal="Danske Bank A/S" />
+				<copyrightNotice xml:lang="en">(C) Copyright 2026 - Danske Bank A/S</copyrightNotice>
+			</rightsInfo>
+			<itemMeta>
+				<itemClass qcode="icls:text" />
+				<provider qcode="PBLorg:62840" />
+				<versionCreated>2026-11-27T11:02:51.01Z</versionCreated>
+				<firstCreated>2026-11-27T11:02:51.01Z</firstCreated>
+				<pubStatus qcode="stat:usable" />
+				<fileName>npbl_nml_20261127_01_136480013_217.xml</fileName>
+				<incomingFeedId qcode="PBLfeedId:CFD000042239003" role="feedIdRole:provFeedId" />
+			</itemMeta>
+			<contentMeta>
+				<contentCreated>2026-11-27T00:00:00.0000000Z</contentCreated>
+				<located>
+					<name>Denmark</name>
+				</located>
+				<infoSource qcode="PBLorg:33779" role="cRole:source" />
+				<creator qcode="PBLorg:33779" role="cRole:source" />
+				<contributor qcode="PBLorg:62840" role="cRole:enhancer" />
+				<altId type="idType:TPCID">136480013</altId>
+				<language tag="en" />
+				<headline>Danske Bank A/S - Danske Bank updates its Position Statement on Fossil Fuels</headline>
+				<creditline>Danske Bank A/S published this content on November 27, 2026, and is solely responsible for the information contained herein. Distributed via Public Technologies (PUBT), unedited and unaltered, on November 27, 2026 at 11:02 UTC.</creditline>
+				<description role="descRole:caption">Danske Bank A/S:Danske Bank publishes position statements on sectors and topics where environmental, social or governance considerations are particularly relevant to our business and our stakeholders. They set out the principles and criteria that guide our approach in these areas and are reviewed regularly. We have now completed our latest review of our Position Statement on Fossil Fuels, which was last revised in February 2024.
+ [...]</description>
+				<subject qcode="subj:04000000" />
+				<subject qcode="subj:04008026" />
+				<subject qcode="subj:04016000" />
+				<subject qcode="subj:04018000" />
+				<subject qcode="PBLptg:GTG000008" />
+				<subject qcode="PBLptg:GTG000017" />
+				<subject qcode="PBLptg:GTG000018" />
+				<subject qcode="PBLptg:GTG004" />
+				<subject qcode="PBLptg:GTG004010" />
+				<subject qcode="PBLptg:GTG004150" />
+				<subject qcode="PBLptg:GTG004170" />
+				<subject qcode="PBLptg:GTG004180" />
+				<subject qcode="PBLptg:GTG004190" />
+				<subject qcode="PBLptg:GTG004220" />
+				<subject qcode="PBLptg:NTG000100" />
+				<subject qcode="PBLptg:NTG000102" />
+				<subject qcode="PBLptg:NTG000365" />
+				<subject qcode="PBLptg:NTG000374" />
+				<subject qcode="PBLptg:NTG000697" />
+				<subject qcode="PBLptg:NTG001021" />
+				<subject qcode="PBLptg:NTG001087" />
+				<subject qcode="PBLptg:NTG001300" />
+				<subject qcode="PBLptg:NTG001318" />
+				<subject qcode="PBLptg:NTG001359" />
+				<subject qcode="PBLptg:NTG001435" />
+				<subject qcode="PBLptg:NTG001477" />
+				<subject qcode="PBLptg:NTG002024" />
+				<subject qcode="PBLptg:NTG002188" />
+				<subject qcode="PBLptg:NTG002210" />
+				<subject qcode="PBLptg:NTG002671" />
+				<subject qcode="PBLptg:NTG005000" />
+				<subject qcode="PBLptg:NTG010110" />
+				<subject qcode="PBLptg:NTG049000" />
+				<subject qcode="PBLptg:NTG101030" />
+				<subject qcode="PBLptg:NTG101040" />
+				<subject qcode="PBLptg:NTG102011" />
+				<subject qcode="PBLptg:NTG102100" />
+				<subject qcode="PBLptg:NTG102102" />
+				<subject qcode="PBLptg:NTG102200" />
+				<subject qcode="PBLptg:NTG102205" />
+				<subject qcode="PBLptg:NTG102301" />
+				<subject qcode="PBLptg:NTG102300" />
+				<subject qcode="PBLptg:NTG060000" />
+				<subject qcode="PBLsch:THE003040110010" />
+				<subject qcode="PBLsch:THE003020020" />
+				<subject qcode="PBLsch:THE003030" />
+				<subject qcode="PBLsco:GEO004010" />
+				<subject qcode="PBLsgr:AZN001015" />
+				<subject qcode="PBLsgr:AZN001015002" />
+				<subject qcode="PBLsgr:AZN001015007" />
+				<subject qcode="PBLsgr:AZN001015028" />
+				<subject qcode="PBLsgr:AZN001015029" />
+				<subject qcode="PBLsgr:AZN001015030" />
+				<subject qcode="PBLsgr:AZN001015031" />
+				<subject qcode="PBLsgr:AZN001015032" />
+				<subject qcode="PBLsgr:AZN001015033" />
+				<subject qcode="PBLsgr:AZN001015058" />
+				<subject qcode="PBLsgr:AZN001015111" />
+				<subject qcode="PBLsgr:AZN001015181" />
+				<subject qcode="PBLsgr:AZN001015007010" />
+				<subject qcode="PBLsgr:AZN001015013010" />
+				<subject qcode="PBLsgr:AZN001009060010010010" />
+				<subject qcode="PBLsgr:AZN001015190010050" />
+				<subject qcode="PBLsgr:AZN001015190010060" />
+				<subject qcode="PBLsgr:AZN001015190010040" />
+				<subject qcode="PBLsgr:AZN001015550" />
+				<subject qcode="PBLsgr:AZN001015590" />
+				<subject qcode="PBLsgr:AZN001015550010" />
+				<subject qcode="PBLsgr:AZN001015091" />
+				<subject qcode="PBLsgr:AZN001015740" />
+				<subject qcode="PBLsgr:AZN001015940" />
+				<subject qcode="PBLsgr:AZN001015950" />
+				<subject qcode="PBLspl:GEO004010" />
+				<subject qcode="PBLspl:GEO000008" />
+				<subject qcode="PBLspl:GEO000017" />
+				<subject qcode="PBLspl:GEO000018" />
+				<subject qcode="PBLspl:GEO004220" />
+				<subject qcode="PBLspl:GEO004190" />
+				<subject qcode="PBLspl:GEO004180" />
+				<subject qcode="PBLspl:GEO004170" />
+				<subject qcode="PBLspl:GEO004150" />
+				<subject qcode="PBLspl:GEO004240" />
+			</contentMeta>
+			<assert qcode="PBLorg:62840" uri="http://www.publicnow.com/">
+				<name>Public Technologies (PUBT)</name>
+				<type qcode="cptType:8" />
+			</assert>
+			<assert qcode="PBLorg:33779" uri="http://www.danskebank.com">
+				<name>Danske Bank A/S</name>
+				<organisationDetails>
+					<hasInstrument symbol="0NVC" symbolsrc="symSrc:PBL" market="mic:XLON" marketlabel="London Stock Exchange (LSE)" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="DSN" symbolsrc="symSrc:PBL" market="mic:XFRA" marketlabel="Frankfurt Stock Exchange" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="DSN0" symbolsrc="symSrc:PBL" market="mic:XFRA" marketlabel="Frankfurt Stock Exchange" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="DANS" symbolsrc="symSrc:PBL" market="mic:XWBO" marketlabel="Vienna Stock Exchange (ATX)" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="DSN" symbolsrc="symSrc:PBL" market="mic:XDUS" marketlabel="Dusseldorf Stock Exchange" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="DSN" symbolsrc="symSrc:PBL" market="mic:XMUN" marketlabel="Munich Stock Exchange" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="DSN0" symbolsrc="symSrc:PBL" market="mic:XMUN" marketlabel="Munich Stock Exchange" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="DSN" symbolsrc="symSrc:PBL" market="mic:XSTU" marketlabel="Stuttgart Stock Exchange" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="DSN" symbolsrc="symSrc:PBL" market="mic:XETR" marketlabel="XETRA" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="DNKEY" symbolsrc="symSrc:PBL" market="mic:OTCM" marketlabel="OTC Markets" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="DNSKF" symbolsrc="symSrc:PBL" market="mic:OTCM" marketlabel="OTC Markets" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="DANSKc" symbolsrc="symSrc:PBL" market="mic:TRQX" marketlabel="Turquoise" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="DK0010274414" symbolsrc="symSrc:PBL" market="ISIN" marketlabel="ISIN" marketlabelsrc="mktLblSrc:PBL" type="symType:ISIN" rank="0" />
+					<hasInstrument symbol="DSN" symbolsrc="symSrc:PBL" market="mic:XBRN" marketlabel="BX Swiss" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="DSN" symbolsrc="symSrc:PBL" market="mic:XGAT" marketlabel="Tradegate BSX" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="DANSKE" symbolsrc="symSrc:PBL" market="mic:XCSE" marketlabel="Nasdaq Copenhagen" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="1" />
+					<hasInstrument symbol="DSN" symbolsrc="symSrc:PBL" market="mic:XHAM" marketlabel="Hamburg Stock Exchange" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="DSN" symbolsrc="symSrc:PBL" market="mic:XHAN" marketlabel="Hannover Stock Exchange" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="DANSKc" symbolsrc="symSrc:PBL" market="mic:BATE" marketlabel="Cboe BXE Europe" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="DANSKc" symbolsrc="symSrc:PBL" market="mic:CHIX" marketlabel="Cboe CXE Europe" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="DANSKc" symbolsrc="symSrc:PBL" market="mic:BOTC" marketlabel="Cboe Off Exchange" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="DNSKFn" symbolsrc="symSrc:PBL" market="mic:BOTC" marketlabel="Cboe Off Exchange" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="DSNd" symbolsrc="symSrc:PBL" market="mic:BOTC" marketlabel="Cboe Off Exchange" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="DANSKc" symbolsrc="symSrc:PBL" market="mic:XEQT" marketlabel="Equiduct" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="DANSKc" symbolsrc="symSrc:PBL" market="mic:AQXE" marketlabel="Aquis Exchange" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="DANSKc" symbolsrc="symSrc:PBL" market="mic:SGMX" marketlabel="SIGMA X MTF" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+					<hasInstrument symbol="0000800177" symbolsrc="symSrc:PBL" market="CIK" marketlabel="Central Index Key (CIK)" marketlabelsrc="mktLblSrc:PBL" type="symType:CIK" rank="0" />
+					<hasInstrument symbol="MAES062Z21O4RZ2U7M96" symbolsrc="symSrc:PBL" market="LEI" marketlabel="Legal Entity Identifier (LEI)" marketlabelsrc="mktLblSrc:PBL" type="symType:Custom" rank="0" />
+					<hasInstrument symbol="DANSKc" symbolsrc="symSrc:PBL" market="mic:AQEU" marketlabel="Aquis Exchange Europe" marketlabelsrc="mktLblSrc:PBL" type="symType:Ticker" rank="2" />
+				</organisationDetails>
+				<type qcode="cptType:8" />
+				<sameAs qcode="P:8589934305" uri="https://permid.org/1-8589934305" />
+			</assert>
+			<contentSet>
+				<inlineXML contenttype="application/xhtml+html">
+					<html xmlns="http://www.w3.org/1999/xhtml">
+  <head>
+    <meta name="generator" content="HTML Tidy, see www.w3.org" />
+    <meta charset="utf-8" />
+    <title>
+      Danske Bank updates its Position Statement on Fossil Fuels
+    </title>
+  </head>
+  <body>
+    <div dir="auto">
+      <br />
+      <br />
+       Danske Bank publishes position statements on sectors and topics where environmental, social or governance considerations are particularly relevant to our business and our stakeholders. They set out the principles and criteria that guide our approach in these areas and are reviewed regularly.<br />
+      <br />
+       We have now completed our latest review of our Position Statement on Fossil Fuels, which was last revised in February 2024.<br />
+      <br />
+       The statement covers two distinct roles we have as a bank. When we provide lending and financing, Danske Bank decides which activities and companies we are prepared to finance. When we manage investments, we manage money on behalf of our customers through investment products they choose. These different roles are reflected in how we approach fossil fuels.<br />
+      <br />
+       
+      <p dir="auto">
+        <strong>Financing: Supporting customers in their transition</strong><br />
+         Danske Bank is committed to supporting the transition towards a low-carbon economy. Our approach is to work with companies as they transform their businesses, while applying restrictions to certain fossil fuel activities and assessing companies in the sector based on, among other things, their transition plans.<br />
+        <br />
+         We want to provide financing to companies with credible transition plans and support the investments required to deliver them. This is reflected in our ambition to provide DKK 100 billion to transitioning companies and those enabling the transition by 2028. The ambition covers both lending provided by Danske Bank and bond financing arranged by the bank.<br />
+        <br />
+         This approach to lending and financing is unchanged. However, as part of the review of the position statement, we have set out in more detail how our approach to fossil fuel companies applies, including its scope, how we engage with customers and the circumstances in which exemptions from our financing restrictions may be considered.<br />
+        <br />
+         "Financing the climate transition requires more than ambition. Companies need credible plans and a credible path to delivering on them, but they also need a reliable financial partner who understands the importance of combining long-term investment with short-term competitiveness. Through ongoing dialogue, we seek to understand how our customers intend to turn their commitments into action and how we can support them along the way," says Samu Slotte, Head of Sustainable Finance and Defence at Danske Bank.<br />
+        <br />
+         The updated position statement also includes information on Danske Bank's credit exposure to oil and gas exploration and production (E&amp;P), which continues to decrease and now represents less than 0.01% of our total credit exposure.
+      </p>
+      <strong><br />
+       Investments: Reflecting different customer preferences</strong><br />
+       Our role is different when we manage investments. Here, we manage money on behalf of customers through investment products with defined objectives and characteristics.<br />
+      <br />
+       Our customers have different investment objectives and sustainability preferences, including different views on how considerations related to fossil fuels should be reflected in their investments. We take these different customer preferences into account in our investment offering.<br />
+      <br />
+       We want to offer strong investment products for customers with ambitious sustainability preferences, while recognising that other customers may have different priorities. Our range of investment products therefore includes products with different approaches to fossil fuels. Some products exclude companies engaged in fossil fuels entirely, while a broader range of products excludes companies that are assessed to be lagging behind in the transition. A limited number of investment products do not apply fossil fuel exclusions.<br />
+      <br />
+       The updated position statement provides further information on which types of investment products and strategies that currently fall within or outside the scope of our investment-related restrictions on fossil fuels.<br />
+      <br />
+       "Customers have different views on how sustainability considerations should be reflected in their investments, and customer preferences in this area continue to evolve. We continuously strive to understand and accommodate our customers' preferences. We aim to provide investment products that reflect our customers' differing priorities and enable customers to choose the approach that is right for them," says Erik Eliasson, Head of Responsible Investments at Danske Bank.<br />
+      <br />
+       According to Morningstar's latest market review (Q3 2026), Danske Invest is among the ten largest asset managers in Europe measured by assets under management in funds with sustainable investment objectives.<br />
+    </div>
+    <div id="public_attachments">
+      <p>
+        <strong>Attachments</strong>
+      </p>
+      <ul>
+        <li>
+          <a target="_blank" href="https://danskebank.com/news-and-insights/news-archive/news/2026/27112026" alt="https://danskebank.com/news-and-insights/news-archive/news/2026/27112026">Original document</a>
+        </li>
+        <li>
+          <a target="_blank" href="https://www.publicnow.com/view/51F9D761DBED8FAFF1C1C351605E027F48014D89" alt="https://www.publicnow.com/view/51F9D761DBED8FAFF1C1C351605E027F48014D89">Permalink</a>
+        </li>
+      </ul>
+    </div>
+    <div id="public_disclaimer">
+      <p>
+        <strong>Disclaimer</strong>
+      </p>
+      <p id="disclaimer_value">
+        Danske Bank A/S published this content on <strong>November 27, 2026</strong>, and is solely responsible for the information contained herein. Distributed via <a href="https://www.publicnow.com" target="_blank">Public Technologies (PUBT)</a>, unedited and unaltered, on <strong>November 27, 2026</strong> at <strong>11:02 UTC</strong>.
+      </p>
+    </div>
+  </body>
+</html>
+				</inlineXML>
+				<remoteContent href="https://danskebank.com/news-and-insights/news-archive/news/2026/27112026" contenttype="text/html">
+					<altLoc type="locType:http" role="locRole:permalink">https://www.publicnow.com/view/51F9D761DBED8FAFF1C1C351605E027F48014D89</altLoc>
+					<remoteContentExtProperty qcode="PBLorg:33779" rel="extCptRel:wasProvidedBy" />
+				</remoteContent>
+			</contentSet>
+		</newsItem>
+	</itemSet>
+</newsMessage>

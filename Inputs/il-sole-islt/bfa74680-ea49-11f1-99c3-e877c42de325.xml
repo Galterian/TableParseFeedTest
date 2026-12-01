@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?><doc>
+<articolo>
+<titolazione>
+<titolo>
+<p>La Fed dovrebbe alzare i tassi di 25 punti base a dicembre e poi ancora nel primo trimestre -- Market Talk<chain/>
+</p>
+</titolo>
+</titolazione>
+<testo>
+<p> (Il Sole 24 Ore Radiocor) - Milano, <data>27 nov</data> - RBC BlueBay Asset Management continua a prevedere che la Federal Reserve aumenterà i tassi di interesse di 25 punti base a dicembre e poi ancora una volta nel primo trimestre, afferma Mark Dowding, responsabile degli investimenti nel settore del reddito fisso.</p>
+<p> Successivamente, la Fed manterrebbe i tassi invariati, "purché si possa osservare che l’inflazione inizi a diminuire dal suo picco", afferma. </p>
+<p>BlueBay ritiene che il presidente della Fed Kevin Warsh si riterrà soddisfatto dell’inflazione se riuscirà a portarla a livelli intorno al 2%. </p>
+<p>"Si sta diffondendo una corrente di pensiero che sembra sostenere una maggiore flessibilità rispetto all’obiettivo di inflazione del 2% fissato dalla Fed, in un momento in cui si registra un ritmo senza precedenti di spesa per investimenti aziendali in una nuova tecnologia di fondamentale importanza", afferma Dowding. (emese.bartha@wsj.com) </p>
+</testo>
+</articolo>
+<dbMetadata>
+<sys>
+<dbid>33</dbid>
+<loid>9.0.2134511259</loid>
+<uuid>bfa74680-ea49-11f1-99c3-e877c42de325</uuid>
+<path>/Radiocor/2026/11/27/Testi/DN20261127001776_20261127110041.xml/DN20261127001776_20261127110041@Radiocor-Agenzie-TRL.xml</path>
+<name>DN20261127001776_20261127110041@Radiocor-Agenzie-TRL.xml</name>
+<description/>
+<type>EOM::CompoundStory</type>
+<owner>SCHYAE99</owner>
+<creator>SCHYAE99</creator>
+<timeCreated>1795773789</timeCreated>
+<lastModifier>WEBPHI99</lastModifier>
+<timeModified>1795775775</timeModified>
+<locker/>
+<timeLocked>1795775762</timeLocked>
+<statusName>RCO-Articoli/Redazione_DJ</statusName>
+<statusIdentifier>RGB(255,0,0)</statusIdentifier>
+<size>2038</size>
+<updateCounter>73</updateCounter>
+<props>
+	<workFolder>/Radiocor-Agenzie/Dow Jones Radiocor</workFolder>
+	<productInfo>
+		<name>Radiocor-Agenzie</name>
+		<edition>TRL</edition>
+		<issueDate>20261127</issueDate>
+		<section/>
+	</productInfo>
+	<process>
+		<type>spelling</type>
+		<user>SCHYAE99</user>
+	</process>
+	<inherit>Radiocor-Agenzie</inherit>
+	
+	
+	
+	
+	
+<charsCount>962</charsCount>
+<wordCount>147</wordCount>
+<summary>(Il Sole 24 Ore Radiocor) - , 27 nov - RBC BlueBay Asset Management continua a prevedere che la Federal Reserve aumenterà i tassi di interesse di 25 punti base a dicembre e poi ancora una volta nel primo trimestre, afferma Mark Dowding, responsabile degli investimenti nel settore del reddito fisso.</summary>
+<templateName>/SysConfig/Radiocor/Templates/Standard/Articolo.xml</templateName>
+<title>(DJR) La Fed dovrebbe alzare i tassi di 25 punti base a dicembre e poi ancora nel primo trimestre -- Market Talk</title>
+</props>
+</sys>
+<Metadata>    <DowJonesMetadata>      <djn-mdata accession-number="20261127001776" brand="DJ" display-date="20261127T0957Z" hot="N" original-source="FW" page-citation="" retention="N" temp-perm="P">        <djn-coding>          <djn-government>            <c>G/FED</c>            <c>G/USG</c>          </djn-government>          <djn-page>            <c>1012</c>            <c>1085</c>          </djn-page>          <djn-subject>            <c>N/BKG</c>            <c>N/CMDI</c>            <c>N/CMR</c>            <c>N/DJEN</c>            <c>N/DJG</c>            <c>N/DJG7</c>            <c>N/DJI</c>            <c>N/DJMS</c>            <c>N/DJN</c>            <c>N/DJPF</c>            <c>N/DJRT</c>            <c>N/DN</c>            <c>N/EWR</c>            <c>N/FXW</c>            <c>N/MADN</c>            <c>N/OSOV</c>            <c>N/UKMR</c>            <c>N/WED</c>            <c>N/WER</c>            <c>N/ALMT</c>            <c>N/BON</c>            <c>N/CBK</c>            <c>N/DJFN</c>            <c>N/DJMT</c>            <c>N/DJWI</c>            <c>N/EMI</c>            <c>N/EMP</c>            <c>N/ENTR</c>            <c>N/FXTR</c>            <c>N/GENI</c>            <c>N/GVU</c>            <c>N/MKT</c>            <c>N/SDT</c>          </djn-subject>          <djn-market>            <c>M/NND</c>          </djn-market>          <djn-product>            <c>P/FXTR</c>            <c>P/ACTW</c>            <c>P/AEI</c>            <c>P/AEQI</c>            <c>P/AFXB</c>            <c>P/AFXI</c>            <c>P/AFXP</c>            <c>P/BCL</c>            <c>P/BOND</c>            <c>P/E2LL</c>            <c>P/LLM</c>            <c>P/MAAD</c>            <c>P/MC1</c>            <c>P/MTFN</c>            <c>P/NAE</c>            <c>P/NIP</c>            <c>P/PACT</c>            <c>P/PSH</c>            <c>P/RCC</c>            <c>P/WMAI</c>            <c>P/WMMI</c>          </djn-product>          <djn-geo>            <c>R/NME</c>            <c>R/US</c>          </djn-geo>        </djn-coding>      </djn-mdata>    </DowJonesMetadata>    <General>      <DocCategory>Dow Jones Radiocor</DocCategory>      <DocKeywords>        <DocKeyword/>      </DocKeywords>      <DocDesk>Milano</DocDesk>      <DocTitle>La Fed dovrebbe alzare i tassi di 25 punti base a dicembre e poi ancora nel primo trimestre -- Market Talk</DocTitle>      <DocAuthor/>      <Custom_Source>RCO</Custom_Source>      <DocType>Take</DocType>      <fromMail/>      <Swing_Footer>PROD- 11:36 27/11</Swing_Footer>      <Publish>TRUE</Publish>      <Note/>      <ConvertToDigital/>    </General>    <PubInfo>      <PubData>        <BusinessUnit>Radiocor-Agenzie</BusinessUnit>        <DocTypology>Notiziario</DocTypology>        <Product>RCO</Product>        <ProgressiveNumber/>        <DateTimePublication/>        <DocDateEmbargo/>        <ClearEmbargo/>        <AlertInterval/>      </PubData>    </PubInfo>    <CogitoManagement>      <SendCogito>Si</SendCogito>      <ResetClassify>No</ResetClassify>      <IsClassified>Si</IsClassified>      <ArticleCreationDate/>      <ClassificationReviewed>false</ClassificationReviewed>    </CogitoManagement>    <TechnicalData>      <ReferenceDate>20261127</ReferenceDate>      <DocCreator>SCHYAE99</DocCreator>      <CreationDate>1795773789</CreationDate>      <DocLastModifier>WEBPHI99</DocLastModifier>      <LastModifiedDate>1795775762</LastModifiedDate>      <DocAbbreviation>DJR</DocAbbreviation>      <SwingModified>20261127</SwingModified>    </TechnicalData>    <ClassificationData>      <GlobalPrimaryArgument/>      <PrimaryArgument RANK="100">Economia, imprese e finanza/Economia/Macroeconomia/Moneta e politiche monetarie/Decisioni e raccomandazioni banche centrali</PrimaryArgument>      <DocPeople/>      <DocCompanies cogito="OK" ranking="100">FED</DocCompanies>      <DocArgument cogito="APPROX" id="-1" ranking="29">corrente di pensiero</DocArgument>      <DocArgument cogito="APPROX" id="-1" ranking="30">investimento</DocArgument>      <DocArgument cogito="APPROX" id="-1" ranking="41">tasso di interesse</DocArgument>      <DocArgument cogito="APPROX" id="-1" ranking="45">federal reserve</DocArgument>      <DocArgument cogito="OK" id="-1" ranking="55">punto base</DocArgument>      <DocArgument cogito="OK" id="-1" ranking="85">tasso</DocArgument>      <DocBrand/>      <DocProduct/>      <GeographicalPlaces/>      <ClassificationTypology/>      <Typologies/>      <IndustrialSectors/>      <Authors>        <Author>          <AuthorName/>          <AuthorFirstName/>          <AuthorLastName/>          <Signature/>          <Twitter/>          <Gender/>          <Known/>        </Author>      </Authors>      <ClassificationTag RANK="9" TYPE="CONCEPTS" URL="ritmo.html" WIKIID="" cogito="OK" ranking="64">ritmo</ClassificationTag>      <ClassificationTag RANK="8" TYPE="CONCEPTS" URL="reddito-fisso.html" WIKIID="" cogito="OK" ranking="75">reddito fisso</ClassificationTag>      <ClassificationTag RANK="7" TYPE="CONCEPTS" URL="corrente-di-pensiero.html" WIKIID="" cogito="OK" ranking="135">corrente di pensiero</ClassificationTag>      <ClassificationTag RANK="6" TYPE="CONCEPTS" URL="investimento.html" WIKIID="" cogito="OK" ranking="138">investimento</ClassificationTag>      <ClassificationTag RANK="5" TYPE="CONCEPTS" URL="tasso-di-interesse.html" WIKIID="" cogito="OK" ranking="193">tasso di interesse</ClassificationTag>      <ClassificationTag RANK="4" TYPE="CONCEPTS" URL="federal-reserve.html" WIKIID="" cogito="OK" ranking="209">federal reserve</ClassificationTag>      <ClassificationTag RANK="3" TYPE="CONCEPTS" URL="punto-base.html" WIKIID="" cogito="OK" ranking="255">punto base</ClassificationTag>      <ClassificationTag RANK="2" TYPE="CONCEPTS" URL="tasso.html" WIKIID="" cogito="OK" ranking="397">tasso</ClassificationTag>      <ClassificationTag RANK="1" TYPE="ORGANIZATIONS" URL="fed.html" WIKIID="Q53536" cogito="OK" ranking="530">FED</ClassificationTag>      <Topic/>      <StrumentiFinanziari>        <Societa>          <descrizione/>          <codice/>          <strumento>            <descrizioneStrumento/>            <codice/>          </strumento>        </Societa>      </StrumentiFinanziari>    </ClassificationData>    <DescriptiveMetadata>      <IndustrialSectors/>      <DocPeople/>      <GeographicalPlaces/>      <DocCompanies/>      <Concept>tasso</Concept>      <Concept>punto_base</Concept>      <Concept>federal_reserve</Concept>      <Concept>tasso_di_interesse</Concept>      <Concept>investimento</Concept>      <Concept>corrente_di_pensiero</Concept>      <Concept>reddito_fisso</Concept>      <Concept>ritmo</Concept>      <Category>POLITICA_MONETARIA</Category>      <Category>DECISIONI_E_RACCOMANDAZIONI_BANCHE_CENTRALI</Category>      <Category>FED</Category>    </DescriptiveMetadata>  <DateTimeSent>20261127113616</DateTimeSent>
+</Metadata>
+</dbMetadata>
+</doc>

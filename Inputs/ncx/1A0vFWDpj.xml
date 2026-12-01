@@ -1,0 +1,100 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<!DOCTYPE NewsML PUBLIC "urn:newsml:iptc.org:20001006:NewsMLv1.2:1" "http://www.afp.com/dtd/NewsMLv1.2.dtd" [
+<!ENTITY % nitf PUBLIC "-//IPTC//NITF DTD 2.5//EN" "http://www.afp.com/dtd/nitf-2-5.dtd">
+%nitf;
+]>
+
+<NewsML Version="1.2">
+<!--Catalog Href="[link To Catalog: PLACEHOLDER]"/-->
+<NewsEnvelope>
+<TransmissionId>1L7OFd9vg</TransmissionId>
+<SentFrom>
+<Party FormalName="Kaplan Fox"/>
+</SentFrom>
+<DateAndTime>20261126T122000-0600</DateAndTime>
+<Priority FormalName="4"/>
+</NewsEnvelope>
+<NewsItem xml:lang="en-US">
+<Identification>
+<NewsIdentifier>
+<ProviderId>Kaplan Fox</ProviderId>
+<DateId>20261126</DateId>
+<NewsItemId>1A0vFWDpj</NewsItemId>
+<RevisionId PreviousRevision="0" Update="N">1</RevisionId>
+<PublicIdentifier>1A0vFWDpj</PublicIdentifier>
+</NewsIdentifier>
+</Identification>
+
+<NewsManagement>
+<NewsItemType FormalName="News"/>
+<FirstCreated>20261126T122000-0600</FirstCreated>
+<ThisRevisionCreated>20261126T122000-0600</ThisRevisionCreated>
+<Status FormalName="Usable"/>
+</NewsManagement>
+<NewsComponent Essential="yes">
+<Role FormalName="Main"/>
+<TopicSet FormalName="Companies">
+<Topic>
+<TopicType FormalName="Company"/>
+<FormalName Scheme="ISIN">US31556C1062</FormalName>
+</Topic>
+</TopicSet>
+<NewsLines>
+<HeadLine>Kaplan Fox Reminds Investors of Fervo Energy Company (NASDAQ: FRVO) to a Securities Class Action Deadline - Contact the Firm Before January 19, 2027</HeadLine>
+<DateLine>Nov 26th, 2026</DateLine>
+<CopyrightLine>Copyright (c) 2026 TheNewswire - All rights reserved.</CopyrightLine>
+</NewsLines>
+
+<ContentItem>
+<MediaType FormalName="Text"/>
+<Format FormalName="NITF"/>
+<DataContent>
+<nitf>
+	<head>
+		<docdata>
+			<doc-id id-string='1A0vFWDpj' />
+			<date.issue norm='20261126T122000-0600' />
+		</docdata>
+	</head>
+	<body>
+		<body.head>
+			<hedline>
+				<hl1>Kaplan Fox Reminds Investors of Fervo Energy Company (NASDAQ: FRVO) to a Securities Class Action Deadline - Contact the Firm Before January 19, 2027</hl1>
+			</hedline>
+			<byline>TheNewswire</byline>
+			<distributor>
+				<org idsrc='NASDAQ' value='FRVO'>Kaplan Fox</org>
+			</distributor>
+		</body.head>
+		<body.content>
+<p>(NewMediaWire)</p>
+<div><p class="dateline">NEW YORK, NY - November 26, 2026 (<a href="https://www.newmediawire.com">NEWMEDIAWIRE</a>) - Kaplan Fox &amp; Kilsheimer LLP announces that a class action lawsuit has been filed against Fervo Energy Company (“Fervo” or the “Company”) (NASDAQ: FRVO) on behalf of investors that purchased or otherwise acquired Fervo Class A common stock pursuant and/or traceable to the registration statement and prospectus (collectively, the “Registration Statement”) issued in connection with the Company’s May 2026 initial public offering (the “IPO”).</p>
+<p align="center"><a href="https://www.kaplanfox.com/case/fervo-energy-frvo-class-action/?utm_source=NewMediaWire&amp;utm_medium=Press+Release&amp;utm_campaign=FRVO+NMW&amp;utm_id=Fervo+Energy">CLICK HERE TO JOIN THE CASE</a></p>
+<p><b>If you are an investor in Fervo and have suffered losses, you may </b><a href="https://www.kaplanfox.com/case/fervo-energy-frvo-class-action/?utm_source=NewMediaWire&amp;utm_medium=Press+Release&amp;utm_campaign=FRVO+NMW&amp;utm_id=Fervo+Energy"><b>CLICK HERE</b></a><b> to contact us. You may also contact Kaplan Fox by emailing </b><a href="mailto:pmayer@kaplanfox.com"><b>pmayer@kaplanfox.com</b></a><b> or by calling (646) 315-9003.</b></p>
+<div style="width: 240px; max-width: 100%; margin-bottom: 20px; float: left; margin-right: 20px;" align="left" class="nmw-image"><img src="http://newmediawire.s3.amazonaws.com/6b0720c4da846f0bfdc8262c_1" alt="" width="240" style="width: 240px; max-width: 100%; height: auto;" /></div>
+<p><b>DEADLINE REMINDER</b>: If you are a member of the proposed Class, you may move the court <b><u>no later than January 19, 2027</u></b> for an opportunity to be lead plaintiff for the purported class.  If you have losses we encourage you to contact us to learn more about the lead plaintiff process. You need not seek to become a lead plaintiff in order to share in any possible recovery.</p>
+<p>According to the complaint, on or about May 13, 2026, Fervo conducted its IPO, selling 80.5 million shares of Class A common stock to the public at the offering price of $27.00 per share.</p>
+<p>The complaint alleges that the Registration Statement for the IPO was materially false and misleading and omitted to state (1) that Fervo’s pilot plant was experiencing inconsistent production temperatures and premature thermal decline; (2) that Fervo’s Enhanced Geothermal Systems (EGS) operations were experiencing significant injected water loss at a level above the rate the Company’s commercial plans required; (3) that Fervo’s drilling costs were not declining as represented, including as misleadingly represented given previously published data; (4) that Fervo lacked sufficient transmission capacity to deliver power to its California customers as planned, including the transmission path underlying the Company’s approximately 290 MW of rights which was scheduled for retirement before Cape Station Phase II’s targeted 2028 COD; and (5) that, as a result of the foregoing, Defendants’ positive statements about the Company’s business, operations, and prospects were materially misleading and/or lacked a reasonable basis.</p>
+<p>According to the complaint, on October 6, 2026, during market hours, Morpheus Research published a short report alleging that Fervo has failed to disclose existential issues related to inconsistent production temperatures and premature thermal decline, excessive water loss, seismicity-related equipment damage, transmission capacity, and ballooning costs, and that in some cases, Fervo appears to have presented altered data and made material misstatements to investors, including in its IPO Registration Statement.</p>
+<p>The complaint alleges that by the commencement of this action, the Company’s stock price had closed as low as $7.79 per share, a more than 71% decline from the $27 per share IPO price.</p>
+<p align="center"><a href="https://www.kaplanfox.com/case/fervo-energy-frvo-class-action/?utm_source=NewMediaWire&amp;utm_medium=Press+Release&amp;utm_campaign=FRVO+NMW&amp;utm_id=Fervo+Energy">CLICK HERE TO LEARN MORE</a></p>
+<p><b>WHY CONTACT KAPLAN FOX?</b></p>
+<p>Kaplan Fox &amp; Kilsheimer LLP is a nationally recognized law firm focused on complex litigation, with offices in New York, Oakland, Los Angeles, Chicago, and New Jersey. Founded in 1956, the firm has spent more than 50 years prosecuting securities, antitrust, and consumer protection actions in federal and state courts nationwide, recovering more than $10 billion for clients and the classes it has represented.</p>
+<p>Kaplan Fox is widely regarded as one of the nation's premier plaintiffs' securities litigation firms and has received recognition from Chambers and Partners, Benchmark Litigation, Super Lawyers, and Lawdragon. Serving as lead or co-lead counsel in many landmark cases, the firm has secured some of the largest recoveries in the history of securities litigation, including a $2.425 billion recovery on behalf of Bank of America shareholders in <i>In re Bank of America - </i>the largest recovery ever obtained for claims under Section 14(a) of the Securities Exchange Act - $800 million recovered for the Arkansas Teacher Retirement System and other pension funds in <i>ATRS v. Allianz Global Investors</i>, and a $475 million settlement in <i>In re Merrill Lynch</i>.</p>
+<p>For decades, Kaplan Fox has represented public pension funds, institutional investors, businesses, and individuals in high-stakes litigation. Through its successful advocacy and precedent-setting victories, the firm has helped shape important areas of securities and corporate law while advancing accountability and protecting investor interests.</p>
+<p>This press release may be considered Attorney Advertising in some jurisdictions under the applicable law and ethical rules. Past results do not guarantee future outcomes.</p>
+<p>If you have any questions about this Notice, your rights, or your interests, please contact:</p>
+<p><b>CONTACT:<br /></b>Pamela A. Mayer<br />KAPLAN FOX &amp; KILSHEIMER LLP<br />800 Third Avenue, 38th Floor<br />New York, New York 10022<br />(646) 315-9003<br /><a href="mailto:pmayer@kaplanfox.com">pmayer@kaplanfox.com</a></p>
+<p>Laurence D. King<br />KAPLAN FOX &amp; KILSHEIMER LLP<br />1999 Harrison Street, Suite 1501<br />Oakland, California 94612<br />(415) 772-4704<br /><a href="mailto:lking@kaplanfox.com">lking@kaplanfox.com</a></p>
+<p>Contacting or submitting information to Kaplan Fox &amp; Kilsheimer LLP does not create an attorney-client relationship, nor an obligation on the part of Kaplan Fox to retain you as a client.</p>
+<p><a href="https://www.kaplanfox.com/case/fervo-energy-frvo-class-action/?utm_source=NewMediaWire&amp;utm_medium=Press+Release&amp;utm_campaign=FRVO+NMW&amp;utm_id=Fervo+Energy">https://www.kaplanfox.com/case/fervo-energy-frvo-class-action/</a></p><p class="nmw_link">View the original release on  <a href="https://www.newmediawire.com/nmw_release/?rid=6b0720c4da846f0bfdc8262c/kaplan-fox-reminds-investors-of-fervo-energy-company-nasdaq-frvo-to-a-securities-class-action-deadline-contact-the-firm-before-january-19-2027">www.newmediawire.com</a></p></div>
+
+<p>Copyright (c) 2026 TheNewswire - All rights reserved.</p>
+		</body.content>
+	</body>
+</nitf>
+</DataContent>
+</ContentItem>
+</NewsComponent>
+</NewsItem>
+</NewsML>

@@ -1,0 +1,721 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?> 
+<NewsML Version="1.2"><Catalog Href="https://www.businesswire.com/schema/newsml/BusinesswireNewsMLCatalog.xml" /><NewsEnvelope><SentFrom><Party FormalName="Business Wire"><Property FormalName="ProviderProfile" Value="BusinessWireProfile" /><Property FormalName="ProviderProfileVersion" Value="1.18" /></Party></SentFrom><DateAndTime>20261008T020000+0000</DateAndTime><NewsService FormalName="Business Wire" /><NewsProduct FormalName="BUSINESS WIRE" /></NewsEnvelope><NewsItem><Identification><NewsIdentifier><ProviderId>businesswire.com</ProviderId><DateId>20010714</DateId><NewsItemId>20261007242546</NewsItemId><RevisionId PreviousRevision="0" Update="N">1</RevisionId><PublicIdentifier>urn:newsml:businesswire.com:20010714:20261007242546:1</PublicIdentifier></NewsIdentifier></Identification><NewsManagement><NewsItemType FormalName="News" /><FirstCreated>20261008T020000+0000</FirstCreated><ThisRevisionCreated>20261008T020000+0000</ThisRevisionCreated><Status FormalName="Usable" /><AssociatedWith NewsItem="businesswire.com:20010714:6189954" /></NewsManagement><NewsComponent><BasisForChoice Rank="1">./NewsComponent/DescriptiveMetadata/Language</BasisForChoice><NewsLines><CopyrightLine>Copyright Business Wire 2026</CopyrightLine></NewsLines><AdministrativeMetadata><Source><Party FormalName="Toshiba Electronic Devices &amp; Storage Corporation" /></Source><Contributor><Comment FormalName="BWoffices">TO</Comment><Party FormalName="AS" Scheme="BWEditor" /></Contributor></AdministrativeMetadata><DescriptiveMetadata><Language FormalName="en" /><Genre FormalName="Release" /></DescriptiveMetadata><Metadata><MetadataType FormalName="BWKeywords" /><Property FormalName="BWCategoryKeywords" Value="Photo/Multimedia" /><Property FormalName="BWCategoryKeywords" Value="Product/Service" /><Property FormalName="BWRegionKeywords" Value="North America" /><Property FormalName="BWCountryKeywords" Value="United States" /><Property FormalName="BWRegionKeywords" Value="Asia Pacific" /><Property FormalName="BWCountryKeywords" Value="Japan" /><Property FormalName="BWCountryKeywords" Value="Canada" /><Property FormalName="BWIndustryKeywords" Value="Semiconductor" /><Property FormalName="BWIndustryKeywords" Value="Consumer Electronics" /><Property FormalName="BWIndustryKeywords" Value="Technology" /><Property FormalName="BWIndustryKeywords" Value="Manufacturing" /><Property FormalName="BWIndustryKeywords" Value="Software" /><Property FormalName="BWIndustryKeywords" Value="Other Manufacturing" /><Property FormalName="BWIndustryKeywords" Value="Hardware" /></Metadata><NewsComponent><BasisForChoice Rank="1">./NewsComponent/Role</BasisForChoice><NewsLines><HeadLine>Toshiba Starts Mass Production of TXZ+™ Family Entry-Class M4H Group, Standard Microcontrollers with Arm® Cortex®-M4 Core for System Control Applications</HeadLine><DateLine>KAWASAKI, Japan</DateLine><SlugLine>TOSHIBA</SlugLine></NewsLines><DescriptiveMetadata><Language FormalName="en" /></DescriptiveMetadata><NewsComponent><Role FormalName="Abstract" /><DescriptiveMetadata><Language FormalName="en" /></DescriptiveMetadata><ContentItem Duid="bw126"><Format FormalName="BW-Text" /><MimeType FormalName="text/plain" /><DataContent>Toshiba starts mass production of Arm® Cortex®-M4-based microcontrollers for system control applications in consumer and industrial equipment.</DataContent></ContentItem></NewsComponent><NewsComponent><Role FormalName="StyleSheet" /><BasisForChoice Rank="1">./ContentItem/Format</BasisForChoice><DescriptiveMetadata><Language FormalName="en" /></DescriptiveMetadata><ContentItem Duid="bw154"><Format FormalName="CSS" /><MimeType FormalName="text/css" /><DataContent>.bwalignc { text-align: center; list-style-position: inside }
+.bwblockalignl { margin-left: 0px; margin-right: auto }
+.bwcellpmargin { margin-bottom: 0px; margin-top: 0px }
+.bwleftsingle { border-left: solid black 1pt }
+.bwlistdisc { list-style-type: disc }
+.bwpadl0 { padding-left: 0px }
+.bwrightsingle { border-right: solid black 1pt }
+.bwrowaltcolor1 { background-color: #d3d3d3 }
+.bwsinglebottom { border-bottom: solid black 1pt }
+.bwtablemarginb { margin-bottom: 10px }
+.bwwidth100 { width: 100% }
+.bwwidth18 { width: 18% }
+.bwwidth19 { width: 19% }
+.bwwidth20 { width: 20% }
+.bwwidth21 { width: 21% }
+.bwwidth39 { width: 39% }
+.bwwidth41 { width: 41% }
+.bwwidth60 { width: 60% }</DataContent></ContentItem></NewsComponent><NewsComponent><Role FormalName="SubHeadLine" /><BasisForChoice Rank="1">./ContentItem/Format</BasisForChoice><DescriptiveMetadata><Language FormalName="en" /></DescriptiveMetadata><ContentItem Duid="bw182"><Format FormalName="XHTML" /><MimeType FormalName="text/xhtml" /><DataContent><html xmlns="http://www.w3.org/1999/xhtml" lang="en"><head><title /></head><body><p class="bwalignc">
+<b>―Easy-to-use microcontrollers supporting a wide range of system control applications for consumer products and industrial equipment―</b>
+
+</p></body></html></DataContent></ContentItem></NewsComponent><NewsComponent><Role FormalName="HeadLine" /><BasisForChoice Rank="1">./ContentItem/Format</BasisForChoice><DescriptiveMetadata><Language FormalName="en" /></DescriptiveMetadata><ContentItem Duid="bw210"><Format FormalName="XHTML" /><MimeType FormalName="text/xhtml" /><DataContent><html xmlns="http://www.w3.org/1999/xhtml" lang="en"><head><title /></head><body><p class="bwalignc">
+<b>Toshiba Starts Mass Production of TXZ+™ Family Entry-Class M4H Group, Standard Microcontrollers with Arm® Cortex®-M4 Core for System Control Applications</b>
+
+</p></body></html></DataContent></ContentItem></NewsComponent><NewsComponent><Role FormalName="Photo" /><BasisForChoice Rank="1">./ContentItem/Format</BasisForChoice><BasisForChoice Rank="2">./ContentItem/MimeType</BasisForChoice><BasisForChoice Rank="3">./ContentItem/Characteristics/Property</BasisForChoice><NewsLines><HeadLine>Toshiba: TXZ+™ Family Entry‑Class M4H Group, standard microcontrollers featuring an Arm® Cortex®‑M4 core with a floating-point unit (FPU).</HeadLine></NewsLines><DescriptiveMetadata><Language FormalName="en" /><Property FormalName="Rank" Value="1" /></DescriptiveMetadata><ContentItem Duid="bw238" Href="https://mms.businesswire.com/media/20261007242546/en/2920611/2/M4H_Group-CS_1200_628.jpg"><Format FormalName="JPEG Baseline" /><MimeType FormalName="image/jpeg" /><Characteristics><SizeInBytes>1197</SizeInBytes><Property FormalName="ImageUse" Value="Thumbnail" /><Property FormalName="PixelWidth" Value="72" /><Property FormalName="PixelHeight" Value="38" /></Characteristics></ContentItem><ContentItem Duid="bw266" Href="https://mms.businesswire.com/media/20261007242546/en/2920611/3/M4H_Group-CS_1200_628.jpg"><Format FormalName="JPEG Baseline" /><MimeType FormalName="image/jpeg" /><Characteristics><SizeInBytes>3009</SizeInBytes><Property FormalName="ImageUse" Value="Viewimage" /><Property FormalName="PixelWidth" Value="144" /><Property FormalName="PixelHeight" Value="75" /></Characteristics></ContentItem><ContentItem Duid="bw294" Href="https://mms.businesswire.com/media/20261007242546/en/2920611/4/M4H_Group-CS_1200_628.jpg"><Format FormalName="JPEG Baseline" /><MimeType FormalName="image/jpeg" /><Characteristics><SizeInBytes>18508</SizeInBytes><Property FormalName="ImageUse" Value="Lowres" /><Property FormalName="PixelWidth" Value="480" /><Property FormalName="PixelHeight" Value="251" /></Characteristics></ContentItem><ContentItem Duid="bw322" Href="https://mms.businesswire.com/media/20261007242546/en/2920611/5/M4H_Group-CS_1200_628.jpg"><Format FormalName="JPEG Baseline" /><MimeType FormalName="image/jpeg" /><Characteristics><SizeInBytes>73932</SizeInBytes><Property FormalName="ImageUse" Value="Highres" /><Property FormalName="PixelWidth" Value="1200" /><Property FormalName="PixelHeight" Value="628" /></Characteristics></ContentItem><ContentItem Duid="bw350" Href="https://mms.businesswire.com/media/20261007242546/en/2920611/21/M4H_Group-CS_1200_628.jpg"><Format FormalName="JPEG Baseline" /><MimeType FormalName="image/jpeg" /><Characteristics><SizeInBytes>3292</SizeInBytes><Property FormalName="ImageUse" Value="Square" /><Property FormalName="PixelWidth" Value="150" /><Property FormalName="PixelHeight" Value="150" /></Characteristics></ContentItem><ContentItem Duid="bw378" Href="https://mms.businesswire.com/media/20261007242546/en/2920611/22/M4H_Group-CS_1200_628.jpg"><Format FormalName="JPEG Baseline" /><MimeType FormalName="image/jpeg" /><Characteristics><SizeInBytes>54434</SizeInBytes><Property FormalName="ImageUse" Value="Twitter" /><Property FormalName="PixelWidth" Value="1024" /><Property FormalName="PixelHeight" Value="512" /></Characteristics></ContentItem></NewsComponent><NewsComponent><Role FormalName="Logo" /><BasisForChoice Rank="1">./ContentItem/Format</BasisForChoice><BasisForChoice Rank="2">./ContentItem/MimeType</BasisForChoice><BasisForChoice Rank="3">./ContentItem/Characteristics/Property</BasisForChoice><NewsLines><NewsLine><NewsLineType FormalName="ClickThru URL" /><NewsLineText>https://www.global.toshiba/ww/top.html</NewsLineText></NewsLine></NewsLines><DescriptiveMetadata><Language FormalName="en" /><Property FormalName="Rank" Value="2" /></DescriptiveMetadata><ContentItem Duid="bw406" Href="https://mms.businesswire.com/media/20261007242546/en/670176/2/logo.jpg"><Format FormalName="JPEG Baseline" /><MimeType FormalName="image/jpeg" /><Characteristics><SizeInBytes>6137</SizeInBytes><Property FormalName="ImageUse" Value="Thumbnail" /><Property FormalName="PixelWidth" Value="120" /><Property FormalName="PixelHeight" Value="41" /></Characteristics></ContentItem><ContentItem Duid="bw434" Href="https://mms.businesswire.com/media/20261007242546/en/670176/3/logo.jpg"><Format FormalName="JPEG Baseline" /><MimeType FormalName="image/jpeg" /><Characteristics><SizeInBytes>7235</SizeInBytes><Property FormalName="ImageUse" Value="Viewimage" /><Property FormalName="PixelWidth" Value="144" /><Property FormalName="PixelHeight" Value="49" /></Characteristics></ContentItem><ContentItem Duid="bw462" Href="https://mms.businesswire.com/media/20261007242546/en/670176/4/logo.jpg"><Format FormalName="JPEG Baseline" /><MimeType FormalName="image/jpeg" /><Characteristics><SizeInBytes>29759</SizeInBytes><Property FormalName="ImageUse" Value="Lowres" /><Property FormalName="PixelWidth" Value="480" /><Property FormalName="PixelHeight" Value="164" /></Characteristics></ContentItem><ContentItem Duid="bw490" Href="https://mms.businesswire.com/media/20261007242546/en/670176/5/logo.jpg"><Format FormalName="JPEG Baseline" /><MimeType FormalName="image/jpeg" /><Characteristics><SizeInBytes>173564</SizeInBytes><Property FormalName="ImageUse" Value="Highres" /><Property FormalName="PixelWidth" Value="3057" /><Property FormalName="PixelHeight" Value="1042" /></Characteristics></ContentItem><ContentItem Duid="bw518" Href="https://mms.businesswire.com/media/20261007242546/en/670176/21/logo.jpg"><Format FormalName="JPEG Baseline" /><MimeType FormalName="image/jpeg" /><Characteristics><SizeInBytes>7509</SizeInBytes><Property FormalName="ImageUse" Value="Square" /><Property FormalName="PixelWidth" Value="150" /><Property FormalName="PixelHeight" Value="150" /></Characteristics></ContentItem><ContentItem Duid="bw546" Href="https://mms.businesswire.com/media/20261007242546/en/670176/22/logo.jpg"><Format FormalName="JPEG Baseline" /><MimeType FormalName="image/jpeg" /><Characteristics><SizeInBytes>65548</SizeInBytes><Property FormalName="ImageUse" Value="Twitter" /><Property FormalName="PixelWidth" Value="1024" /><Property FormalName="PixelHeight" Value="512" /></Characteristics></ContentItem></NewsComponent><NewsComponent><Role FormalName="Contact" /><BasisForChoice Rank="1">./ContentItem/Format</BasisForChoice><DescriptiveMetadata><Language FormalName="en" /></DescriptiveMetadata><ContentItem Duid="bw574"><Format FormalName="XHTML" /><MimeType FormalName="text/xhtml" /><DataContent><html xmlns="http://www.w3.org/1999/xhtml" lang="en"><head><title /></head><body><p>
+<b>Customer Inquiries: 
+</b><br />MCU &amp; Digital Device Sales &amp; Marketing Dept.
+<br />Tel: +81-44-548-2233
+<br /><a rel="nofollow" href="https://cts.businesswire.com/ct/CT?id=smartlink&amp;url=https%3A%2F%2Ftoshiba.semicon-storage.com%2Fap-en%2Fcontact.html&amp;esheet=54614734&amp;newsitemid=20261007242546&amp;lan=en-US&amp;anchor=Contact+Us&amp;index=12&amp;md5=c8e58299b398fa934b6a584665ae00e4" shape="rect">Contact Us 
+</a><br />
+<br /><b>Media Inquiries: 
+</b><br />C. Nagasawa
+<br />Communications &amp; Market Intelligence Dept.
+<br />Toshiba Electronic Devices &amp; Storage Corporation
+<br /><a rel="nofollow" href="mailto:semicon-NR-mailbox@ml.toshiba.co.jp" shape="rect">semicon-NR-mailbox@ml.toshiba.co.jp</a>
+
+</p></body></html></DataContent></ContentItem></NewsComponent><NewsComponent><Role FormalName="Body" /><BasisForChoice Rank="1">./ContentItem/Format</BasisForChoice><DescriptiveMetadata><Language FormalName="en" /></DescriptiveMetadata><ContentItem Duid="bw602"><Format FormalName="XHTML" /><MimeType FormalName="text/xhtml" /><DataContent><html xmlns="http://www.w3.org/1999/xhtml" lang="en"><head><title /></head><body><p>
+<a rel="nofollow" href="https://cts.businesswire.com/ct/CT?id=smartlink&amp;url=https%3A%2F%2Ftoshiba.semicon-storage.com%2Fap-en%2Ftop.html&amp;esheet=54614734&amp;newsitemid=20261007242546&amp;lan=en-US&amp;anchor=Toshiba+Electronic+Devices+%26amp%3B+Storage+Corporation&amp;index=1&amp;md5=6c31e9ea72a9361b3714f65518877e1b" shape="rect">Toshiba Electronic Devices &amp; Storage Corporation</a> ("Toshiba") has started mass production of the TXZ+™ Family Entry-Class <a rel="nofollow" href="https://cts.businesswire.com/ct/CT?id=smartlink&amp;url=https%3A%2F%2Ftoshiba.semicon-storage.com%2Fap-en%2Fsemiconductor%2Fproduct%2Fmicrocontrollers%2Ftxz4eplus-series%2Fm4h-group.html&amp;esheet=54614734&amp;newsitemid=20261007242546&amp;lan=en-US&amp;anchor=M4H+Group&amp;index=2&amp;md5=8b396da6edf7ce3eccae42c4891b66a3" shape="rect">M4H Group</a>, standard microcontrollers<sup>[1]</sup> featuring an Arm® Cortex®-M4 core with a floating-point unit (FPU). The microcontrollers are expressly designed for use in small-scale system control applications in consumer products, such as air conditioners and washing machines, and in industrial equipment, including multifunction printers and factory automation systems.
+
+</p><p id="news-body-cta">This press release features multimedia. View the full release here: <a href="https://www.businesswire.com/news/home/20261007242546/en/" rel="nofollow">https://www.businesswire.com/news/home/20261007242546/en/</a></p><div id="bwbodyimg" style="width: 480px; float:left; padding-left:0px; padding-right:20px; padding-top:0px; padding-bottom:0px;"><img src="https://mms.businesswire.com/media/20261007242546/en/2920611/4/M4H_Group-CS_1200_628.jpg" alt="Toshiba: TXZ+™ Family Entry‑Class M4H Group, standard microcontrollers featuring an Arm® Cortex®‑M4 core with a floating-point unit (FPU)." /><p style="font-size:85%;">Toshiba: TXZ+™ Family Entry‑Class M4H Group, standard microcontrollers featuring an Arm® Cortex®‑M4 core with a floating-point unit (FPU).</p></div><p>
+As consumer products and industrial equipment continue to become more sophisticated and diversified, microcontrollers for system control are required to deliver real‑time performance and stable operation while also offering easy system design, versatility for long-term deployment, and extensibility to derivative products. There are also small-scale system control applications which require microcontrollers that provide essential control functions and can be readily applied to both existing systems and new designs, not highly advanced functions optimized for specific applications.
+
+</p><p>
+Toshiba has addressed these requirements with the launch of the TXZ+™ Family Entry-Class M4H Group as standard microcontrollers that emphasize essential functionality and ease of use. Despite being entry-class products, they employ an Arm® Cortex®-M4 core with FPU and operate at speeds up to 120MHz. This ensures computing performance and real-time responsiveness required for system control in consumer products and industrial equipment, and supports core system control applications such as control logic, interface processing, and timing control.
+
+</p><p>
+M4H products support a supply voltage range of 2.7V to 5.5V, making them suitable for both 3V and 5V systems. They also integrate a high-speed oscillator with ±1% accuracy, which helps to reduce external components and improve design flexibility. The products can be used in a wide range of system configurations, from derivative development of existing equipment to new system designs.
+
+</p><p>
+The microcontrollers integrate basic functions required for system control, including a 12-bit analog-to-digital converter (ADC), timers, universal asynchronous receiver/transmitter (UART), serial peripheral interface (SPI), inter-integrated circuit (I²C), and direct memory access (DMA). They also incorporate an advanced programmable motor control circuit (A-PMD) for brushless DC motor control, enabling flexible use across a variety of applications and system configurations.
+
+</p><p>
+Toshiba supports product evaluation and development with product documentation, sample software, and driver software for peripheral functions. The company will progressively roll out evaluation boards and development environments in collaboration with Arm® ecosystem partners, helping customers from initial evaluation through mass-production ramp-up.
+
+</p><p>
+Toshiba will continue to expand its design support resources and enhance its lineup of microcontroller products suitable for system control in consumer products and industrial equipment.
+
+</p><p>
+Note:
+<br />[1] A standard microcontroller that is not specialized for a specific application, designed to emphasize versatility in supporting power supply conditions and peripheral functions, and suitable for a wide range of system control applications.
+
+</p><p>
+<b>Applications</b>
+
+</p><ul class="bwlistdisc">
+<li>
+System control units for home appliances and consumer products
+
+</li>
+<li>
+Industrial equipment and factory automation (FA) systems
+
+</li>
+<li>
+Office and commercial equipment
+
+</li>
+</ul><p>
+<b>Features</b>
+
+</p><ul class="bwlistdisc">
+<li>
+Arm® Cortex®-M4 core with FPU: operating 120MHz (max)
+
+</li>
+<li>
+Supply voltage range: 2.7V to 5.5V
+
+</li>
+<li>
+High-speed oscillator with ±1% accuracy
+
+</li>
+<li>
+Internal memory
+<br />Code flash memory: 256KB
+<br />RAM: 18KB
+
+</li>
+<li>
+Self-diagnosis functions for functional safety
+
+</li>
+<li>
+Three types of package, selectable according to mounting area and assembly conditions
+
+</li>
+</ul><table cellspacing="0" class="bwwidth100 bwtablemarginb bwblockalignl">
+<tr>
+<td colspan="5" class="bwpadl0 bwsinglebottom" rowspan="1"><p class="bwcellpmargin">
+<b>Main Specifications</b>
+
+</p>
+
+</td>
+
+</tr>
+<tr>
+<td colspan="2" class="bwwidth39 bwsinglebottom bwleftsingle bwrightsingle bwpadl0 bwrowaltcolor1" rowspan="1"><p class="bwalignc bwcellpmargin">
+<b>Product group</b>
+
+</p>
+
+</td>
+
+<td colspan="3" class="bwwidth60 bwsinglebottom bwrightsingle bwpadl0 bwrowaltcolor1" rowspan="1"><p class="bwalignc bwcellpmargin">
+<a rel="nofollow" href="https://cts.businesswire.com/ct/CT?id=smartlink&amp;url=https%3A%2F%2Ftoshiba.semicon-storage.com%2Fjp%2Fsemiconductor%2Fproduct%2Fmicrocontrollers%2Ftxz4eplus-series%2Fm4h-group.html&amp;esheet=54614734&amp;newsitemid=20261007242546&amp;lan=en-US&amp;anchor=M4H+group&amp;index=3&amp;md5=c478721ab7d8ebc91ef5f9327f8a6c8f" shape="rect"><b>M4H group</b></a>
+
+</p>
+
+</td>
+
+</tr>
+<tr>
+<td colspan="2" class="bwwidth39 bwsinglebottom bwleftsingle bwrightsingle bwpadl0 bwrowaltcolor1" rowspan="1"><p class="bwalignc bwcellpmargin">
+<b>Part number</b>
+
+</p>
+
+</td>
+
+<td class="bwwidth19 bwsinglebottom bwrightsingle bwpadl0 bwrowaltcolor1" rowspan="1" colspan="1"><p class="bwalignc bwcellpmargin">
+<a rel="nofollow" href="https://cts.businesswire.com/ct/CT?id=smartlink&amp;url=https%3A%2F%2Ftoshiba.semicon-storage.com%2Finfo%2Flookup.jsp%3Fpid%3DTMPM4H4FYUG&amp;esheet=54614734&amp;newsitemid=20261007242546&amp;lan=en-US&amp;anchor=TMPM4H4FYUG&amp;index=4&amp;md5=f604e88142599f31a8c936cbb3fce22a" shape="rect">TMPM4H4FYUG</a>
+
+</p>
+
+</td>
+
+<td class="bwwidth21 bwsinglebottom bwrightsingle bwpadl0 bwrowaltcolor1" rowspan="1" colspan="1"><p class="bwalignc bwcellpmargin">
+<a rel="nofollow" href="https://cts.businesswire.com/ct/CT?id=smartlink&amp;url=https%3A%2F%2Ftoshiba.semicon-storage.com%2Finfo%2Flookup.jsp%3Fpid%3DTMPM4H2FYDUG&amp;esheet=54614734&amp;newsitemid=20261007242546&amp;lan=en-US&amp;anchor=TMPM4H2FYDUG&amp;index=5&amp;md5=eaed610ee1d3997f024e650dc3a81711" shape="rect">TMPM4H2FYDUG</a>
+
+</p>
+
+</td>
+
+<td class="bwwidth20 bwsinglebottom bwrightsingle bwpadl0 bwrowaltcolor1" rowspan="1" colspan="1"><p class="bwalignc bwcellpmargin">
+<a rel="nofollow" href="https://cts.businesswire.com/ct/CT?id=smartlink&amp;url=https%3A%2F%2Ftoshiba.semicon-storage.com%2Finfo%2Flookup.jsp%3Fpid%3DTMPM4H1FYUG&amp;esheet=54614734&amp;newsitemid=20261007242546&amp;lan=en-US&amp;anchor=TMPM4H1FYUG&amp;index=6&amp;md5=b4190a2a7a82094f9eec5402c0f64bf3" shape="rect">TMPM4H1FYUG</a>
+
+</p>
+
+</td>
+
+</tr>
+<tr>
+<td colspan="2" class="bwwidth39 bwsinglebottom bwleftsingle bwrightsingle bwpadl0 bwrowaltcolor1" rowspan="1"><p class="bwalignc bwcellpmargin">
+<b>CPU core</b>
+
+</p>
+
+</td>
+
+<td colspan="3" class="bwwidth60 bwsinglebottom bwrightsingle bwpadl0" rowspan="1"><p class="bwalignc bwcellpmargin">
+Arm® Cortex®-M4 core with FPU
+<br />- Memory protection unit (MPU)
+
+</p>
+
+</td>
+
+</tr>
+<tr>
+<td colspan="2" class="bwwidth39 bwsinglebottom bwleftsingle bwrightsingle bwpadl0 bwrowaltcolor1" rowspan="1"><p class="bwalignc bwcellpmargin">
+<b>Maximum operating frequency</b>
+
+</p>
+
+</td>
+
+<td colspan="3" class="bwwidth60 bwsinglebottom bwrightsingle bwpadl0" rowspan="1"><p class="bwalignc bwcellpmargin">
+120MHz
+
+</p>
+
+</td>
+
+</tr>
+<tr>
+<td class="bwwidth18 bwsinglebottom bwleftsingle bwrightsingle bwpadl0 bwrowaltcolor1" rowspan="1" colspan="1"><p class="bwalignc bwcellpmargin">
+<b>Internal
+<br />oscillator</b>
+
+</p>
+
+</td>
+
+<td class="bwwidth20 bwsinglebottom bwrightsingle bwpadl0 bwrowaltcolor1" rowspan="1" colspan="1"><p class="bwalignc bwcellpmargin">
+<b>Oscillation</b>
+
+</p>
+
+<p class="bwalignc bwcellpmargin">
+<b>frequency</b>
+
+</p>
+
+</td>
+
+<td colspan="3" class="bwwidth60 bwsinglebottom bwrightsingle bwpadl0" rowspan="1"><p class="bwalignc bwcellpmargin">
+10MHz (±1%)
+
+</p>
+
+</td>
+
+</tr>
+<tr>
+<td rowspan="2" class="bwwidth18 bwsinglebottom bwleftsingle bwrightsingle bwpadl0 bwrowaltcolor1" colspan="1"><p class="bwalignc bwcellpmargin">
+<b>Internal
+<br />memory</b>
+
+</p>
+
+</td>
+
+<td class="bwwidth20 bwsinglebottom bwrightsingle bwpadl0 bwrowaltcolor1" rowspan="1" colspan="1"><p class="bwalignc bwcellpmargin">
+<b>Flash (code)</b>
+
+</p>
+
+</td>
+
+<td colspan="3" class="bwwidth60 bwsinglebottom bwrightsingle bwpadl0" rowspan="1"><p class="bwalignc bwcellpmargin">
+256KB (Program/erase cycles: up to 100,000 times)
+
+</p>
+
+</td>
+
+</tr>
+<tr>
+<td class="bwwidth20 bwsinglebottom bwrightsingle bwpadl0 bwrowaltcolor1" rowspan="1" colspan="1"><p class="bwalignc bwcellpmargin">
+<b>RAM</b>
+
+</p>
+
+</td>
+
+<td colspan="3" class="bwwidth60 bwsinglebottom bwrightsingle bwpadl0" rowspan="1"><p class="bwalignc bwcellpmargin">
+18KB, with parity
+
+</p>
+
+</td>
+
+</tr>
+<tr>
+<td colspan="2" class="bwwidth39 bwsinglebottom bwleftsingle bwrightsingle bwpadl0 bwrowaltcolor1" rowspan="1"><p class="bwalignc bwcellpmargin">
+<b>I/O port</b>
+
+</p>
+
+</td>
+
+<td class="bwwidth19 bwsinglebottom bwrightsingle bwpadl0" rowspan="1" colspan="1"><p class="bwalignc bwcellpmargin">
+51 pins
+
+</p>
+
+</td>
+
+<td class="bwwidth21 bwsinglebottom bwrightsingle bwpadl0" rowspan="1" colspan="1"><p class="bwalignc bwcellpmargin">
+37 pins
+
+</p>
+
+</td>
+
+<td class="bwwidth20 bwsinglebottom bwrightsingle bwpadl0" rowspan="1" colspan="1"><p class="bwalignc bwcellpmargin">
+33 pins
+
+</p>
+
+</td>
+
+</tr>
+<tr>
+<td colspan="2" class="bwwidth39 bwsinglebottom bwleftsingle bwrightsingle bwpadl0 bwrowaltcolor1" rowspan="1"><p class="bwalignc bwcellpmargin">
+<b>External interrupt</b>
+
+</p>
+
+</td>
+
+<td class="bwwidth19 bwsinglebottom bwrightsingle bwpadl0" rowspan="1" colspan="1"><p class="bwalignc bwcellpmargin">
+11 factors, 16 pins
+
+</p>
+
+</td>
+
+<td class="bwwidth21 bwsinglebottom bwrightsingle bwpadl0" rowspan="1" colspan="1"><p class="bwalignc bwcellpmargin">
+10 factors, 12 pins
+
+</p>
+
+</td>
+
+<td class="bwwidth20 bwsinglebottom bwrightsingle bwpadl0" rowspan="1" colspan="1"><p class="bwalignc bwcellpmargin">
+9 factors, 11 pins
+
+</p>
+
+</td>
+
+</tr>
+<tr>
+<td colspan="2" class="bwwidth39 bwsinglebottom bwleftsingle bwrightsingle bwpadl0 bwrowaltcolor1" rowspan="1"><p class="bwalignc bwcellpmargin">
+<b>DMA controller (DMAC)</b>
+
+</p>
+
+</td>
+
+<td class="bwwidth19 bwsinglebottom bwrightsingle bwpadl0" rowspan="1" colspan="1"><p class="bwalignc bwcellpmargin">
+32 channels
+
+</p>
+
+</td>
+
+<td colspan="2" class="bwwidth41 bwsinglebottom bwrightsingle bwpadl0" rowspan="1"><p class="bwalignc bwcellpmargin">
+27 channels
+
+</p>
+
+</td>
+
+</tr>
+<tr>
+<td class="bwwidth18 bwsinglebottom bwleftsingle bwrightsingle bwpadl0 bwrowaltcolor1" rowspan="1" colspan="1"><p class="bwalignc bwcellpmargin">
+<b>Timer
+<br />function</b>
+
+</p>
+
+</td>
+
+<td class="bwwidth20 bwsinglebottom bwrightsingle bwpadl0 bwrowaltcolor1" rowspan="1" colspan="1"><p class="bwalignc bwcellpmargin">
+<b>32-bit timer event
+<br />counter
+<br />(T32A)</b>
+
+</p>
+
+</td>
+
+<td colspan="3" class="bwwidth60 bwsinglebottom bwrightsingle bwpadl0" rowspan="1"><p class="bwalignc bwcellpmargin">
+6 channels
+<br />(12 channels if used as 16-bit timer)
+
+</p>
+
+</td>
+
+</tr>
+<tr>
+<td rowspan="3" class="bwwidth18 bwsinglebottom bwleftsingle bwrightsingle bwpadl0 bwrowaltcolor1" colspan="1"><p class="bwalignc bwcellpmargin">
+<b>Communication
+<br />function</b>
+
+</p>
+
+</td>
+
+<td class="bwwidth20 bwsinglebottom bwrightsingle bwpadl0 bwrowaltcolor1" rowspan="1" colspan="1"><p class="bwalignc bwcellpmargin">
+<b>UART</b>
+
+</p>
+
+</td>
+
+<td class="bwwidth19 bwsinglebottom bwrightsingle bwpadl0" rowspan="1" colspan="1"><p class="bwalignc bwcellpmargin">
+4 channels
+
+</p>
+
+</td>
+
+<td class="bwwidth21 bwsinglebottom bwrightsingle bwpadl0" rowspan="1" colspan="1"><p class="bwalignc bwcellpmargin">
+3 channels
+
+</p>
+
+</td>
+
+<td class="bwwidth20 bwsinglebottom bwrightsingle bwpadl0" rowspan="1" colspan="1"><p class="bwalignc bwcellpmargin">
+3 channels
+
+</p>
+
+</td>
+
+</tr>
+<tr>
+<td class="bwwidth20 bwsinglebottom bwrightsingle bwpadl0 bwrowaltcolor1" rowspan="1" colspan="1"><p class="bwalignc bwcellpmargin">
+<b>I<sup>2</sup>C interface/I<sup>2</sup>C
+<br />interface version A
+<br />（I2C/EI2C）</b>
+
+</p>
+
+</td>
+
+<td colspan="3" class="bwwidth60 bwsinglebottom bwrightsingle bwpadl0" rowspan="1"><p class="bwalignc bwcellpmargin">
+1/1 channel
+
+</p>
+
+</td>
+
+</tr>
+<tr>
+<td class="bwwidth20 bwsinglebottom bwrightsingle bwpadl0 bwrowaltcolor1" rowspan="1" colspan="1"><p class="bwalignc bwcellpmargin">
+<b>TSPI</b>
+
+</p>
+
+</td>
+
+<td class="bwwidth19 bwsinglebottom bwrightsingle bwpadl0" rowspan="1" colspan="1"><p class="bwalignc bwcellpmargin">
+4 channels
+
+</p>
+
+</td>
+
+<td colspan="2" class="bwwidth41 bwsinglebottom bwrightsingle bwpadl0" rowspan="1"><p class="bwalignc bwcellpmargin">
+2 channels
+
+</p>
+
+</td>
+
+</tr>
+<tr>
+<td class="bwwidth18 bwsinglebottom bwleftsingle bwrightsingle bwpadl0 bwrowaltcolor1" rowspan="1" colspan="1"><p class="bwalignc bwcellpmargin">
+<b>Analog
+<br />function</b>
+
+</p>
+
+</td>
+
+<td class="bwwidth20 bwsinglebottom bwrightsingle bwpadl0 bwrowaltcolor1" rowspan="1" colspan="1"><p class="bwalignc bwcellpmargin">
+<b>12-bit AD
+<br />converter (ADC)</b>
+
+</p>
+
+</td>
+
+<td class="bwwidth19 bwsinglebottom bwrightsingle bwpadl0" rowspan="1" colspan="1"><p class="bwalignc bwcellpmargin">
+12 inputs in 1 unit
+
+</p>
+
+</td>
+
+<td class="bwwidth21 bwsinglebottom bwrightsingle bwpadl0" rowspan="1" colspan="1"><p class="bwalignc bwcellpmargin">
+10 inputs in 1 unit
+
+</p>
+
+</td>
+
+<td class="bwwidth20 bwsinglebottom bwrightsingle bwpadl0" rowspan="1" colspan="1"><p class="bwalignc bwcellpmargin">
+9 inputs in 1 unit
+
+</p>
+
+</td>
+
+</tr>
+<tr>
+<td class="bwwidth18 bwsinglebottom bwleftsingle bwrightsingle bwpadl0 bwrowaltcolor1" rowspan="1" colspan="1"><p class="bwalignc bwcellpmargin">
+<b>Motor control
+<br />circuit</b>
+
+</p>
+
+</td>
+
+<td class="bwwidth20 bwsinglebottom bwrightsingle bwpadl0 bwrowaltcolor1" rowspan="1" colspan="1"><p class="bwalignc bwcellpmargin">
+<b>Advanced
+<br />programmable
+<br />motor control
+<br />circuit
+<br />(A-PMD)</b>
+
+</p>
+
+</td>
+
+<td colspan="3" class="bwwidth60 bwsinglebottom bwrightsingle bwpadl0" rowspan="1"><p class="bwalignc bwcellpmargin">
+1 channel
+
+</p>
+
+</td>
+
+</tr>
+<tr>
+<td class="bwwidth18 bwsinglebottom bwleftsingle bwrightsingle bwpadl0 bwrowaltcolor1" rowspan="1" colspan="1"><p class="bwalignc bwcellpmargin">
+<b>Other</b>
+
+</p>
+
+</td>
+
+<td class="bwwidth20 bwsinglebottom bwrightsingle bwpadl0 bwrowaltcolor1" rowspan="1" colspan="1"><p class="bwalignc bwcellpmargin">
+<b>CRC calculation
+<br />circuit
+<br />(CRC)</b>
+
+</p>
+
+</td>
+
+<td colspan="3" class="bwwidth60 bwsinglebottom bwrightsingle bwpadl0" rowspan="1"><p class="bwalignc bwcellpmargin">
+1 channel CRC32, CRC16
+
+</p>
+
+</td>
+
+</tr>
+<tr>
+<td rowspan="3" class="bwwidth18 bwsinglebottom bwleftsingle bwrightsingle bwpadl0 bwrowaltcolor1" colspan="1"><p class="bwalignc bwcellpmargin">
+<b>System
+<br />function</b>
+
+</p>
+
+</td>
+
+<td class="bwwidth20 bwsinglebottom bwrightsingle bwpadl0 bwrowaltcolor1" rowspan="1" colspan="1"><p class="bwalignc bwcellpmargin">
+<b>Clock selective</b>
+
+</p>
+
+<p class="bwalignc bwcellpmargin">
+<b>watchdog timer
+<br />(SIWDT)</b>
+
+</p>
+
+</td>
+
+<td colspan="3" class="bwwidth60 bwsinglebottom bwrightsingle bwpadl0" rowspan="1"><p class="bwalignc bwcellpmargin">
+1 channel
+
+</p>
+
+</td>
+
+</tr>
+<tr>
+<td class="bwwidth20 bwsinglebottom bwrightsingle bwpadl0 bwrowaltcolor1" rowspan="1" colspan="1"><p class="bwalignc bwcellpmargin">
+<b>Voltage detection
+<br />circuit
+<br />(LVD)</b>
+
+</p>
+
+</td>
+
+<td colspan="3" class="bwwidth60 bwsinglebottom bwrightsingle bwpadl0" rowspan="1"><p class="bwalignc bwcellpmargin">
+1 channel
+
+</p>
+
+</td>
+
+</tr>
+<tr>
+<td class="bwwidth20 bwsinglebottom bwrightsingle bwpadl0 bwrowaltcolor1" rowspan="1" colspan="1"><p class="bwalignc bwcellpmargin">
+<b>Oscillation
+<br />frequency detector
+<br />(OFD)</b>
+
+</p>
+
+</td>
+
+<td colspan="3" class="bwwidth60 bwsinglebottom bwrightsingle bwpadl0" rowspan="1"><p class="bwalignc bwcellpmargin">
+1 channel
+
+</p>
+
+</td>
+
+</tr>
+<tr>
+<td colspan="2" class="bwwidth39 bwsinglebottom bwleftsingle bwrightsingle bwpadl0 bwrowaltcolor1" rowspan="1"><p class="bwalignc bwcellpmargin">
+<b>Debug interface</b>
+
+</p>
+
+</td>
+
+<td class="bwwidth19 bwsinglebottom bwrightsingle bwpadl0" rowspan="1" colspan="1"><p class="bwalignc bwcellpmargin">
+JTAG/SW
+
+</p>
+
+<p class="bwalignc bwcellpmargin">
+TRACE(4bits)
+
+</p>
+
+<p class="bwalignc bwcellpmargin">
+NBDIF
+
+</p>
+
+</td>
+
+<td colspan="2" class="bwwidth41 bwsinglebottom bwrightsingle bwpadl0" rowspan="1"><p class="bwalignc bwcellpmargin">
+JTAG/SW
+
+</p>
+
+</td>
+
+</tr>
+<tr>
+<td colspan="2" class="bwwidth39 bwsinglebottom bwleftsingle bwrightsingle bwpadl0 bwrowaltcolor1" rowspan="1"><p class="bwalignc bwcellpmargin">
+<b>Operating voltage</b>
+
+</p>
+
+</td>
+
+<td colspan="3" class="bwwidth60 bwsinglebottom bwrightsingle bwpadl0" rowspan="1"><p class="bwalignc bwcellpmargin">
+2.7V to 5.5V, single voltage supply
+
+</p>
+
+</td>
+
+</tr>
+<tr>
+<td colspan="2" class="bwwidth39 bwsinglebottom bwleftsingle bwrightsingle bwpadl0 bwrowaltcolor1" rowspan="1"><p class="bwalignc bwcellpmargin">
+<b>Package/Pin</b>
+
+</p>
+
+</td>
+
+<td class="bwwidth19 bwsinglebottom bwrightsingle bwpadl0" rowspan="1" colspan="1"><p class="bwalignc bwcellpmargin">
+LQFP64
+<br />(10mm×10mm, 0.5mm pitch)
+
+</p>
+
+</td>
+
+<td class="bwwidth21 bwsinglebottom bwrightsingle bwpadl0" rowspan="1" colspan="1"><p class="bwalignc bwcellpmargin">
+LQFP48
+<br />(7mm×7mm, 0.5mm pitch)
+
+</p>
+
+</td>
+
+<td class="bwwidth20 bwsinglebottom bwrightsingle bwpadl0" rowspan="1" colspan="1"><p class="bwalignc bwcellpmargin">
+LQFP44
+<br />(10mm×10mm, 0.8mm pitch)
+
+</p>
+
+</td>
+
+</tr>
+</table><p>
+Follow the links below for more on the new products.
+<br /><a rel="nofollow" href="https://cts.businesswire.com/ct/CT?id=smartlink&amp;url=https%3A%2F%2Ftoshiba.semicon-storage.com%2Finfo%2Flookup.jsp%3Fpid%3DTMPM4H4FYUG&amp;esheet=54614734&amp;newsitemid=20261007242546&amp;lan=en-US&amp;anchor=TMPM4H4FYUG&amp;index=7&amp;md5=743498607c37b0235dfa0ec7c44eb21d" shape="rect">TMPM4H4FYUG 
+</a><br /><a rel="nofollow" href="https://cts.businesswire.com/ct/CT?id=smartlink&amp;url=https%3A%2F%2Ftoshiba.semicon-storage.com%2Finfo%2Flookup.jsp%3Fpid%3DTMPM4H2FYDUG&amp;esheet=54614734&amp;newsitemid=20261007242546&amp;lan=en-US&amp;anchor=TMPM4H2FYDUG&amp;index=8&amp;md5=ba545350c06af28901fe739c0f9e6409" shape="rect">TMPM4H2FYDUG 
+</a><br /><a rel="nofollow" href="https://cts.businesswire.com/ct/CT?id=smartlink&amp;url=https%3A%2F%2Ftoshiba.semicon-storage.com%2Finfo%2Flookup.jsp%3Fpid%3DTMPM4H1FYUG&amp;esheet=54614734&amp;newsitemid=20261007242546&amp;lan=en-US&amp;anchor=TMPM4H1FYUG&amp;index=9&amp;md5=5c319eb8a6b9c3bbe274d5e1d056e569" shape="rect">TMPM4H1FYUG</a>
+
+</p><p>
+Follow the link below for more on Toshiba’s microcontrollers.
+<br /><a rel="nofollow" href="https://cts.businesswire.com/ct/CT?id=smartlink&amp;url=https%3A%2F%2Ftoshiba.semicon-storage.com%2Fap-en%2Fsemiconductor%2Fproduct%2Fmicrocontrollers.html&amp;esheet=54614734&amp;newsitemid=20261007242546&amp;lan=en-US&amp;anchor=Microcontrollers&amp;index=10&amp;md5=4b1ec8f7ea582f2f10aefaa3a07de56a" shape="rect">Microcontrollers</a>
+
+</p><p>
+* Arm and Cortex are registered trademarks of Arm Limited (or its subsidiaries) in the US and/or elsewhere.
+<br />* TXZ+™ is a trademark of Toshiba Electronic Devices &amp; Storage Corporation.
+<br />* Other company names, product names, and service names may be trademarks of their respective companies.
+<br />* Information in this document, including product prices and specifications, content of services and contact information, is current on the date of the announcement but is subject to change without prior notice.
+
+</p><p>
+<b>About Toshiba Electronic Devices &amp; Storage Corporation
+<br /></b>Toshiba Electronic Devices &amp; Storage Corporation, a leading supplier of advanced semiconductor and storage solutions, draws on over half a century of experience and innovation to offer customers and business partners outstanding discrete semiconductors, system LSIs and HDD products.
+
+</p><p>
+Its 17,400 employees around the world share a determination to maximize product value, and to promote close collaboration with customers in the co-creation of value and new markets. The company looks forward to building and to contributing to a better future for people everywhere.
+
+</p><p>
+Find out more at <a rel="nofollow" href="https://cts.businesswire.com/ct/CT?id=smartlink&amp;url=https%3A%2F%2Ftoshiba.semicon-storage.com%2Fap-en%2Ftop.html&amp;esheet=54614734&amp;newsitemid=20261007242546&amp;lan=en-US&amp;anchor=https%3A%2F%2Ftoshiba.semicon-storage.com%2Fap-en%2Ftop.html&amp;index=11&amp;md5=56490ea50f6dd5a448b2d17d66499c23" shape="rect">https://toshiba.semicon-storage.com/ap-en/top.html</a>
+
+</p><p><img alt="" src="https://cts.businesswire.com/ct/CT?id=bwnews&amp;sty=20261007242546r1&amp;sid=djsed5&amp;distro=nx&amp;lang=en" style="width:0;height:0" /><span class="bwct31415" /></p><p id="mmgallerylink"><span id="mmgallerylink-phrase">View source version on businesswire.com: </span><span id="mmgallerylink-link"><a href="https://www.businesswire.com/news/home/20261007242546/en/" rel="nofollow">https://www.businesswire.com/news/home/20261007242546/en/</a></span></p></body></html></DataContent></ContentItem></NewsComponent></NewsComponent></NewsComponent></NewsItem></NewsML>

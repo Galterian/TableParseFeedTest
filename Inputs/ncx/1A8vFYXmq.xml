@@ -1,0 +1,139 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<!DOCTYPE NewsML PUBLIC "urn:newsml:iptc.org:20001006:NewsMLv1.2:1" "http://www.afp.com/dtd/NewsMLv1.2.dtd" [
+<!ENTITY % nitf PUBLIC "-//IPTC//NITF DTD 2.5//EN" "http://www.afp.com/dtd/nitf-2-5.dtd">
+%nitf;
+]>
+
+<NewsML Version="1.2">
+<!--Catalog Href="[link To Catalog: PLACEHOLDER]"/-->
+<NewsEnvelope>
+<TransmissionId>1knDFaR7y</TransmissionId>
+<SentFrom>
+<Party FormalName="Sendero Resources Corp"/>
+</SentFrom>
+<DateAndTime>20261126T162500-0600</DateAndTime>
+<Priority FormalName="4"/>
+</NewsEnvelope>
+<NewsItem xml:lang="en-US">
+<Identification>
+<NewsIdentifier>
+<ProviderId>Sendero Resources Corp</ProviderId>
+<DateId>20261126</DateId>
+<NewsItemId>1A8vFYXmq</NewsItemId>
+<RevisionId PreviousRevision="0" Update="N">1</RevisionId>
+<PublicIdentifier>1A8vFYXmq</PublicIdentifier>
+</NewsIdentifier>
+</Identification>
+
+<NewsManagement>
+<NewsItemType FormalName="News"/>
+<FirstCreated>20261126T162500-0600</FirstCreated>
+<ThisRevisionCreated>20261126T162500-0600</ThisRevisionCreated>
+<Status FormalName="Usable"/>
+</NewsManagement>
+<NewsComponent Essential="yes">
+<Role FormalName="Main"/>
+<TopicSet FormalName="Companies">
+<Topic>
+<TopicType FormalName="Company"/>
+<FormalName Scheme="ISIN">CA81688C3003</FormalName>
+</Topic>
+</TopicSet>
+<TopicSet FormalName="TNW-Tags">
+<Topic>
+<TopicType FormalName="Tag"/>
+<FormalName Scheme='TNW-Tag'>Mining</FormalName>
+</Topic>
+</TopicSet>
+<NewsLines>
+<HeadLine>Peter Marrone Announces Acquisition Of Securities Of Sendero Resources Corp.</HeadLine>
+<DateLine>Nov 26th, 2026</DateLine>
+<CopyrightLine>Copyright (c) 2026 TheNewswire - All rights reserved.</CopyrightLine>
+</NewsLines>
+
+<ContentItem>
+<MediaType FormalName="Text"/>
+<Format FormalName="NITF"/>
+<DataContent>
+<nitf>
+	<head>
+		<docdata>
+			<doc-id id-string='1A8vFYXmq' />
+			<date.issue norm='20261126T162500-0600' />
+		</docdata>
+	</head>
+	<body>
+		<body.head>
+			<hedline>
+				<hl1>Peter Marrone Announces Acquisition Of Securities Of Sendero Resources Corp.</hl1>
+			</hedline>
+			<byline>TheNewswire</byline>
+			<distributor>
+				<org idsrc='TSX.V' value='SEND'>Sendero Resources Corp</org>
+			</distributor>
+		</body.head>
+		<body.content>
+<p>(TheNewswire)</p>
+<table style='width:fit-content; border: none;'><tr style='background: none;'><td colspan='10' style='padding: 0; margin: 0; border: none; background: none;' valign='bottom'><a target='_blank' href='https://www.senderoresources.com/'><img src="https://tnw-a.thenewswire.com/api/apps/tnw/t/951a2cda27b5516a6be9cdc7c891bd22.png?t=1753134472&amp;r=1A8vFYXmq" alt="Sendero Resources Corp" /></a></td></tr><tr style='background: none;'><td style='width: 34px; padding: 0; margin: 0; border: none; background: none;' valign='bottom'><a target='_blank' href='https://thenewswire.com/api/apps/tnw/r?i=1AqRFrKjG&amp;m=fac'><img src="https://tnw-a.thenewswire.com/data/tnw/img/fac.png" /></a></td><td style='width: 34px; padding: 0; margin: 0; border: none; background: none;' valign='bottom'><a target='_blank' href='https://thenewswire.com/api/apps/tnw/r?i=1AqRFrKjG&amp;m=twi'><img src="https://tnw-a.thenewswire.com/data/tnw/img/twi.png" /></a></td><td style='width: 34px; padding: 0; margin: 0; border: none; background: none;' valign='bottom'><a target='_blank' href='https://thenewswire.com/api/apps/tnw/r?i=1AqRFrKjG&amp;m=lin'><img src="https://tnw-a.thenewswire.com/data/tnw/img/lin.png" /></a></td><td style='padding: 0; margin: 0; border: none; background: none;'></td></tr></table>
+
+
+<p style='text-align:justify; '>
+<span style='font-weight:bold; '>Toronto, Ontario – </span><span style='font-weight:bold; '>TheNewswire -</span><span style='font-weight:bold; '> November 26, 2026</span> – Peter Marrone (the “Acquiror”) announces that he has acquired 1,415,094 units (the “Units”) of Sendero Resources Corp. (TSXV: SEND) (“Sendero”) pursuant to its non-brokered private placement completed on November 24, 2026, at a price of $0.53 per Unit for aggregate consideration of $749,999.82.
+</p>
+
+
+
+<p style='text-align:justify; '>
+Each Unit consists of one common share of Sendero (a “Common Share”) and one common share purchase warrant (a “Warrant”). Each Warrant entitles the holder to acquire one additional Common Share at a price of $0.70 until November 24, 2029.
+</p>
+
+
+
+<p style='text-align:justify; '>
+Immediately prior to the acquisition, the Acquiror held 2,156,966 Common Shares and 1,666,666 Warrants, representing approximately 7.96% of Sendero's issued and outstanding Common Shares on an undiluted basis and 13.29% on a partially diluted basis.
+</p>
+
+
+
+<p style='text-align:justify; '>
+Following the acquisition, the Acquiror holds 3,572,060 Common Shares and 3,081,760 Warrants, representing approximately 11.60% of Sendero's issued and outstanding Common Shares on an undiluted basis and 19.64% on a partially diluted basis.
+</p>
+
+
+
+<p style='text-align:justify; '>
+The securities were acquired for investment purposes. The Acquiror may, depending on market conditions and other relevant circumstances, acquire additional securities of Sendero or dispose of securities held by him from time to time.
+</p>
+
+
+
+<p style='text-align:justify; '>
+An early warning report in respect of the acquisition will be filed under Sendero's profile on SEDAR+ at <a href='http://www.sedarplus.ca' target='_blank'><span style=''>www.sedarplus.ca</span></a>. A copy may also be obtained by contacting the individual identified below.
+</p>
+
+
+
+<p style='text-align:left; '>
+<span style='font-weight:bold; '>Contact Information</span>
+</p>
+
+
+
+<p style='text-align:left; '>
+Peter Marrone<br />
+200 Bay Street, Suite 2200<br />
+Toronto, Ontario M5J 2J3<br />
+Telephone: +1(236) 232-0988
+</p>
+
+ <img src="https://tnw-a.thenewswire.com/api/apps/tnw/t/951a2cda27b5516a6be9cdc7c891bd22.gif?r=1A8vFYXmq" width="1" height="1" alt="" style="display:none;border:0;width:1px;height:1px;" />
+
+<p>Copyright (c) 2026 TheNewswire - All rights reserved.</p>
+		</body.content>
+	</body>
+</nitf>
+</DataContent>
+</ContentItem>
+</NewsComponent>
+</NewsItem>
+</NewsML>

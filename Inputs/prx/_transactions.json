@@ -1,0 +1,547 @@
+[
+  {
+    "id": "ucpp-c519d9b5-b6d4-4b30-995a-51b7b1cff230",
+    "file_id": "1_PBA00106196.txt",
+    "file_path": "prx_ucpp_fs/20261127/1_PBA00106196_1159003679406.txt",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T11:59:00.369231Z",
+    "date_started_initial_processing": "2026-11-27T11:59:00.375701Z",
+    "date_started_most_recent_processing": "2026-11-27T11:59:00.375701Z",
+    "date_completed_processing": "2026-11-27T11:59:00.621533Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T11:59:00.621533Z",
+    "published_contents": [
+      {
+        "id": "prx_ucpp_fs/20261127/1_PBA00106196_115900521140.txt",
+        "headline": "Autonomous Construction Equipment Market worth $4.98 billion by 2033 | MarketsandMarkets(TM)",
+        "codes": "F/IN=\"CST\" F/IN=\"MAC\" F/SU=\"MRR\" F/SL=\"20261127IO073121\" F/Provider=\"PR\" O/TKR O/PR N/PR N/PREL P/ENH A/60606 E/ZPR49416 F/RT=\"2026-11-27T11:59:00.342472Z\" F/PT=\"2026-11-27T11:59:00.516633Z\" F/UN=UCPPPRX P/NONP P/UCPI F/UCPPID=\"c519d9b5-b6d4-4b30-995a-51b7b1cff230\"",
+        "file_alpha": "PRX6705",
+        "publisher": "pubs",
+        "routing": "PRPRODUCTPUB NDF",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "prx_ucpp_fs",
+    "manifest_id": "ucpp_prx_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 174,
+    "saved_as": "1_PBA00106196.txt"
+  },
+  {
+    "id": "ucpp-c772d713-053e-4d6b-8584-510091c3454b",
+    "file_id": "1_PBA00106101.txt",
+    "file_path": "prx_ucpp_fs/20261127/1_PBA00106101_1145002782626.txt",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T11:45:00.279463Z",
+    "date_started_initial_processing": "2026-11-27T11:45:00.286407Z",
+    "date_started_most_recent_processing": "2026-11-27T11:45:00.286407Z",
+    "date_completed_processing": "2026-11-27T11:45:00.421562Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T11:45:00.421562Z",
+    "published_contents": [
+      {
+        "id": "prx_ucpp_fs/20261127/1_PBA00106101_114500367323.txt",
+        "headline": "Fire Prevention Materials Market worth $2.61 billion by 2031 - Exclusive Report by MarketsandMarkets(TM)",
+        "codes": "F/IN=\"CST\" F/IN=\"HOU\" F/IN=\"RLT\" F/SU=\"MRR\" F/SL=\"20261127IO073111\" F/Provider=\"PR\" O/TKR O/PR N/PR N/PREL P/ENH A/60606 E/ZPR49415 F/RT=\"2026-11-27T11:45:00.254931Z\" F/PT=\"2026-11-27T11:45:00.358913Z\" F/UN=UCPPPRX P/NONP P/UCPI F/UCPPID=\"c772d713-053e-4d6b-8584-510091c3454b\"",
+        "file_alpha": "PRX5912",
+        "publisher": "pubs",
+        "routing": "PRPRODUCTPUB NDF",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "prx_ucpp_fs",
+    "manifest_id": "ucpp_prx_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 103,
+    "saved_as": "1_PBA00106101.txt"
+  },
+  {
+    "id": "ucpp-2fd2807d-c12b-4090-a82d-f9f9f0660634",
+    "file_id": "1_PBA00028499.txt",
+    "file_path": "prx_ucpp_fs/20261127/1_PBA00028499_1139040653908.txt",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T11:39:04.066333Z",
+    "date_started_initial_processing": "2026-11-27T11:39:04.072135Z",
+    "date_started_most_recent_processing": "2026-11-27T11:39:04.072135Z",
+    "date_completed_processing": "2026-11-27T11:39:04.119440Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T11:39:04.119440Z",
+    "published_contents": [
+      {
+        "headline": "No Stories based on story rules.",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "prx_ucpp_fs",
+    "manifest_id": "ucpp_prx_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 109,
+    "saved_as": "1_PBA00028499.txt"
+  },
+  {
+    "id": "ucpp-1e469675-1832-4305-a067-d1f006ac4ebe",
+    "file_id": "1_PBC00165981.txt",
+    "file_path": "prx_ucpp_fs/20261127/1_PBC00165981_1126170485060.txt",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T11:26:17.049338Z",
+    "date_started_initial_processing": "2026-11-27T11:26:17.055132Z",
+    "date_started_most_recent_processing": "2026-11-27T11:26:17.055132Z",
+    "date_completed_processing": "2026-11-27T11:26:17.212114Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T11:26:17.212114Z",
+    "published_contents": [
+      {
+        "id": "prx_ucpp_fs/20261127/1_PBC00165981_112617113459.txt",
+        "headline": "Singtel Receives Four Frost & Sullivan 2026 Recognitions for Leadership in Enterprise Connectivity, Cybersecurity, and Digital Transformation",
+        "codes": "F/IN=\"TCS\" F/IN=\"CPR\" F/IN=\"ITE\" F/IN=\"HTS\" F/IN=\"TLS\" F/IN=\"IOT\" F/IN=\"AFI\" F/SU=\"AWD\" F/SL=\"20260719DA069521\" F/Provider=\"PR\" O/TKR O/PR N/PR N/PREL P/ENH A/60606 E/ZPR50402 F/RT=\"2026-11-27T11:26:16.982457Z\" F/PT=\"2026-11-27T11:26:17.110721Z\" F/UN=UCPPPRX P/NONP P/UCPI F/UCPPID=\"1e469675-1832-4305-a067-d1f006ac4ebe\"",
+        "file_alpha": "PRX6605",
+        "publisher": "pubs",
+        "routing": "PRPRODUCTPUB NDF",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "prx_ucpp_fs",
+    "manifest_id": "ucpp_prx_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 128,
+    "saved_as": "1_PBC00165981.txt"
+  },
+  {
+    "id": "ucpp-246c11e9-cc80-43c6-b742-498a748819ee",
+    "file_id": "1_PBA00175044.txt",
+    "file_path": "prx_ucpp_fs/20261127/1_PBA00175044_1126165241755.txt",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T11:26:16.525223Z",
+    "date_started_initial_processing": "2026-11-27T11:26:16.530920Z",
+    "date_started_most_recent_processing": "2026-11-27T11:26:16.530920Z",
+    "date_completed_processing": "2026-11-27T11:26:18.460093Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T11:26:18.460093Z",
+    "published_contents": [
+      {
+        "headline": "No Stories based on story rules.",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "prx_ucpp_fs",
+    "manifest_id": "ucpp_prx_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 1991,
+    "saved_as": "1_PBA00175044.txt"
+  },
+  {
+    "id": "ucpp-676497cd-b4ae-4a17-b1d1-896bb4737a0b",
+    "file_id": "1_PBA00105723.txt",
+    "file_path": "prx_ucpp_fs/20261127/1_PBA00105723_1105003694110.txt",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T11:05:00.370489Z",
+    "date_started_initial_processing": "2026-11-27T11:05:00.376567Z",
+    "date_started_most_recent_processing": "2026-11-27T11:05:00.376567Z",
+    "date_completed_processing": "2026-11-27T11:05:01.986496Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T11:05:01.986496Z",
+    "published_contents": [
+      {
+        "id": "prx_ucpp_fs/20261127/1_PBA00105723_110501909256.txt",
+        "headline": "Faex Health CEO Landon Nattrass to Address the Future of AI-Enabled Preventive Healthcare at HITLAB Fall Innovators Summit",
+        "codes": "F/IN=\"FIT\" F/IN=\"AFI\" F/IN=\"CPR\" F/IN=\"HEA\" F/IN=\"BIO\" F/SU=\"FVT\" F/SL=\"20261127LA071771\" F/Provider=\"PR\" O/TKR O/PR N/PR N/PREL P/ENH A/60606 E/ZPR50202 F/RT=\"2026-11-27T11:05:00.345773Z\" F/PT=\"2026-11-27T11:05:01.902885Z\" F/UN=UCPPPRX P/NONP P/UCPI F/UCPPID=\"676497cd-b4ae-4a17-b1d1-896bb4737a0b\"",
+        "file_alpha": "PRX6505",
+        "publisher": "pubs",
+        "routing": "PRPRODUCTPUB NDF",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "prx_ucpp_fs",
+    "manifest_id": "ucpp_prx_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 1557,
+    "saved_as": "1_PBA00105723.txt"
+  },
+  {
+    "id": "ucpp-5521528e-b366-404b-a460-c8311df52ca9",
+    "file_id": "1_PBA00105710.txt",
+    "file_path": "prx_ucpp_fs/20261127/1_PBA00105710_1103221614129.txt",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T11:03:22.162567Z",
+    "date_started_initial_processing": "2026-11-27T11:03:22.168215Z",
+    "date_started_most_recent_processing": "2026-11-27T11:03:22.168215Z",
+    "date_completed_processing": "2026-11-27T11:03:22.336024Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T11:03:22.336024Z",
+    "published_contents": [
+      {
+        "id": "prx_ucpp_fs/20261127/1_PBA00105710_110322239248.txt",
+        "headline": "Stablecoin fees could add 10% to a $20 purchase, research finds ahead of Black Friday",
+        "codes": "F/IN=\"ECM\" F/IN=\"ICO\" F/SU=\"SVY\" F/SL=\"20261127LN073471\" F/Provider=\"PR\" O/TKR O/PR N/PR N/PREL P/ENH A/60606 E/ZPR49412 F/RT=\"2026-11-27T11:03:22.139984Z\" F/PT=\"2026-11-27T11:03:22.233380Z\" F/UN=UCPPPRX P/NONP P/UCPI F/UCPPID=\"5521528e-b366-404b-a460-c8311df52ca9\"",
+        "file_alpha": "PRX5911",
+        "publisher": "pubs",
+        "routing": "PRPRODUCTPUB NDF",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "prx_ucpp_fs",
+    "manifest_id": "ucpp_prx_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 93,
+    "saved_as": "1_PBA00105710.txt"
+  },
+  {
+    "id": "ucpp-4e408848-f0dd-48f7-8776-c9719be12845",
+    "file_id": "1_PBA00105350.txt",
+    "file_path": "prx_ucpp_fs/20261127/1_PBA00105350_1030313442269.txt",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T10:30:31.345873Z",
+    "date_started_initial_processing": "2026-11-27T10:30:31.351508Z",
+    "date_started_most_recent_processing": "2026-11-27T10:30:31.351508Z",
+    "date_completed_processing": "2026-11-27T10:30:31.386108Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T10:30:31.386108Z",
+    "published_contents": [
+      {
+        "headline": "No Stories based on story rules.",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "prx_ucpp_fs",
+    "manifest_id": "ucpp_prx_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 61,
+    "saved_as": "1_PBA00105350.txt"
+  },
+  {
+    "id": "ucpp-5f7b5c5b-1079-41f3-96d1-3aaae656c693",
+    "file_id": "1_PBA00105048.txt",
+    "file_path": "prx_ucpp_fs/20261127/1_PBA00105048_1000357993810.txt",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T10:00:35.800626Z",
+    "date_started_initial_processing": "2026-11-27T10:00:35.807309Z",
+    "date_started_most_recent_processing": "2026-11-27T10:00:35.807309Z",
+    "date_completed_processing": "2026-11-27T10:00:35.844404Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T10:00:35.844404Z",
+    "published_contents": [
+      {
+        "headline": "No Stories based on story rules.",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "prx_ucpp_fs",
+    "manifest_id": "ucpp_prx_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 65,
+    "saved_as": "1_PBA00105048.txt"
+  },
+  {
+    "id": "ucpp-264b9c08-5fa2-4d51-af60-6b34ff114588",
+    "file_id": "1_PBA00104679.txt",
+    "file_path": "prx_ucpp_fs/20261127/1_PBA00104679_0930331557986.txt",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T09:30:33.156854Z",
+    "date_started_initial_processing": "2026-11-27T09:30:33.162744Z",
+    "date_started_most_recent_processing": "2026-11-27T09:30:33.162744Z",
+    "date_completed_processing": "2026-11-27T09:30:33.204567Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T09:30:33.204567Z",
+    "published_contents": [
+      {
+        "headline": "No Stories based on story rules.",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "prx_ucpp_fs",
+    "manifest_id": "ucpp_prx_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 70,
+    "saved_as": "1_PBA00104679.txt"
+  },
+  {
+    "id": "ucpp-8f6b0c48-edaa-4086-8022-cde6e276e05e",
+    "file_id": "1_PBA00104556.txt",
+    "file_path": "prx_ucpp_fs/20261127/1_PBA00104556_0922476227749.txt",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T09:22:47.623710Z",
+    "date_started_initial_processing": "2026-11-27T09:22:47.630110Z",
+    "date_started_most_recent_processing": "2026-11-27T09:22:47.630110Z",
+    "date_completed_processing": "2026-11-27T09:22:47.799327Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T09:22:47.799327Z",
+    "published_contents": [
+      {
+        "id": "prx_ucpp_fs/20261127/1_PBA00104556_092247693352.txt",
+        "headline": "GENIUS MACHINERY to Showcase Energy-Saving DWX Film Recycling System at IPF Japan 2026",
+        "codes": "F/IN=\"MAC\" F/IN=\"MFG\" F/SU=\"RCY\" F/SU=\"TDS\" F/SL=\"20261127HK073201\" F/Provider=\"PR\" O/TKR O/PR N/PR N/PREL P/ENH A/60606 E/ZPR49806 F/RT=\"2026-11-27T09:22:47.601453Z\" F/PT=\"2026-11-27T09:22:47.687924Z\" F/UN=UCPPPRX P/NONP P/UCPI F/UCPPID=\"8f6b0c48-edaa-4086-8022-cde6e276e05e\"",
+        "file_alpha": "PRX5910",
+        "publisher": "pubs",
+        "routing": "PRPRODUCTPUB NDF",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "prx_ucpp_fs",
+    "manifest_id": "ucpp_prx_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 86,
+    "saved_as": "1_PBA00104556.txt"
+  },
+  {
+    "id": "ucpp-2981519f-24f4-408b-aaad-4e47b81ffaf1",
+    "file_id": "1_PBA00104358.txt",
+    "file_path": "prx_ucpp_fs/20261127/1_PBA00104358_0900375726027.txt",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T09:00:37.573641Z",
+    "date_started_initial_processing": "2026-11-27T09:00:37.579452Z",
+    "date_started_most_recent_processing": "2026-11-27T09:00:37.579452Z",
+    "date_completed_processing": "2026-11-27T09:00:37.614343Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T09:00:37.614343Z",
+    "published_contents": [
+      {
+        "headline": "No Stories based on story rules.",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "prx_ucpp_fs",
+    "manifest_id": "ucpp_prx_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 60,
+    "saved_as": "1_PBA00104358.txt"
+  },
+  {
+    "id": "ucpp-e9563e6b-4444-40f1-a223-9420ff23ae4a",
+    "file_id": "1_PBA00104328.txt",
+    "file_path": "prx_ucpp_fs/20261127/1_PBA00104328_0900001949087.txt",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T09:00:00.196142Z",
+    "date_started_initial_processing": "2026-11-27T09:00:00.202293Z",
+    "date_started_most_recent_processing": "2026-11-27T09:00:00.202293Z",
+    "date_completed_processing": "2026-11-27T09:00:00.358117Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T09:00:00.358117Z",
+    "published_contents": [
+      {
+        "id": "prx_ucpp_fs/20261127/1_PBA00104328_090000260839.txt",
+        "headline": "BBVA Drives its International Growth by Modernizing its Banking Platform with Finastra Universal Banking",
+        "codes": "F/IN=\"FNT\" F/IN=\"FIN\" F/IN=\"CPR\" F/SU=\"PDT\" F/SU=\"CON\" F/SL=\"20261127LN064041\" F/Provider=\"PR\" O/TKR O/PR N/PR N/PREL P/ENH A/60606 E/ZPR49411 F/RT=\"2026-11-27T09:00:00.172961Z\" F/PT=\"2026-11-27T09:00:00.259104Z\" F/UN=UCPPPRX P/NONP P/UCPI F/UCPPID=\"e9563e6b-4444-40f1-a223-9420ff23ae4a\"",
+        "file_alpha": "PRX6405",
+        "publisher": "pubs",
+        "routing": "PRPRODUCTPUB NDF",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "prx_ucpp_fs",
+    "manifest_id": "ucpp_prx_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 86,
+    "saved_as": "1_PBA00104328.txt"
+  },
+  {
+    "id": "ucpp-ae4e5ad7-01d0-4d85-9d62-d085aa45e000",
+    "file_id": "1_PBA00104031.txt",
+    "file_path": "prx_ucpp_fs/20261127/1_PBA00104031_0830318943008.txt",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T08:30:31.895401Z",
+    "date_started_initial_processing": "2026-11-27T08:30:31.901099Z",
+    "date_started_most_recent_processing": "2026-11-27T08:30:31.901099Z",
+    "date_completed_processing": "2026-11-27T08:30:31.937685Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T08:30:31.937685Z",
+    "published_contents": [
+      {
+        "headline": "No Stories based on story rules.",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "prx_ucpp_fs",
+    "manifest_id": "ucpp_prx_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 72,
+    "saved_as": "1_PBA00104031.txt"
+  },
+  {
+    "id": "ucpp-81f3fcb5-9200-4ff3-8358-9b5cc6e68a2e",
+    "file_id": "1_PBA00103753.txt",
+    "file_path": "prx_ucpp_fs/20261127/1_PBA00103753_0800377069271.txt",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T08:00:37.708263Z",
+    "date_started_initial_processing": "2026-11-27T08:00:37.713704Z",
+    "date_started_most_recent_processing": "2026-11-27T08:00:37.713704Z",
+    "date_completed_processing": "2026-11-27T08:00:37.746865Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T08:00:37.746865Z",
+    "published_contents": [
+      {
+        "headline": "No Stories based on story rules.",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "prx_ucpp_fs",
+    "manifest_id": "ucpp_prx_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 59,
+    "saved_as": "1_PBA00103753.txt"
+  },
+  {
+    "id": "ucpp-4061ceb5-a58e-4ad9-b367-a4a9e8681d3b",
+    "file_id": "1_PBA00103661.txt",
+    "file_path": "prx_ucpp_fs/20261127/1_PBA00103661_0742068494015.txt",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T07:42:06.850431Z",
+    "date_started_initial_processing": "2026-11-27T07:42:06.856278Z",
+    "date_started_most_recent_processing": "2026-11-27T07:42:06.856278Z",
+    "date_completed_processing": "2026-11-27T07:42:07.425077Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T07:42:07.425077Z",
+    "published_contents": [
+      {
+        "id": "prx_ucpp_fs/20261127/1_PBA00103661_074206917622.txt",
+        "headline": "TruDoc Names Dr. Tarek Turk, MD, PhD, as Chief Executive Officer to Continue Leading its Rapid Multinational Growth",
+        "codes": "F/IN=\"HEA\" F/IN=\"MEQ\" F/IN=\"MTC\" F/SU=\"PER\" F/SU=\"VEN\" F/SL=\"20261127IO072791\" F/Provider=\"PR\" O/TKR O/PR N/PR N/PREL P/ENH A/60606 E/ZPR49805 F/RT=\"2026-11-27T07:42:06.828203Z\" F/PT=\"2026-11-27T07:42:06.911204Z\" F/UN=UCPPPRX P/NONP P/UCPI F/UCPPID=\"4061ceb5-a58e-4ad9-b367-a4a9e8681d3b\"",
+        "file_alpha": "PRX5909",
+        "publisher": "pubs",
+        "routing": "PRPRODUCTPUB NDF",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "prx_ucpp_fs",
+    "manifest_id": "ucpp_prx_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 83,
+    "saved_as": "1_PBA00103661.txt"
+  },
+  {
+    "id": "ucpp-5c059ddf-2ba4-4165-b402-fd88bec54708",
+    "file_id": "1_PBA00103485.txt",
+    "file_path": "prx_ucpp_fs/20261127/1_PBA00103485_0730332692855.txt",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T07:30:33.270381Z",
+    "date_started_initial_processing": "2026-11-27T07:30:33.276291Z",
+    "date_started_most_recent_processing": "2026-11-27T07:30:33.276291Z",
+    "date_completed_processing": "2026-11-27T07:30:33.315743Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T07:30:33.315743Z",
+    "published_contents": [
+      {
+        "headline": "No Stories based on story rules.",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "prx_ucpp_fs",
+    "manifest_id": "ucpp_prx_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 71,
+    "saved_as": "1_PBA00103485.txt"
+  },
+  {
+    "id": "ucpp-33e98e1b-5bdb-44ca-8c3d-2066ef30df7d",
+    "file_id": "1_PBA00103215.txt",
+    "file_path": "prx_ucpp_fs/20261127/1_PBA00103215_0700306446736.txt",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T07:00:30.645761Z",
+    "date_started_initial_processing": "2026-11-27T07:00:30.651725Z",
+    "date_started_most_recent_processing": "2026-11-27T07:00:30.651725Z",
+    "date_completed_processing": "2026-11-27T07:00:30.683396Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T07:00:30.683396Z",
+    "published_contents": [
+      {
+        "headline": "No Stories based on story rules.",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "prx_ucpp_fs",
+    "manifest_id": "ucpp_prx_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 57,
+    "saved_as": "1_PBA00103215.txt"
+  },
+  {
+    "id": "ucpp-e30ac631-bec2-4ddb-b59a-a373cfc08d1b",
+    "file_id": "1_PBA00103070.txt",
+    "file_path": "prx_ucpp_fs/20261127/1_PBA00103070_0648003933077.txt",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T06:48:00.394512Z",
+    "date_started_initial_processing": "2026-11-27T06:48:00.403369Z",
+    "date_started_most_recent_processing": "2026-11-27T06:48:00.403369Z",
+    "date_completed_processing": "2026-11-27T06:48:00.962615Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T06:48:00.962615Z",
+    "published_contents": [
+      {
+        "id": "prx_ucpp_fs/20261127/1_PBA00103070_064800505453.txt",
+        "headline": "Minimally Invasive Surgery Market to Reach USD 217.3 Billion by 2031, Growing at 15.2% CAGR as Robotic Rivals Challenge Intuitive's Lead: Wissen Research",
+        "codes": "F/IN=\"MEQ\" F/SU=\"MRR\" F/SL=\"20261127LN071531\" F/Provider=\"PR\" O/TKR O/PR N/PR N/PREL P/ENH A/60606 E/ZPR49409 F/RT=\"2026-11-27T06:48:00.370820Z\" F/PT=\"2026-11-27T06:48:00.501796Z\" F/UN=UCPPPRX P/NONP P/UCPI F/UCPPID=\"e30ac631-bec2-4ddb-b59a-a373cfc08d1b\"",
+        "file_alpha": "PRX6305",
+        "publisher": "pubs",
+        "routing": "PRPRODUCTPUB NDF",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "prx_ucpp_fs",
+    "manifest_id": "ucpp_prx_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 130,
+    "saved_as": "1_PBA00103070.txt"
+  },
+  {
+    "id": "ucpp-d8ac6aca-5206-49d6-94f3-e0cb8a991e61",
+    "file_id": "1_PBA00102941.txt",
+    "file_path": "prx_ucpp_fs/20261127/1_PBA00102941_0630331879202.txt",
+    "feed_type": "collector-sftp-server",
+    "date_created": "2026-11-27T06:30:33.188889Z",
+    "date_started_initial_processing": "2026-11-27T06:30:33.205701Z",
+    "date_started_most_recent_processing": "2026-11-27T06:30:33.205701Z",
+    "date_completed_processing": "2026-11-27T06:30:33.242121Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T06:30:33.242121Z",
+    "published_contents": [
+      {
+        "headline": "No Stories based on story rules.",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "prx_ucpp_fs",
+    "manifest_id": "ucpp_prx_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 73,
+    "saved_as": "1_PBA00102941.txt"
+  }
+]

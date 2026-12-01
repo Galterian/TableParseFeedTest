@@ -1,0 +1,190 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<!DOCTYPE NewsML PUBLIC "urn:newsml:iptc.org:20001006:NewsMLv1.2:1" "http://www.afp.com/dtd/NewsMLv1.2.dtd" [
+<!ENTITY % nitf PUBLIC "-//IPTC//NITF DTD 2.5//EN" "http://www.afp.com/dtd/nitf-2-5.dtd">
+%nitf;
+]>
+
+<NewsML Version="1.2">
+<!--Catalog Href="[link To Catalog: PLACEHOLDER]"/-->
+<NewsEnvelope>
+<TransmissionId>1k49F0mrj</TransmissionId>
+<SentFrom>
+<Party FormalName="Madoro Metals Corp."/>
+</SentFrom>
+<DateAndTime>20261126T182000-0600</DateAndTime>
+<Priority FormalName="4"/>
+</NewsEnvelope>
+<NewsItem xml:lang="en-US">
+<Identification>
+<NewsIdentifier>
+<ProviderId>Madoro Metals Corp.</ProviderId>
+<DateId>20261126</DateId>
+<NewsItemId>1AG9Fx6zX</NewsItemId>
+<RevisionId PreviousRevision="0" Update="N">1</RevisionId>
+<PublicIdentifier>1AG9Fx6zX</PublicIdentifier>
+</NewsIdentifier>
+</Identification>
+
+<NewsManagement>
+<NewsItemType FormalName="News"/>
+<FirstCreated>20261126T182000-0600</FirstCreated>
+<ThisRevisionCreated>20261126T182000-0600</ThisRevisionCreated>
+<Status FormalName="Usable"/>
+</NewsManagement>
+<NewsComponent Essential="yes">
+<Role FormalName="Main"/>
+<TopicSet FormalName="Companies">
+<Topic>
+<TopicType FormalName="Company"/>
+<FormalName Scheme="ISIN">CA55877M1059</FormalName>
+</Topic>
+</TopicSet>
+<TopicSet FormalName="TNW-Tags">
+<Topic>
+<TopicType FormalName="Tag"/>
+<FormalName Scheme='TNW-Tag'>Mining</FormalName>
+</Topic>
+</TopicSet>
+<NewsLines>
+<HeadLine>Update on Reverse Takeover Transaction</HeadLine>
+<DateLine>Nov 26th, 2026</DateLine>
+<CopyrightLine>Copyright (c) 2026 TheNewswire - All rights reserved.</CopyrightLine>
+</NewsLines>
+
+<ContentItem>
+<MediaType FormalName="Text"/>
+<Format FormalName="NITF"/>
+<DataContent>
+<nitf>
+	<head>
+		<docdata>
+			<doc-id id-string='1AG9Fx6zX' />
+			<date.issue norm='20261126T182000-0600' />
+		</docdata>
+	</head>
+	<body>
+		<body.head>
+			<hedline>
+				<hl1>Update on Reverse Takeover Transaction</hl1>
+			</hedline>
+			<byline>TheNewswire</byline>
+			<distributor>
+				<org idsrc='TSX.V' value='MDM'>Madoro Metals Corp.</org>
+				<org idsrc='OTCM' value='MSTXF'>Madoro Metals Corp.</org>
+				<org idsrc='FRAA' value='M5Q'>Madoro Metals Corp.</org>
+				<org idsrc='OTCPK' value='MSTXF'>Madoro Metals Corp.</org>
+			</distributor>
+		</body.head>
+		<body.content>
+<p>(TheNewswire)</p>
+<table style='width:fit-content; border: none;'><tr style='background: none;'><td colspan='10' style='padding: 0; margin: 0; border: none; background: none;' valign='bottom'><a target='_blank' href='https://madorometals.com/'><img src="https://tnw-a.thenewswire.com/api/apps/tnw/t/7a92ce8623308b65da3dfe597fe93748.png?t=1627498957&amp;r=1AG9Fx6zX" alt="Madoro Metals Corp." /></a></td></tr><tr style='background: none;'><td style='width: 34px; padding: 0; margin: 0; border: none; background: none;' valign='bottom'><a target='_blank' href='https://thenewswire.com/api/apps/tnw/r?i=1AD4FZ64n&amp;m=tsx'><img src="https://tnw-a.thenewswire.com/data/tnw/img/tsx.png" /></a></td><td style='width: 34px; padding: 0; margin: 0; border: none; background: none;' valign='bottom'><a target='_blank' href='https://thenewswire.com/api/apps/tnw/r?i=1AD4FZ64n&amp;m=pk'><img src="https://tnw-a.thenewswire.com/data/tnw/img/pk.png" /></a></td><td style='width: 34px; padding: 0; margin: 0; border: none; background: none;' valign='bottom'><a target='_blank' href='https://thenewswire.com/api/apps/tnw/r?i=1AD4FZ64n&amp;m=twi'><img src="https://tnw-a.thenewswire.com/data/tnw/img/twi.png" /></a></td><td style='width: 34px; padding: 0; margin: 0; border: none; background: none;' valign='bottom'><a target='_blank' href='https://thenewswire.com/api/apps/tnw/r?i=1AD4FZ64n&amp;m=lin'><img src="https://tnw-a.thenewswire.com/data/tnw/img/lin.png" /></a></td><td style='width: 34px; padding: 0; margin: 0; border: none; background: none;' valign='bottom'><a target='_blank' href='https://thenewswire.com/api/apps/tnw/r?i=1AD4FZ64n&amp;m=you'><img src="https://tnw-a.thenewswire.com/data/tnw/img/you.png" /></a></td><td style='width: 34px; padding: 0; margin: 0; border: none; background: none;' valign='bottom'><a target='_blank' href='https://thenewswire.com/api/apps/tnw/r?i=1AD4FZ64n&amp;m=rss'><img src="https://tnw-a.thenewswire.com/data/tnw/img/rss.png" /></a></td><td style='padding: 0; margin: 0; border: none; background: none;'></td></tr></table>
+<p style=''>
+
+<p style='text-align:justify; '>
+<span style=''>VANCOUVER, British Columbia – </span><span style=''>TheNewswire – November 26, 2026 -</span><span style=''> Madoro Metals Corp. (“</span><span style='font-weight:bold; '>Madoro</span><span style=''>” or the “</span><span style='font-weight:bold; '>Company</span><span style=''>”) (TSX VENTURE: MDM; OTC: MSTXF; FSE: A2QQ1X), is pleased to provide a further update regarding the proposed reverse takeover transaction with Narrow River Resources Pty Ltd. (“</span><span style='font-weight:bold; '>NRR</span><span style=''>”) previously announced in the Company’s news release dated February 2, 2026, and as most recently updated in the Company’s news release dated September 29, 2026 (the “</span><span style='font-weight:bold; '>Proposed Transaction</span><span style=''>”).</span>
+</p>
+
+<p style='text-align:justify; '>
+<span style=''>Madoro and NRR continue to advance the remaining components required under TSX Venture Exchange (“</span><span style='font-weight:bold; '>TSXV</span><span style=''>”) Policy 5.2 – </span><span style='font-style:italic; '>Changes of Business and Reverse Takeovers</span><span style=''> in connection with the Proposed Transaction. The Company has received comments from the TSXV in connection with its review of the Proposed Transaction. Madoro and NRR, together with their respective advisors, are actively working through those comments and completing the remaining transaction documentation and disclosure materials required to advance the Proposed Transaction.</span>
+</p>
+
+<p style='text-align:justify; '>
+<span style=''>Subject to completion of the TSXV’s review and receipt of the required TSXV approval, the Company currently anticipates holding the shareholder meeting required to approve the Proposed Transaction during the first quarter of 2027. The meeting date has not yet been fixed and will be announced once the TSXV authorizes Madoro to hold a special meeting in connection with the Proposed Transaction.</span>
+</p>
+
+<p style='text-align:justify; '>
+<span style=''>Accordingly, the Company has elected to hold its annual meeting of shareholders on December 15, 2026. Shareholders are encouraged to consult the Company’s profile on SEDAR+ at </span><a href='http://www.sedarplus.ca' target='_blank'><span style=''>www.sedarplus.ca</span></a><span style=''> for further details.</span>
+</p>
+
+<p style='text-align:justify; '>
+<span style=''>As previously announced, the Company has entered into a definitive share purchase agreement with 9525-9867 Québec Inc. and NRR in respect of the Proposed Transaction. The parties remain committed to advancing the Proposed Transaction and will provide further updates as appropriate.</span>
+</p>
+ 
+<p style='text-align:justify; '>
+<span style=''>Considering the revised timing for the Proposed Transaction, the Company and NRR have revised the size and composition of the previously announced concurrent non-brokered private placement (the “</span><span style='font-weight:bold; '>Private Placement</span><span style=''>”), having regard to the anticipated financing requirements of the resulting issuer. The revised</span><span style=''> terms of the </span><span style=''>Private Placement are for aggregate gross proceeds of up to C$1,450,000, comprised entirely of hard dollar units (“HD Units”). Under the Private Placement, the Company proposes to issue 29,000,000 HD Units at a price of C$0.05 per HD Unit. There will no longer be any flow-through units offered as part of the Private Placement. Each HD Unit will consist of one common share of the Company (a “</span><span style='font-weight:bold; '>Common Share</span><span style=''>”) and one-half of one common share purchase warrant (each whole warrant, an “</span><span style='font-weight:bold; '>HD Warrant</span><span style=''>”).  Each HD Warrant will entitle the holder to purchase one Common Share at a price of C$0.08 for a period of two (2) years from the Closing.</span> <span style=''>Completion of the Private Placement in connection with the Proposed Transaction will remain subject to TSXV acceptance and all other required regulatory approvals.</span>
+</p>
+ 
+<p style='text-align:justify; '>
+<span style=''>Completion of the Proposed Transaction remains subject to, among other things, regulatory and shareholder approvals, TSXV acceptance, completion of the Private Placement, finalization and mailing of the Circular, completion of ancillary transaction documentation, and satisfaction of other customary closing conditions.</span>
+</p>
+ 
+<p style='text-align:justify; '>
+<span style='font-weight:bold; '>Property Option Amendments</span>
+</p>
+
+<p style='text-align:justify; '>
+<span style=''>In other news, the Company has entered into a third amendment agreement dated November 26, 2026 (the “</span><span style='font-weight:bold; '>Amendment Agreement</span><span style=''>”) regarding its option to acquire a 100% interest in the First Green Lithium Property in Québec (the “</span><span style='font-weight:bold; '>Option</span><span style=''>”) under the option agreement dated January 31, 2023, as amended on January 18, 2024 and March 1, 2025 (collectively, the “</span><span style='font-weight:bold; '>Option Agreement</span><span style=''>”) (see the Company’s news release dated February 1, 2023 and January 23, 2024 for more details on the Option). The March 2025 amendment extended certain deadlines for the Company to complete the required cash payments and expenditure commitments.</span>
+</p>
+ 
+<p style='text-align:justify; '>
+<span style=''>Under the Amendment Agreement, the Company will pay the vendors a final payment of C$30,000 in cash on or before December 31, 2026 (the “</span><span style='font-weight:bold; '>Final Payment</span><span style=''>”) in exchange for a waiver of all remaining exploration expenditure commitments under the Option Agreement. As a result of this third amendment, and following completion of the Final Payment, the Company shall have completed the Option, thereby acquiring a 100% interest in the First Green Lithium Property. The Amendment Agreement remains subject to the approval of the TSXV.</span>
+</p>
+ 
+<p style='font-weight:bold; text-align:justify; '>
+<a href='' target='_blank'></a><span style=''>About</span> <span style=''>Madoro</span> <span style=''>Metals </span><span style=''>Corp.</span>
+</p>
+ 
+<p style='text-align:justify; '>
+<span style=''>Madoro Metals Corp. (</span><span style='font-weight:bold; '>MDM</span> <span style=''>- TSX Venture Exchange;</span> <span style='font-weight:bold; '>MSTXF</span> <span style=''>– OTC Markets;</span> <span style='font-weight:bold; '>A2QQ1X</span> <span style=''>- Frankfurt) is an emerging resource company engaged in the evaluation, acquisition, and exploration of mineral properties in Canada and Mexico. Madoro holds an option to acquire a 100% interest in the First Green Lithium Property located in the emerging Décelles lithium camp in the Abitibi Témiscamingue region, approximately 75 kilometers southwest of Val-d’Or, Québec</span> <span style=''>and</span> <span style=''>a</span> <span style=''>100%</span> <span style=''>interest</span> <span style=''>in</span> <span style=''>the</span> <span style=''>Cerro</span> <span style=''>Minas</span> <span style=''>Property</span> <span style=''>in</span> <span style=''>Oaxaca, Mexico. For further information, investors and shareholders are invited to visit the Company’s website at </span><a href='https://can01.safelinks.protection.outlook.com/?url=http%3A%2F%2Fwww.madorometals.com%2F&amp;data=05%7C02%7Cfmariage%40fasken.com%7C35ca266eb5a240fa9df208de53b63427%7C5f62145c4ab74a3eaf54fafe75b08692%7C0%7C0%7C639040239215809237%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&amp;sdata=RlwGgDj6k20lprXlti9VK10mnZ4TeII7yCw3clWPGWk%3D&amp;reserved=0' target='_blank'><span style=''>www.madorometals.com</span></a><span style=''>, call the office at 1-604-681-1568, toll free at 1-877-377-6222, or send an email to </span><a href='mailto:info@madorometals.com' target='_blank'><span style=''>info@madorometals.com</span></a><span style=''>.</span>
+</p>
+ 
+<p style='text-align:left; '>
+<span style=''>ON</span> <span style=''>BEHALF</span> <span style=''>OF</span> <span style=''>THE</span> <span style=''>BOARD</span> <span style=''>OF</span> <span style=''>DIRECTORS</span>
+</p>
+
+<p style='text-align:left; '>
+<span style=''> “</span><span style='font-style:italic; '>BRIAN OSTROFF</span><span style=''>”</span>
+</p>
+
+<p style='text-align:left; '>
+<span style=''>Brian</span> <span style=''>Ostroff,</span> <span style=''>Executive</span> <span style=''>Chair</span> <span style=''>&amp;</span> <span style=''>Director </span>
+</p>
+
+<p style='text-align:left; '>
+<a href='mailto:bostroff@madorometals.com' target='_blank'><span style=''>bostroff@madorometals.com</span></a>
+</p>
+ 
+<p style='text-align:justify; '>
+<span style='font-style:italic; '>Neither TSX Venture Exchange nor its Regulation Services Provider (as that term is defined in the</span> <span style='font-style:italic; '>policies</span> <span style='font-style:italic; '>of</span> <span style='font-style:italic; '>the</span> <span style='font-style:italic; '>TSX</span> <span style='font-style:italic; '>Venture</span> <span style='font-style:italic; '>Exchange)</span> <span style='font-style:italic; '>accepts</span> <span style='font-style:italic; '>responsibility</span> <span style='font-style:italic; '>for</span> <span style='font-style:italic; '>the</span> <span style='font-style:italic; '>adequacy or</span> <span style='font-style:italic; '>accuracy</span> <span style='font-style:italic; '>of this release.</span>
+</p>
+
+<p style='text-align:justify; '>
+<span style='font-style:italic; '>Completion</span> <span style='font-style:italic; '>of</span> <span style='font-style:italic; '>the</span> <span style='font-style:italic; '>Proposed</span> <span style='font-style:italic; '>Transaction</span> <span style='font-style:italic; '>is</span> <span style='font-style:italic; '>subject</span> <span style='font-style:italic; '>to</span> <span style='font-style:italic; '>several</span> <span style='font-style:italic; '>conditions,</span> <span style='font-style:italic; '>including</span> <span style='font-style:italic; '>but</span> <span style='font-style:italic; '>not</span> <span style='font-style:italic; '>limited</span> <span style='font-style:italic; '>to, Exchange acceptance and if applicable pursuant to Exchange Requirements, disinterested shareholder approval. Where applicable, the Proposed Transaction cannot close until the required shareholder approval is obtained. There can be no assurance that the Proposed Transaction will be completed as proposed or at all.</span>
+</p>
+
+<p style='text-align:justify; '>
+<span style='font-style:italic; '>Investors are cautioned that, except as disclosed in the </span><span style='font-style:italic; '>Circular</span><span style='font-style:italic; '> to be prepared in connection with the Proposed Transaction, any information released or received with respect to the Proposed Transaction may not be accurate or complete and should not be relied upon. Trading in the securities of Madoro should be considered highly speculative.</span>
+</p>
+
+<p style='text-align:justify; '>
+<span style='font-style:italic; '>The TSX Venture Exchange Inc. has in no way passed upon the merits of the Proposed Transaction and has neither approved nor disapproved the contents of this press release.</span>
+</p>
+
+<p style='text-align:justify; '>
+<span style='font-weight:bold; '>Forward</span> <span style='font-weight:bold; '>Looking</span> <span style='font-weight:bold; '>Information</span>
+</p>
+ 
+<p style='text-align:justify; '>
+<span style='font-style:italic; '>This press release contains “forward-looking information” within the meaning of applicable Canadian securities legislation. Generally, forward-looking information can be identified by the use of forward- looking terminology such as “plans”, “expects” or “does not expect”, “is expected”, “budget”, “scheduled”,</span> <span style='font-style:italic; '>“estimates”,</span> <span style='font-style:italic; '>“forecasts”,</span> <span style='font-style:italic; '>“intends”,</span> <span style='font-style:italic; '>“anticipates”</span> <span style='font-style:italic; '>or</span> <span style='font-style:italic; '>“does</span> <span style='font-style:italic; '>not</span> <span style='font-style:italic; '>anticipate”,</span> <span style='font-style:italic; '>or</span> <span style='font-style:italic; '>“believes”, or variations (including negative and grammatical variations) of such words and phrases or state that certain acts, events or results “may”, “could”, “would”, “might” or “will be taken”, “occur” or “be </span><span style='font-style:italic; '>achieved”.</span>
+</p>
+
+<p style='text-align:justify; '>
+<span style='font-style:italic; '>Forward-looking information in this press release may include, without limitation, statements regarding: the advancement and completion of the Proposed Transaction; the TSXV’s review of the Proposed Transaction and its timing and outcome; the anticipated timing of the shareholder meeting; the preparation, finalization and mailing of the Circular; the receipt of required regulatory and shareholder approvals; the completion of the Private Placement and receipt of TSXV acceptance therefor; and the completion of remaining transaction documentation and disclosure materials. These statements are based upon assumptions that are subject to significant risks and uncertainties, including risks regarding the mining industry, commodity prices, market conditions, general economic factors, the ability of the parties to successfully complete the Proposed Transaction and satisfy regulatory requirements, the timing and outcome of the TSXV’s review, the ability of the Company to finalize and mail the Circular and obtain shareholder approval, the ability of the Company to complete the Private Placement and raise the required funds on acceptable terms or at all, management’s ability to manage and operate the business, and the equity markets generally. Because of these risks and uncertainties, the actual results, expectations, achievements or performance of each of Madoro and NRR may differ materially from those anticipated and indicated by forward-looking information.</span>
+</p>
+
+<p style='text-align:justify; '>
+<span style='font-style:italic; '>Although each of Madoro and NRR believes that the expectations reflected in forward-looking</span> <span style='font-style:italic; '>information are reasonable, they can give no assurances that the expectations of any forward-looking information will prove to be correct. Except as required by law, each of Madoro and NRR disclaims any intention and assumes no obligation to update or revise any forward-looking</span> <span style='font-style:italic; '>information to reflect actual results, whether as a result of new information, future events, changes in assumptions, changes in factors affecting such forward-looking information or otherwise, except as expressly required by applicable securities laws.</span>
+</p>
+
+</p>
+<img src="https://tnw-a.thenewswire.com/api/apps/tnw/t/7a92ce8623308b65da3dfe597fe93748.gif?r=1AG9Fx6zX" width="1" height="1" alt="" style="display:none;border:0;width:1px;height:1px;" />
+
+<p>Copyright (c) 2026 TheNewswire - All rights reserved.</p>
+		</body.content>
+	</body>
+</nitf>
+</DataContent>
+</ContentItem>
+</NewsComponent>
+</NewsItem>
+</NewsML>

@@ -1,0 +1,2015 @@
+[
+  {
+    "id": "ucpp-46a0e3ea-0ee8-44cb-8ec9-55aa658a9ab8",
+    "file_id": "rssitem_122720.txt",
+    "file_path": "ibdnews_rsspull/20261127/rssitem_122720_1227203861093.txt",
+    "feed_type": "collector-rss",
+    "date_created": "2026-11-27T12:27:20.389450Z",
+    "date_started_initial_processing": "2026-11-27T12:27:20.395066Z",
+    "date_started_most_recent_processing": "2026-11-27T12:27:20.395066Z",
+    "date_completed_processing": "2026-11-27T12:27:20.747445Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T12:27:20.747445Z",
+    "published_contents": [
+      {
+        "id": "ibdnews_rsspull/20261127/rtns_rssitem_122720_122720639141.txt",
+        "headline": "IBD:       Dow Jones Futures Rise; Look For This Bullish Market Signal On Black Friday",
+        "codes": "",
+        "file_alpha": "IBD9821",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "ibdnews_rsspull/20261127/rssitem_122720_122720629366.txt",
+        "headline": "Dow Jones Futures Rise; Look For This Bullish Market Signal On Black Friday -- IBD",
+        "codes": "ANT CDNA MU NVDA F/TICKER=\"ANT\" F/TICKER=\"CDNA\" F/TICKER=\"MU\" F/TICKER=\"NVDA\" F/TAG=\"All_News_And_Stock_Ideas\" F/TAG=\"Earnings\" F/TAG=\"Economy\" F/TAG=\"Editor's_Picks\" F/TAG=\"ETF_News\" F/TAG=\"Stock_Futures\" F/TAG=\"Tech_Earnings\" F/CAT=\"Stock_Market_Today\" F/IBD_PD=\"Wed, 25 Nov 2026 21:55:28 GMT\" F/REV=\"30\" F/GUID=\"10986527\" F/PROVIDER=\"IBD\" F/UN=\"UCPPIBD\" O/DJI N/DJN N/WER N/DJG P/IBDY F/MOM=\"A(ANT,CDNA,MU,NVDA)\" P/ENH  F/RT=\"2026-11-27T12:27:20.386112Z\" F/PT=\"2026-11-27T12:27:20.607340Z\" P/NONP P/UCPI F/UCPPID=\"46a0e3ea-0ee8-44cb-8ec9-55aa658a9ab8\"",
+        "file_alpha": "IBD9822",
+        "publisher": "pubs",
+        "routing": "STOCK_MARKET_TODAY_IBD PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ibdnews_rsspull/20261127/rtns_rssitem_122720_122720637585.txt",
+        "headline": "IBD:       Dow Jones Futures Rise; Look For This Bullish Market Signal On Black Friday",
+        "codes": "",
+        "file_alpha": "IBD9823",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "ibdnews_rsspull/20261127/rtns_rssitem_122720_122720667147.txt",
+        "headline": "Dow Jones Futures Rise; Look For This Bullish Market Signal On Black Friday -- IBD",
+        "codes": "",
+        "file_alpha": "IBD9824",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "ibdnews_rsspull/20261127/rtns_rssitem_122720_122720686834.txt",
+        "headline": "Dow Jones Futures Rise; Look For This Bullish Market Signal On Black Friday -- IBD",
+        "codes": "",
+        "file_alpha": "IBD9825",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "ibdnews_rsspull/20261127/rssitem_122720_122720638836.txt",
+        "headline": "IBD:       Dow Jones Futures Rise; Look For This Bullish Market Signal On Black Friday",
+        "codes": "ANT CDNA MU NVDA F/TICKER=\"ANT\" F/TICKER=\"CDNA\" F/TICKER=\"MU\" F/TICKER=\"NVDA\" F/TAG=\"All_News_And_Stock_Ideas\" F/TAG=\"Earnings\" F/TAG=\"Economy\" F/TAG=\"Editor's_Picks\" F/TAG=\"ETF_News\" F/TAG=\"Stock_Futures\" F/TAG=\"Tech_Earnings\" F/CAT=\"Stock_Market_Today\" F/IBD_PD=\"Wed, 25 Nov 2026 21:55:28 GMT\" F/REV=\"30\" F/GUID=\"10986527\" F/PROVIDER=\"IBD\" F/UN=\"UCPPIBD\" N/DJID O/IBD P/LLM P/EXCL F/MOM=\"A(ANT,CDNA,MU,NVDA)\" F/DELP=\"10986527_INT\" P/ENH  F/RT=\"2026-11-27T12:27:20.386112Z\" F/PT=\"2026-11-27T12:27:20.608058Z\" P/NONP P/UCPI F/UCPPID=\"46a0e3ea-0ee8-44cb-8ec9-55aa658a9ab8\"",
+        "file_alpha": "IBD9826",
+        "publisher": "pubs",
+        "routing": "STOCK_MARKET_TODAY_IBD PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ibdnews_rsspull/20261127/rtns_rssitem_122720_122720679104.txt",
+        "headline": "Dow Jones Futures Rise; Look For This Bullish Market Signal On Black Friday -- IBD",
+        "codes": "",
+        "file_alpha": "IBD9827",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "ibdnews_rsspull/20261127/rtns_rssitem_122720_122720634523.txt",
+        "headline": "Dow Jones Futures Rise; Look For This Bullish Market Signal On Black Friday -- IBD",
+        "codes": "",
+        "file_alpha": "IBD9828",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL4",
+        "publication_status": 1
+      },
+      {
+        "id": "ibdnews_rsspull/20261127/rtns_rssitem_122720_122720655158.txt",
+        "headline": "Dow Jones Futures Rise; Look For This Bullish Market Signal On Black Friday -- IBD",
+        "codes": "",
+        "file_alpha": "IBD9829",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "ibdnews_rsspull",
+    "manifest_id": "ibd_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 221,
+    "saved_as": "rssitem_122720.txt"
+  },
+  {
+    "id": "ucpp-f42fe6d7-a7ba-4f69-a603-ee4a2e32a0d9",
+    "file_id": "rssitem_121105.txt",
+    "file_path": "ibdnews_rsspull/20261127/rssitem_121105_1211053302177.txt",
+    "feed_type": "collector-rss",
+    "date_created": "2026-11-27T12:11:05.333645Z",
+    "date_started_initial_processing": "2026-11-27T12:11:05.339178Z",
+    "date_started_most_recent_processing": "2026-11-27T12:11:05.339178Z",
+    "date_completed_processing": "2026-11-27T12:11:05.628198Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T12:11:05.628198Z",
+    "published_contents": [
+      {
+        "id": "ibdnews_rsspull/20261127/rtns_rssitem_121105_121105489038.txt",
+        "headline": "IBD:       Palo Alto Networks Falls After Former Executive Claims Accounting Fraud",
+        "codes": "",
+        "file_alpha": "IBD0316",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "ibdnews_rsspull/20261127/rssitem_121105_121105529993.txt",
+        "headline": "Palo Alto Networks Falls After Former Executive Claims Accounting Fraud -- IBD",
+        "codes": "PANW F/TICKER=\"PANW\" F/TAG=\"All_News_And_Stock_Ideas\" F/TAG=\"Cloud_Computing\" F/CAT=\"Technology\" F/IBD_PD=\"Wed, 25 Nov 2026 22:22:06 GMT\" F/REV=\"3\" F/GUID=\"10996321\" F/PROVIDER=\"IBD\" F/UN=\"UCPPIBD\" O/DJI N/DJN N/WER N/DJG P/IBDY F/MOM=\"A(PANW)\" P/ENH  F/RT=\"2026-11-27T12:11:05.330221Z\" F/PT=\"2026-11-27T12:11:05.454933Z\" P/NONP P/UCPI F/UCPPID=\"f42fe6d7-a7ba-4f69-a603-ee4a2e32a0d9\"",
+        "file_alpha": "IBD0317",
+        "publisher": "pubs",
+        "routing": "TECHNOLOGY_IBD PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ibdnews_rsspull/20261127/rtns_rssitem_121105_121105480072.txt",
+        "headline": "IBD:       Palo Alto Networks Falls After Former Executive Claims Accounting Fraud",
+        "codes": "",
+        "file_alpha": "IBD0318",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "ibdnews_rsspull/20261127/rtns_rssitem_121105_121105532461.txt",
+        "headline": "Palo Alto Networks Falls After Former Executive Claims Accounting Fraud -- IBD",
+        "codes": "",
+        "file_alpha": "IBD0319",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "ibdnews_rsspull/20261127/rtns_rssitem_121105_121105592867.txt",
+        "headline": "Palo Alto Networks Falls After Former Executive Claims Accounting Fraud -- IBD",
+        "codes": "",
+        "file_alpha": "IBD0320",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "ibdnews_rsspull/20261127/rssitem_121105_121105466599.txt",
+        "headline": "IBD:       Palo Alto Networks Falls After Former Executive Claims Accounting Fraud",
+        "codes": "PANW F/TICKER=\"PANW\" F/TAG=\"All_News_And_Stock_Ideas\" F/TAG=\"Cloud_Computing\" F/CAT=\"Technology\" F/IBD_PD=\"Wed, 25 Nov 2026 22:22:06 GMT\" F/REV=\"3\" F/GUID=\"10996321\" F/PROVIDER=\"IBD\" F/UN=\"UCPPIBD\" N/DJID O/IBD P/LLM P/EXCL F/MOM=\"A(PANW)\" F/DELP=\"10996321_INT\" P/ENH  F/RT=\"2026-11-27T12:11:05.330221Z\" F/PT=\"2026-11-27T12:11:05.454896Z\" P/NONP P/UCPI F/UCPPID=\"f42fe6d7-a7ba-4f69-a603-ee4a2e32a0d9\"",
+        "file_alpha": "IBD0321",
+        "publisher": "pubs",
+        "routing": "TECHNOLOGY_IBD PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ibdnews_rsspull/20261127/rtns_rssitem_121105_121105497597.txt",
+        "headline": "Palo Alto Networks Falls After Former Executive Claims Accounting Fraud -- IBD",
+        "codes": "",
+        "file_alpha": "IBD0322",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "ibdnews_rsspull/20261127/rtns_rssitem_121105_121105471248.txt",
+        "headline": "Palo Alto Networks Falls After Former Executive Claims Accounting Fraud -- IBD",
+        "codes": "",
+        "file_alpha": "IBD0323",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL3",
+        "publication_status": 1
+      },
+      {
+        "id": "ibdnews_rsspull/20261127/rtns_rssitem_121105_121105555583.txt",
+        "headline": "Palo Alto Networks Falls After Former Executive Claims Accounting Fraud -- IBD",
+        "codes": "",
+        "file_alpha": "IBD0324",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "ibdnews_rsspull",
+    "manifest_id": "ibd_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 124,
+    "saved_as": "rssitem_121105.txt"
+  },
+  {
+    "id": "ucpp-fd0103f1-9803-4002-a5cf-5002c3e4fe99",
+    "file_id": "rssitem_120137.txt",
+    "file_path": "ibdnews_rsspull/20261127/rssitem_120137_1201376424169.txt",
+    "feed_type": "collector-rss",
+    "date_created": "2026-11-27T12:01:37.646032Z",
+    "date_started_initial_processing": "2026-11-27T12:01:37.651986Z",
+    "date_started_most_recent_processing": "2026-11-27T12:01:37.651986Z",
+    "date_completed_processing": "2026-11-27T12:01:38.319136Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T12:01:38.319136Z",
+    "published_contents": [
+      {
+        "id": "ibdnews_rsspull/20261127/rtns_rssitem_120137_120138028554.txt",
+        "headline": "IBD:       Dow Jones Futures Rise; Look For This Bullish Market Signal On Black Friday",
+        "codes": "",
+        "file_alpha": "IBD0307",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "ibdnews_rsspull/20261127/rssitem_120137_120137892596.txt",
+        "headline": "Dow Jones Futures Rise; Look For This Bullish Market Signal On Black Friday -- IBD",
+        "codes": "ANT CDNA MU NVDA F/TICKER=\"ANT\" F/TICKER=\"CDNA\" F/TICKER=\"MU\" F/TICKER=\"NVDA\" F/TAG=\"All_News_And_Stock_Ideas\" F/TAG=\"Earnings\" F/TAG=\"Economy\" F/TAG=\"Editor's_Picks\" F/TAG=\"ETF_News\" F/TAG=\"Stock_Futures\" F/TAG=\"Tech_Earnings\" F/CAT=\"Stock_Market_Today\" F/IBD_PD=\"Wed, 25 Nov 2026 21:55:28 GMT\" F/REV=\"29\" F/GUID=\"10986527\" F/PROVIDER=\"IBD\" F/UN=\"UCPPIBD\" O/DJI N/DJN N/WER N/DJG P/IBDY F/MOM=\"A(ANT,CDNA,MU,NVDA)\" P/ENH  F/RT=\"2026-11-27T12:01:37.642420Z\" F/PT=\"2026-11-27T12:01:37.880457Z\" P/NONP P/UCPI F/UCPPID=\"fd0103f1-9803-4002-a5cf-5002c3e4fe99\"",
+        "file_alpha": "IBD0308",
+        "publisher": "pubs",
+        "routing": "STOCK_MARKET_TODAY_IBD PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ibdnews_rsspull/20261127/rtns_rssitem_120137_120137907951.txt",
+        "headline": "IBD:       Dow Jones Futures Rise; Look For This Bullish Market Signal On Black Friday",
+        "codes": "",
+        "file_alpha": "IBD0309",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "ibdnews_rsspull/20261127/rtns_rssitem_120137_120138055080.txt",
+        "headline": "Dow Jones Futures Rise; Look For This Bullish Market Signal On Black Friday -- IBD",
+        "codes": "",
+        "file_alpha": "IBD0310",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "ibdnews_rsspull/20261127/rtns_rssitem_120137_120137910578.txt",
+        "headline": "Dow Jones Futures Rise; Look For This Bullish Market Signal On Black Friday -- IBD",
+        "codes": "",
+        "file_alpha": "IBD0311",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "ibdnews_rsspull/20261127/rssitem_120137_120137908522.txt",
+        "headline": "IBD:       Dow Jones Futures Rise; Look For This Bullish Market Signal On Black Friday",
+        "codes": "ANT CDNA MU NVDA F/TICKER=\"ANT\" F/TICKER=\"CDNA\" F/TICKER=\"MU\" F/TICKER=\"NVDA\" F/TAG=\"All_News_And_Stock_Ideas\" F/TAG=\"Earnings\" F/TAG=\"Economy\" F/TAG=\"Editor's_Picks\" F/TAG=\"ETF_News\" F/TAG=\"Stock_Futures\" F/TAG=\"Tech_Earnings\" F/CAT=\"Stock_Market_Today\" F/IBD_PD=\"Wed, 25 Nov 2026 21:55:28 GMT\" F/REV=\"29\" F/GUID=\"10986527\" F/PROVIDER=\"IBD\" F/UN=\"UCPPIBD\" N/DJID O/IBD P/LLM P/EXCL F/MOM=\"A(ANT,CDNA,MU,NVDA)\" F/DELP=\"10986527_INT\" P/ENH  F/RT=\"2026-11-27T12:01:37.642420Z\" F/PT=\"2026-11-27T12:01:37.886520Z\" P/NONP P/UCPI F/UCPPID=\"fd0103f1-9803-4002-a5cf-5002c3e4fe99\"",
+        "file_alpha": "IBD0312",
+        "publisher": "pubs",
+        "routing": "STOCK_MARKET_TODAY_IBD PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ibdnews_rsspull/20261127/rtns_rssitem_120137_120137944805.txt",
+        "headline": "Dow Jones Futures Rise; Look For This Bullish Market Signal On Black Friday -- IBD",
+        "codes": "",
+        "file_alpha": "IBD0313",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "ibdnews_rsspull/20261127/rtns_rssitem_120137_120137888576.txt",
+        "headline": "Dow Jones Futures Rise; Look For This Bullish Market Signal On Black Friday -- IBD",
+        "codes": "",
+        "file_alpha": "IBD0314",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL7",
+        "publication_status": 1
+      },
+      {
+        "id": "ibdnews_rsspull/20261127/rtns_rssitem_120137_120138083056.txt",
+        "headline": "Dow Jones Futures Rise; Look For This Bullish Market Signal On Black Friday -- IBD",
+        "codes": "",
+        "file_alpha": "IBD0315",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "ibdnews_rsspull",
+    "manifest_id": "ibd_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 238,
+    "saved_as": "rssitem_120137.txt"
+  },
+  {
+    "id": "ucpp-97667866-aab8-4c3a-bcf6-eef17bb1efec",
+    "file_id": "rssitem_120137.txt",
+    "file_path": "ibdnews_rsspull/20261127/rssitem_120137_1201376421914.txt",
+    "feed_type": "collector-rss",
+    "date_created": "2026-11-27T12:01:37.645554Z",
+    "date_started_initial_processing": "2026-11-27T12:01:37.651312Z",
+    "date_started_most_recent_processing": "2026-11-27T12:01:37.651312Z",
+    "date_completed_processing": "2026-11-27T12:01:37.940818Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T12:01:37.940818Z",
+    "published_contents": [
+      {
+        "id": "ibdnews_rsspull/20261127/rtns_rssitem_120137_120137879154.txt",
+        "headline": "IBD:       Calculated Risk Pays Off If You Take Big Swings That Don't Miss",
+        "codes": "",
+        "file_alpha": "IBD9815",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "ibdnews_rsspull/20261127/rtns_rssitem_120137_120137929155.txt",
+        "headline": "IBD:       Calculated Risk Pays Off If You Take Big Swings That Don't Miss",
+        "codes": "",
+        "file_alpha": "IBD9816",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "ibdnews_rsspull/20261127/rtns_rssitem_120137_120137888486.txt",
+        "headline": "Calculated Risk Pays Off If You Take Big Swings That Don't Miss -- IBD",
+        "codes": "",
+        "file_alpha": "IBD9817",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "ibdnews_rsspull/20261127/rssitem_120137_120137784134.txt",
+        "headline": "IBD:       Calculated Risk Pays Off If You Take Big Swings That Don't Miss",
+        "codes": " F/TAG=\"All_News_And_Stock_Ideas\" F/TAG=\"Secrets_To_Success\" F/CAT=\"Leaders__and__Success\" F/IBD_PD=\"Fri, 27 Nov 2026 12:00:35 GMT\" F/REV=\"1\" F/GUID=\"10991789\" F/PROVIDER=\"IBD\" F/UN=\"UCPPIBD\" N/DJID O/IBD P/LLM P/EXCL F/DELP=\"10991789_INT\" P/ENH F/RT=\"2026-11-27T12:01:37.642202Z\" F/PT=\"2026-11-27T12:01:37.772193Z\" P/NONP P/UCPI F/UCPPID=\"97667866-aab8-4c3a-bcf6-eef17bb1efec\"",
+        "file_alpha": "IBD9818",
+        "publisher": "pubs",
+        "routing": "LEADERS__AND__SUCCESS_IBD PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ibdnews_rsspull/20261127/rtns_rssitem_120137_120137783985.txt",
+        "headline": "Calculated Risk Pays Off If You Take Big Swings That Don't Miss -- IBD",
+        "codes": "",
+        "file_alpha": "IBD9819",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL4",
+        "publication_status": 1
+      },
+      {
+        "id": "ibdnews_rsspull/20261127/rtns_rssitem_120137_120137798861.txt",
+        "headline": "Calculated Risk Pays Off If You Take Big Swings That Don't Miss -- IBD",
+        "codes": "",
+        "file_alpha": "IBD9820",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "ibdnews_rsspull",
+    "manifest_id": "ibd_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 129,
+    "saved_as": "ucpp-97667866-aab8-4c3a-bcf6-eef17bb1efec_rssitem_120137.txt"
+  },
+  {
+    "id": "ucpp-416b6626-bc16-4226-a957-e8f39229b6ee",
+    "file_id": "rssitem_112750.txt",
+    "file_path": "ibdnews_rsspull/20261127/rssitem_112750_1127507003305.txt",
+    "feed_type": "collector-rss",
+    "date_created": "2026-11-27T11:27:50.703755Z",
+    "date_started_initial_processing": "2026-11-27T11:27:50.709661Z",
+    "date_started_most_recent_processing": "2026-11-27T11:27:50.709661Z",
+    "date_completed_processing": "2026-11-27T11:27:51.046120Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T11:27:51.046120Z",
+    "published_contents": [
+      {
+        "id": "ibdnews_rsspull/20261127/rtns_rssitem_112750_112751009485.txt",
+        "headline": "IBD:       Dow Jones Futures Rise; Look For This Bullish Market Signal On Black Friday",
+        "codes": "",
+        "file_alpha": "IBD0207",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "ibdnews_rsspull/20261127/rssitem_112750_112750928189.txt",
+        "headline": "Dow Jones Futures Rise; Look For This Bullish Market Signal On Black Friday -- IBD",
+        "codes": "ANT CDNA MU NVDA F/TICKER=\"ANT\" F/TICKER=\"CDNA\" F/TICKER=\"MU\" F/TICKER=\"NVDA\" F/TAG=\"All_News_And_Stock_Ideas\" F/TAG=\"Earnings\" F/TAG=\"Economy\" F/TAG=\"Editor's_Picks\" F/TAG=\"ETF_News\" F/TAG=\"Stock_Futures\" F/TAG=\"Tech_Earnings\" F/CAT=\"Stock_Market_Today\" F/IBD_PD=\"Wed, 25 Nov 2026 21:55:28 GMT\" F/REV=\"28\" F/GUID=\"10986527\" F/PROVIDER=\"IBD\" F/UN=\"UCPPIBD\" O/DJI N/DJN N/WER N/DJG P/IBDY F/MOM=\"A(ANT,CDNA,MU,NVDA)\" P/ENH  F/RT=\"2026-11-27T11:27:50.700334Z\" F/PT=\"2026-11-27T11:27:50.915450Z\" P/NONP P/UCPI F/UCPPID=\"416b6626-bc16-4226-a957-e8f39229b6ee\"",
+        "file_alpha": "IBD0208",
+        "publisher": "pubs",
+        "routing": "STOCK_MARKET_TODAY_IBD PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ibdnews_rsspull/20261127/rtns_rssitem_112750_112750943773.txt",
+        "headline": "IBD:       Dow Jones Futures Rise; Look For This Bullish Market Signal On Black Friday",
+        "codes": "",
+        "file_alpha": "IBD0209",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "ibdnews_rsspull/20261127/rtns_rssitem_112750_112750963101.txt",
+        "headline": "Dow Jones Futures Rise; Look For This Bullish Market Signal On Black Friday -- IBD",
+        "codes": "",
+        "file_alpha": "IBD0210",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "ibdnews_rsspull/20261127/rtns_rssitem_112750_112750982529.txt",
+        "headline": "Dow Jones Futures Rise; Look For This Bullish Market Signal On Black Friday -- IBD",
+        "codes": "",
+        "file_alpha": "IBD0211",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "ibdnews_rsspull/20261127/rssitem_112750_112750937662.txt",
+        "headline": "IBD:       Dow Jones Futures Rise; Look For This Bullish Market Signal On Black Friday",
+        "codes": "ANT CDNA MU NVDA F/TICKER=\"ANT\" F/TICKER=\"CDNA\" F/TICKER=\"MU\" F/TICKER=\"NVDA\" F/TAG=\"All_News_And_Stock_Ideas\" F/TAG=\"Earnings\" F/TAG=\"Economy\" F/TAG=\"Editor's_Picks\" F/TAG=\"ETF_News\" F/TAG=\"Stock_Futures\" F/TAG=\"Tech_Earnings\" F/CAT=\"Stock_Market_Today\" F/IBD_PD=\"Wed, 25 Nov 2026 21:55:28 GMT\" F/REV=\"28\" F/GUID=\"10986527\" F/PROVIDER=\"IBD\" F/UN=\"UCPPIBD\" N/DJID O/IBD P/LLM P/EXCL F/MOM=\"A(ANT,CDNA,MU,NVDA)\" F/DELP=\"10986527_INT\" P/ENH  F/RT=\"2026-11-27T11:27:50.700334Z\" F/PT=\"2026-11-27T11:27:50.915723Z\" P/NONP P/UCPI F/UCPPID=\"416b6626-bc16-4226-a957-e8f39229b6ee\"",
+        "file_alpha": "IBD0212",
+        "publisher": "pubs",
+        "routing": "STOCK_MARKET_TODAY_IBD PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ibdnews_rsspull/20261127/rtns_rssitem_112750_112750971700.txt",
+        "headline": "Dow Jones Futures Rise; Look For This Bullish Market Signal On Black Friday -- IBD",
+        "codes": "",
+        "file_alpha": "IBD0213",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "ibdnews_rsspull/20261127/rtns_rssitem_112750_112750935492.txt",
+        "headline": "Dow Jones Futures Rise; Look For This Bullish Market Signal On Black Friday -- IBD",
+        "codes": "",
+        "file_alpha": "IBD0214",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL7",
+        "publication_status": 1
+      },
+      {
+        "id": "ibdnews_rsspull/20261127/rtns_rssitem_112750_112750989324.txt",
+        "headline": "Dow Jones Futures Rise; Look For This Bullish Market Signal On Black Friday -- IBD",
+        "codes": "",
+        "file_alpha": "IBD0215",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "ibdnews_rsspull",
+    "manifest_id": "ibd_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 215,
+    "saved_as": "rssitem_112750.txt"
+  },
+  {
+    "id": "ucpp-281bcd77-cf62-4fa4-8426-69a33e3c60ea",
+    "file_id": "rssitem_112309.txt",
+    "file_path": "ibdnews_rsspull/20261127/rssitem_112309_1123090452416.txt",
+    "feed_type": "collector-rss",
+    "date_created": "2026-11-27T11:23:09.048494Z",
+    "date_started_initial_processing": "2026-11-27T11:23:09.054101Z",
+    "date_started_most_recent_processing": "2026-11-27T11:23:09.054101Z",
+    "date_completed_processing": "2026-11-27T11:23:09.917727Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T11:23:09.917727Z",
+    "published_contents": [
+      {
+        "id": "ibdnews_rsspull/20261127/rtns_rssitem_112309_112309447628.txt",
+        "headline": "IBD:       Dow Jones Futures Rise; Look For This Bullish Market Signal On Black Friday",
+        "codes": "",
+        "file_alpha": "IBD0107",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "ibdnews_rsspull/20261127/rssitem_112309_112309425523.txt",
+        "headline": "Dow Jones Futures Rise; Look For This Bullish Market Signal On Black Friday -- IBD",
+        "codes": "ANT CDNA MU NVDA F/TICKER=\"ANT\" F/TICKER=\"CDNA\" F/TICKER=\"MU\" F/TICKER=\"NVDA\" F/TAG=\"All_News_And_Stock_Ideas\" F/TAG=\"Earnings\" F/TAG=\"Economy\" F/TAG=\"Editor's_Picks\" F/TAG=\"ETF_News\" F/TAG=\"Stock_Futures\" F/TAG=\"Tech_Earnings\" F/CAT=\"Stock_Market_Today\" F/IBD_PD=\"Wed, 25 Nov 2026 21:55:28 GMT\" F/REV=\"27\" F/GUID=\"10986527\" F/PROVIDER=\"IBD\" F/UN=\"UCPPIBD\" O/DJI N/DJN N/WER N/DJG P/IBDY F/MOM=\"A(ANT,CDNA,MU,NVDA)\" P/ENH  F/RT=\"2026-11-27T11:23:09.045246Z\" F/PT=\"2026-11-27T11:23:09.402499Z\" P/NONP P/UCPI F/UCPPID=\"281bcd77-cf62-4fa4-8426-69a33e3c60ea\"",
+        "file_alpha": "IBD0108",
+        "publisher": "pubs",
+        "routing": "STOCK_MARKET_TODAY_IBD PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ibdnews_rsspull/20261127/rtns_rssitem_112309_112309493893.txt",
+        "headline": "IBD:       Dow Jones Futures Rise; Look For This Bullish Market Signal On Black Friday",
+        "codes": "",
+        "file_alpha": "IBD0109",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "ibdnews_rsspull/20261127/rtns_rssitem_112309_112309506271.txt",
+        "headline": "Dow Jones Futures Rise; Look For This Bullish Market Signal On Black Friday -- IBD",
+        "codes": "",
+        "file_alpha": "IBD0110",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "ibdnews_rsspull/20261127/rtns_rssitem_112309_112309467434.txt",
+        "headline": "Dow Jones Futures Rise; Look For This Bullish Market Signal On Black Friday -- IBD",
+        "codes": "",
+        "file_alpha": "IBD0111",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "ibdnews_rsspull/20261127/rssitem_112309_112309441062.txt",
+        "headline": "IBD:       Dow Jones Futures Rise; Look For This Bullish Market Signal On Black Friday",
+        "codes": "ANT CDNA MU NVDA F/TICKER=\"ANT\" F/TICKER=\"CDNA\" F/TICKER=\"MU\" F/TICKER=\"NVDA\" F/TAG=\"All_News_And_Stock_Ideas\" F/TAG=\"Earnings\" F/TAG=\"Economy\" F/TAG=\"Editor's_Picks\" F/TAG=\"ETF_News\" F/TAG=\"Stock_Futures\" F/TAG=\"Tech_Earnings\" F/CAT=\"Stock_Market_Today\" F/IBD_PD=\"Wed, 25 Nov 2026 21:55:28 GMT\" F/REV=\"27\" F/GUID=\"10986527\" F/PROVIDER=\"IBD\" F/UN=\"UCPPIBD\" N/DJID O/IBD P/LLM P/EXCL F/MOM=\"A(ANT,CDNA,MU,NVDA)\" F/DELP=\"10986527_INT\" P/ENH  F/RT=\"2026-11-27T11:23:09.045246Z\" F/PT=\"2026-11-27T11:23:09.402740Z\" P/NONP P/UCPI F/UCPPID=\"281bcd77-cf62-4fa4-8426-69a33e3c60ea\"",
+        "file_alpha": "IBD0112",
+        "publisher": "pubs",
+        "routing": "STOCK_MARKET_TODAY_IBD PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ibdnews_rsspull/20261127/rtns_rssitem_112309_112309432052.txt",
+        "headline": "Dow Jones Futures Rise; Look For This Bullish Market Signal On Black Friday -- IBD",
+        "codes": "",
+        "file_alpha": "IBD0113",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "ibdnews_rsspull/20261127/rtns_rssitem_112309_112309412865.txt",
+        "headline": "Dow Jones Futures Rise; Look For This Bullish Market Signal On Black Friday -- IBD",
+        "codes": "",
+        "file_alpha": "IBD0114",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL1",
+        "publication_status": 1
+      },
+      {
+        "id": "ibdnews_rsspull/20261127/rtns_rssitem_112309_112309476305.txt",
+        "headline": "Dow Jones Futures Rise; Look For This Bullish Market Signal On Black Friday -- IBD",
+        "codes": "",
+        "file_alpha": "IBD0115",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "ibdnews_rsspull",
+    "manifest_id": "ibd_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 357,
+    "saved_as": "rssitem_112309.txt"
+  },
+  {
+    "id": "ucpp-1ea84c11-57ca-4f3d-9241-c688f1ff9204",
+    "file_id": "rssitem_043033.txt",
+    "file_path": "ibdnews_rsspull/20261127/rssitem_043033_0430333237760.txt",
+    "feed_type": "collector-rss",
+    "date_created": "2026-11-27T04:30:33.348439Z",
+    "date_started_initial_processing": "2026-11-27T04:30:33.354289Z",
+    "date_started_most_recent_processing": "2026-11-27T04:30:33.354289Z",
+    "date_completed_processing": "2026-11-27T04:30:33.670945Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T04:30:33.670945Z",
+    "published_contents": [
+      {
+        "id": "ibdnews_rsspull/20261127/rtns_rssitem_043033_043033629379.txt",
+        "headline": "IBD:       Dow Jones Futures Rise; Look For This Bullish Market Signal On Black Friday",
+        "codes": "",
+        "file_alpha": "IBD0007",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "ibdnews_rsspull/20261127/rssitem_043033_043033605461.txt",
+        "headline": "Dow Jones Futures Rise; Look For This Bullish Market Signal On Black Friday -- IBD",
+        "codes": "ANT CDNA MU NVDA F/TICKER=\"ANT\" F/TICKER=\"CDNA\" F/TICKER=\"MU\" F/TICKER=\"NVDA\" F/TAG=\"All_News_And_Stock_Ideas\" F/TAG=\"Earnings\" F/TAG=\"Economy\" F/TAG=\"Editor's_Picks\" F/TAG=\"ETF_News\" F/TAG=\"Stock_Futures\" F/TAG=\"Tech_Earnings\" F/CAT=\"Stock_Market_Today\" F/IBD_PD=\"Wed, 25 Nov 2026 21:55:28 GMT\" F/REV=\"26\" F/GUID=\"10986527\" F/PROVIDER=\"IBD\" F/UN=\"UCPPIBD\" O/DJI N/DJN N/WER N/DJG P/IBDY F/MOM=\"A(ANT,CDNA,MU,NVDA)\" P/ENH  F/RT=\"2026-11-27T04:30:33.323779Z\" F/PT=\"2026-11-27T04:30:33.579543Z\" P/NONP P/UCPI F/UCPPID=\"1ea84c11-57ca-4f3d-9241-c688f1ff9204\"",
+        "file_alpha": "IBD0008",
+        "publisher": "pubs",
+        "routing": "STOCK_MARKET_TODAY_IBD PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ibdnews_rsspull/20261127/rtns_rssitem_043033_043033653815.txt",
+        "headline": "IBD:       Dow Jones Futures Rise; Look For This Bullish Market Signal On Black Friday",
+        "codes": "",
+        "file_alpha": "IBD0009",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "ibdnews_rsspull/20261127/rtns_rssitem_043033_043033610432.txt",
+        "headline": "Dow Jones Futures Rise; Look For This Bullish Market Signal On Black Friday -- IBD",
+        "codes": "",
+        "file_alpha": "IBD0010",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "ibdnews_rsspull/20261127/rtns_rssitem_043033_043033658306.txt",
+        "headline": "Dow Jones Futures Rise; Look For This Bullish Market Signal On Black Friday -- IBD",
+        "codes": "",
+        "file_alpha": "IBD0011",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "ibdnews_rsspull/20261127/rssitem_043033_043033614662.txt",
+        "headline": "IBD:       Dow Jones Futures Rise; Look For This Bullish Market Signal On Black Friday",
+        "codes": "ANT CDNA MU NVDA F/TICKER=\"ANT\" F/TICKER=\"CDNA\" F/TICKER=\"MU\" F/TICKER=\"NVDA\" F/TAG=\"All_News_And_Stock_Ideas\" F/TAG=\"Earnings\" F/TAG=\"Economy\" F/TAG=\"Editor's_Picks\" F/TAG=\"ETF_News\" F/TAG=\"Stock_Futures\" F/TAG=\"Tech_Earnings\" F/CAT=\"Stock_Market_Today\" F/IBD_PD=\"Wed, 25 Nov 2026 21:55:28 GMT\" F/REV=\"26\" F/GUID=\"10986527\" F/PROVIDER=\"IBD\" F/UN=\"UCPPIBD\" N/DJID O/IBD P/LLM P/EXCL F/MOM=\"A(ANT,CDNA,MU,NVDA)\" F/DELP=\"10986527_INT\" P/ENH  F/RT=\"2026-11-27T04:30:33.323779Z\" F/PT=\"2026-11-27T04:30:33.580370Z\" P/NONP P/UCPI F/UCPPID=\"1ea84c11-57ca-4f3d-9241-c688f1ff9204\"",
+        "file_alpha": "IBD0012",
+        "publisher": "pubs",
+        "routing": "STOCK_MARKET_TODAY_IBD PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ibdnews_rsspull/20261127/rtns_rssitem_043033_043033638637.txt",
+        "headline": "Dow Jones Futures Rise; Look For This Bullish Market Signal On Black Friday -- IBD",
+        "codes": "",
+        "file_alpha": "IBD0013",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "ibdnews_rsspull/20261127/rtns_rssitem_043033_043033597824.txt",
+        "headline": "Dow Jones Futures Rise; Look For This Bullish Market Signal On Black Friday -- IBD",
+        "codes": "",
+        "file_alpha": "IBD0014",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL3",
+        "publication_status": 1
+      },
+      {
+        "id": "ibdnews_rsspull/20261127/rtns_rssitem_043033_043033607738.txt",
+        "headline": "Dow Jones Futures Rise; Look For This Bullish Market Signal On Black Friday -- IBD",
+        "codes": "",
+        "file_alpha": "IBD0015",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "ibdnews_rsspull",
+    "manifest_id": "ibd_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 256,
+    "saved_as": "rssitem_043033.txt"
+  },
+  {
+    "id": "ucpp-9df1b3f5-da6e-4c10-9fd8-6f2cede1c1d3",
+    "file_id": "rssitem_041516.txt",
+    "file_path": "ibdnews_rsspull/20261127/rssitem_041516_0415169816518.txt",
+    "feed_type": "collector-rss",
+    "date_created": "2026-11-27T04:15:16.987889Z",
+    "date_started_initial_processing": "2026-11-27T04:15:16.994560Z",
+    "date_started_most_recent_processing": "2026-11-27T04:15:16.994560Z",
+    "date_completed_processing": "2026-11-27T04:15:17.760930Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T04:15:17.760930Z",
+    "published_contents": [
+      {
+        "id": "ibdnews_rsspull/20261127/rtns_rssitem_041516_041517344505.txt",
+        "headline": "IBD:       Dow Jones Futures Rise; Look For This Bullish Market Signal On Black Friday",
+        "codes": "",
+        "file_alpha": "IBD9906",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "ibdnews_rsspull/20261127/rssitem_041516_041517327413.txt",
+        "headline": "Dow Jones Futures Rise; Look For This Bullish Market Signal On Black Friday -- IBD",
+        "codes": "ANT CDNA MU NVDA F/TICKER=\"ANT\" F/TICKER=\"CDNA\" F/TICKER=\"MU\" F/TICKER=\"NVDA\" F/TAG=\"All_News_And_Stock_Ideas\" F/TAG=\"Earnings\" F/TAG=\"Economy\" F/TAG=\"Editor's_Picks\" F/TAG=\"ETF_News\" F/TAG=\"Stock_Futures\" F/TAG=\"Tech_Earnings\" F/CAT=\"Stock_Market_Today\" F/IBD_PD=\"Wed, 25 Nov 2026 21:55:28 GMT\" F/REV=\"25\" F/GUID=\"10986527\" F/PROVIDER=\"IBD\" F/UN=\"UCPPIBD\" O/DJI N/DJN N/WER N/DJG P/IBDY F/MOM=\"A(ANT,CDNA,MU,NVDA)\" P/ENH  F/RT=\"2026-11-27T04:15:16.981664Z\" F/PT=\"2026-11-27T04:15:17.293362Z\" P/NONP P/UCPI F/UCPPID=\"9df1b3f5-da6e-4c10-9fd8-6f2cede1c1d3\"",
+        "file_alpha": "IBD9907",
+        "publisher": "pubs",
+        "routing": "STOCK_MARKET_TODAY_IBD PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ibdnews_rsspull/20261127/rtns_rssitem_041516_041517350646.txt",
+        "headline": "IBD:       Dow Jones Futures Rise; Look For This Bullish Market Signal On Black Friday",
+        "codes": "",
+        "file_alpha": "IBD9908",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "ibdnews_rsspull/20261127/rtns_rssitem_041516_041517371492.txt",
+        "headline": "Dow Jones Futures Rise; Look For This Bullish Market Signal On Black Friday -- IBD",
+        "codes": "",
+        "file_alpha": "IBD9909",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "ibdnews_rsspull/20261127/rtns_rssitem_041516_041517325688.txt",
+        "headline": "Dow Jones Futures Rise; Look For This Bullish Market Signal On Black Friday -- IBD",
+        "codes": "",
+        "file_alpha": "IBD9910",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "ibdnews_rsspull/20261127/rssitem_041516_041517336626.txt",
+        "headline": "IBD:       Dow Jones Futures Rise; Look For This Bullish Market Signal On Black Friday",
+        "codes": "ANT CDNA MU NVDA F/TICKER=\"ANT\" F/TICKER=\"CDNA\" F/TICKER=\"MU\" F/TICKER=\"NVDA\" F/TAG=\"All_News_And_Stock_Ideas\" F/TAG=\"Earnings\" F/TAG=\"Economy\" F/TAG=\"Editor's_Picks\" F/TAG=\"ETF_News\" F/TAG=\"Stock_Futures\" F/TAG=\"Tech_Earnings\" F/CAT=\"Stock_Market_Today\" F/IBD_PD=\"Wed, 25 Nov 2026 21:55:28 GMT\" F/REV=\"25\" F/GUID=\"10986527\" F/PROVIDER=\"IBD\" F/UN=\"UCPPIBD\" N/DJID O/IBD P/LLM P/EXCL F/MOM=\"A(ANT,CDNA,MU,NVDA)\" F/DELP=\"10986527_INT\" P/ENH  F/RT=\"2026-11-27T04:15:16.981664Z\" F/PT=\"2026-11-27T04:15:17.293434Z\" P/NONP P/UCPI F/UCPPID=\"9df1b3f5-da6e-4c10-9fd8-6f2cede1c1d3\"",
+        "file_alpha": "IBD9911",
+        "publisher": "pubs",
+        "routing": "STOCK_MARKET_TODAY_IBD PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ibdnews_rsspull/20261127/rtns_rssitem_041516_041517378802.txt",
+        "headline": "Dow Jones Futures Rise; Look For This Bullish Market Signal On Black Friday -- IBD",
+        "codes": "",
+        "file_alpha": "IBD9912",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "ibdnews_rsspull/20261127/rtns_rssitem_041516_041517303620.txt",
+        "headline": "Dow Jones Futures Rise; Look For This Bullish Market Signal On Black Friday -- IBD",
+        "codes": "",
+        "file_alpha": "IBD9913",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL6",
+        "publication_status": 1
+      },
+      {
+        "id": "ibdnews_rsspull/20261127/rtns_rssitem_041516_041517320578.txt",
+        "headline": "Dow Jones Futures Rise; Look For This Bullish Market Signal On Black Friday -- IBD",
+        "codes": "",
+        "file_alpha": "IBD9914",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "ibdnews_rsspull",
+    "manifest_id": "ibd_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 311,
+    "saved_as": "rssitem_041516.txt"
+  },
+  {
+    "id": "ucpp-0769c595-ac82-4849-9d76-ace137c3141e",
+    "file_id": "rssitem_035650.txt",
+    "file_path": "ibdnews_rsspull/20261127/rssitem_035650_0356508003032.txt",
+    "feed_type": "collector-rss",
+    "date_created": "2026-11-27T03:56:50.803379Z",
+    "date_started_initial_processing": "2026-11-27T03:56:50.809484Z",
+    "date_started_most_recent_processing": "2026-11-27T03:56:50.809484Z",
+    "date_completed_processing": "2026-11-27T03:56:51.508001Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T03:56:51.508001Z",
+    "published_contents": [
+      {
+        "id": "ibdnews_rsspull/20261127/rtns_rssitem_035650_035651073855.txt",
+        "headline": "IBD:       Dow Jones Futures Rise; Look For This Bullish Market Signal On Black Friday",
+        "codes": "",
+        "file_alpha": "IBD9515",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "ibdnews_rsspull/20261127/rssitem_035650_035651045261.txt",
+        "headline": "Dow Jones Futures Rise; Look For This Bullish Market Signal On Black Friday -- IBD",
+        "codes": "ANT CDNA MU NVDA F/TICKER=\"ANT\" F/TICKER=\"CDNA\" F/TICKER=\"MU\" F/TICKER=\"NVDA\" F/TAG=\"All_News_And_Stock_Ideas\" F/TAG=\"Earnings\" F/TAG=\"Economy\" F/TAG=\"Editor's_Picks\" F/TAG=\"ETF_News\" F/TAG=\"Stock_Futures\" F/TAG=\"Tech_Earnings\" F/CAT=\"Stock_Market_Today\" F/IBD_PD=\"Wed, 25 Nov 2026 21:55:28 GMT\" F/REV=\"24\" F/GUID=\"10986527\" F/PROVIDER=\"IBD\" F/UN=\"UCPPIBD\" O/DJI N/DJN N/WER N/DJG P/IBDY F/MOM=\"A(ANT,CDNA,MU,NVDA)\" P/ENH  F/RT=\"2026-11-27T03:56:50.800307Z\" F/PT=\"2026-11-27T03:56:51.021254Z\" P/NONP P/UCPI F/UCPPID=\"0769c595-ac82-4849-9d76-ace137c3141e\"",
+        "file_alpha": "IBD9516",
+        "publisher": "pubs",
+        "routing": "STOCK_MARKET_TODAY_IBD PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ibdnews_rsspull/20261127/rtns_rssitem_035650_035651075089.txt",
+        "headline": "IBD:       Dow Jones Futures Rise; Look For This Bullish Market Signal On Black Friday",
+        "codes": "",
+        "file_alpha": "IBD9517",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "ibdnews_rsspull/20261127/rtns_rssitem_035650_035651054467.txt",
+        "headline": "Dow Jones Futures Rise; Look For This Bullish Market Signal On Black Friday -- IBD",
+        "codes": "",
+        "file_alpha": "IBD9518",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "ibdnews_rsspull/20261127/rtns_rssitem_035650_035651162547.txt",
+        "headline": "Dow Jones Futures Rise; Look For This Bullish Market Signal On Black Friday -- IBD",
+        "codes": "",
+        "file_alpha": "IBD9519",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "ibdnews_rsspull/20261127/rssitem_035650_035651059840.txt",
+        "headline": "IBD:       Dow Jones Futures Rise; Look For This Bullish Market Signal On Black Friday",
+        "codes": "ANT CDNA MU NVDA F/TICKER=\"ANT\" F/TICKER=\"CDNA\" F/TICKER=\"MU\" F/TICKER=\"NVDA\" F/TAG=\"All_News_And_Stock_Ideas\" F/TAG=\"Earnings\" F/TAG=\"Economy\" F/TAG=\"Editor's_Picks\" F/TAG=\"ETF_News\" F/TAG=\"Stock_Futures\" F/TAG=\"Tech_Earnings\" F/CAT=\"Stock_Market_Today\" F/IBD_PD=\"Wed, 25 Nov 2026 21:55:28 GMT\" F/REV=\"24\" F/GUID=\"10986527\" F/PROVIDER=\"IBD\" F/UN=\"UCPPIBD\" N/DJID O/IBD P/LLM P/EXCL F/MOM=\"A(ANT,CDNA,MU,NVDA)\" F/DELP=\"10986527_INT\" P/ENH  F/RT=\"2026-11-27T03:56:50.800307Z\" F/PT=\"2026-11-27T03:56:51.021399Z\" P/NONP P/UCPI F/UCPPID=\"0769c595-ac82-4849-9d76-ace137c3141e\"",
+        "file_alpha": "IBD9520",
+        "publisher": "pubs",
+        "routing": "STOCK_MARKET_TODAY_IBD PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ibdnews_rsspull/20261127/rtns_rssitem_035650_035651049276.txt",
+        "headline": "Dow Jones Futures Rise; Look For This Bullish Market Signal On Black Friday -- IBD",
+        "codes": "",
+        "file_alpha": "IBD9521",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "ibdnews_rsspull/20261127/rtns_rssitem_035650_035651066079.txt",
+        "headline": "Dow Jones Futures Rise; Look For This Bullish Market Signal On Black Friday -- IBD",
+        "codes": "",
+        "file_alpha": "IBD9522",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL5",
+        "publication_status": 1
+      },
+      {
+        "id": "ibdnews_rsspull/20261127/rtns_rssitem_035650_035651106559.txt",
+        "headline": "Dow Jones Futures Rise; Look For This Bullish Market Signal On Black Friday -- IBD",
+        "codes": "",
+        "file_alpha": "IBD9523",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "ibdnews_rsspull",
+    "manifest_id": "ibd_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 220,
+    "saved_as": "rssitem_035650.txt"
+  },
+  {
+    "id": "ucpp-a62cd1b4-e861-4faf-9c41-700024cf35dc",
+    "file_id": "rssitem_013517.txt",
+    "file_path": "ibdnews_rsspull/20261127/rssitem_013517_0135177972007.txt",
+    "feed_type": "collector-rss",
+    "date_created": "2026-11-27T01:35:17.801002Z",
+    "date_started_initial_processing": "2026-11-27T01:35:17.809802Z",
+    "date_started_most_recent_processing": "2026-11-27T01:35:17.809802Z",
+    "date_completed_processing": "2026-11-27T01:35:18.528783Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T01:35:18.528783Z",
+    "published_contents": [
+      {
+        "id": "ibdnews_rsspull/20261127/rtns_rssitem_013517_013518109302.txt",
+        "headline": "IBD:       Dow Jones Futures Rise; Look For This Bullish Market Signal On Black Friday",
+        "codes": "",
+        "file_alpha": "IBD9806",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "ibdnews_rsspull/20261127/rssitem_013517_013518019172.txt",
+        "headline": "Dow Jones Futures Rise; Look For This Bullish Market Signal On Black Friday -- IBD",
+        "codes": "ANT CDNA MU NVDA F/TICKER=\"ANT\" F/TICKER=\"CDNA\" F/TICKER=\"MU\" F/TICKER=\"NVDA\" F/TAG=\"All_News_And_Stock_Ideas\" F/TAG=\"Earnings\" F/TAG=\"Economy\" F/TAG=\"Editor's_Picks\" F/TAG=\"ETF_News\" F/TAG=\"Stock_Futures\" F/TAG=\"Tech_Earnings\" F/CAT=\"Stock_Market_Today\" F/IBD_PD=\"Wed, 25 Nov 2026 21:55:28 GMT\" F/REV=\"23\" F/GUID=\"10986527\" F/PROVIDER=\"IBD\" F/UN=\"UCPPIBD\" O/DJI N/DJN N/WER N/DJG P/IBDY F/MOM=\"A(ANT,CDNA,MU,NVDA)\" P/ENH  F/RT=\"2026-11-27T01:35:17.797204Z\" F/PT=\"2026-11-27T01:35:17.996350Z\" P/NONP P/UCPI F/UCPPID=\"a62cd1b4-e861-4faf-9c41-700024cf35dc\"",
+        "file_alpha": "IBD9807",
+        "publisher": "pubs",
+        "routing": "STOCK_MARKET_TODAY_IBD PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ibdnews_rsspull/20261127/rtns_rssitem_013517_013518052846.txt",
+        "headline": "IBD:       Dow Jones Futures Rise; Look For This Bullish Market Signal On Black Friday",
+        "codes": "",
+        "file_alpha": "IBD9808",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "ibdnews_rsspull/20261127/rtns_rssitem_013517_013518055762.txt",
+        "headline": "Dow Jones Futures Rise; Look For This Bullish Market Signal On Black Friday -- IBD",
+        "codes": "",
+        "file_alpha": "IBD9809",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "ibdnews_rsspull/20261127/rtns_rssitem_013517_013518027341.txt",
+        "headline": "Dow Jones Futures Rise; Look For This Bullish Market Signal On Black Friday -- IBD",
+        "codes": "",
+        "file_alpha": "IBD9810",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "ibdnews_rsspull/20261127/rssitem_013517_013518028755.txt",
+        "headline": "IBD:       Dow Jones Futures Rise; Look For This Bullish Market Signal On Black Friday",
+        "codes": "ANT CDNA MU NVDA F/TICKER=\"ANT\" F/TICKER=\"CDNA\" F/TICKER=\"MU\" F/TICKER=\"NVDA\" F/TAG=\"All_News_And_Stock_Ideas\" F/TAG=\"Earnings\" F/TAG=\"Economy\" F/TAG=\"Editor's_Picks\" F/TAG=\"ETF_News\" F/TAG=\"Stock_Futures\" F/TAG=\"Tech_Earnings\" F/CAT=\"Stock_Market_Today\" F/IBD_PD=\"Wed, 25 Nov 2026 21:55:28 GMT\" F/REV=\"23\" F/GUID=\"10986527\" F/PROVIDER=\"IBD\" F/UN=\"UCPPIBD\" N/DJID O/IBD P/LLM P/EXCL F/MOM=\"A(ANT,CDNA,MU,NVDA)\" F/DELP=\"10986527_INT\" P/ENH  F/RT=\"2026-11-27T01:35:17.797204Z\" F/PT=\"2026-11-27T01:35:17.996985Z\" P/NONP P/UCPI F/UCPPID=\"a62cd1b4-e861-4faf-9c41-700024cf35dc\"",
+        "file_alpha": "IBD9811",
+        "publisher": "pubs",
+        "routing": "STOCK_MARKET_TODAY_IBD PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ibdnews_rsspull/20261127/rtns_rssitem_013517_013518080789.txt",
+        "headline": "Dow Jones Futures Rise; Look For This Bullish Market Signal On Black Friday -- IBD",
+        "codes": "",
+        "file_alpha": "IBD9812",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "ibdnews_rsspull/20261127/rtns_rssitem_013517_013518004359.txt",
+        "headline": "Dow Jones Futures Rise; Look For This Bullish Market Signal On Black Friday -- IBD",
+        "codes": "",
+        "file_alpha": "IBD9813",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL1",
+        "publication_status": 1
+      },
+      {
+        "id": "ibdnews_rsspull/20261127/rtns_rssitem_013517_013518027218.txt",
+        "headline": "Dow Jones Futures Rise; Look For This Bullish Market Signal On Black Friday -- IBD",
+        "codes": "",
+        "file_alpha": "IBD9814",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "ibdnews_rsspull",
+    "manifest_id": "ibd_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 199,
+    "saved_as": "rssitem_013517.txt"
+  },
+  {
+    "id": "ucpp-e7fd4ec1-b942-47a5-bd28-199a15437cb6",
+    "file_id": "rssitem_011413.txt",
+    "file_path": "ibdnews_rsspull/20261127/rssitem_011413_0114135037514.txt",
+    "feed_type": "collector-rss",
+    "date_created": "2026-11-27T01:14:13.531077Z",
+    "date_started_initial_processing": "2026-11-27T01:14:13.538830Z",
+    "date_started_most_recent_processing": "2026-11-27T01:14:13.538830Z",
+    "date_completed_processing": "2026-11-27T01:14:14.401315Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T01:14:14.401315Z",
+    "published_contents": [
+      {
+        "id": "ibdnews_rsspull/20261127/rtns_rssitem_011413_011413985577.txt",
+        "headline": "IBD:       Dow Jones Futures Rise; Look For This Bullish Market Signal On Black Friday",
+        "codes": "",
+        "file_alpha": "IBD9706",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "ibdnews_rsspull/20261127/rssitem_011413_011413792198.txt",
+        "headline": "Dow Jones Futures Rise; Look For This Bullish Market Signal On Black Friday -- IBD",
+        "codes": "ANT CDNA MU NVDA F/TICKER=\"ANT\" F/TICKER=\"CDNA\" F/TICKER=\"MU\" F/TICKER=\"NVDA\" F/TAG=\"All_News_And_Stock_Ideas\" F/TAG=\"Earnings\" F/TAG=\"Economy\" F/TAG=\"Editor's_Picks\" F/TAG=\"ETF_News\" F/TAG=\"Stock_Futures\" F/TAG=\"Tech_Earnings\" F/CAT=\"Stock_Market_Today\" F/IBD_PD=\"Wed, 25 Nov 2026 21:55:28 GMT\" F/REV=\"22\" F/GUID=\"10986527\" F/PROVIDER=\"IBD\" F/UN=\"UCPPIBD\" O/DJI N/DJN N/WER N/DJG P/IBDY F/MOM=\"A(ANT,CDNA,MU,NVDA)\" P/ENH  F/RT=\"2026-11-27T01:14:13.503755Z\" F/PT=\"2026-11-27T01:14:13.769728Z\" P/NONP P/UCPI F/UCPPID=\"e7fd4ec1-b942-47a5-bd28-199a15437cb6\"",
+        "file_alpha": "IBD9707",
+        "publisher": "pubs",
+        "routing": "STOCK_MARKET_TODAY_IBD PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ibdnews_rsspull/20261127/rtns_rssitem_011413_011413868578.txt",
+        "headline": "IBD:       Dow Jones Futures Rise; Look For This Bullish Market Signal On Black Friday",
+        "codes": "",
+        "file_alpha": "IBD9708",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "ibdnews_rsspull/20261127/rtns_rssitem_011413_011413885607.txt",
+        "headline": "Dow Jones Futures Rise; Look For This Bullish Market Signal On Black Friday -- IBD",
+        "codes": "",
+        "file_alpha": "IBD9709",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "ibdnews_rsspull/20261127/rtns_rssitem_011413_011413918512.txt",
+        "headline": "Dow Jones Futures Rise; Look For This Bullish Market Signal On Black Friday -- IBD",
+        "codes": "",
+        "file_alpha": "IBD9710",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "ibdnews_rsspull/20261127/rssitem_011413_011413801936.txt",
+        "headline": "IBD:       Dow Jones Futures Rise; Look For This Bullish Market Signal On Black Friday",
+        "codes": "ANT CDNA MU NVDA F/TICKER=\"ANT\" F/TICKER=\"CDNA\" F/TICKER=\"MU\" F/TICKER=\"NVDA\" F/TAG=\"All_News_And_Stock_Ideas\" F/TAG=\"Earnings\" F/TAG=\"Economy\" F/TAG=\"Editor's_Picks\" F/TAG=\"ETF_News\" F/TAG=\"Stock_Futures\" F/TAG=\"Tech_Earnings\" F/CAT=\"Stock_Market_Today\" F/IBD_PD=\"Wed, 25 Nov 2026 21:55:28 GMT\" F/REV=\"22\" F/GUID=\"10986527\" F/PROVIDER=\"IBD\" F/UN=\"UCPPIBD\" N/DJID O/IBD P/LLM P/EXCL F/MOM=\"A(ANT,CDNA,MU,NVDA)\" F/DELP=\"10986527_INT\" P/ENH  F/RT=\"2026-11-27T01:14:13.503755Z\" F/PT=\"2026-11-27T01:14:13.770744Z\" P/NONP P/UCPI F/UCPPID=\"e7fd4ec1-b942-47a5-bd28-199a15437cb6\"",
+        "file_alpha": "IBD9711",
+        "publisher": "pubs",
+        "routing": "STOCK_MARKET_TODAY_IBD PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ibdnews_rsspull/20261127/rtns_rssitem_011413_011414018096.txt",
+        "headline": "Dow Jones Futures Rise; Look For This Bullish Market Signal On Black Friday -- IBD",
+        "codes": "",
+        "file_alpha": "IBD9712",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "ibdnews_rsspull/20261127/rtns_rssitem_011413_011413790251.txt",
+        "headline": "Dow Jones Futures Rise; Look For This Bullish Market Signal On Black Friday -- IBD",
+        "codes": "",
+        "file_alpha": "IBD9713",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL6",
+        "publication_status": 1
+      },
+      {
+        "id": "ibdnews_rsspull/20261127/rtns_rssitem_011413_011414085676.txt",
+        "headline": "Dow Jones Futures Rise; Look For This Bullish Market Signal On Black Friday -- IBD",
+        "codes": "",
+        "file_alpha": "IBD9714",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "ibdnews_rsspull",
+    "manifest_id": "ibd_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 266,
+    "saved_as": "rssitem_011413.txt"
+  },
+  {
+    "id": "ucpp-0a21bcbd-acfc-431f-9b3b-c8debcef202a",
+    "file_id": "rssitem_002826.txt",
+    "file_path": "ibdnews_rsspull/20261127/rssitem_002826_0028264100027.txt",
+    "feed_type": "collector-rss",
+    "date_created": "2026-11-27T00:28:26.512600Z",
+    "date_started_initial_processing": "2026-11-27T00:28:26.518219Z",
+    "date_started_most_recent_processing": "2026-11-27T00:28:26.518219Z",
+    "date_completed_processing": "2026-11-27T00:28:26.837360Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T00:28:26.837360Z",
+    "published_contents": [
+      {
+        "id": "ibdnews_rsspull/20261127/rtns_rssitem_002826_002826736956.txt",
+        "headline": "IBD:       Dow Jones Futures Rise; Look For This Bullish Market Signal On Black Friday",
+        "codes": "",
+        "file_alpha": "IBD8933",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "ibdnews_rsspull/20261127/rssitem_002826_002826727637.txt",
+        "headline": "Dow Jones Futures Rise; Look For This Bullish Market Signal On Black Friday -- IBD",
+        "codes": "ANT CDNA MU NVDA F/TICKER=\"ANT\" F/TICKER=\"CDNA\" F/TICKER=\"MU\" F/TICKER=\"NVDA\" F/TAG=\"All_News_And_Stock_Ideas\" F/TAG=\"Earnings\" F/TAG=\"Economy\" F/TAG=\"Editor's_Picks\" F/TAG=\"ETF_News\" F/TAG=\"Stock_Futures\" F/TAG=\"Tech_Earnings\" F/CAT=\"Stock_Market_Today\" F/IBD_PD=\"Wed, 25 Nov 2026 21:55:28 GMT\" F/REV=\"21\" F/GUID=\"10986527\" F/PROVIDER=\"IBD\" F/UN=\"UCPPIBD\" O/DJI N/DJN N/WER N/DJG P/IBDY F/MOM=\"A(ANT,CDNA,MU,NVDA)\" P/ENH  F/RT=\"2026-11-27T00:28:26.410006Z\" F/PT=\"2026-11-27T00:28:26.704995Z\" P/NONP P/UCPI F/UCPPID=\"0a21bcbd-acfc-431f-9b3b-c8debcef202a\"",
+        "file_alpha": "IBD8934",
+        "publisher": "pubs",
+        "routing": "STOCK_MARKET_TODAY_IBD PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ibdnews_rsspull/20261127/rtns_rssitem_002826_002826754007.txt",
+        "headline": "IBD:       Dow Jones Futures Rise; Look For This Bullish Market Signal On Black Friday",
+        "codes": "",
+        "file_alpha": "IBD8935",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "ibdnews_rsspull/20261127/rtns_rssitem_002826_002826782703.txt",
+        "headline": "Dow Jones Futures Rise; Look For This Bullish Market Signal On Black Friday -- IBD",
+        "codes": "",
+        "file_alpha": "IBD8936",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "ibdnews_rsspull/20261127/rtns_rssitem_002826_002826755825.txt",
+        "headline": "Dow Jones Futures Rise; Look For This Bullish Market Signal On Black Friday -- IBD",
+        "codes": "",
+        "file_alpha": "IBD8937",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "ibdnews_rsspull/20261127/rssitem_002826_002826717293.txt",
+        "headline": "IBD:       Dow Jones Futures Rise; Look For This Bullish Market Signal On Black Friday",
+        "codes": "ANT CDNA MU NVDA F/TICKER=\"ANT\" F/TICKER=\"CDNA\" F/TICKER=\"MU\" F/TICKER=\"NVDA\" F/TAG=\"All_News_And_Stock_Ideas\" F/TAG=\"Earnings\" F/TAG=\"Economy\" F/TAG=\"Editor's_Picks\" F/TAG=\"ETF_News\" F/TAG=\"Stock_Futures\" F/TAG=\"Tech_Earnings\" F/CAT=\"Stock_Market_Today\" F/IBD_PD=\"Wed, 25 Nov 2026 21:55:28 GMT\" F/REV=\"21\" F/GUID=\"10986527\" F/PROVIDER=\"IBD\" F/UN=\"UCPPIBD\" N/DJID O/IBD P/LLM P/EXCL F/MOM=\"A(ANT,CDNA,MU,NVDA)\" F/DELP=\"10986527_INT\" P/ENH  F/RT=\"2026-11-27T00:28:26.410006Z\" F/PT=\"2026-11-27T00:28:26.704307Z\" P/NONP P/UCPI F/UCPPID=\"0a21bcbd-acfc-431f-9b3b-c8debcef202a\"",
+        "file_alpha": "IBD8938",
+        "publisher": "pubs",
+        "routing": "STOCK_MARKET_TODAY_IBD PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ibdnews_rsspull/20261127/rtns_rssitem_002826_002826811460.txt",
+        "headline": "Dow Jones Futures Rise; Look For This Bullish Market Signal On Black Friday -- IBD",
+        "codes": "",
+        "file_alpha": "IBD8939",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "ibdnews_rsspull/20261127/rtns_rssitem_002826_002826724751.txt",
+        "headline": "Dow Jones Futures Rise; Look For This Bullish Market Signal On Black Friday -- IBD",
+        "codes": "",
+        "file_alpha": "IBD8940",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL5",
+        "publication_status": 1
+      },
+      {
+        "id": "ibdnews_rsspull/20261127/rtns_rssitem_002826_002826731084.txt",
+        "headline": "Dow Jones Futures Rise; Look For This Bullish Market Signal On Black Friday -- IBD",
+        "codes": "",
+        "file_alpha": "IBD8941",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "ibdnews_rsspull",
+    "manifest_id": "ibd_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 294,
+    "saved_as": "rssitem_002826.txt"
+  },
+  {
+    "id": "ucpp-e46c9d33-8d4f-4f73-8bd8-a8f44299c679",
+    "file_id": "rssitem_235207.txt",
+    "file_path": "ibdnews_rsspull/20261126/rssitem_235207_2352074688895.txt",
+    "feed_type": "collector-rss",
+    "date_created": "2026-11-26T23:52:07.472219Z",
+    "date_started_initial_processing": "2026-11-26T23:52:07.477964Z",
+    "date_started_most_recent_processing": "2026-11-26T23:52:07.477964Z",
+    "date_completed_processing": "2026-11-26T23:52:08.272483Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-26T23:52:08.272483Z",
+    "published_contents": [
+      {
+        "id": "ibdnews_rsspull/20261126/rtns_rssitem_235207_235207781241.txt",
+        "headline": "IBD:       Dow Jones Futures Rise; Look For This Bullish Market Signal On Black Friday",
+        "codes": "",
+        "file_alpha": "IBD9606",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "ibdnews_rsspull/20261126/rssitem_235207_235207736600.txt",
+        "headline": "Dow Jones Futures Rise; Look For This Bullish Market Signal On Black Friday -- IBD",
+        "codes": "ANT CDNA MU NVDA F/TICKER=\"ANT\" F/TICKER=\"CDNA\" F/TICKER=\"MU\" F/TICKER=\"NVDA\" F/TAG=\"All_News_And_Stock_Ideas\" F/TAG=\"Earnings\" F/TAG=\"Economy\" F/TAG=\"Editor's_Picks\" F/TAG=\"ETF_News\" F/TAG=\"Stock_Futures\" F/TAG=\"Tech_Earnings\" F/CAT=\"Stock_Market_Today\" F/IBD_PD=\"Wed, 25 Nov 2026 21:55:28 GMT\" F/REV=\"20\" F/GUID=\"10986527\" F/PROVIDER=\"IBD\" F/UN=\"UCPPIBD\" O/DJI N/DJN N/WER N/DJG P/IBDY F/MOM=\"A(ANT,CDNA,MU,NVDA)\" P/ENH  F/RT=\"2026-11-26T23:52:07.468894Z\" F/PT=\"2026-11-26T23:52:07.714687Z\" P/NONP P/UCPI F/UCPPID=\"e46c9d33-8d4f-4f73-8bd8-a8f44299c679\"",
+        "file_alpha": "IBD9607",
+        "publisher": "pubs",
+        "routing": "STOCK_MARKET_TODAY_IBD PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ibdnews_rsspull/20261126/rtns_rssitem_235207_235207863287.txt",
+        "headline": "IBD:       Dow Jones Futures Rise; Look For This Bullish Market Signal On Black Friday",
+        "codes": "",
+        "file_alpha": "IBD9608",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "ibdnews_rsspull/20261126/rtns_rssitem_235207_235207825198.txt",
+        "headline": "Dow Jones Futures Rise; Look For This Bullish Market Signal On Black Friday -- IBD",
+        "codes": "",
+        "file_alpha": "IBD9609",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "ibdnews_rsspull/20261126/rtns_rssitem_235207_235207758267.txt",
+        "headline": "Dow Jones Futures Rise; Look For This Bullish Market Signal On Black Friday -- IBD",
+        "codes": "",
+        "file_alpha": "IBD9610",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "ibdnews_rsspull/20261126/rssitem_235207_235207746028.txt",
+        "headline": "IBD:       Dow Jones Futures Rise; Look For This Bullish Market Signal On Black Friday",
+        "codes": "ANT CDNA MU NVDA F/TICKER=\"ANT\" F/TICKER=\"CDNA\" F/TICKER=\"MU\" F/TICKER=\"NVDA\" F/TAG=\"All_News_And_Stock_Ideas\" F/TAG=\"Earnings\" F/TAG=\"Economy\" F/TAG=\"Editor's_Picks\" F/TAG=\"ETF_News\" F/TAG=\"Stock_Futures\" F/TAG=\"Tech_Earnings\" F/CAT=\"Stock_Market_Today\" F/IBD_PD=\"Wed, 25 Nov 2026 21:55:28 GMT\" F/REV=\"20\" F/GUID=\"10986527\" F/PROVIDER=\"IBD\" F/UN=\"UCPPIBD\" N/DJID O/IBD P/LLM P/EXCL F/MOM=\"A(ANT,CDNA,MU,NVDA)\" F/DELP=\"10986527_INT\" P/ENH  F/RT=\"2026-11-26T23:52:07.468894Z\" F/PT=\"2026-11-26T23:52:07.715201Z\" P/NONP P/UCPI F/UCPPID=\"e46c9d33-8d4f-4f73-8bd8-a8f44299c679\"",
+        "file_alpha": "IBD9611",
+        "publisher": "pubs",
+        "routing": "STOCK_MARKET_TODAY_IBD PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ibdnews_rsspull/20261126/rtns_rssitem_235207_235207766662.txt",
+        "headline": "Dow Jones Futures Rise; Look For This Bullish Market Signal On Black Friday -- IBD",
+        "codes": "",
+        "file_alpha": "IBD9612",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "ibdnews_rsspull/20261126/rtns_rssitem_235207_235207723953.txt",
+        "headline": "Dow Jones Futures Rise; Look For This Bullish Market Signal On Black Friday -- IBD",
+        "codes": "",
+        "file_alpha": "IBD9613",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL5",
+        "publication_status": 1
+      },
+      {
+        "id": "ibdnews_rsspull/20261126/rtns_rssitem_235207_235207744143.txt",
+        "headline": "Dow Jones Futures Rise; Look For This Bullish Market Signal On Black Friday -- IBD",
+        "codes": "",
+        "file_alpha": "IBD9614",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "ibdnews_rsspull",
+    "manifest_id": "ibd_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 246,
+    "saved_as": "rssitem_235207.txt"
+  },
+  {
+    "id": "ucpp-7c5ac742-c070-44ba-a335-89a1a6b96e6d",
+    "file_id": "rssitem_231415.txt",
+    "file_path": "ibdnews_rsspull/20261126/rssitem_231415_2314150879246.txt",
+    "feed_type": "collector-rss",
+    "date_created": "2026-11-26T23:14:15.091628Z",
+    "date_started_initial_processing": "2026-11-26T23:14:15.097505Z",
+    "date_started_most_recent_processing": "2026-11-26T23:14:15.097505Z",
+    "date_completed_processing": "2026-11-26T23:14:15.766645Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-26T23:14:15.766645Z",
+    "published_contents": [
+      {
+        "id": "ibdnews_rsspull/20261126/rtns_rssitem_231415_231415521013.txt",
+        "headline": "IBD:       Dow Jones Futures Rise On Holiday; Look For This Bullish Market Signal",
+        "codes": "",
+        "file_alpha": "IBD8924",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "ibdnews_rsspull/20261126/rssitem_231415_231415283179.txt",
+        "headline": "Dow Jones Futures Rise On Holiday; Look For This Bullish Market Signal -- IBD",
+        "codes": "ANT CDNA MU NVDA F/TICKER=\"ANT\" F/TICKER=\"CDNA\" F/TICKER=\"MU\" F/TICKER=\"NVDA\" F/TAG=\"All_News_And_Stock_Ideas\" F/TAG=\"Earnings\" F/TAG=\"Economy\" F/TAG=\"Editor's_Picks\" F/TAG=\"ETF_News\" F/TAG=\"Stock_Futures\" F/TAG=\"Tech_Earnings\" F/CAT=\"Stock_Market_Today\" F/IBD_PD=\"Wed, 25 Nov 2026 21:55:28 GMT\" F/REV=\"19\" F/GUID=\"10986527\" F/PROVIDER=\"IBD\" F/UN=\"UCPPIBD\" O/DJI N/DJN N/WER N/DJG P/IBDY F/MOM=\"A(ANT,CDNA,MU,NVDA)\" P/ENH  F/RT=\"2026-11-26T23:14:15.087929Z\" F/PT=\"2026-11-26T23:14:15.270515Z\" P/NONP P/UCPI F/UCPPID=\"7c5ac742-c070-44ba-a335-89a1a6b96e6d\"",
+        "file_alpha": "IBD8925",
+        "publisher": "pubs",
+        "routing": "STOCK_MARKET_TODAY_IBD PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ibdnews_rsspull/20261126/rtns_rssitem_231415_231415377740.txt",
+        "headline": "IBD:       Dow Jones Futures Rise On Holiday; Look For This Bullish Market Signal",
+        "codes": "",
+        "file_alpha": "IBD8926",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "ibdnews_rsspull/20261126/rtns_rssitem_231415_231415305640.txt",
+        "headline": "Dow Jones Futures Rise On Holiday; Look For This Bullish Market Signal -- IBD",
+        "codes": "",
+        "file_alpha": "IBD8927",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "ibdnews_rsspull/20261126/rtns_rssitem_231415_231415342366.txt",
+        "headline": "Dow Jones Futures Rise On Holiday; Look For This Bullish Market Signal -- IBD",
+        "codes": "",
+        "file_alpha": "IBD8928",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "ibdnews_rsspull/20261126/rssitem_231415_231415292490.txt",
+        "headline": "IBD:       Dow Jones Futures Rise On Holiday; Look For This Bullish Market Signal",
+        "codes": "ANT CDNA MU NVDA F/TICKER=\"ANT\" F/TICKER=\"CDNA\" F/TICKER=\"MU\" F/TICKER=\"NVDA\" F/TAG=\"All_News_And_Stock_Ideas\" F/TAG=\"Earnings\" F/TAG=\"Economy\" F/TAG=\"Editor's_Picks\" F/TAG=\"ETF_News\" F/TAG=\"Stock_Futures\" F/TAG=\"Tech_Earnings\" F/CAT=\"Stock_Market_Today\" F/IBD_PD=\"Wed, 25 Nov 2026 21:55:28 GMT\" F/REV=\"19\" F/GUID=\"10986527\" F/PROVIDER=\"IBD\" F/UN=\"UCPPIBD\" N/DJID O/IBD P/LLM P/EXCL F/MOM=\"A(ANT,CDNA,MU,NVDA)\" F/DELP=\"10986527_INT\" P/ENH  F/RT=\"2026-11-26T23:14:15.087929Z\" F/PT=\"2026-11-26T23:14:15.271022Z\" P/NONP P/UCPI F/UCPPID=\"7c5ac742-c070-44ba-a335-89a1a6b96e6d\"",
+        "file_alpha": "IBD8929",
+        "publisher": "pubs",
+        "routing": "STOCK_MARKET_TODAY_IBD PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ibdnews_rsspull/20261126/rtns_rssitem_231415_231415544834.txt",
+        "headline": "Dow Jones Futures Rise On Holiday; Look For This Bullish Market Signal -- IBD",
+        "codes": "",
+        "file_alpha": "IBD8930",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "ibdnews_rsspull/20261126/rtns_rssitem_231415_231415290817.txt",
+        "headline": "Dow Jones Futures Rise On Holiday; Look For This Bullish Market Signal -- IBD",
+        "codes": "",
+        "file_alpha": "IBD8931",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL3",
+        "publication_status": 1
+      },
+      {
+        "id": "ibdnews_rsspull/20261126/rtns_rssitem_231415_231415296926.txt",
+        "headline": "Dow Jones Futures Rise On Holiday; Look For This Bullish Market Signal -- IBD",
+        "codes": "",
+        "file_alpha": "IBD8932",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "ibdnews_rsspull",
+    "manifest_id": "ibd_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 182,
+    "saved_as": "rssitem_231415.txt"
+  },
+  {
+    "id": "ucpp-0c72140a-638c-4783-8f5f-1acf1924396f",
+    "file_id": "rssitem_230239.txt",
+    "file_path": "ibdnews_rsspull/20261126/rssitem_230239_2302398700833.txt",
+    "feed_type": "collector-rss",
+    "date_created": "2026-11-26T23:02:39.873700Z",
+    "date_started_initial_processing": "2026-11-26T23:02:39.879340Z",
+    "date_started_most_recent_processing": "2026-11-26T23:02:39.879340Z",
+    "date_completed_processing": "2026-11-26T23:02:40.658057Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-26T23:02:40.658057Z",
+    "published_contents": [
+      {
+        "id": "ibdnews_rsspull/20261126/rtns_rssitem_230239_230240096649.txt",
+        "headline": "IBD:       Dow Jones Futures Rise On Holiday; Look For This Bullish Market Signal",
+        "codes": "",
+        "file_alpha": "IBD9506",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "ibdnews_rsspull/20261126/rssitem_230239_230240111766.txt",
+        "headline": "Dow Jones Futures Rise On Holiday; Look For This Bullish Market Signal -- IBD",
+        "codes": "ANT CDNA MU NVDA F/TICKER=\"ANT\" F/TICKER=\"CDNA\" F/TICKER=\"MU\" F/TICKER=\"NVDA\" F/TAG=\"All_News_And_Stock_Ideas\" F/TAG=\"Earnings\" F/TAG=\"Economy\" F/TAG=\"Editor's_Picks\" F/TAG=\"ETF_News\" F/TAG=\"Stock_Futures\" F/TAG=\"Tech_Earnings\" F/CAT=\"Stock_Market_Today\" F/IBD_PD=\"Wed, 25 Nov 2026 21:55:28 GMT\" F/REV=\"18\" F/GUID=\"10986527\" F/PROVIDER=\"IBD\" F/UN=\"UCPPIBD\" O/DJI N/DJN N/WER N/DJG P/IBDY F/MOM=\"A(ANT,CDNA,MU,NVDA)\" P/ENH  F/RT=\"2026-11-26T23:02:39.870087Z\" F/PT=\"2026-11-26T23:02:40.065917Z\" P/NONP P/UCPI F/UCPPID=\"0c72140a-638c-4783-8f5f-1acf1924396f\"",
+        "file_alpha": "IBD9507",
+        "publisher": "pubs",
+        "routing": "STOCK_MARKET_TODAY_IBD PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ibdnews_rsspull/20261126/rtns_rssitem_230239_230240119352.txt",
+        "headline": "IBD:       Dow Jones Futures Rise On Holiday; Look For This Bullish Market Signal",
+        "codes": "",
+        "file_alpha": "IBD9508",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "ibdnews_rsspull/20261126/rtns_rssitem_230239_230240136076.txt",
+        "headline": "Dow Jones Futures Rise On Holiday; Look For This Bullish Market Signal -- IBD",
+        "codes": "",
+        "file_alpha": "IBD9509",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "ibdnews_rsspull/20261126/rtns_rssitem_230239_230240117732.txt",
+        "headline": "Dow Jones Futures Rise On Holiday; Look For This Bullish Market Signal -- IBD",
+        "codes": "",
+        "file_alpha": "IBD9510",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "ibdnews_rsspull/20261126/rssitem_230239_230240101775.txt",
+        "headline": "IBD:       Dow Jones Futures Rise On Holiday; Look For This Bullish Market Signal",
+        "codes": "ANT CDNA MU NVDA F/TICKER=\"ANT\" F/TICKER=\"CDNA\" F/TICKER=\"MU\" F/TICKER=\"NVDA\" F/TAG=\"All_News_And_Stock_Ideas\" F/TAG=\"Earnings\" F/TAG=\"Economy\" F/TAG=\"Editor's_Picks\" F/TAG=\"ETF_News\" F/TAG=\"Stock_Futures\" F/TAG=\"Tech_Earnings\" F/CAT=\"Stock_Market_Today\" F/IBD_PD=\"Wed, 25 Nov 2026 21:55:28 GMT\" F/REV=\"18\" F/GUID=\"10986527\" F/PROVIDER=\"IBD\" F/UN=\"UCPPIBD\" N/DJID O/IBD P/LLM P/EXCL F/MOM=\"A(ANT,CDNA,MU,NVDA)\" F/DELP=\"10986527_INT\" P/ENH  F/RT=\"2026-11-26T23:02:39.870087Z\" F/PT=\"2026-11-26T23:02:40.066211Z\" P/NONP P/UCPI F/UCPPID=\"0c72140a-638c-4783-8f5f-1acf1924396f\"",
+        "file_alpha": "IBD9511",
+        "publisher": "pubs",
+        "routing": "STOCK_MARKET_TODAY_IBD PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ibdnews_rsspull/20261126/rtns_rssitem_230239_230240143890.txt",
+        "headline": "Dow Jones Futures Rise On Holiday; Look For This Bullish Market Signal -- IBD",
+        "codes": "",
+        "file_alpha": "IBD9512",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "ibdnews_rsspull/20261126/rtns_rssitem_230239_230240076361.txt",
+        "headline": "Dow Jones Futures Rise On Holiday; Look For This Bullish Market Signal -- IBD",
+        "codes": "",
+        "file_alpha": "IBD9513",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL6",
+        "publication_status": 1
+      },
+      {
+        "id": "ibdnews_rsspull/20261126/rtns_rssitem_230239_230240094810.txt",
+        "headline": "Dow Jones Futures Rise On Holiday; Look For This Bullish Market Signal -- IBD",
+        "codes": "",
+        "file_alpha": "IBD9514",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "ibdnews_rsspull",
+    "manifest_id": "ibd_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 195,
+    "saved_as": "rssitem_230239.txt"
+  },
+  {
+    "id": "ucpp-5dc73c3e-f9ac-4472-96f2-ce9ecaf6e199",
+    "file_id": "rssitem_222651.txt",
+    "file_path": "ibdnews_rsspull/20261126/rssitem_222651_2226515525381.txt",
+    "feed_type": "collector-rss",
+    "date_created": "2026-11-26T22:26:51.555794Z",
+    "date_started_initial_processing": "2026-11-26T22:26:51.561740Z",
+    "date_started_most_recent_processing": "2026-11-26T22:26:51.561740Z",
+    "date_completed_processing": "2026-11-26T22:26:51.927045Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-26T22:26:51.927045Z",
+    "published_contents": [
+      {
+        "id": "ibdnews_rsspull/20261126/rtns_rssitem_222651_222651865960.txt",
+        "headline": "IBD:       Dow Jones Futures Rise On Holiday; Look For This Bullish Market Signal",
+        "codes": "",
+        "file_alpha": "IBD9415",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "ibdnews_rsspull/20261126/rssitem_222651_222651800706.txt",
+        "headline": "Dow Jones Futures Rise On Holiday; Look For This Bullish Market Signal -- IBD",
+        "codes": "ANT CDNA MU NVDA F/TICKER=\"ANT\" F/TICKER=\"CDNA\" F/TICKER=\"MU\" F/TICKER=\"NVDA\" F/TAG=\"All_News_And_Stock_Ideas\" F/TAG=\"Earnings\" F/TAG=\"Economy\" F/TAG=\"Editor's_Picks\" F/TAG=\"ETF_News\" F/TAG=\"Stock_Futures\" F/TAG=\"Tech_Earnings\" F/CAT=\"Stock_Market_Today\" F/IBD_PD=\"Wed, 25 Nov 2026 21:55:28 GMT\" F/REV=\"17\" F/GUID=\"10986527\" F/PROVIDER=\"IBD\" F/UN=\"UCPPIBD\" O/DJI N/DJN N/WER N/DJG P/IBDY F/MOM=\"A(ANT,CDNA,MU,NVDA)\" P/ENH  F/RT=\"2026-11-26T22:26:51.552542Z\" F/PT=\"2026-11-26T22:26:51.770626Z\" P/NONP P/UCPI F/UCPPID=\"5dc73c3e-f9ac-4472-96f2-ce9ecaf6e199\"",
+        "file_alpha": "IBD9416",
+        "publisher": "pubs",
+        "routing": "STOCK_MARKET_TODAY_IBD PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ibdnews_rsspull/20261126/rtns_rssitem_222651_222651890390.txt",
+        "headline": "IBD:       Dow Jones Futures Rise On Holiday; Look For This Bullish Market Signal",
+        "codes": "",
+        "file_alpha": "IBD9417",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "ibdnews_rsspull/20261126/rtns_rssitem_222651_222651794096.txt",
+        "headline": "Dow Jones Futures Rise On Holiday; Look For This Bullish Market Signal -- IBD",
+        "codes": "",
+        "file_alpha": "IBD9418",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "ibdnews_rsspull/20261126/rtns_rssitem_222651_222651812921.txt",
+        "headline": "Dow Jones Futures Rise On Holiday; Look For This Bullish Market Signal -- IBD",
+        "codes": "",
+        "file_alpha": "IBD9419",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "ibdnews_rsspull/20261126/rssitem_222651_222651821532.txt",
+        "headline": "IBD:       Dow Jones Futures Rise On Holiday; Look For This Bullish Market Signal",
+        "codes": "ANT CDNA MU NVDA F/TICKER=\"ANT\" F/TICKER=\"CDNA\" F/TICKER=\"MU\" F/TICKER=\"NVDA\" F/TAG=\"All_News_And_Stock_Ideas\" F/TAG=\"Earnings\" F/TAG=\"Economy\" F/TAG=\"Editor's_Picks\" F/TAG=\"ETF_News\" F/TAG=\"Stock_Futures\" F/TAG=\"Tech_Earnings\" F/CAT=\"Stock_Market_Today\" F/IBD_PD=\"Wed, 25 Nov 2026 21:55:28 GMT\" F/REV=\"17\" F/GUID=\"10986527\" F/PROVIDER=\"IBD\" F/UN=\"UCPPIBD\" N/DJID O/IBD P/LLM P/EXCL F/MOM=\"A(ANT,CDNA,MU,NVDA)\" F/DELP=\"10986527_INT\" P/ENH  F/RT=\"2026-11-26T22:26:51.552542Z\" F/PT=\"2026-11-26T22:26:51.770625Z\" P/NONP P/UCPI F/UCPPID=\"5dc73c3e-f9ac-4472-96f2-ce9ecaf6e199\"",
+        "file_alpha": "IBD9420",
+        "publisher": "pubs",
+        "routing": "STOCK_MARKET_TODAY_IBD PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ibdnews_rsspull/20261126/rtns_rssitem_222651_222651823212.txt",
+        "headline": "Dow Jones Futures Rise On Holiday; Look For This Bullish Market Signal -- IBD",
+        "codes": "",
+        "file_alpha": "IBD9421",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "ibdnews_rsspull/20261126/rtns_rssitem_222651_222651770324.txt",
+        "headline": "Dow Jones Futures Rise On Holiday; Look For This Bullish Market Signal -- IBD",
+        "codes": "",
+        "file_alpha": "IBD9422",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL4",
+        "publication_status": 1
+      },
+      {
+        "id": "ibdnews_rsspull/20261126/rtns_rssitem_222651_222651841204.txt",
+        "headline": "Dow Jones Futures Rise On Holiday; Look For This Bullish Market Signal -- IBD",
+        "codes": "",
+        "file_alpha": "IBD9423",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "ibdnews_rsspull",
+    "manifest_id": "ibd_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 218,
+    "saved_as": "rssitem_222651.txt"
+  },
+  {
+    "id": "ucpp-e6c4d734-7532-4bc9-9c92-2d3aa46d23ec",
+    "file_id": "rssitem_211653.txt",
+    "file_path": "ibdnews_rsspull/20261126/rssitem_211653_2116530004077.txt",
+    "feed_type": "collector-rss",
+    "date_created": "2026-11-26T21:16:53.004427Z",
+    "date_started_initial_processing": "2026-11-26T21:16:53.010409Z",
+    "date_started_most_recent_processing": "2026-11-26T21:16:53.010409Z",
+    "date_completed_processing": "2026-11-26T21:16:53.392283Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-26T21:16:53.392283Z",
+    "published_contents": [
+      {
+        "id": "ibdnews_rsspull/20261126/rtns_rssitem_211653_211653240186.txt",
+        "headline": "IBD:       Dow Jones Futures Rise With U.S. Markets Shut; Look For This Bullish Signal",
+        "codes": "",
+        "file_alpha": "IBD9406",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "ibdnews_rsspull/20261126/rssitem_211653_211653220942.txt",
+        "headline": "Dow Jones Futures Rise With U.S. Markets Shut; Look For This Bullish Signal -- IBD",
+        "codes": "ANT CDNA MU NVDA F/TICKER=\"ANT\" F/TICKER=\"CDNA\" F/TICKER=\"MU\" F/TICKER=\"NVDA\" F/TAG=\"All_News_And_Stock_Ideas\" F/TAG=\"Earnings\" F/TAG=\"Economy\" F/TAG=\"Editor's_Picks\" F/TAG=\"ETF_News\" F/TAG=\"Stock_Futures\" F/TAG=\"Tech_Earnings\" F/CAT=\"Stock_Market_Today\" F/IBD_PD=\"Wed, 25 Nov 2026 21:55:28 GMT\" F/REV=\"16\" F/GUID=\"10986527\" F/PROVIDER=\"IBD\" F/UN=\"UCPPIBD\" O/DJI N/DJN N/WER N/DJG P/IBDY F/MOM=\"A(ANT,CDNA,MU,NVDA)\" P/ENH  F/RT=\"2026-11-26T21:16:53.000412Z\" F/PT=\"2026-11-26T21:16:53.195687Z\" P/NONP P/UCPI F/UCPPID=\"e6c4d734-7532-4bc9-9c92-2d3aa46d23ec\"",
+        "file_alpha": "IBD9407",
+        "publisher": "pubs",
+        "routing": "STOCK_MARKET_TODAY_IBD PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ibdnews_rsspull/20261126/rtns_rssitem_211653_211653263846.txt",
+        "headline": "IBD:       Dow Jones Futures Rise With U.S. Markets Shut; Look For This Bullish Signal",
+        "codes": "",
+        "file_alpha": "IBD9408",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "ibdnews_rsspull/20261126/rtns_rssitem_211653_211653379057.txt",
+        "headline": "Dow Jones Futures Rise With U.S. Markets Shut; Look For This Bullish Signal -- IBD",
+        "codes": "",
+        "file_alpha": "IBD9409",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "ibdnews_rsspull/20261126/rtns_rssitem_211653_211653273979.txt",
+        "headline": "Dow Jones Futures Rise With U.S. Markets Shut; Look For This Bullish Signal -- IBD",
+        "codes": "",
+        "file_alpha": "IBD9410",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "ibdnews_rsspull/20261126/rssitem_211653_211653230419.txt",
+        "headline": "IBD:       Dow Jones Futures Rise With U.S. Markets Shut; Look For This Bullish Signal",
+        "codes": "ANT CDNA MU NVDA F/TICKER=\"ANT\" F/TICKER=\"CDNA\" F/TICKER=\"MU\" F/TICKER=\"NVDA\" F/TAG=\"All_News_And_Stock_Ideas\" F/TAG=\"Earnings\" F/TAG=\"Economy\" F/TAG=\"Editor's_Picks\" F/TAG=\"ETF_News\" F/TAG=\"Stock_Futures\" F/TAG=\"Tech_Earnings\" F/CAT=\"Stock_Market_Today\" F/IBD_PD=\"Wed, 25 Nov 2026 21:55:28 GMT\" F/REV=\"16\" F/GUID=\"10986527\" F/PROVIDER=\"IBD\" F/UN=\"UCPPIBD\" N/DJID O/IBD P/LLM P/EXCL F/MOM=\"A(ANT,CDNA,MU,NVDA)\" F/DELP=\"10986527_INT\" P/ENH  F/RT=\"2026-11-26T21:16:53.000412Z\" F/PT=\"2026-11-26T21:16:53.196137Z\" P/NONP P/UCPI F/UCPPID=\"e6c4d734-7532-4bc9-9c92-2d3aa46d23ec\"",
+        "file_alpha": "IBD9411",
+        "publisher": "pubs",
+        "routing": "STOCK_MARKET_TODAY_IBD PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ibdnews_rsspull/20261126/rtns_rssitem_211653_211653247467.txt",
+        "headline": "Dow Jones Futures Rise With U.S. Markets Shut; Look For This Bullish Signal -- IBD",
+        "codes": "",
+        "file_alpha": "IBD9412",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "ibdnews_rsspull/20261126/rtns_rssitem_211653_211653236741.txt",
+        "headline": "Dow Jones Futures Rise With U.S. Markets Shut; Look For This Bullish Signal -- IBD",
+        "codes": "",
+        "file_alpha": "IBD9413",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL5",
+        "publication_status": 1
+      },
+      {
+        "id": "ibdnews_rsspull/20261126/rtns_rssitem_211653_211653228928.txt",
+        "headline": "Dow Jones Futures Rise With U.S. Markets Shut; Look For This Bullish Signal -- IBD",
+        "codes": "",
+        "file_alpha": "IBD9414",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "ibdnews_rsspull",
+    "manifest_id": "ibd_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 195,
+    "saved_as": "rssitem_211653.txt"
+  },
+  {
+    "id": "ucpp-d180d413-0453-41af-868d-a6bcda477958",
+    "file_id": "rssitem_194034.txt",
+    "file_path": "ibdnews_rsspull/20261126/rssitem_194034_1940345430657.txt",
+    "feed_type": "collector-rss",
+    "date_created": "2026-11-26T19:40:34.643267Z",
+    "date_started_initial_processing": "2026-11-26T19:40:34.649408Z",
+    "date_started_most_recent_processing": "2026-11-26T19:40:34.649408Z",
+    "date_completed_processing": "2026-11-26T19:40:35.472605Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-26T19:40:35.472605Z",
+    "published_contents": [
+      {
+        "id": "ibdnews_rsspull/20261126/rtns_rssitem_194034_194035060510.txt",
+        "headline": "IBD:       Dow Jones Futures Rise With U.S. Markets Shut; Look For This Bullish Signal",
+        "codes": "",
+        "file_alpha": "IBD8915",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "ibdnews_rsspull/20261126/rssitem_194034_194034942146.txt",
+        "headline": "Dow Jones Futures Rise With U.S. Markets Shut; Look For This Bullish Signal -- IBD",
+        "codes": "ANT CDNA MU NVDA F/TICKER=\"ANT\" F/TICKER=\"CDNA\" F/TICKER=\"MU\" F/TICKER=\"NVDA\" F/TAG=\"All_News_And_Stock_Ideas\" F/TAG=\"Earnings\" F/TAG=\"Economy\" F/TAG=\"Editor's_Picks\" F/TAG=\"ETF_News\" F/TAG=\"Stock_Futures\" F/TAG=\"Tech_Earnings\" F/CAT=\"Stock_Market_Today\" F/IBD_PD=\"Wed, 25 Nov 2026 21:55:28 GMT\" F/REV=\"15\" F/GUID=\"10986527\" F/PROVIDER=\"IBD\" F/UN=\"UCPPIBD\" O/DJI N/DJN N/WER N/DJG P/IBDY F/MOM=\"A(ANT,CDNA,MU,NVDA)\" P/ENH  F/RT=\"2026-11-26T19:40:34.543070Z\" F/PT=\"2026-11-26T19:40:34.919931Z\" P/NONP P/UCPI F/UCPPID=\"d180d413-0453-41af-868d-a6bcda477958\"",
+        "file_alpha": "IBD8916",
+        "publisher": "pubs",
+        "routing": "STOCK_MARKET_TODAY_IBD PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ibdnews_rsspull/20261126/rtns_rssitem_194034_194035067410.txt",
+        "headline": "IBD:       Dow Jones Futures Rise With U.S. Markets Shut; Look For This Bullish Signal",
+        "codes": "",
+        "file_alpha": "IBD8917",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "ibdnews_rsspull/20261126/rtns_rssitem_194034_194034959654.txt",
+        "headline": "Dow Jones Futures Rise With U.S. Markets Shut; Look For This Bullish Signal -- IBD",
+        "codes": "",
+        "file_alpha": "IBD8918",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "ibdnews_rsspull/20261126/rtns_rssitem_194034_194035042642.txt",
+        "headline": "Dow Jones Futures Rise With U.S. Markets Shut; Look For This Bullish Signal -- IBD",
+        "codes": "",
+        "file_alpha": "IBD8919",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "ibdnews_rsspull/20261126/rssitem_194034_194034951437.txt",
+        "headline": "IBD:       Dow Jones Futures Rise With U.S. Markets Shut; Look For This Bullish Signal",
+        "codes": "ANT CDNA MU NVDA F/TICKER=\"ANT\" F/TICKER=\"CDNA\" F/TICKER=\"MU\" F/TICKER=\"NVDA\" F/TAG=\"All_News_And_Stock_Ideas\" F/TAG=\"Earnings\" F/TAG=\"Economy\" F/TAG=\"Editor's_Picks\" F/TAG=\"ETF_News\" F/TAG=\"Stock_Futures\" F/TAG=\"Tech_Earnings\" F/CAT=\"Stock_Market_Today\" F/IBD_PD=\"Wed, 25 Nov 2026 21:55:28 GMT\" F/REV=\"15\" F/GUID=\"10986527\" F/PROVIDER=\"IBD\" F/UN=\"UCPPIBD\" N/DJID O/IBD P/LLM P/EXCL F/MOM=\"A(ANT,CDNA,MU,NVDA)\" F/DELP=\"10986527_INT\" P/ENH  F/RT=\"2026-11-26T19:40:34.543070Z\" F/PT=\"2026-11-26T19:40:34.919808Z\" P/NONP P/UCPI F/UCPPID=\"d180d413-0453-41af-868d-a6bcda477958\"",
+        "file_alpha": "IBD8920",
+        "publisher": "pubs",
+        "routing": "STOCK_MARKET_TODAY_IBD PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ibdnews_rsspull/20261126/rtns_rssitem_194034_194034948203.txt",
+        "headline": "Dow Jones Futures Rise With U.S. Markets Shut; Look For This Bullish Signal -- IBD",
+        "codes": "",
+        "file_alpha": "IBD8921",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "ibdnews_rsspull/20261126/rtns_rssitem_194034_194034929918.txt",
+        "headline": "Dow Jones Futures Rise With U.S. Markets Shut; Look For This Bullish Signal -- IBD",
+        "codes": "",
+        "file_alpha": "IBD8922",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL6",
+        "publication_status": 1
+      },
+      {
+        "id": "ibdnews_rsspull/20261126/rtns_rssitem_194034_194035110325.txt",
+        "headline": "Dow Jones Futures Rise With U.S. Markets Shut; Look For This Bullish Signal -- IBD",
+        "codes": "",
+        "file_alpha": "IBD8923",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "ibdnews_rsspull",
+    "manifest_id": "ibd_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 376,
+    "saved_as": "rssitem_194034.txt"
+  },
+  {
+    "id": "ucpp-f2682842-0fee-4416-a9cb-41b88de4f110",
+    "file_id": "rssitem_181136.txt",
+    "file_path": "ibdnews_rsspull/20261126/rssitem_181136_1811360180410.txt",
+    "feed_type": "collector-rss",
+    "date_created": "2026-11-26T18:11:36.093826Z",
+    "date_started_initial_processing": "2026-11-26T18:11:36.099626Z",
+    "date_started_most_recent_processing": "2026-11-26T18:11:36.099626Z",
+    "date_completed_processing": "2026-11-26T18:11:36.524271Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-26T18:11:36.524271Z",
+    "published_contents": [
+      {
+        "id": "ibdnews_rsspull/20261126/rtns_rssitem_181136_181136415405.txt",
+        "headline": "IBD:       Dow Jones Futures Rise With U.S. Markets Shut; Look For This Bullish Signal",
+        "codes": "",
+        "file_alpha": "IBD9306",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "ibdnews_rsspull/20261126/rssitem_181136_181136285361.txt",
+        "headline": "Dow Jones Futures Rise With U.S. Markets Shut; Look For This Bullish Signal -- IBD",
+        "codes": "ANT CDNA MU NVDA F/TICKER=\"ANT\" F/TICKER=\"CDNA\" F/TICKER=\"MU\" F/TICKER=\"NVDA\" F/TAG=\"All_News_And_Stock_Ideas\" F/TAG=\"Earnings\" F/TAG=\"Economy\" F/TAG=\"Editor's_Picks\" F/TAG=\"ETF_News\" F/TAG=\"Stock_Futures\" F/TAG=\"Tech_Earnings\" F/CAT=\"Stock_Market_Today\" F/IBD_PD=\"Wed, 25 Nov 2026 21:55:28 GMT\" F/REV=\"14\" F/GUID=\"10986527\" F/PROVIDER=\"IBD\" F/UN=\"UCPPIBD\" O/DJI N/DJN N/WER N/DJG P/IBDY F/MOM=\"A(ANT,CDNA,MU,NVDA)\" P/ENH  F/RT=\"2026-11-26T18:11:36.018045Z\" F/PT=\"2026-11-26T18:11:36.272937Z\" P/NONP P/UCPI F/UCPPID=\"f2682842-0fee-4416-a9cb-41b88de4f110\"",
+        "file_alpha": "IBD9307",
+        "publisher": "pubs",
+        "routing": "STOCK_MARKET_TODAY_IBD PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ibdnews_rsspull/20261126/rtns_rssitem_181136_181136300654.txt",
+        "headline": "IBD:       Dow Jones Futures Rise With U.S. Markets Shut; Look For This Bullish Signal",
+        "codes": "",
+        "file_alpha": "IBD9308",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "ibdnews_rsspull/20261126/rtns_rssitem_181136_181136375150.txt",
+        "headline": "Dow Jones Futures Rise With U.S. Markets Shut; Look For This Bullish Signal -- IBD",
+        "codes": "",
+        "file_alpha": "IBD9309",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "ibdnews_rsspull/20261126/rtns_rssitem_181136_181136320291.txt",
+        "headline": "Dow Jones Futures Rise With U.S. Markets Shut; Look For This Bullish Signal -- IBD",
+        "codes": "",
+        "file_alpha": "IBD9310",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "ibdnews_rsspull/20261126/rssitem_181136_181136294806.txt",
+        "headline": "IBD:       Dow Jones Futures Rise With U.S. Markets Shut; Look For This Bullish Signal",
+        "codes": "ANT CDNA MU NVDA F/TICKER=\"ANT\" F/TICKER=\"CDNA\" F/TICKER=\"MU\" F/TICKER=\"NVDA\" F/TAG=\"All_News_And_Stock_Ideas\" F/TAG=\"Earnings\" F/TAG=\"Economy\" F/TAG=\"Editor's_Picks\" F/TAG=\"ETF_News\" F/TAG=\"Stock_Futures\" F/TAG=\"Tech_Earnings\" F/CAT=\"Stock_Market_Today\" F/IBD_PD=\"Wed, 25 Nov 2026 21:55:28 GMT\" F/REV=\"14\" F/GUID=\"10986527\" F/PROVIDER=\"IBD\" F/UN=\"UCPPIBD\" N/DJID O/IBD P/LLM P/EXCL F/MOM=\"A(ANT,CDNA,MU,NVDA)\" F/DELP=\"10986527_INT\" P/ENH  F/RT=\"2026-11-26T18:11:36.018045Z\" F/PT=\"2026-11-26T18:11:36.273424Z\" P/NONP P/UCPI F/UCPPID=\"f2682842-0fee-4416-a9cb-41b88de4f110\"",
+        "file_alpha": "IBD9311",
+        "publisher": "pubs",
+        "routing": "STOCK_MARKET_TODAY_IBD PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ibdnews_rsspull/20261126/rtns_rssitem_181136_181136323335.txt",
+        "headline": "Dow Jones Futures Rise With U.S. Markets Shut; Look For This Bullish Signal -- IBD",
+        "codes": "",
+        "file_alpha": "IBD9312",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "ibdnews_rsspull/20261126/rtns_rssitem_181136_181136294416.txt",
+        "headline": "Dow Jones Futures Rise With U.S. Markets Shut; Look For This Bullish Signal -- IBD",
+        "codes": "",
+        "file_alpha": "IBD9313",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL2",
+        "publication_status": 1
+      },
+      {
+        "id": "ibdnews_rsspull/20261126/rtns_rssitem_181136_181136443004.txt",
+        "headline": "Dow Jones Futures Rise With U.S. Markets Shut; Look For This Bullish Signal -- IBD",
+        "codes": "",
+        "file_alpha": "IBD9314",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "ibdnews_rsspull",
+    "manifest_id": "ibd_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 297,
+    "saved_as": "rssitem_181136.txt"
+  },
+  {
+    "id": "ucpp-423bbcd2-724c-4e29-872f-10962dc6605d",
+    "file_id": "rssitem_164855.txt",
+    "file_path": "ibdnews_rsspull/20261126/rssitem_164855_1648558523630.txt",
+    "feed_type": "collector-rss",
+    "date_created": "2026-11-26T16:48:55.855911Z",
+    "date_started_initial_processing": "2026-11-26T16:48:55.862629Z",
+    "date_started_most_recent_processing": "2026-11-26T16:48:55.862629Z",
+    "date_completed_processing": "2026-11-26T16:48:56.621487Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-26T16:48:56.621487Z",
+    "published_contents": [
+      {
+        "id": "ibdnews_rsspull/20261126/rtns_rssitem_164855_164856264547.txt",
+        "headline": "IBD:       Dow Jones Futures Rise With U.S. Markets Shut; Look For This Bullish Signal",
+        "codes": "",
+        "file_alpha": "IBD9206",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "ibdnews_rsspull/20261126/rssitem_164855_164856074250.txt",
+        "headline": "Dow Jones Futures Rise With U.S. Markets Shut; Look For This Bullish Signal -- IBD",
+        "codes": "ANT CDNA MU NVDA F/TICKER=\"ANT\" F/TICKER=\"CDNA\" F/TICKER=\"MU\" F/TICKER=\"NVDA\" F/TAG=\"All_News_And_Stock_Ideas\" F/TAG=\"Earnings\" F/TAG=\"Economy\" F/TAG=\"Editor's_Picks\" F/TAG=\"ETF_News\" F/TAG=\"Stock_Futures\" F/TAG=\"Tech_Earnings\" F/CAT=\"Stock_Market_Today\" F/IBD_PD=\"Wed, 25 Nov 2026 21:55:28 GMT\" F/REV=\"13\" F/GUID=\"10986527\" F/PROVIDER=\"IBD\" F/UN=\"UCPPIBD\" O/DJI N/DJN N/WER N/DJG P/IBDY F/MOM=\"A(ANT,CDNA,MU,NVDA)\" P/ENH  F/RT=\"2026-11-26T16:48:55.852366Z\" F/PT=\"2026-11-26T16:48:56.062401Z\" P/NONP P/UCPI F/UCPPID=\"423bbcd2-724c-4e29-872f-10962dc6605d\"",
+        "file_alpha": "IBD9207",
+        "publisher": "pubs",
+        "routing": "STOCK_MARKET_TODAY_IBD PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ibdnews_rsspull/20261126/rtns_rssitem_164855_164856112561.txt",
+        "headline": "IBD:       Dow Jones Futures Rise With U.S. Markets Shut; Look For This Bullish Signal",
+        "codes": "",
+        "file_alpha": "IBD9208",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "ibdnews_rsspull/20261126/rtns_rssitem_164855_164856137399.txt",
+        "headline": "Dow Jones Futures Rise With U.S. Markets Shut; Look For This Bullish Signal -- IBD",
+        "codes": "",
+        "file_alpha": "IBD9209",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "ibdnews_rsspull/20261126/rtns_rssitem_164855_164856322837.txt",
+        "headline": "Dow Jones Futures Rise With U.S. Markets Shut; Look For This Bullish Signal -- IBD",
+        "codes": "",
+        "file_alpha": "IBD9210",
+        "publisher": "copyflow",
+        "routing": "GBL",
+        "publication_status": 1
+      },
+      {
+        "id": "ibdnews_rsspull/20261126/rssitem_164855_164856129953.txt",
+        "headline": "IBD:       Dow Jones Futures Rise With U.S. Markets Shut; Look For This Bullish Signal",
+        "codes": "ANT CDNA MU NVDA F/TICKER=\"ANT\" F/TICKER=\"CDNA\" F/TICKER=\"MU\" F/TICKER=\"NVDA\" F/TAG=\"All_News_And_Stock_Ideas\" F/TAG=\"Earnings\" F/TAG=\"Economy\" F/TAG=\"Editor's_Picks\" F/TAG=\"ETF_News\" F/TAG=\"Stock_Futures\" F/TAG=\"Tech_Earnings\" F/CAT=\"Stock_Market_Today\" F/IBD_PD=\"Wed, 25 Nov 2026 21:55:28 GMT\" F/REV=\"13\" F/GUID=\"10986527\" F/PROVIDER=\"IBD\" F/UN=\"UCPPIBD\" N/DJID O/IBD P/LLM P/EXCL F/MOM=\"A(ANT,CDNA,MU,NVDA)\" F/DELP=\"10986527_INT\" P/ENH  F/RT=\"2026-11-26T16:48:55.852366Z\" F/PT=\"2026-11-26T16:48:56.063496Z\" P/NONP P/UCPI F/UCPPID=\"423bbcd2-724c-4e29-872f-10962dc6605d\"",
+        "file_alpha": "IBD9211",
+        "publisher": "pubs",
+        "routing": "STOCK_MARKET_TODAY_IBD PUBLISH UCPP NDF",
+        "publication_status": 1
+      },
+      {
+        "id": "ibdnews_rsspull/20261126/rtns_rssitem_164855_164856095395.txt",
+        "headline": "Dow Jones Futures Rise With U.S. Markets Shut; Look For This Bullish Signal -- IBD",
+        "codes": "",
+        "file_alpha": "IBD9212",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      },
+      {
+        "id": "ibdnews_rsspull/20261126/rtns_rssitem_164855_164856072536.txt",
+        "headline": "Dow Jones Futures Rise With U.S. Markets Shut; Look For This Bullish Signal -- IBD",
+        "codes": "",
+        "file_alpha": "IBD9213",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL1",
+        "publication_status": 1
+      },
+      {
+        "id": "ibdnews_rsspull/20261126/rtns_rssitem_164855_164856294113.txt",
+        "headline": "Dow Jones Futures Rise With U.S. Markets Shut; Look For This Bullish Signal -- IBD",
+        "codes": "",
+        "file_alpha": "IBD9214",
+        "publisher": "copyflow",
+        "routing": "US",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "ibdnews_rsspull",
+    "manifest_id": "ibd_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 211,
+    "saved_as": "rssitem_164855.txt"
+  }
+]

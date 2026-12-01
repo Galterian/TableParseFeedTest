@@ -1,0 +1,547 @@
+[
+  {
+    "id": "ucpp-f22b3eeb-4bd4-45a8-bef3-653db183bd6c",
+    "file_id": "rssitem_103011.txt",
+    "file_path": "ecb_rsspull/20261127/rssitem_103011_1030112762196.txt",
+    "feed_type": "collector-rss",
+    "date_created": "2026-11-27T10:30:11.279766Z",
+    "date_started_initial_processing": "2026-11-27T10:30:11.296507Z",
+    "date_started_most_recent_processing": "2026-11-27T10:30:11.296507Z",
+    "date_completed_processing": "2026-11-27T10:30:11.404009Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T10:30:11.404009Z",
+    "published_contents": [
+      {
+        "headline": "No Stories based on story rules.",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "ecb_rsspull",
+    "manifest_id": "ecb_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 127,
+    "saved_as": "rssitem_103011.txt"
+  },
+  {
+    "id": "ucpp-08a8c9af-3f24-4a7c-bcfd-bfbb5d1db261",
+    "file_id": "rssitem_103011.txt",
+    "file_path": "ecb_rsspull/20261127/rssitem_103011_1030112761286.txt",
+    "feed_type": "collector-rss",
+    "date_created": "2026-11-27T10:30:11.279320Z",
+    "date_started_initial_processing": "2026-11-27T10:30:11.294443Z",
+    "date_started_most_recent_processing": "2026-11-27T10:30:11.294443Z",
+    "date_completed_processing": "2026-11-27T10:30:11.363456Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T10:30:11.363456Z",
+    "published_contents": [
+      {
+        "headline": "No Stories based on story rules.",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "ecb_rsspull",
+    "manifest_id": "ecb_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 87,
+    "saved_as": "ucpp-08a8c9af-3f24-4a7c-bcfd-bfbb5d1db261_rssitem_103011.txt"
+  },
+  {
+    "id": "ucpp-63050e4a-4b42-4c19-8555-13c1e05ea4f6",
+    "file_id": "rssitem_082739.txt",
+    "file_path": "ecb_rsspull/20261127/rssitem_082739_0827397438727.txt",
+    "feed_type": "collector-rss",
+    "date_created": "2026-11-27T08:27:39.746953Z",
+    "date_started_initial_processing": "2026-11-27T08:27:39.752523Z",
+    "date_started_most_recent_processing": "2026-11-27T08:27:39.752523Z",
+    "date_completed_processing": "2026-11-27T08:27:39.877747Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T08:27:39.877747Z",
+    "published_contents": [
+      {
+        "headline": "No Stories based on story rules.",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "ecb_rsspull",
+    "manifest_id": "ecb_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 133,
+    "saved_as": "rssitem_082739.txt"
+  },
+  {
+    "id": "ucpp-cd6e5bfc-fce0-4077-8f8b-8eee80f5b6bd",
+    "file_id": "rssitem_081539.txt",
+    "file_path": "ecb_rsspull/20261127/rssitem_081539_0815390095457.txt",
+    "feed_type": "collector-rss",
+    "date_created": "2026-11-27T08:15:39.012414Z",
+    "date_started_initial_processing": "2026-11-27T08:15:39.018089Z",
+    "date_started_most_recent_processing": "2026-11-27T08:15:39.018089Z",
+    "date_completed_processing": "2026-11-27T08:15:39.094963Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T08:15:39.094963Z",
+    "published_contents": [
+      {
+        "headline": "No Stories based on story rules.",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "ecb_rsspull",
+    "manifest_id": "ecb_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 85,
+    "saved_as": "rssitem_081539.txt"
+  },
+  {
+    "id": "ucpp-7eff14cc-fc9e-44ad-b2ea-5b17d2af9928",
+    "file_id": "rssitem_070040.txt",
+    "file_path": "ecb_rsspull/20261127/rssitem_070040_0700407688562.txt",
+    "feed_type": "collector-rss",
+    "date_created": "2026-11-27T07:00:40.772003Z",
+    "date_started_initial_processing": "2026-11-27T07:00:40.777768Z",
+    "date_started_most_recent_processing": "2026-11-27T07:00:40.777768Z",
+    "date_completed_processing": "2026-11-27T07:00:40.886562Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T07:00:40.886562Z",
+    "published_contents": [
+      {
+        "headline": "No Stories based on story rules.",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "ecb_rsspull",
+    "manifest_id": "ecb_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 117,
+    "saved_as": "rssitem_070040.txt"
+  },
+  {
+    "id": "ucpp-f3359dba-f6cc-4675-a213-d6cd7fd08deb",
+    "file_id": "rssitem_070040.txt",
+    "file_path": "ecb_rsspull/20261127/rssitem_070040_0700407689510.txt",
+    "feed_type": "collector-rss",
+    "date_created": "2026-11-27T07:00:40.771993Z",
+    "date_started_initial_processing": "2026-11-27T07:00:40.777945Z",
+    "date_started_most_recent_processing": "2026-11-27T07:00:40.777945Z",
+    "date_completed_processing": "2026-11-27T07:00:40.914892Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T07:00:40.914892Z",
+    "published_contents": [
+      {
+        "headline": "No Stories based on story rules.",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "ecb_rsspull",
+    "manifest_id": "ecb_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 145,
+    "saved_as": "ucpp-f3359dba-f6cc-4675-a213-d6cd7fd08deb_rssitem_070040.txt"
+  },
+  {
+    "id": "ucpp-53004692-d76e-4100-a116-6a4f3a759135",
+    "file_id": "rssitem_040036.txt",
+    "file_path": "ecb_rsspull/20261127/rssitem_040036_0400361316483.txt",
+    "feed_type": "collector-rss",
+    "date_created": "2026-11-27T04:00:36.135088Z",
+    "date_started_initial_processing": "2026-11-27T04:00:36.153061Z",
+    "date_started_most_recent_processing": "2026-11-27T04:00:36.153061Z",
+    "date_completed_processing": "2026-11-27T04:00:36.273737Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T04:00:36.273737Z",
+    "published_contents": [
+      {
+        "id": "ecb_rsspull/20261127/rtns_rssitem_040036_040036227487.txt",
+        "headline": "T2S Is Operating Normally",
+        "codes": "",
+        "file_alpha": "ECB1604",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL8",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "ecb_rsspull",
+    "manifest_id": "ecb_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 88,
+    "saved_as": "rssitem_040036.txt"
+  },
+  {
+    "id": "ucpp-ab43f7aa-f533-4d9b-b327-9a900c470b2a",
+    "file_id": "rssitem_013046.txt",
+    "file_path": "ecb_rsspull/20261127/rssitem_013046_0130461911502.txt",
+    "feed_type": "collector-rss",
+    "date_created": "2026-11-27T01:30:46.220565Z",
+    "date_started_initial_processing": "2026-11-27T01:30:46.225924Z",
+    "date_started_most_recent_processing": "2026-11-27T01:30:46.225924Z",
+    "date_completed_processing": "2026-11-27T01:30:46.340225Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T01:30:46.340225Z",
+    "published_contents": [
+      {
+        "headline": "No Stories based on story rules.",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "ecb_rsspull",
+    "manifest_id": "ecb_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 149,
+    "saved_as": "rssitem_013046.txt"
+  },
+  {
+    "id": "ucpp-95755e5c-f0cf-46cb-be9f-20e194a63c0f",
+    "file_id": "rssitem_013046.txt",
+    "file_path": "ecb_rsspull/20261127/rssitem_013046_0130461910645.txt",
+    "feed_type": "collector-rss",
+    "date_created": "2026-11-27T01:30:46.217230Z",
+    "date_started_initial_processing": "2026-11-27T01:30:46.223786Z",
+    "date_started_most_recent_processing": "2026-11-27T01:30:46.223786Z",
+    "date_completed_processing": "2026-11-27T01:30:46.455449Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T01:30:46.455449Z",
+    "published_contents": [
+      {
+        "id": "ecb_rsspull/20261127/rtns_rssitem_013046_013046350245.txt",
+        "headline": "T2 Is Operating Normally",
+        "codes": "",
+        "file_alpha": "ECB1603",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL3",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "ecb_rsspull",
+    "manifest_id": "ecb_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 152,
+    "saved_as": "ucpp-95755e5c-f0cf-46cb-be9f-20e194a63c0f_rssitem_013046.txt"
+  },
+  {
+    "id": "ucpp-d7d85a3e-e7ab-4b4a-bfd4-4e3f72c8a07e",
+    "file_id": "rssitem_013046.txt",
+    "file_path": "ecb_rsspull/20261127/rssitem_013046_0130461911751.txt",
+    "feed_type": "collector-rss",
+    "date_created": "2026-11-27T01:30:46.217119Z",
+    "date_started_initial_processing": "2026-11-27T01:30:46.223820Z",
+    "date_started_most_recent_processing": "2026-11-27T01:30:46.223820Z",
+    "date_completed_processing": "2026-11-27T01:30:46.376804Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T01:30:46.376804Z",
+    "published_contents": [
+      {
+        "headline": "No Stories based on story rules.",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "ecb_rsspull",
+    "manifest_id": "ecb_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 185,
+    "saved_as": "ucpp-d7d85a3e-e7ab-4b4a-bfd4-4e3f72c8a07e_rssitem_013046.txt"
+  },
+  {
+    "id": "ucpp-7331509a-3a04-4fb3-9c9d-22004e18547d",
+    "file_id": "rssitem_001408.txt",
+    "file_path": "ecb_rsspull/20261127/rssitem_001408_0014081611423.txt",
+    "feed_type": "collector-rss",
+    "date_created": "2026-11-27T00:14:08.163892Z",
+    "date_started_initial_processing": "2026-11-27T00:14:08.169754Z",
+    "date_started_most_recent_processing": "2026-11-27T00:14:08.169754Z",
+    "date_completed_processing": "2026-11-27T00:14:08.428509Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-27T00:14:08.428509Z",
+    "published_contents": [
+      {
+        "id": "ecb_rsspull/20261127/rtns_rssitem_001408_001408328252.txt",
+        "headline": "T2S Incident Resolved - Impact On Operating Day",
+        "codes": "",
+        "file_alpha": "ECB1505",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL7",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "ecb_rsspull",
+    "manifest_id": "ecb_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 161,
+    "saved_as": "rssitem_001408.txt"
+  },
+  {
+    "id": "ucpp-5d747eed-1f34-48fc-806f-2ed2da2bbb7d",
+    "file_id": "rssitem_234036.txt",
+    "file_path": "ecb_rsspull/20261126/rssitem_234036_2340368300816.txt",
+    "feed_type": "collector-rss",
+    "date_created": "2026-11-26T23:40:36.833059Z",
+    "date_started_initial_processing": "2026-11-26T23:40:36.838490Z",
+    "date_started_most_recent_processing": "2026-11-26T23:40:36.838490Z",
+    "date_completed_processing": "2026-11-26T23:40:37.097256Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-26T23:40:37.097256Z",
+    "published_contents": [
+      {
+        "id": "ecb_rsspull/20261126/rtns_rssitem_234036_234036986312.txt",
+        "headline": "T2S Incident - Impact On Operating Day - Other Than Connectivity",
+        "codes": "",
+        "file_alpha": "ECB1504",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL5",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "ecb_rsspull",
+    "manifest_id": "ecb_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 144,
+    "saved_as": "rssitem_234036.txt"
+  },
+  {
+    "id": "ucpp-bb897936-2ea2-43fa-89f8-27fc522ca011",
+    "file_id": "rssitem_233036.txt",
+    "file_path": "ecb_rsspull/20261126/rssitem_233036_2330362933927.txt",
+    "feed_type": "collector-rss",
+    "date_created": "2026-11-26T23:30:36.296528Z",
+    "date_started_initial_processing": "2026-11-26T23:30:36.302258Z",
+    "date_started_most_recent_processing": "2026-11-26T23:30:36.302258Z",
+    "date_completed_processing": "2026-11-26T23:30:36.338182Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-26T23:30:36.338182Z",
+    "published_contents": [
+      {
+        "headline": "No Stories based on story rules.",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "ecb_rsspull",
+    "manifest_id": "ecb_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 44,
+    "saved_as": "rssitem_233036.txt"
+  },
+  {
+    "id": "ucpp-53782c8b-07ad-4bc7-9fcc-4869c480ab3c",
+    "file_id": "rssitem_224336.txt",
+    "file_path": "ecb_rsspull/20261126/rssitem_224336_2243368813502.txt",
+    "feed_type": "collector-rss",
+    "date_created": "2026-11-26T22:43:36.884466Z",
+    "date_started_initial_processing": "2026-11-26T22:43:36.889653Z",
+    "date_started_most_recent_processing": "2026-11-26T22:43:36.889653Z",
+    "date_completed_processing": "2026-11-26T22:43:37.117092Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-26T22:43:37.117092Z",
+    "published_contents": [
+      {
+        "id": "ecb_rsspull/20261126/rtns_rssitem_224336_224337010413.txt",
+        "headline": "T2S Incident - Impact On Operating Day - Other Than Connectivity",
+        "codes": "",
+        "file_alpha": "ECB1602",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL4",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "ecb_rsspull",
+    "manifest_id": "ecb_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 122,
+    "saved_as": "rssitem_224336.txt"
+  },
+  {
+    "id": "ucpp-1535a660-30a4-4ba7-ab33-49646203b112",
+    "file_id": "rssitem_214237.txt",
+    "file_path": "ecb_rsspull/20261126/rssitem_214237_2142377924609.txt",
+    "feed_type": "collector-rss",
+    "date_created": "2026-11-26T21:42:37.795471Z",
+    "date_started_initial_processing": "2026-11-26T21:42:37.800719Z",
+    "date_started_most_recent_processing": "2026-11-26T21:42:37.800719Z",
+    "date_completed_processing": "2026-11-26T21:42:38.045656Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-26T21:42:38.045656Z",
+    "published_contents": [
+      {
+        "id": "ecb_rsspull/20261126/rtns_rssitem_214237_214237950164.txt",
+        "headline": "T2S Incident Resolved - Impact On Operating Day",
+        "codes": "",
+        "file_alpha": "ECB1702",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL5",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "ecb_rsspull",
+    "manifest_id": "ecb_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 153,
+    "saved_as": "rssitem_214237.txt"
+  },
+  {
+    "id": "ucpp-647ee288-624a-40c2-8bf9-522fd94abdf7",
+    "file_id": "rssitem_213337.txt",
+    "file_path": "ecb_rsspull/20261126/rssitem_213337_2133378325588.txt",
+    "feed_type": "collector-rss",
+    "date_created": "2026-11-26T21:33:37.855604Z",
+    "date_started_initial_processing": "2026-11-26T21:33:37.862655Z",
+    "date_started_most_recent_processing": "2026-11-26T21:33:37.862655Z",
+    "date_completed_processing": "2026-11-26T21:33:38.106013Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-26T21:33:38.106013Z",
+    "published_contents": [
+      {
+        "id": "ecb_rsspull/20261126/rtns_rssitem_213337_213338000049.txt",
+        "headline": "T2S Incident Resolved - Impact On Operating Day",
+        "codes": "",
+        "file_alpha": "ECB1701",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL5",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "ecb_rsspull",
+    "manifest_id": "ecb_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 155,
+    "saved_as": "rssitem_213337.txt"
+  },
+  {
+    "id": "ucpp-be0d11df-724b-49ae-b90a-993ccb7d3594",
+    "file_id": "rssitem_202639.txt",
+    "file_path": "ecb_rsspull/20261126/rssitem_202639_2026399317651.txt",
+    "feed_type": "collector-rss",
+    "date_created": "2026-11-26T20:26:39.934537Z",
+    "date_started_initial_processing": "2026-11-26T20:26:39.940326Z",
+    "date_started_most_recent_processing": "2026-11-26T20:26:39.940326Z",
+    "date_completed_processing": "2026-11-26T20:26:40.094750Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-26T20:26:40.094750Z",
+    "published_contents": [
+      {
+        "id": "ecb_rsspull/20261126/rtns_rssitem_202639_202639992679.txt",
+        "headline": "T2S Incident - Impact On Operating Day - Other Than Connectivity",
+        "codes": "",
+        "file_alpha": "ECB1601",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL4",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "ecb_rsspull",
+    "manifest_id": "ecb_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 54,
+    "saved_as": "rssitem_202639.txt"
+  },
+  {
+    "id": "ucpp-4518d4ad-003f-4883-a75c-f87fd7e2aea6",
+    "file_id": "rssitem_191840.txt",
+    "file_path": "ecb_rsspull/20261126/rssitem_191840_1918402795532.txt",
+    "feed_type": "collector-rss",
+    "date_created": "2026-11-26T19:18:40.304446Z",
+    "date_started_initial_processing": "2026-11-26T19:18:40.310296Z",
+    "date_started_most_recent_processing": "2026-11-26T19:18:40.310296Z",
+    "date_completed_processing": "2026-11-26T19:18:40.561923Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-26T19:18:40.561923Z",
+    "published_contents": [
+      {
+        "id": "ecb_rsspull/20261126/rtns_rssitem_191840_191840455911.txt",
+        "headline": "T2S Incident - Impact On Operating Day - Other Than Connectivity",
+        "codes": "",
+        "file_alpha": "ECB1503",
+        "publisher": "pubs",
+        "routing": "UCPP_GBL6",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "ecb_rsspull",
+    "manifest_id": "ecb_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 169,
+    "saved_as": "rssitem_191840.txt"
+  },
+  {
+    "id": "ucpp-a0fe39ff-e426-44d5-bdb7-c5700d59791f",
+    "file_id": "rssitem_170042.txt",
+    "file_path": "ecb_rsspull/20261126/rssitem_170042_1700423051956.txt",
+    "feed_type": "collector-rss",
+    "date_created": "2026-11-26T17:00:42.308398Z",
+    "date_started_initial_processing": "2026-11-26T17:00:42.313876Z",
+    "date_started_most_recent_processing": "2026-11-26T17:00:42.313876Z",
+    "date_completed_processing": "2026-11-26T17:00:42.356370Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-26T17:00:42.356370Z",
+    "published_contents": [
+      {
+        "headline": "No Stories based on story rules.",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "ecb_rsspull",
+    "manifest_id": "ecb_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 51,
+    "saved_as": "rssitem_170042.txt"
+  },
+  {
+    "id": "ucpp-9d5b9b9d-3908-42a5-9b5f-cf61057ff5cb",
+    "file_id": "rssitem_170006.txt",
+    "file_path": "ecb_rsspull/20261126/rssitem_170006_1700069409060.txt",
+    "feed_type": "collector-rss",
+    "date_created": "2026-11-26T17:00:06.944196Z",
+    "date_started_initial_processing": "2026-11-26T17:00:06.957212Z",
+    "date_started_most_recent_processing": "2026-11-26T17:00:06.957212Z",
+    "date_completed_processing": "2026-11-26T17:00:07.042414Z",
+    "dequeue_count": 0,
+    "transaction_status": "Successful",
+    "last_modified_date_time": "2026-11-26T17:00:07.042414Z",
+    "published_contents": [
+      {
+        "headline": "No Stories based on story rules.",
+        "publication_status": 1
+      }
+    ],
+    "provider_id": "ecb_rsspull",
+    "manifest_id": "ecb_generic_manifest",
+    "collected_region": "us-east-1",
+    "aws_region": "us-east-1",
+    "processing_time_ms": 101,
+    "saved_as": "rssitem_170006.txt"
+  }
+]

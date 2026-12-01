@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<isdmeldung>
+  <sidstory>
+    <id>http://doc.afp.com/C86A99E</id>
+    <status>usable</status>
+    <version>2</version>
+    <verein1>FC St. Pauli</verein1>
+    <verein2>VfL Wolfsburg</verein2>
+    <datetime>20260912224312</datetime>
+    <rubrik>
+      <value id='1'>Top News</value>
+      <value id='2'>Fußball</value>
+    </rubrik>
+    <sportart>Fußball</sportart>
+    <disziplin></disziplin>
+    <kategorie>2.Bundesliga</kategorie>
+    <headline>Wolfsburg kassiert bei St. Pauli erste Zweitliga-Niederlage</headline>
+    <subteaser>Wolfsburg verliert nach dem 0:1 im Absteigerduell das Spitzenduo der 2. Liga aus den Augen.</subteaser>
+    <meldung>
+      <p>Der VfL Wolfsburg hat seine erste Zweitliga-Niederlage seit fast 30 Jahren kassiert. Der Topfavorit auf den Aufstieg musste sich im Absteigerduell beim FC St. Pauli mit 0:1 (0:0) geschlagen geben. Für die Hamburger war es am fünften Spieltag der erste Sieg der Saison.</p>
+      <p>&quot;Am Ende haben wir einen Fehler zu viel gemacht, und der wurde bitter bestraft. Wir wissen, wo wir stehen und dass wir noch Schritte machen müssen&quot;, sagte Wolfsburgs Abwehrspieler Hauke Wahl bei Sky. Bei St. Pauli herrschte derweil Erleichterung über den ersten Sieg seit 196 Tagen. &quot;Endlich haben wir uns belohnt, endlich hat die Rechnerei ein Ende&quot;, sagte St. Paulis Sportchef Andreas Bornemann.</p>
+      <p>Joel Chima Fujita sorgte mit seinem Tor in der 88. Minute für die erste Wolfsburger Niederlage im Unterhaus seit dem 0:4 in Kaiserslautern im März 1997. Der VfL rutschte mit acht Punkten auf den fünften Tabellenplatz ab, Spitzenreiter 1. FC Nürnberg (13) und Hertha BSC (12) sind schon ein Stück enteilt.</p>
+      <p>Die Fans am Millerntor sahen eine temporeiche Begegnung, in der lange Zeit nur die Tore fehlten. Ein Lattenkracher des starken Neuzugangs Fabian Reese (6.), der anders als in den vergangenen Wochen diesmal keine Pfiffe zu hören bekam, war die beste Chance in der starken Anfangsphase des VfL. Mehr und mehr kam dann auch St. Pauli zu guten Gelegenheiten.</p>
+      <p>Auch nach der Pause kam nie Langeweile auf, diesmal erwischten die Kiezkicker den besseren Start und verbuchten durch Connor Metcalfe ebenfalls einen Lattentreffer (60.). Erst danach drehte der VfL, der auf den verletzten Elvis Rexhbecaj und den erkrankten Robert Glatzel verzichten musste, wieder auf. Das letzte Wort hatte aber St. Pauli.</p>
+    </meldung>
+    <editor></editor>
+    <geschlecht>M</geschlecht>
+    <ort>Hamburg</ort>
+    <land>Deutschland</land>
+  </sidstory>
+  <timestamp>
+    <datum>2026-09-12</datum>
+    <zeit>22:43</zeit>
+  </timestamp>
+  <copyright>
+    <ctext>© 2026 Sport-Informations-Dienst, Köln</ctext>
+    <clink>https://www.sid.de</clink>
+    <cmail>info@sid.de</cmail>
+  </copyright>
+</isdmeldung>

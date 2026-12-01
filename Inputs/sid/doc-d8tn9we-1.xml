@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<isdmeldung>
+  <sidstory>
+    <id>http://doc.afp.com/D8TN9WE</id>
+    <status>usable</status>
+    <version>1</version>
+    <verein1>Borussia Dortmund</verein1>
+    <verein2></verein2>
+    <datetime>20261127131754</datetime>
+    <rubrik>
+      <value id='1'>Fußball</value>
+    </rubrik>
+    <sportart>Fußball</sportart>
+    <disziplin></disziplin>
+    <kategorie>Bundesliga</kategorie>
+    <headline>Nutznießer Dortmund? Kovac deutlich: &quot;Das ist ja Wahnsinn&quot;</headline>
+    <subteaser>Der 55-Jährige reagiert deutlich auf die Frage eines Journalisten zu den Problemen beim FC Bayern.</subteaser>
+    <meldung>
+      <p>Nutznießer der Unruhe und Verletzungssorgen beim FC Bayern? Trainer Niko Kovac (55) vom Bundesliga-Tabellenführer Borussia Dortmund will von Schadenfreude über die Schwächephase des Konkurrenten nichts wissen. &quot;Du legst mir ja Sachen in den Mund. Das ist ja Wahnsinn&quot;, konterte der BVB-Trainer am Freitag eine entsprechende Frage zur Diskussion um Bayerns Profi Jamal Musiala und zur langen Münchner Verletztenliste.</p>
+      <p>&quot;Es ist völlig egal, was in München passiert&quot;, sagte Kovac, der sich auch nach wiederholter Nachfrage nicht zu den Bayern äußern wollte. &quot;Ich verstehe schon, Sie wollen über die Hintertür bei mir rein, aber alles gut, ich bin schon länger im Geschäft&quot;, sagte Kovac vor dem schweren Heimspiel gegen den Tabellenfünften Bayer Leverkusen (Sonntag, 19.30 Uhr/DAZN). &quot;Wir bleiben bei uns&quot;, stellte Kovac klar.</p>
+      <p>Der BVB geht mit frischem Selbstvertrauen in das Duell mit der Werkself, nachdem es unter der Woche in der Champions League beim englischen Meister FC Arsenal einen verdienten Punkt (1:1) gab. Die Reise nach London hat Dortmund ohne neue Verletzungen überstanden.</p>
+      <p>Stürmer Serhou Guirassy, der bei Arsenal eingewechselt wurde, sei für Sonntag wieder eine Option für die Startelf. Auf Guirassys jüngste Aussagen angesprochen, er sehe sich als Kandidat für den Ballon d&apos;Or, stärkte Kovac seiner &quot;Lebensversicherung&quot; den Rücken. &quot;Ich bin davon überzeugt, dass er die Qualität hat, in die Auswahl zu kommen&quot;, sagte Kovac.</p>
+      <p></p>
+    </meldung>
+    <editor></editor>
+    <geschlecht>M</geschlecht>
+    <ort>Dortmund</ort>
+    <land>Deutschland</land>
+  </sidstory>
+  <timestamp>
+    <datum>2026-11-27</datum>
+    <zeit>13:17</zeit>
+  </timestamp>
+  <copyright>
+    <ctext>© 2026 Sport-Informations-Dienst, Köln</ctext>
+    <clink>https://www.sid.de</clink>
+    <cmail>info@sid.de</cmail>
+  </copyright>
+</isdmeldung>

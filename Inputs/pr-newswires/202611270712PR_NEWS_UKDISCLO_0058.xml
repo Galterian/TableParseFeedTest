@@ -1,0 +1,90 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<NewsML Version="1.2">
+  <Catalog Href="http://www.prnewswire.com/newsml/catalog.xml" />
+  <NewsEnvelope>
+    <TransmissionId>202611270712PR_NEWS_UKDISCLO_0058</TransmissionId>
+    <SentFrom>
+      <Party FormalName="PR Newswire" />
+    </SentFrom>
+    <DateAndTime>20261127T071200-0500</DateAndTime>
+    <Priority FormalName="4" />
+  </NewsEnvelope>
+  <NewsItem xml:lang="en-US">
+    <Identification>
+      <NewsIdentifier>
+        <ProviderId>prnewswire.com</ProviderId>
+        <DateId>20261127</DateId>
+        <NewsItemId>0058</NewsItemId>
+        <RevisionId PreviousRevision="0" Update="N">1</RevisionId>
+        <PublicIdentifier>urn:newsml:prnewswire.com:20261127:0058:1</PublicIdentifier>
+      </NewsIdentifier>
+    </Identification>
+    <NewsManagement>
+      <NewsItemType FormalName="Press Release" />
+      <FirstCreated>20261127T071200-0500</FirstCreated>
+      <ThisRevisionCreated>20261127T071200-0500</ThisRevisionCreated>
+      <Status FormalName="Usable" />
+    </NewsManagement>
+    <NewsComponent Essential="yes" EquivalentsList="yes">
+      <Role FormalName="Main" />
+      <BasisForChoice>MimeType/@FormalName</BasisForChoice>
+      <NewsLines>
+        <HeadLine>BlackRock Income and Growth Investment Trust Plc - Net Asset Value(s)</HeadLine>
+        <DateLine>LONDON, United Kingdom, November 27</DateLine>
+        <SlugLine />
+      </NewsLines>
+      <AdministrativeMetadata>
+        <FileName>202611270712PR_NEWS_UKDISCLO_0058.xml</FileName>
+        <Provider>
+          <Party FormalName="PR Newswire" />
+        </Provider>
+        <Creator>
+          <Party FormalName="Name">
+            <Property FormalName="Name" Value="" />
+          </Party>
+          <Contribution FormalName="Supplier" />
+        </Creator>
+        <Contributor>
+          <Party FormalName="Name">
+            <Property FormalName="Name" Value="" />
+          </Party>
+          <Contribution FormalName="Editor" />
+        </Contributor>
+        <Property FormalName="Source" Value="BlackRock Income and Growth Investment Trust Plc" />
+      </AdministrativeMetadata>
+      <DescriptiveMetadata>
+        <Language FormalName="en-US" />
+        <Genre FormalName="Press Release" />
+        <SubjectCode>
+          <Subject FormalName="fsa.NAV" Scheme="SubjectCode" />
+        </SubjectCode>
+        <Property FormalName="StockSymbol" Value="LSE:BRIG" />
+      </DescriptiveMetadata>
+      <ContentItem>
+        <MimeType FormalName="application/xhtml+xml" />
+        <DataContent>
+          <html xmlns:xn="http://www.xmlnews.org/ns/" xmlns="http://www.w3.org/1999/xhtml">
+            <head>
+              <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+              <title>BlackRock Income and Growth Investment Trust Plc - Net Asset Value(s)</title>
+            </head>
+            <body><div class="xn-newslines"><h1 class="xn-hedline">BlackRock Income and Growth Investment Trust Plc - Net Asset Value(s)</h1><p class="xn-distributor">PR Newswire</p><p class="xn-dateline">LONDON, United Kingdom, November 27</p></div><div class="xn-content">
+  <div>
+    <p style="margin-bottom:11px;margin-top:12px"><span><span style="font-size:12pt"><span style="font-family:times new roman,times"><span style="font-size:11pt"><span style="font-family:arial,helvetica,sans-serif"><span style="color:#8497b0">NET ASSET VALUE</span></span></span></span></span></span></p>
+    <p style="margin-bottom:11px"><span><span style="font-size:12pt"><span style="font-family:times new roman,times"><span style="font-size:11pt"><span style="font-family:arial,helvetica,sans-serif"><span style="color:#8497b0">BLACKROCK INCOME AND GROWTH INVESTMENT TRUST PLC</span></span></span><br /><span style="font-size:11pt"><span style="font-family:arial,helvetica,sans-serif"><span style="color:#8497b0">5493003YBY59H9EJLJ16</span></span></span></span></span></span></p>
+    <p style="margin-bottom:11px"><span><span style="font-size:12pt"><span style="font-family:times new roman,times"><span style="font-size:11pt"><span style="font-family:arial,helvetica,sans-serif">The unaudited net asset values for BlackRock Income and Growth Investment Trust PLC at close of business on 26 November 2026 were:</span></span></span></span></span></p>
+    <p style="margin-bottom:11px"><span><span style="font-size:12pt"><span style="font-family:times new roman,times"><span style="font-size:11pt"><span style="font-family:arial,helvetica,sans-serif">256.54p Capital only (undiluted) </span></span><br /><span style="font-size:11pt"><span style="font-family:arial,helvetica,sans-serif">262.26p Including current year income (undiluted) </span></span></span></span></span></p>
+    <p style="margin-bottom:11px"><span><span style="font-size:12pt"><span style="font-family:times new roman,times"><span style="font-size:11pt"><span style="font-family:arial,helvetica,sans-serif">Notes:</span></span></span></span></span></p>
+    <p style="margin-bottom:11px"><span><span style="font-size:12pt"><span style="font-family:times new roman,times"><span style="font-size:11pt"><span style="font-family:arial,helvetica,sans-serif">1.        Investments have been valued on a bid price basis, except for the holding in Patisserie Valerie which has now been written down to nil following confirmation the company has gone into administration.</span></span></span></span></span></p>
+    <p style="margin-bottom:11px"><span><span style="font-size:12pt"><span style="font-family:times new roman,times"><span style="font-size:11pt"><span style="font-family:arial,helvetica,sans-serif">2.        Revenue items included in net asset value, with dividends payable deducted on the ex-dividend date.</span></span></span></span></span></p>
+  </div>
+  <br />
+  <hr size="1" />
+  <hr size="1" />
+</div><img alt="" src="https://rt.prnewswire.com/rt.gif?NewsItemId=0058&amp;Transmission_Id=202611270712PR_NEWS_UKDISCLO_0058&amp;DateId=20261127" style="border:0px; width:1px; height:1px;" /></body>
+          </html>
+        </DataContent>
+      </ContentItem>
+    </NewsComponent>
+  </NewsItem>
+</NewsML>

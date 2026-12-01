@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <title>FTC and 17 States Secure $63 Million Settlement with Family Dollar Stores in Price Transparency Win for Consumers</title>
+  <description>Family Dollar has generated millions of dollars by charging more at the register than the prices it advertises, the FTC and states allege
+&lt;p&gt;Family Dollar will pay $63 million to settle Federal Trade Commission and state allegations that the company routinely charged customers more at the register than the prices displayed on shelves, price tags and advertisements, costing consumers millions of dollars.&amp;nbsp;&lt;/p&gt;&lt;a href="https://www.ftc.gov/news-events/news/press-releases/2026/11/ftc-17-states-secure-63-million-settlement-family-dollar-stores-price-transparency-win-consumers"&gt;View Press Release&lt;/a&gt;
+</description>
+  <link>https://www.ftc.gov/news-events/news/press-releases/2026/11/ftc-17-states-secure-63-million-settlement-family-dollar-stores-price-transparency-win-consumers</link>
+  <pubDate>Thu, 12 Nov 2026 07:00:00 -0500</pubDate>
+  <guid>339025</guid>
+  <creator xmlns="http://purl.org/dc/elements/1.1/">eweiner</creator>
+</item>

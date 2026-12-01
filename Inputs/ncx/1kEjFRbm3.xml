@@ -1,0 +1,213 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<!DOCTYPE NewsML PUBLIC "urn:newsml:iptc.org:20001006:NewsMLv1.2:1" "http://www.afp.com/dtd/NewsMLv1.2.dtd" [
+<!ENTITY % nitf PUBLIC "-//IPTC//NITF DTD 2.5//EN" "http://www.afp.com/dtd/nitf-2-5.dtd">
+%nitf;
+]>
+
+<NewsML Version="1.2">
+<!--Catalog Href="[link To Catalog: PLACEHOLDER]"/-->
+<NewsEnvelope>
+<TransmissionId>1BNMFoMn7</TransmissionId>
+<SentFrom>
+<Party FormalName="Ironman International"/>
+</SentFrom>
+<DateAndTime>20261126T135500-0600</DateAndTime>
+<Priority FormalName="4"/>
+</NewsEnvelope>
+<NewsItem xml:lang="en-US">
+<Identification>
+<NewsIdentifier>
+<ProviderId>Ironman International</ProviderId>
+<DateId>20261126</DateId>
+<NewsItemId>1kEjFRbm3</NewsItemId>
+<RevisionId PreviousRevision="0" Update="N">1</RevisionId>
+<PublicIdentifier>1kEjFRbm3</PublicIdentifier>
+</NewsIdentifier>
+</Identification>
+
+<NewsManagement>
+<NewsItemType FormalName="News"/>
+<FirstCreated>20261126T135500-0600</FirstCreated>
+<ThisRevisionCreated>20261126T135500-0600</ThisRevisionCreated>
+<Status FormalName="Usable"/>
+</NewsManagement>
+<NewsComponent Essential="yes">
+<Role FormalName="Main"/>
+<TopicSet FormalName="Companies">
+<Topic>
+<TopicType FormalName="Company"/>
+<FormalName Scheme="ISIN">CA4629231032</FormalName>
+</Topic>
+</TopicSet>
+<TopicSet FormalName="TNW-Tags">
+<Topic>
+<TopicType FormalName="Tag"/>
+<FormalName Scheme='TNW-Tag'>Mining</FormalName>
+</Topic>
+<Topic>
+<TopicType FormalName="Tag"/>
+<FormalName Scheme='TNW-Tag'>Telecommunications</FormalName>
+</Topic>
+</TopicSet>
+<NewsLines>
+<HeadLine>Ironman Announces Amendments to Working Capital Adjustment and Shareholder Loan</HeadLine>
+<DateLine>Nov 26th, 2026</DateLine>
+<CopyrightLine>Copyright (c) 2026 TheNewswire - All rights reserved.</CopyrightLine>
+</NewsLines>
+
+<ContentItem>
+<MediaType FormalName="Text"/>
+<Format FormalName="NITF"/>
+<DataContent>
+<nitf>
+	<head>
+		<docdata>
+			<doc-id id-string='1kEjFRbm3' />
+			<date.issue norm='20261126T135500-0600' />
+		</docdata>
+	</head>
+	<body>
+		<body.head>
+			<hedline>
+				<hl1>Ironman Announces Amendments to Working Capital Adjustment and Shareholder Loan</hl1>
+			</hedline>
+			<byline>TheNewswire</byline>
+			<distributor>
+				<org idsrc='TSX.V' value='IMI'>Ironman International</org>
+				<org idsrc='OTCM' value='IMITF'>Ironman International</org>
+				<org idsrc='FRAA' value='LA70'>Ironman International</org>
+				<org idsrc='OTCPK' value='IMITF'>Ironman International</org>
+			</distributor>
+		</body.head>
+		<body.content>
+<p>(TheNewswire)</p>
+<table style='width:fit-content; border: none;'><tr style='background: none;'><td colspan='10' style='padding: 0; margin: 0; border: none; background: none;' valign='bottom'><a target='_blank' href='https://www.ironmaninternational.com'><img src="https://tnw-a.thenewswire.com/api/apps/tnw/t/391888a4e60c4266ba378cc509feec7a.png?t=1764381232&amp;r=1kEjFRbm3" alt="Ironman International" /></a></td></tr><tr style='background: none;'><td style='padding: 0; margin: 0; border: none; background: none;'></td></tr></table>
+
+
+
+
+ 
+
+<p style='text-align:justify; '>
+<span style='font-weight:bold; '>LANGLEY, BC, November 26, 2026 - </span><span style='font-weight:bold; '>TheNewswire</span> <span style=''>– </span><span style='font-weight:bold; '>Ironman International Ltd.</span><span style=''> (</span><a href='' target='_blank'></a><span style='font-weight:bold; '>TSXV: </span><span style='font-weight:bold; '>IMI</span><span style=''>) (</span><span style='font-weight:bold; '>OTCQB: IMITF</span><span style=''>) (&quot;</span><span style='font-weight:bold; '>Ironman</span><span style=''>&quot; or the &quot;</span><span style='font-weight:bold; '>Company</span><span style=''>&quot;) announces amendments to the payment terms of four working capital adjustment promissory notes (the “</span><span style='font-weight:bold; '>Notes</span><span style=''>”) evidencing the working capital adjustment payment in the aggregate principal amount of $9,826,786 (the “</span><span style='font-weight:bold; '>Working Capital Adjustment Payment</span><span style=''>”) issued pursuant to the share exchange agreement dated December 7, 2024, as amended, pursuant to which the Company acquired 1097195 B.C. Ltd. (“</span><span style='font-weight:bold; '>109</span><span style=''>”)</span> <span style=''>and Ironman Directional Drilling US Inc. (the “</span><span style='font-weight:bold; '>Transaction</span><span style=''>”), as previously described in the Company’s news release dated September 29, 2025.</span>
+</p>
+
+
+
+<p style='text-align:justify; '>
+<span style=''>Pursuant to the terms of the Notes, the Working Capital Adjustment Payment was payable in equal installments commencing 12 months from the closing date of the Transaction and continuing every 12 months thereafter over a period of 60 months. The Company has agreed with the holders of the Notes, being Michael Irmen, Denise Irmen, Robert Scott and 599837 B.C. Ltd. (“</span><span style='font-weight:bold; '>599</span><span style=''>”), to amend the Notes to defer the payment dates for the first three installments under each Note to the date that is 48 months from the closing date of the Transaction, resulting in the first four installments being due on September 26, 2029. All other terms of the Notes, as set out in the news release dated June 23, 2026, remain unchanged. </span>
+</p>
+
+
+
+<p style='text-align:justify; '>
+<span style='font-weight:bold; '>Shareholder Loan </span>
+</p>
+
+
+
+<p style='text-align:justify; '>
+<span style=''>Further to the Company’s news releases dated March 26, 2026 and June 23, 2026, the Company also announces that 109 has further amended the terms of the loan owing to 599 in the principal amount of $1,401,632.29 (the “</span><span style='font-weight:bold; '>Loan</span><span style=''>”) to extend the maturity date of the Loan from November 30, 2026 to November 30, 2029. The terms of the Loan, as set out in the news releases dated March 26, 2026 and June 23, 2026, otherwise remain unchanged. No securities of the Company will be issued in connection with the Loan or the amendments described in this news release, and no bonus or other compensation is payable in connection with them. </span>
+</p>
+
+
+
+<p style='text-align:justify; '>
+<span style='font-weight:bold; '>Related Party Transaction</span>
+</p>
+
+
+
+<p style='text-align:justify; '>
+<span style=''>The amendments to the Loan and the Working Capital Adjustment Payment (collectively, the “</span><span style='font-weight:bold; '>Amendments</span><span style=''>”) constitute “related party transactions” pursuant to Multilateral Instrument 61-101 – </span><span style='font-style:italic; '>Protection of Minority Security Holders in Special Transactions</span><span style=''> (&quot;</span><span style='font-weight:bold; '>MI 61-101</span><span style=''>&quot;) as Michael Irmen is Chief Executive Officer and a director of the Company and a director and controlling shareholder of 599, and Robert Scott is a director of the Company. </span>
+</p>
+
+
+
+<p style='text-align:justify; '>
+<span style=''>The Company is exempt from the formal valuation requirement in Section 5.4 of MI 61-101 in reliance on Section 5.5(b) of MI 61-101 as the Company is not listed on a specified market within the meaning of MI 61-101. Additionally, the Amendments are exempt from the minority approval requirement in Section 5.6 of MI 61-101 in reliance on </span><span style=''>Section 5.7(1)(f) of MI 61-101 as (i) the Loan and the Notes, as amended, are on reasonable commercial terms that are not less advantageous to the Company than if they were obtained from a person dealing at arm’s length with the Company, and (ii) neither the Loan nor the Notes, as amended, is convertible into, or repayable as to principal or interest in, equity or voting securities of the Company or a subsidiary entity of the Company, or otherwise participating in nature.</span>
+</p>
+
+
+
+<p style='text-align:justify; '>
+<span style=''>The Company did not file a material change report more than 21 days before the entering into of the Amendments as the terms of the Amendments were not settled until shortly prior to execution and the parties wished to close the Amendments on an expedited basis for sound business reasons.</span>
+</p>
+
+
+
+<p style='text-align:justify; '>
+<span style='font-weight:bold; '>About Ironman International Ltd. </span>
+</p>
+
+
+
+<p style='text-align:justify; '>
+<span style=''>Established in 1999, Ironman International Ltd. is a leading North American provider of horizontal directional drilling and trenchless infrastructure services, operating 24/7 to support residential, commercial, industrial, and utility clients. The Company specializes in delivering cost-effective, low-impact underground installation solutions across a broad range of applications, including telecommunications, electrical, water and sewer, oil and gas, geothermal, and irrigation systems. With a modern fleet of specialized equipment and an experienced technical team, Ironman is capable of executing complex projects across diverse and challenging environments, including lakes, rivers, coastal and near-shore marine installations, rail corridors, roadways, and highways. The Company also provides complementary services designed to enhance efficiency, maintain safety standards, and ensure projects are completed on time and on budget. The common shares of Ironman International Ltd. are listed on the TSX Venture Exchange under the symbol “IMI” and trade on the OTCQB Venture Market under the symbol “IMITF”.</span>
+</p>
+
+
+
+<p style='text-align:justify; '>
+<span style=''>On</span> <span style=''>behalf</span> <span style=''>of</span> <span style=''>the</span> <span style=''>Board</span> <span style=''>of</span> <span style=''>Directors</span><span style=''>,</span>
+</p>
+
+
+
+<p style='text-align:justify; '>
+<span style='font-style:italic; '>“Michael Irmen” </span>
+</p>
+
+
+
+<p style='text-align:justify; '>
+<span style=''>Director and CEO</span>
+</p>
+
+ 
+
+<p style='text-align:justify; '>
+<span style=''>For further information, please contact: </span>
+</p>
+
+ 
+
+<p style='text-align:justify; '>
+<span style=''>Ironman International Ltd. </span>
+</p>
+
+
+
+<p style='text-align:justify; '>
+<span style=''>Mark Tommasi, Director</span>
+</p>
+
+
+
+<p style='text-align:justify; '>
+<span style=''>Phone: 604-318-1448</span>
+</p>
+
+
+
+<p style='text-align:justify; '>
+<a href='https://www.ironmaninternational.com/' target='_blank'><span style=''><span style=''>https://www.ironmaninternational.com/</span></span></a>
+</p>
+
+ 
+
+<p style='text-align:justify; '>
+<span style='font-style:italic; '>Neither the TSX Venture Exchange nor its Regulation Services Provider (as that term is defined in policies of the TSX Venture Exchange) accepts responsibility for the adequacy or accuracy of this release.</span>
+</p>
+
+ <img src="https://tnw-a.thenewswire.com/api/apps/tnw/t/391888a4e60c4266ba378cc509feec7a.gif?r=1kEjFRbm3" width="1" height="1" alt="" style="display:none;border:0;width:1px;height:1px;" />
+
+<p>Copyright (c) 2026 TheNewswire - All rights reserved.</p>
+		</body.content>
+	</body>
+</nitf>
+</DataContent>
+</ContentItem>
+</NewsComponent>
+</NewsItem>
+</NewsML>
